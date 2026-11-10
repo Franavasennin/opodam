@@ -109,7 +109,7 @@ export default function OposicionDashboard() {
           <div className="hero" style={{ marginTop: 16 }}>
             <div style={{ position: 'relative' }}>
               <div className="eyebrow" style={{ color: 'rgba(255,255,255,0.55)', marginBottom: 10 }}>Plan de estudio</div>
-              <h1 className="display" style={{ margin: 0, fontSize: 30, lineHeight: 1.06, letterSpacing: '-0.015em' }}>{oposicion.nombre}</h1>
+              <h1 className="display" style={{ margin: 0, fontSize: 30, lineHeight: 1.06, letterSpacing: '-0.015em', overflowWrap: 'anywhere' }}>{oposicion.nombre}</h1>
               <p style={{ marginTop: 8, marginBottom: 0, fontSize: 13.5, color: 'rgba(255,255,255,0.7)', lineHeight: 1.4 }}>{oposicion.descripcion}</p>
               {oposicion.numTemas != null && (
                 <div style={{ display: 'flex', alignItems: 'baseline', gap: 6, marginTop: 14 }}>

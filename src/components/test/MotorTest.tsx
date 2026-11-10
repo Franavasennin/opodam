@@ -4,6 +4,7 @@ import { ReviewOption } from './Shared'
 import { Icon } from '../ui/Icon'
 import { registrarEstudio } from '../../services/notificaciones'
 import { FluidCounter } from '../ui/FluidCounter'
+import { plural } from '../../services/formato'
 import { dispararConfetiOposicion } from '../ui/ConfettiBurst'
 
 export interface PreguntaTest {
@@ -64,10 +65,10 @@ export function MotorTest({ preguntas, titulo, onTerminar }: Props) {
           
           <div style={{ fontSize: 14, color: 'var(--ink-soft)', marginTop: 14, display: 'flex', justifyContent: 'center', gap: 16 }}>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'var(--ok)', fontWeight: 600 }}>
-              <Icon nombre="acierto" size={16} /> {aciertos} aciertos
+              <Icon nombre="acierto" size={16} /> {plural(aciertos, 'acierto', 'aciertos')}
             </span>
             <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'var(--err)', fontWeight: 600 }}>
-              <Icon nombre="fallo" size={16} /> {errores} errores
+              <Icon nombre="fallo" size={16} /> {plural(errores, 'error', 'errores')}
             </span>
           </div>
         </div>
@@ -114,9 +115,9 @@ export function MotorTest({ preguntas, titulo, onTerminar }: Props) {
         />
       </div>
 
-      <div className="flex items-center justify-between">
-        <h2 style={{ margin: 0, fontSize: 13, fontWeight: 600, color: 'var(--ink)' }}>{titulo}</h2>
-        <span className="num-display" style={{ fontSize: 14, color: 'var(--mute)' }}>
+      <div className="flex items-center justify-between" style={{ gap: 12 }}>
+        <h2 title={titulo} style={{ margin: 0, fontSize: 13, fontWeight: 600, color: 'var(--ink)', minWidth: 0, display: '-webkit-box', WebkitBoxOrient: 'vertical', WebkitLineClamp: 2, overflow: 'hidden', overflowWrap: 'anywhere' }}>{titulo}</h2>
+        <span className="num-display" style={{ fontSize: 14, color: 'var(--mute)', flexShrink: 0, whiteSpace: 'nowrap' }}>
           {indice + 1} de {preguntas.length}
         </span>
       </div>

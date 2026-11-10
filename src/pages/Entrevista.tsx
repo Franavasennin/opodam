@@ -132,8 +132,8 @@ export default function Entrevista() {
               key={i}
               className="tactile-press"
               style={m.role === 'user'
-                ? { marginLeft: 'auto', maxWidth: '85%', borderRadius: 18, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '12px 16px', fontSize: 14, whiteSpace: 'pre-wrap', lineHeight: 1.5, boxShadow: '0 4px 14px -3px rgba(184, 73, 47, 0.25)' }
-                : { marginRight: 'auto', maxWidth: '85%', borderRadius: 18, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '12px 16px', fontSize: 14, whiteSpace: 'pre-wrap', lineHeight: 1.5, boxShadow: '0 2px 8px rgba(0,0,0,0.03)' }}
+                ? { marginLeft: 'auto', maxWidth: '85%', borderRadius: 18, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '12px 16px', fontSize: 14, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.5, boxShadow: '0 4px 14px -3px rgba(184, 73, 47, 0.25)' }
+                : { marginRight: 'auto', maxWidth: '85%', borderRadius: 18, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '12px 16px', fontSize: 14, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.5, boxShadow: '0 2px 8px rgba(0,0,0,0.03)' }}
             >
               {m.content}
             </div>
@@ -158,6 +158,7 @@ export default function Entrevista() {
               onKeyDown={handleKeyDown}
               placeholder="Tu respuesta ante el tribunal… (Enter para enviar)"
               rows={2}
+              maxLength={2000}
               style={{
                 flex: 1,
                 resize: 'none',

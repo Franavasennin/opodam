@@ -98,7 +98,7 @@ export default function MisOposiciones() {
                 </div>
                 <div style={{ flex: 1, padding: '14px 14px 12px', minWidth: 0 }}>
                   <div className="eyebrow" style={{ marginBottom: 4 }}>Nº {String(i + 1).padStart(2, '0')}</div>
-                  <div style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.01em', color: 'var(--ink)' }}>{op.nombre}</div>
+                  <div style={{ fontSize: 15, fontWeight: 600, letterSpacing: '-0.01em', color: 'var(--ink)', minWidth: 0, overflowWrap: 'anywhere' }}>{op.nombre}</div>
                   <div style={{ fontSize: 12.5, color: 'var(--mute)', marginTop: 2, lineHeight: 1.35 }}>{op.descripcion}</div>
                   {op.numTemas != null && (
                     <div style={{ display: 'flex', alignItems: 'baseline', gap: 14, marginTop: 10 }}>

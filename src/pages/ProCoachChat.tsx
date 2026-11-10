@@ -164,8 +164,8 @@ export default function ProCoachChat() {
 
           {mensajes.map((m, i) => (
             <div key={i} style={m.role === 'user'
-              ? { marginLeft: 'auto', maxWidth: '85%', borderRadius: 16, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', lineHeight: 1.45 }
-              : { marginRight: 'auto', maxWidth: '85%', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', lineHeight: 1.45 }}>
+              ? { marginLeft: 'auto', maxWidth: '85%', borderRadius: 16, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }
+              : { marginRight: 'auto', maxWidth: '85%', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }}>
               {m.content}
             </div>
           ))}
@@ -180,7 +180,7 @@ export default function ProCoachChat() {
       <footer className="px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]" style={{ background: 'var(--surface)', borderTop: '1px solid var(--border)' }}>
         <div className="max-w-2xl mx-auto flex items-end gap-2">
           <textarea value={input} onChange={e => setInput(e.target.value)} onKeyDown={handleKeyDown}
-            placeholder="Escribe a DELTA… (Enter para enviar)" rows={2}
+            placeholder="Escribe a DELTA… (Enter para enviar)" rows={2} maxLength={2000}
             style={{ flex: 1, resize: 'none', borderRadius: 12, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)', padding: '8px 12px', fontSize: 13.5 }} />
           <div className="flex flex-col gap-1">
             <button onClick={enviar} disabled={cargando || !input.trim()} className="btn-editorial btn-acc"

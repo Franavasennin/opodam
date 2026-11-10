@@ -8,6 +8,7 @@ import { obtenerTopics } from '../data/topics'
 import type { Pregunta } from '../types'
 import { getPreguntaCorrecta } from '../types'
 import { FluidCounter } from '../components/ui/FluidCounter'
+import { nota, plural } from '../services/formato'
 import { dispararConfetiOposicion } from '../components/ui/ConfettiBurst'
 import { toast } from '../stores/toast'
 
@@ -88,9 +89,9 @@ export function Simulacro() {
     const punt = calcularPuntuacionTest(aciertos, errores, preguntas.length, pen)
     if (punt >= 5) {
       dispararConfetiOposicion()
-      toast.success(`¡Aprobado! Has obtenido un ${punt.toFixed(2)} en el simulacro`)
+      toast.success(`¡Aprobado! Has obtenido un ${nota(punt)} en el simulacro`)
     } else {
-      toast.error(`Simulacro completado (${punt.toFixed(2)}). ¡A repasar los fallos!`)
+      toast.error(`Simulacro completado (${nota(punt)}). ¡A repasar los fallos!`)
     }
   }
 
@@ -135,13 +136,13 @@ export function Simulacro() {
             </div>
             <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 4 }}>sobre 10</div>
             <div style={{ fontSize: 13.5, color: 'var(--ink-soft)', marginTop: 12 }}>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="acierto" size={14} /> {aciertos} aciertos</span> · <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="fallo" size={14} /> {errores} errores</span> · <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="blanco" size={14} /> {preguntas.length - aciertos - errores} en blanco</span>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="acierto" size={14} /> {plural(aciertos, 'acierto', 'aciertos')}</span> · <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="fallo" size={14} /> {plural(errores, 'error', 'errores')}</span> · <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}><Icon nombre="blanco" size={14} /> {preguntas.length - aciertos - errores} en blanco</span>
             </div>
             <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>{describirPenalizacion(pen)}</div>
           </div>
           {errores > 0 && (
             <button onClick={() => navigate(`/oposicion/${slug}/repaso-errores`)} className="btn-editorial btn-acc tactile-press" style={{ width: '100%', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8 }}>
-              <Icon nombre="tirita" size={16} /> Repasar las {errores} falladas ahora
+              <Icon nombre="tirita" size={16} /> Repasar {errores === 1 ? 'la fallada' : `las ${errores} falladas`} ahora
             </button>
           )}
           <button onClick={() => navigate(`/oposicion/${slug}/estadisticas`)} className="btn-editorial btn-sec tactile-press" style={{ width: '100%' }}>Ver estadísticas</button>

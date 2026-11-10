@@ -6,6 +6,7 @@ import { cargarHistorial, guardarHistorial } from '../../services/tutorHistorial
 import { useProgress } from '../../hooks/useProgress'
 import { obtenerTopics } from '../../data/topics'
 import { construirPerfilAlumno } from '../../services/perfilAlumno'
+import { tituloCorto, MAX_MENSAJE } from '../../services/formato'
 
 interface Props {
   oposicion: string
@@ -18,7 +19,7 @@ function construirContexto(oposicion: string, tema: Tema, perfilAlumno: string |
   return {
     oposicion,
     temaId: tema.id,
-    titulo: tema.titulo,
+    titulo: tituloCorto(tema.titulo),
     secciones: tema.secciones ?? [],
     flashcards: (tema.flashcards ?? []) as unknown as ContextoTema['flashcards'],
     preguntas: (tema.preguntas ?? []) as unknown as ContextoTema['preguntas'],
@@ -86,13 +87,13 @@ export function TutorPanel({ oposicion, tema, abierto, onCerrar }: Props) {
           {mensajes.length === 0 && !cargando && (
             <div className="rounded-2xl bg-white border border-slate-200 p-4">
               <p className="text-sm font-semibold text-slate-900 mb-1 flex items-center gap-1.5">Hola, soy tu tutor <Icon nombre="tutor" size={16} /></p>
-              <p className="text-xs text-slate-600">Pregúntame cualquier duda sobre «{tema.titulo}».</p>
+              <p className="text-xs text-slate-600">Pregúntame cualquier duda sobre «{tituloCorto(tema.titulo)}».</p>
             </div>
           )}
           {mensajes.map((m, i) => (
             <div key={i} className={m.role === 'user'
-              ? 'ml-auto max-w-[85%] rounded-2xl bg-marca-600 text-white px-4 py-2.5 text-sm whitespace-pre-wrap'
-              : 'mr-auto max-w-[85%] rounded-2xl bg-white border border-slate-200 px-4 py-2.5 text-sm text-slate-800 whitespace-pre-wrap'}>
+              ? 'ml-auto max-w-[85%] rounded-2xl bg-marca-600 text-white px-4 py-2.5 text-sm whitespace-pre-wrap [overflow-wrap:anywhere]'
+              : 'mr-auto max-w-[85%] rounded-2xl bg-white border border-slate-200 px-4 py-2.5 text-sm text-slate-800 whitespace-pre-wrap [overflow-wrap:anywhere]'}>
               {m.content}
             </div>
           ))}
@@ -115,12 +116,12 @@ export function TutorPanel({ oposicion, tema, abierto, onCerrar }: Props) {
         <footer className="bg-white border-t border-slate-200 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
           <div className="flex gap-2 overflow-x-auto pb-2 -mt-1">
             <button
-              onClick={() => enviarTexto(`Explícame por qué suelo fallar en «${tema.titulo}» y dame un ejemplo nuevo para no repetir el error.`)}
+              onClick={() => enviarTexto(`Explícame por qué suelo fallar en «${tituloCorto(tema.titulo)}» y dame un ejemplo nuevo para no repetir el error.`)}
               disabled={cargando}
               className="tactile-press shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold rounded-full border border-slate-200 text-slate-600 px-3 py-1.5 hover:bg-slate-50 disabled:opacity-40"
             ><Icon nombre="duda" size={14} /> Explícame mi fallo</button>
             <button
-              onClick={() => enviarTexto(`Ponme 3 preguntas tipo test nuevas sobre «${tema.titulo}», una a una, esperando mi respuesta antes de corregir.`)}
+              onClick={() => enviarTexto(`Ponme 3 preguntas tipo test nuevas sobre «${tituloCorto(tema.titulo)}», una a una, esperando mi respuesta antes de corregir.`)}
               disabled={cargando}
               className="tactile-press shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold rounded-full border border-slate-200 text-slate-600 px-3 py-1.5 hover:bg-slate-50 disabled:opacity-40"
             ><Icon nombre="tests" size={14} /> 3 preguntas nuevas</button>
@@ -132,6 +133,7 @@ export function TutorPanel({ oposicion, tema, abierto, onCerrar }: Props) {
               onKeyDown={handleKeyDown}
               placeholder="Escribe tu duda… (Enter para enviar)"
               rows={2}
+              maxLength={MAX_MENSAJE}
               className="flex-1 resize-none rounded-xl border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-marca-600"
             />
             <button

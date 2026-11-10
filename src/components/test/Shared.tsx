@@ -15,13 +15,13 @@ interface TestTopbarProps {
 export function TestTopbar({ onBack, title, rightContent }: TestTopbarProps) {
   return (
     <header className="sticky top-0 z-10 flex items-center justify-between px-4" style={topbarStyle}>
-      <div className="flex items-center gap-3">
+      <div className="flex items-center gap-3" style={{ minWidth: 0 }}>
         {onBack && (
-          <button onClick={onBack} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, cursor: 'pointer', color: 'var(--ink)', fontSize: 16 }}>←</button>
+          <button onClick={onBack} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, flexShrink: 0, cursor: 'pointer', color: 'var(--ink)', fontSize: 16 }}>←</button>
         )}
-        <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '-0.01em' }}>{title}</span>
+        <span title={typeof title === 'string' ? title : undefined} style={{ fontWeight: 600, fontSize: 14, letterSpacing: '-0.01em', minWidth: 0, display: '-webkit-box', WebkitBoxOrient: 'vertical', WebkitLineClamp: 2, overflow: 'hidden', overflowWrap: 'anywhere', lineHeight: 1.2 }}>{title}</span>
       </div>
-      {rightContent}
+      {rightContent && <div style={{ flexShrink: 0 }}>{rightContent}</div>}
     </header>
   )
 }

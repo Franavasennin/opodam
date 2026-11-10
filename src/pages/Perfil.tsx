@@ -125,12 +125,12 @@ export function Perfil() {
             </>
           ) : (
             <>
-              <div className="flex items-center justify-between">
-                <div>
-                  <p style={{ display: 'flex', alignItems: 'center', gap: 6, margin: 0, fontSize: 13.5, fontWeight: 600, color: 'var(--accent)' }}><Icon nombre="acierto" size={15} /> {usuario.email}</p>
+              <div className="flex items-center justify-between" style={{ gap: 12 }}>
+                <div style={{ minWidth: 0 }}>
+                  <p style={{ display: 'flex', alignItems: 'center', gap: 6, margin: 0, fontSize: 13.5, fontWeight: 600, color: 'var(--accent)' }}><span style={{ display: 'inline-flex', flexShrink: 0 }}><Icon nombre="acierto" size={15} /></span> <span title={usuario.email} style={{ minWidth: 0, overflowWrap: 'anywhere' }}>{usuario.email}</span></p>
                   {ultimoSync && <p className="num-display" style={{ display: 'flex', alignItems: 'center', gap: 5, margin: '2px 0 0', fontSize: 12, color: 'var(--mute)' }}><Icon nombre="repetir" size={13} /> Último sync: {ultimoSync}</p>}
                 </div>
-                <button onClick={handleCerrarSesion} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, cursor: 'pointer', fontSize: 12, color: 'var(--mute)', textDecoration: 'underline' }}>Cerrar sesión</button>
+                <button onClick={handleCerrarSesion} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, flexShrink: 0, whiteSpace: 'nowrap', cursor: 'pointer', fontSize: 12, color: 'var(--mute)', textDecoration: 'underline' }}>Cerrar sesión</button>
               </div>
               <button onClick={handleSync} disabled={syncing} className="btn-editorial btn-acc" style={{ width: '100%', marginTop: 14, opacity: syncing ? 0.5 : 1 }}>
                 {syncing ? 'Sincronizando…' : <><Icon nombre="repetir" size={17} /> Sincronizar ahora</>}

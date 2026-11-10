@@ -21,6 +21,7 @@ const ID_MEZCLA = -1
 const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F']
 
 import { TestTopbar } from '../components/test/Shared'
+import { nota, plural } from '../services/formato'
 
 export function Tests() {
   const navigate = useNavigate()
@@ -227,13 +228,13 @@ export function Tests() {
         <div className="card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 18, padding: 24, textAlign: 'center' }}>
           <div className="eyebrow" style={{ marginBottom: 6 }}>Nota equivalente</div>
           <div className="num-display" style={{ fontSize: 56, color: 'var(--accent)', lineHeight: 1 }}>
-            {calcularPuntuacionTest(aciertos, errores, preguntasActivas.length, pen).toFixed(2)}
+            {nota(calcularPuntuacionTest(aciertos, errores, preguntasActivas.length, pen))}
           </div>
           <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 4 }}>sobre 10 · {describirPenalizacion(pen)}</div>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, fontSize: 13.5, color: 'var(--ink-soft)', marginTop: 12 }}>
-            <Icon nombre="acierto" size={15} /> {aciertos} aciertos
+            <Icon nombre="acierto" size={15} /> {plural(aciertos, 'acierto', 'aciertos')}
             <span style={{ color: 'var(--mute)' }}>·</span>
-            <Icon nombre="fallo" size={15} /> {errores} errores
+            <Icon nombre="fallo" size={15} /> {plural(errores, 'error', 'errores')}
           </div>
         </div>
         {errores > 0 && (

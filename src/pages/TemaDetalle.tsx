@@ -80,7 +80,7 @@ export function TemaDetalle() {
             </div>
           </div>
           <div className="eyebrow" style={{ marginTop: 8 }}>Tema {temaId}</div>
-          <h1 className="display" style={{ margin: '2px 0 0', fontSize: 21, lineHeight: 1.12, letterSpacing: '-0.01em' }}>{tema.titulo}</h1>
+          <h1 className="display" title={tema.titulo} style={{ margin: '2px 0 0', fontSize: 21, lineHeight: 1.12, letterSpacing: '-0.01em', display: '-webkit-box', WebkitBoxOrient: 'vertical', WebkitLineClamp: 3, overflow: 'hidden', overflowWrap: 'anywhere' }}>{tema.titulo}</h1>
         </div>
       </header>
 

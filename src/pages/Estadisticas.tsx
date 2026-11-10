@@ -12,6 +12,7 @@ import {
 import { puntosTiempoAcierto, temasRelecturaPasiva } from '../services/tiempo'
 import { Icon } from '../components/ui/Icon'
 import { FluidCounter } from '../components/ui/FluidCounter'
+import { nota as fmtNota } from '../services/formato'
 import { TiltCard3D } from '../components/ui/TiltCard3D'
 
 const topbar: React.CSSProperties = {
@@ -90,12 +91,12 @@ export function Estadisticas() {
               <span style={{ fontSize: 12, color: SEM_COLOR[prediccion.semaforo] }}>●</span>
             </div>
             <div className="flex items-baseline gap-2">
-              <span className="num-display" style={{ fontSize: 40, lineHeight: 1, color: SEM_COLOR[prediccion.semaforo] }}>{prediccion.nota.toFixed(1)}</span>
-              <span style={{ fontSize: 14, color: 'var(--mute)' }}>± {prediccion.banda.toFixed(1)}</span>
+              <span className="num-display" style={{ fontSize: 40, lineHeight: 1, color: SEM_COLOR[prediccion.semaforo] }}>{fmtNota(prediccion.nota, 1)}</span>
+              <span style={{ fontSize: 14, color: 'var(--mute)' }}>± {fmtNota(prediccion.banda, 1)}</span>
             </div>
             <p style={{ fontSize: 12.5, color: 'var(--ink)', margin: '8px 0 0' }}>{SEM_TEXTO[prediccion.semaforo]}</p>
             <p style={{ fontSize: 12, color: 'var(--mute)', margin: '6px 0 0' }}>
-              Estimación orientativa sobre {prediccion.nSimulacros} simulacro{prediccion.nSimulacros === 1 ? '' : 's'} (media {prediccion.base.toFixed(1)}),
+              Estimación orientativa sobre {prediccion.nSimulacros} simulacro{prediccion.nSimulacros === 1 ? '' : 's'} (media {fmtNota(prediccion.base, 1)}),
               cobertura {prediccion.coberturaPct}% del temario y retención {prediccion.retencionPct}%. No es una promesa de aprobado.
             </p>
 

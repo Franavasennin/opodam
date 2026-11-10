@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { movimientoReducido } from './movimiento'
+import { nota } from '../../services/formato'
 
 interface FluidCounterProps {
   value: number
@@ -24,7 +25,7 @@ export function FluidCounter({
     const targetVal = value
     if (movimientoReducido()) {
       prevValueRef.current = targetVal
-      if (spanRef.current) spanRef.current.textContent = targetVal.toFixed(decimals) + suffix
+      if (spanRef.current) spanRef.current.textContent = nota(targetVal, decimals) + suffix
       return
     }
 
@@ -42,7 +43,7 @@ export function FluidCounter({
       prevValueRef.current = current
 
       if (spanRef.current) {
-        spanRef.current.textContent = current.toFixed(decimals) + suffix
+        spanRef.current.textContent = nota(current, decimals) + suffix
       }
 
       if (progress < 1) {
@@ -59,7 +60,7 @@ export function FluidCounter({
       ref={spanRef}
       className={`num-display tabular-nums tracking-tight font-mono ${className}`}
     >
-      {(0).toFixed(decimals) + suffix}
+      {nota(0, decimals) + suffix}
     </span>
   )
 }

@@ -95,7 +95,7 @@ export default function OnboardingOposicion() {
                     border: `2px solid ${sel ? 'var(--accent)' : 'var(--border)'}`,
                   }}>{sel && '✓'}</span>
                   <div>
-                    <div style={{ fontSize: 13.5, fontWeight: 600, color: 'var(--ink)' }}>{op.nombre}</div>
+                    <div style={{ fontSize: 13.5, fontWeight: 600, color: 'var(--ink)', minWidth: 0, overflowWrap: 'anywhere' }}>{op.nombre}</div>
                     <div style={{ fontSize: 12, color: 'var(--mute)' }}>
                       {op.disponible
                         ? op.numTemas ? `${op.numTemas} temas disponibles` : 'Disponible'

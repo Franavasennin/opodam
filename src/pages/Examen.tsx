@@ -14,6 +14,7 @@ import { registrarLote } from '../services/errores'
 import { getPenalizacion, describirPenalizacion } from '../services/nota'
 import { Icon } from '../components/ui/Icon'
 import { FluidCounter } from '../components/ui/FluidCounter'
+import { nota as fmtNota, plural } from '../services/formato'
 import { dispararConfetiOposicion } from '../components/ui/ConfettiBurst'
 import { toast } from '../stores/toast'
 
@@ -124,9 +125,9 @@ export function Examen() {
     setResultado(res)
     if (res.aprobado) {
       dispararConfetiOposicion()
-      toast.success('¡Examen Aprobado!', `Nota: ${res.nota.toFixed(2)} pts sobre 10`)
+      toast.success('¡Examen Aprobado!', `Nota: ${fmtNota(res.nota)} pts sobre 10`)
     } else {
-      toast.info('Examen finalizado', `Nota: ${res.nota.toFixed(2)} pts sobre 10`)
+      toast.info('Examen finalizado', `Nota: ${fmtNota(res.nota)} pts sobre 10`)
     }
     setFase('resultados')
   }
@@ -171,7 +172,7 @@ export function Examen() {
                 {progreso.historialExamenes.map(h => (
                   <div key={h.id} className="flex items-center justify-between" style={{ fontSize: 13 }}>
                     <span className="num-display" style={{ color: 'var(--mute)' }}>{h.fecha} · {h.modo}</span>
-                    <span className="num-display" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 600, color: h.aprobado ? 'var(--accent)' : 'var(--warn)' }}>{h.nota.toFixed(2)} <Icon nombre={h.aprobado ? 'acierto' : 'fallo'} size={14} /></span>
+                    <span className="num-display" style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 600, color: h.aprobado ? 'var(--accent)' : 'var(--warn)' }}>{fmtNota(h.nota)}<Icon nombre={h.aprobado ? 'acierto' : 'fallo'} size={14} /></span>
                   </div>
                 ))}
               </div>
@@ -322,7 +323,7 @@ export function Examen() {
           </div>
           {resultado.errores > 0 && (
             <button onClick={() => navigate(`/oposicion/${slug}/repaso-errores`)} className="btn-editorial btn-acc" style={{ width: '100%' }}>
-              <Icon nombre="tirita" size={17} /> Repasar las {resultado.errores} falladas ahora
+              <Icon nombre="tirita" size={17} /> Repasar {resultado.errores === 1 ? 'la fallada' : `las ${resultado.errores} falladas`} ahora
             </button>
           )}
           {topErrores.length > 0 && (
@@ -333,7 +334,7 @@ export function Examen() {
                 return (
                   <div key={temaId} className="flex justify-between" style={{ fontSize: 13, padding: '4px 0' }}>
                     <span style={{ color: 'var(--ink-soft)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>T{temaId} {meta?.titulo.slice(0, 30)}</span>
-                    <span style={{ color: 'var(--warn)', fontWeight: 600, marginLeft: 8, flexShrink: 0 }}>{r.errores} errores</span>
+                    <span style={{ color: 'var(--warn)', fontWeight: 600, marginLeft: 8, flexShrink: 0 }}>{plural(r.errores, 'error', 'errores')}</span>
                   </div>
                 )
               })}

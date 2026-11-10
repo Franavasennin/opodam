@@ -7,6 +7,7 @@ import { preguntarTutor, type MensajeTutor, type ContextoTema } from '../service
 import { cargarHistorialGlobal, guardarHistorialGlobal } from '../services/tutorHistorial'
 import { generarTestDuda, generarFlashcardsDuda, type FlashcardGenerada } from '../services/practica'
 import { MotorTest, type PreguntaTest } from '../components/test/MotorTest'
+import { tituloCorto, MAX_MENSAJE } from '../services/formato'
 
 const topbar: React.CSSProperties = {
   height: 52, borderBottom: '1px solid var(--border-soft)',
@@ -56,10 +57,10 @@ export default function TutorGlobal() {
     const hits = await buscar(slug, texto, 6)
     const fuentes: Fuente[] = []
     for (const h of hits) {
-      if (!fuentes.some(f => f.temaId === h.temaId)) fuentes.push({ temaId: h.temaId, titulo: h.titulo })
+      if (!fuentes.some(f => f.temaId === h.temaId)) fuentes.push({ temaId: h.temaId, titulo: tituloCorto(h.titulo) })
     }
 
-    const contextoTexto = hits.map(h => `Tema ${h.temaId} · ${h.titulo}\n${h.texto}`).join('\n\n')
+    const contextoTexto = hits.map(h => `Tema ${h.temaId} · ${tituloCorto(h.titulo)}\n${h.texto}`).join('\n\n')
     setUltimaDuda(texto)
     setUltimoContexto(contextoTexto)
 
@@ -68,7 +69,7 @@ export default function TutorGlobal() {
       oposicion: slug,
       temaId: 0,
       titulo: `Tutor de ${nombre}`,
-      secciones: hits.map(h => ({ titulo: `Tema ${h.temaId} · ${h.titulo}`, contenido: h.texto })),
+      secciones: hits.map(h => ({ titulo: `Tema ${h.temaId} · ${tituloCorto(h.titulo)}`, contenido: h.texto })),
       flashcards: [],
       preguntas: [],
     }
@@ -143,8 +144,8 @@ export default function TutorGlobal() {
           {mensajes.map((m, i) => (
             <div key={i} style={{ display: 'flex', flexDirection: 'column', alignItems: m.role === 'user' ? 'flex-end' : 'flex-start' }}>
               <div style={m.role === 'user'
-                ? { maxWidth: '85%', borderRadius: 16, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', lineHeight: 1.45 }
-                : { maxWidth: '85%', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', lineHeight: 1.45 }}>
+                ? { maxWidth: '85%', borderRadius: 16, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }
+                : { maxWidth: '85%', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }}>
                 {m.content}
               </div>
               {m.fuentes && m.fuentes.length > 0 && (
@@ -184,7 +185,7 @@ export default function TutorGlobal() {
       <footer className="px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]" style={{ background: 'var(--surface)', borderTop: '1px solid var(--border)' }}>
         <div className="max-w-2xl mx-auto flex items-end gap-2">
           <textarea value={input} onChange={e => setInput(e.target.value)} onKeyDown={handleKeyDown}
-            placeholder="Tu duda del temario… (Enter para enviar)" rows={2}
+            placeholder="Tu duda del temario… (Enter para enviar)" rows={2} maxLength={MAX_MENSAJE}
             style={{ flex: 1, resize: 'none', borderRadius: 12, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)', padding: '8px 12px', fontSize: 13.5 }} />
           <button onClick={enviar} disabled={cargando || !input.trim()} className="btn-editorial btn-acc"
             style={{ paddingLeft: 18, paddingRight: 18, opacity: cargando || !input.trim() ? 0.4 : 1 }}>Enviar</button>
