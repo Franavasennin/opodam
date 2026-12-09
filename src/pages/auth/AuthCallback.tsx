@@ -1,16 +1,30 @@
 // src/pages/auth/AuthCallback.tsx
-// Ruta de destino del magic link. Supabase procesa el token del hash aquí,
+// Ruta de destino del magic link y del login con Google. Supabase procesa el token del hash aquí,
 // sin que React Router lo elimine con un redirect previo.
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { supabase } from '../../services/supabase'
 import { getOposicionesLocales } from '../../services/storage'
 import type { Session } from '@supabase/supabase-js'
 
+/** Si Supabase/Google devolvió un error en la URL (#error=... o ?error=...), lo extrae. */
+function errorDeLaUrl(): string | null {
+  if (typeof window === 'undefined') return null
+  const hash = new URLSearchParams(window.location.hash.replace(/^#/, ''))
+  const query = new URLSearchParams(window.location.search)
+  const hay = hash.get('error') ?? query.get('error')
+  if (!hay) return null
+  return hash.get('error_description') ?? query.get('error_description') ?? hay
+}
+
 export default function AuthCallback() {
   const navigate = useNavigate()
+  const [fallo, setFallo] = useState<string | null>(() => errorDeLaUrl())
 
   useEffect(() => {
+    // Con error en la URL no hay sesión que esperar: mostramos el mensaje en vez de redirigir en silencio.
+    if (fallo) return
+
     if (!supabase) {
       navigate('/onboarding/email', { replace: true })
       return
@@ -53,14 +67,35 @@ export default function AuthCallback() {
       }
     )
 
-    // Fallback: si en 10 segundos no hay sesión, volver al login
+    // Si en 10 segundos no hay sesión, avisamos con un mensaje y un botón para reintentar
     const timeout = setTimeout(
-      () => { if (!procesado) navigate('/onboarding/email', { replace: true }) },
+      () => { if (!procesado) setFallo('No se pudo verificar la sesión. Puede ser un fallo temporal del servicio.') },
       10000
     )
 
     return () => { subscription.unsubscribe(); clearTimeout(timeout) }
-  }, [navigate])
+  }, [navigate, fallo])
+
+  if (fallo) {
+    return (
+      <div className="min-h-screen flex items-center justify-center px-6" style={{ background: 'var(--bg)' }}>
+        <div role="alert" style={{ maxWidth: 360, textAlign: 'center' }}>
+          <h1 className="display" style={{ margin: '0 0 8px', fontSize: 22, color: 'var(--ink)' }}>No pudimos iniciar tu sesión</h1>
+          <p style={{ margin: '0 0 6px', fontSize: 14, color: 'var(--ink-soft)' }}>
+            Espera un minuto y vuelve a intentarlo. Si sigue fallando, prueba con tu correo.
+          </p>
+          <p style={{ margin: '0 0 18px', fontSize: 12, color: 'var(--mute)', overflowWrap: 'anywhere' }}>{fallo}</p>
+          <button
+            onClick={() => navigate('/onboarding/email', { replace: true })}
+            className="btn-editorial btn-acc"
+            style={{ width: '100%', minHeight: 44 }}
+          >
+            Volver a entrar
+          </button>
+        </div>
+      </div>
+    )
+  }
 
   return (
     <div className="min-h-screen flex items-center justify-center" style={{ background: 'var(--bg)' }}>
