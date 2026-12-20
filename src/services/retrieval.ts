@@ -60,7 +60,7 @@ function cargarIndice(slug: string): Promise<IndiceCargado | null> {
   if (cacheIdx.has(slug)) return cacheIdx.get(slug)!
   const p = (async (): Promise<IndiceCargado | null> => {
     try {
-      const r = await fetch(`/search/${slug}.json`, { cache: 'force-cache' })
+      const r = await fetch(`/search/${slug}.json`, { cache: 'no-cache' })
       if (!r.ok) return null
       const data = await r.json() as { chunks: ChunkRaw[] }
       const chunks = data.chunks || []
@@ -81,7 +81,7 @@ function cargarVectores(slug: string): Promise<Float32Array[] | null> {
   if (cacheVec.has(slug)) return cacheVec.get(slug)!
   const p = (async (): Promise<Float32Array[] | null> => {
     try {
-      const r = await fetch(`/search/${slug}.vectors.json`, { cache: 'force-cache' })
+      const r = await fetch(`/search/${slug}.vectors.json`, { cache: 'no-cache' })
       if (!r.ok) return null
       const data = await r.json() as { vectors: string[] }
       return Array.isArray(data.vectors) ? data.vectors.map(decodificarVector) : null

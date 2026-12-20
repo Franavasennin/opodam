@@ -10,6 +10,8 @@ import { pipeline } from '@xenova/transformers'
 const SLUGS = ['cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil', 'aux-judicial', 'tramitacion-judicial']
 const TOPICS = 'src/data/topics'
 const OUT = 'public/search'
+// Oposiciones sin temario propio: indexan el de otra (ver su src/data/topics/<slug>/index.ts).
+const REUTILIZA = { 'aux-judicial': { de: 'tramitacion-judicial', hasta: 29 } }
 const CHUNK = 600
 const MAX_CHUNKS_TEMA = 45
 const MODELO = 'Xenova/multilingual-e5-small'
@@ -78,9 +80,11 @@ function estaAlDia(slug, dir, files) {
 
 let total = 0
 for (const slug of SLUGS) {
-  const dir = path.join(TOPICS, slug)
+  const origen = REUTILIZA[slug]
+  const dir = path.join(TOPICS, origen?.de ?? slug)
   if (!fs.existsSync(dir)) { console.log('SKIP (sin dir):', slug); continue }
-  const files = fs.readdirSync(dir).filter(f => /^tema-\d+\.json$/.test(f)).sort()
+  const files = fs.readdirSync(dir)
+    .filter(f => /^tema-\d+\.json$/.test(f) && (!origen || Number(f.match(/\d+/)[0]) <= origen.hasta)).sort()
   if (files.length && estaAlDia(slug, dir, files)) {
     const cacheados = JSON.parse(fs.readFileSync(path.join(OUT, `${slug}.json`), 'utf8')).chunks.length
     console.log(`AL DÍA ${slug}: ${cacheados} fragmentos (usa --force para regenerar)`)
@@ -94,6 +98,8 @@ for (const slug of SLUGS) {
     const trozos = trocear(texto).slice(0, MAX_CHUNKS_TEMA)
     for (const c of trozos) chunks.push({ t: tema.id, ti: tema.titulo, c })
   }
+  // Un índice vacío deja al tutor sin contexto sin que nadie lo note: mejor romper el build.
+  if (!chunks.length) throw new Error(`Índice vacío para ${slug}`)
   const vectors = []
   for (const ch of chunks) vectors.push(cuantizar(await embed(ch.c)))
 
