@@ -14,6 +14,7 @@ const GLYPH: Record<string, NombreIcono> = {
   'aux-enfermeria': 'salud',
   'aux-judicial': 'justicia',
   'tramitacion-judicial': 'supuestos',
+  'prisiones': 'candado',
   'security-plus': 'candado',
   'aws-security': 'nube',
 }

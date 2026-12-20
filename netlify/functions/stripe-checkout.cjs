@@ -7,6 +7,13 @@
 
 const { comprobarLimite } = require('./_ratelimit.cjs')
 
+// Únicas oposiciones que se pueden contratar. Debe coincidir con las `disponible: true`
+// de src/data/oposiciones.ts (lo comprueba src/services/checkout-slugs.test.ts).
+const SLUGS_A_LA_VENTA = [
+  'cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil',
+  'aux-judicial', 'tramitacion-judicial', 'security-plus', 'aws-security',
+]
+
 function resolverOrigen(event) {
   const permitidas = (process.env.ALLOWED_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean)
   if (permitidas.length === 0) return '*'
@@ -62,6 +69,8 @@ function supabaseAdmin() {
   }
 }
 
+exports.SLUGS_A_LA_VENTA = SLUGS_A_LA_VENTA
+
 exports.handler = async function (event) {
   if (event.httpMethod === 'OPTIONS') {
     return { statusCode: 204, headers: corsHeaders(event), body: '' }
@@ -90,6 +99,11 @@ exports.handler = async function (event) {
     const body = JSON.parse(event.body || '{}')
     if (body.oposicion_slug) oposicion_slug = String(body.oposicion_slug).slice(0, 60)
   } catch { /* usar slug por defecto */ }
+
+  // Antes del bypass de beta: tampoco se concede acceso a lo que no está a la venta.
+  if (!SLUGS_A_LA_VENTA.includes(oposicion_slug)) {
+    return { statusCode: 400, headers: corsHeaders(event), body: JSON.stringify({ error: 'Oposición no disponible' }) }
+  }
 
   const origin = event.headers.origin || event.headers.Origin || process.env.ALLOWED_ORIGINS?.split(',')[0] || 'https://opodam.netlify.app'
 

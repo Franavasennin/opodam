@@ -64,10 +64,10 @@ export default function OposicionDashboard() {
   const [perfil, setPerfil] = useState<Perfil | null>(null)
   useEffect(() => { obtenerPerfil().then(setPerfil) }, [])
 
-  if (!oposicion) {
+  if (!oposicion?.disponible) {
     return (
       <div className="min-h-screen flex items-center justify-center" style={{ background: 'var(--bg)' }}>
-        <p style={{ color: 'var(--mute)' }}>Oposición no encontrada.</p>
+        <p style={{ color: 'var(--mute)' }}>Oposición no disponible.</p>
       </div>
     )
   }

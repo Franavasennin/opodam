@@ -81,6 +81,16 @@ export const OPOSICIONES: Oposicion[] = [
     penalizacionPorError: 1 / 3,
   },
   {
+    slug: 'prisiones',
+    nombre: 'Ayudantes de Instituciones Penitenciarias',
+    descripcion: 'Secretaría General de Instituciones Penitenciarias',
+    // false hasta tener banco de preguntas: evita cobrar por una oposición vacía.
+    disponible: false,
+    color: '#475569',
+    numTemas: 50,
+    penalizacionPorError: 1 / 3,
+  },
+  {
     slug: 'security-plus',
     nombre: 'CompTIA Security+ (SY0-701)',
     descripcion: 'Certificación profesional — estudio personal, no oposición',

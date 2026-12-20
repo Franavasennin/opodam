@@ -79,6 +79,60 @@ function buildHtml(op, temas, preguntas) {
 
   const jsonLd = buildJsonLd(op, temas, preguntas)
 
+  return pagina({ title, description, url, jsonLd, cuerpo: `    <h1>${escapeHtml(op.nombre)}</h1>
+    <p>${escapeHtml(description)}</p>
+    <a class="cta" href="${BASE_URL}/onboarding/email">Empezar gratis</a>
+
+    <h2>Temario completo (${temas.length} temas)</h2>
+    <ul>
+${temarioHtml}
+    </ul>
+
+    ${preguntas.length > 0 ? `<h2>Preguntas de muestra</h2>\n${preguntasHtml}` : ''}` })
+}
+
+// Oposiciones sin temario propio todavía: índice oficial + artículos del BOE + test de muestra.
+function buildHtmlIndice(op) {
+  const { convocatoria, bloques, muestra } = JSON.parse(readFileSync(join(__dir, op.indice), 'utf8'))
+  const url = `${BASE_URL}/oposiciones/${op.slug}/`
+  const boe = id => `https://www.boe.es/buscar/act.php?id=${id}`
+  const title = `${op.nombre}: temario oficial y test · OpoDAM`
+  const description = `Los ${bloques.reduce((n, b) => n + b.temas.length, 0)} temas oficiales de ${op.nombre} (${convocatoria}), con los artículos del BOE de cada tema y un test de muestra sin registro.`
+
+  const temarioHtml = bloques.map(b => `
+    <h3>${escapeHtml(b.nombre)} (${b.temas.length} temas)</h3>
+    <ol>
+${b.temas.map(t => `      <li>${escapeHtml(t.titulo)}${t.refs.length ? `<br><small>${t.refs.map(r => `<a href="${boe(r.id)}">${escapeHtml(r.norma)}${r.arts ? `, arts. ${r.arts}` : ''}</a>`).join(' · ')}</small>` : ''}</li>`).join('\n')}
+    </ol>`).join('\n')
+
+  const testHtml = muestra.map((p, i) => `
+    <article>
+      <p><strong>${i + 1}. ${escapeHtml(p.enunciado)}</strong></p>
+      <ol type="A">
+${p.opciones.map(o => `        <li>${escapeHtml(o)}</li>`).join('\n')}
+      </ol>
+      <details><summary>Ver respuesta</summary>
+        <p>${'ABCD'[p.respuestaCorrecta]}. ${escapeHtml(p.opciones[p.respuestaCorrecta])} — <a href="${boe(p.fuente.id)}#${p.fuente.ancla}">${escapeHtml(p.fuente.norma)}, art. ${p.fuente.art}</a></p>
+      </details>
+    </article>`).join('\n')
+
+  const jsonLd = JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'Course', name: title, description, url,
+    provider: { '@type': 'Organization', name: 'OpoDAM', url: BASE_URL },
+  })
+
+  return pagina({ title, description, url, jsonLd, cuerpo: `    <h1>${escapeHtml(op.nombre)}: temario oficial y test</h1>
+    <p>${escapeHtml(description)}</p>
+    <p><strong>Comprueba la versión vigente en el BOE: cada convocatoria puede cambiar el programa.</strong> Fuente del programa: <a href="https://www.boe.es/buscar/doc.php?id=${convocatoria}">Anexo I, ${convocatoria}</a>. Los artículos indicados en cada tema son una guía para localizar; el tribunal puede preguntar cualquier epígrafe.</p>
+
+    <h2>Test de muestra</h2>
+${testHtml}
+
+    <h2>Temario oficial</h2>
+${temarioHtml}` })
+}
+
+function pagina({ title, description, url, jsonLd, cuerpo }) {
   return `<!doctype html>
 <html lang="es">
 <head>
@@ -110,16 +164,7 @@ function buildHtml(op, temas, preguntas) {
 <body>
   <div class="wrap">
     <p><a class="back" href="${BASE_URL}/">← OpoDAM</a></p>
-    <h1>${escapeHtml(op.nombre)}</h1>
-    <p>${escapeHtml(description)}</p>
-    <a class="cta" href="${BASE_URL}/onboarding/email">Empezar gratis</a>
-
-    <h2>Temario completo (${temas.length} temas)</h2>
-    <ul>
-${temarioHtml}
-    </ul>
-
-    ${preguntas.length > 0 ? `<h2>Preguntas de muestra</h2>\n${preguntasHtml}` : ''}
+${cuerpo}
   </div>
 </body>
 </html>
@@ -129,6 +174,13 @@ ${temarioHtml}
 let generadas = 0
 const omitidas = []
 for (const op of OPOSICIONES_PUBLICAS) {
+  if (op.indice) {
+    mkdirSync(join(__dir, `../public/oposiciones/${op.slug}`), { recursive: true })
+    writeFileSync(join(__dir, `../public/oposiciones/${op.slug}/index.html`), buildHtmlIndice(op), 'utf8')
+    generadas++
+    console.log(`oposiciones/${op.slug}/index.html: índice oficial y test de muestra`)
+    continue
+  }
   const temas = leerTemas(op.slug, op.numTemas)
   if (temas.length === 0) {
     omitidas.push(op.slug)
