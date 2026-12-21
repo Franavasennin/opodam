@@ -5,6 +5,7 @@ import * as auxEnfermeria from './aux-enfermeria/index'
 import * as guardiaCivil from './guardia-civil/index'
 import * as tramitacionJudicial from './tramitacion-judicial/index'
 import * as auxJudicial from './aux-judicial/index'
+import * as prisiones from './prisiones/index'
 import * as securityPlus from './security-plus/index'
 import * as awsSecurity from './aws-security/index'
 
@@ -21,6 +22,7 @@ const MODULOS: Record<string, ModuloTopics> = {
   'guardia-civil': guardiaCivil,
   'tramitacion-judicial': tramitacionJudicial,
   'aux-judicial': auxJudicial,
+  'prisiones': prisiones,
   'security-plus': securityPlus,
   'aws-security': awsSecurity,
 }

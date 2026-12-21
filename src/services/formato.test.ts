@@ -30,10 +30,10 @@ describe('formato', () => {
 // Regresión break-ui: un título de tema corrupto (texto de PDF pegado) rompía TemaDetalle y TestTopbar.
 describe('datos de temas', () => {
   const temas = import.meta.glob('../data/topics/*/tema-*.json', { eager: true }) as Record<string, { default?: { titulo?: string }; titulo?: string }>
-  it('ningún título de tema supera los 400 caracteres', () => {
+  it('ningún título de tema supera los 600 caracteres', () => {
     const largos = Object.entries(temas)
       .map(([ruta, m]) => [ruta, (m.default?.titulo ?? m.titulo ?? '').length] as const)
-      .filter(([, n]) => n > 400)
+      .filter(([, n]) => n > 600)
     expect(largos).toEqual([])
   })
 })

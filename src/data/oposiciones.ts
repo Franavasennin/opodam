@@ -84,8 +84,7 @@ export const OPOSICIONES: Oposicion[] = [
     slug: 'prisiones',
     nombre: 'Ayudantes de Instituciones Penitenciarias',
     descripcion: 'Secretaría General de Instituciones Penitenciarias',
-    // false hasta tener banco de preguntas: evita cobrar por una oposición vacía.
-    disponible: false,
+    disponible: true,
     color: '#475569',
     numTemas: 50,
     penalizacionPorError: 1 / 3,

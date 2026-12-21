@@ -7,7 +7,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { pipeline } from '@xenova/transformers'
 
-const SLUGS = ['cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil', 'aux-judicial', 'tramitacion-judicial']
+const SLUGS = ['cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil', 'aux-judicial', 'tramitacion-judicial', 'prisiones']
 const TOPICS = 'src/data/topics'
 const OUT = 'public/search'
 // Oposiciones sin temario propio: indexan el de otra (ver su src/data/topics/<slug>/index.ts).

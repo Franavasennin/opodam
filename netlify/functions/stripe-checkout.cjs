@@ -11,7 +11,7 @@ const { comprobarLimite } = require('./_ratelimit.cjs')
 // de src/data/oposiciones.ts (lo comprueba src/services/checkout-slugs.test.ts).
 const SLUGS_A_LA_VENTA = [
   'cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil',
-  'aux-judicial', 'tramitacion-judicial', 'security-plus', 'aws-security',
+  'aux-judicial', 'tramitacion-judicial', 'prisiones', 'security-plus', 'aws-security',
 ]
 
 function resolverOrigen(event) {
