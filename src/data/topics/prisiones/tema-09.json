@@ -144,10 +144,124 @@
       "contenido": "El personal laboral se regirá por el Estatuto de los Trabajadores y por los Convenios Colectivos que les sean de aplicación.\nLos convenios colectivos podrán determinar la aplicación de este capítulo al personal incluido en su ámbito de aplicación en lo que resulte compatible con el Estatuto de los Trabajadores."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El acceso al empleo público\"]\n  R --> G0[\"EBEP\"]\n  G0 --> G0_0[\"Art. 8. Concepto y clases de empleados públicos\"]\n  G0 --> G0_1[\"Art. 9. Funcionarios de carrera\"]\n  G0 --> G0_2[\"Art. 10. Funcionarios interinos\"]\n  G0 --> G0_3[\"Art. 11. Personal laboral\"]\n  G0 --> G0_4[\"Art. 12. Personal eventual\"]\n  G0 --> G0_5[\"Art. 13. Personal directivo profesional\"]\n  G0 --> G0_6[\"Art. 55. Principios rectores\"]\n  G0 --> G0_7[\"Art. 56. Requisitos generales\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El acceso al empleo público",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "EBEP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 8. Concepto y clases de empleados públicos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 9. Funcionarios de carrera",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 10. Funcionarios interinos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 11. Personal laboral",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 12. Personal eventual",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 13. Personal directivo profesional",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 55. Principios rectores",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 56. Requisitos generales",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      }
+    ]
   },
   "flashcards": [
     {

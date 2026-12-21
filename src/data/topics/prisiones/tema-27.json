@@ -636,10 +636,223 @@
       "contenido": "El Juez deducirá testimonio de los particulares pertinentes para la persecución y castigo de los delitos que hayan podido cometerse por quienes hubieran ordenado la detención, o tenido bajo su custodia a la persona privada de libertad.\nEn los casos de delito de denuncia falsa o simulación de delito se deducirá asimismo, testimonio de los particulares pertinentes, al efecto de determinar las responsabilidades penales correspondientes.\nEn todo caso, si se apreciase temeridad o mala fe, será condenado el solicitante al pago de las costas del procedimiento, en caso contrario, éstas se declararán de oficio."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El denominado procedimiento ordinario\"]\n  R --> G0[\"LECrim\"]\n  G0 --> G0_0[\"Art. 216\"]\n  G0 --> G0_1[\"Art. 217\"]\n  G0 --> G0_2[\"Art. 218\"]\n  G0 --> G0_3[\"Art. 219\"]\n  G0 --> G0_4[\"Art. 220\"]\n  G0 --> G0_5[\"Art. 221\"]\n  G0 --> G0_6[\"Art. 222\"]\n  G0 --> G0_7[\"Art. 223\"]\n  R --> G1[\"LO 6/1984 de Habeas Corpus\"]\n  G1 --> G1_0[\"Art. 1\"]\n  G1 --> G1_1[\"Art. 2\"]\n  G1 --> G1_2[\"Art. 3\"]\n  G1 --> G1_3[\"Art. 4\"]\n  G1 --> G1_4[\"Art. 5\"]\n  G1 --> G1_5[\"Art. 6\"]\n  G1 --> G1_6[\"Art. 7\"]\n  G1 --> G1_7[\"Art. 8\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El denominado procedimiento ordinario",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "LECrim",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 216",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 217",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 218",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 219",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 220",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 221",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 222",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 223",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "LO 6/1984 de Habeas Corpus",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 1",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 2",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Art. 3",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Art. 4",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Art. 5",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_5",
+        "texto": "Art. 6",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_6",
+        "texto": "Art. 7",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_7",
+        "texto": "Art. 8",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_2"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_3"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_4"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_5"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_6"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_7"
+      }
+    ]
   },
   "flashcards": [
     {

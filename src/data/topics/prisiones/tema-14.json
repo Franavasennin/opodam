@@ -56,10 +56,124 @@
       "contenido": "1. En los procedimientos iniciados de oficio, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa no exime a la Administración del cumplimiento de la obligación legal de resolver, produciendo los siguientes efectos:\na) En el caso de procedimientos de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas favorables, los interesados que hubieren comparecido podrán entender desestimadas sus pretensiones por silencio administrativo.\nb) En los procedimientos en que la Administración ejercite potestades sancionadoras o, en general, de intervención, susceptibles de producir efectos desfavorables o de gravamen, se producirá la caducidad. En estos casos, la resolución que declare la caducidad ordenará el archivo de las actuaciones, con los efectos previstos en el artículo 95.\n2. En los supuestos en los que el procedimiento se hubiera paralizado por causa imputable al interesado, se interrumpirá el cómputo del plazo para resolver y notificar la resolución."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"La actividad de las Administraciones Públicas\"]\n  R --> G0[\"Ley 39/2015\"]\n  G0 --> G0_0[\"Art. 13. Derechos de las personas en sus relaciones con\"]\n  G0 --> G0_1[\"Art. 14. Derecho y obligación de relacionarse electróni\"]\n  G0 --> G0_2[\"Art. 15. Lengua de los procedimientos\"]\n  G0 --> G0_3[\"Art. 16. Registros\"]\n  G0 --> G0_4[\"Art. 17. Archivo de documentos\"]\n  G0 --> G0_5[\"Art. 18. Colaboración de las personas\"]\n  G0 --> G0_6[\"Art. 19. Comparecencia de las personas\"]\n  G0 --> G0_7[\"Art. 20. Responsabilidad de la tramitación\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "La actividad de las Administraciones Públicas",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Ley 39/2015",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 13. Derechos de las personas en sus relaciones con",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 14. Derecho y obligación de relacionarse electróni",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 15. Lengua de los procedimientos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 16. Registros",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 17. Archivo de documentos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 18. Colaboración de las personas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 19. Comparecencia de las personas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 20. Responsabilidad de la tramitación",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      }
+    ]
   },
   "flashcards": [
     {

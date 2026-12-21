@@ -36,10 +36,135 @@
       "contenido": "Uno. Para el desempeño de las funciones que le están encomendadas, la administración penitenciaria contará con el personal necesario y debidamente cualificado.\nDos. Los funcionarios de la administración penitenciaria en el ejercicio de su cargo tendrán la condición de agentes de la autoridad, con los derechos, deberes e incompatibilidades regulados por la legislación general de funcionarios civiles de la Administración General del Estado o de la Comunidad Autónoma de la que dependan.\nEn el ejercicio de sus funciones se atenderá al principio de imparcialidad, de conformidad con las normas constitucionales y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, teniendo a todos los efectos legales el carácter de agentes de la autoridad y pudiendo identificar tal condición por su número de registro profesional, en procesos administrativos y judiciales que sean consecuencia de su actividad profesional.\nEn los procedimientos disciplinarios sancionadores que se instruyan en las materias objeto de esta ley, los informes emitidos por los funcionarios de la administración penitenciaria en el ejercicio de sus funciones, que hubiesen presenciado los hechos, constituirán base suficiente para adoptar la resolución que proceda, salvo prueba en contrario y sin perjuicio de que aquéllos deban aportar al expediente todos los elementos probatorios disponibles.\nTres. La selección y la promoción profesional de los funcionarios de la administración penitenciaria se ajustará a lo previsto en la normativa vigente en materia de función pública.\nCuatro. Antes de iniciar su actividad, los funcionarios de la administración penitenciaria deberán recibir la formación específica, tanto teórica como práctica, en el centro que reglamentariamente se determine por la Administración General del Estado o por la Comunidad Autónoma de la que dependan.\nCinco. La Administración deberá resarcir económicamente a los funcionarios de la administración penitenciaria cuando sufran daños personales o materiales en acto o con ocasión del servicio, sin mediar por su parte dolo, culpa o negligencia grave, en los términos que reglamentariamente se establezcan.\nSeis. En los procedimientos penales seguidos contra funcionarios de la administración penitenciaria, se garantizará su separación del resto de los detenidos en caso de detención, así como la separación de otros reclusos en el supuesto de ser ingresados en prisión y en los traslados bajo custodia, todo ello con el fin de salvaguardar su integridad física.\nSiete. Con el fin de garantizar la seguridad y la protección de todas las personas que desarrollan su labor en los centros penitenciarios, el personal laboral al servicio de la administración penitenciaria, en el ejercicio de sus funciones, gozará de la misma protección penal que el personal funcionario y les será de aplicación lo previsto en los apartados cinco y seis.\nSe modifica por el art. único de la Ley Orgánica 4/2026, de 13 de octubre. Ref. BOE-A-2026-21317"
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El personal de Instituciones Penitenciarias\"]\n  R --> G0[\"Ley 36/1977 Cuerpos Especiales Penitenci\"]\n  G0 --> G0_0[\"Art. 1\"]\n  G0 --> G0_1[\"Art. 2\"]\n  G0 --> G0_2[\"Art. 3\"]\n  G0 --> G0_3[\"Art. 4\"]\n  G0 --> G0_4[\"Art. 5\"]\n  G0 --> G0_5[\"Art. 6\"]\n  R --> G1[\"LOGP\"]\n  G1 --> G1_0[\"Art. 79\"]\n  G1 --> G1_1[\"Art. 80\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El personal de Instituciones Penitenciarias",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Ley 36/1977 Cuerpos Especiales Penitenci",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 1",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 2",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 3",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 4",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 5",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 6",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 79",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 80",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      }
+    ]
   },
   "flashcards": [
     {

@@ -28,10 +28,113 @@
       "contenido": "1. El interno se incorpora a una comunidad que le vincula de forma especialmente estrecha, por lo que se le podrá exigir una colaboración activa y un comportamiento solidario en el cumplimiento de sus obligaciones.\n2. En consecuencia, el interno deberá:\na) Permanecer en el establecimiento hasta el momento de su liberación, a disposición de la autoridad judicial o para cumplir las condenas de privación de libertad que se le impongan.\nb) Acatar las normas de régimen interior y las órdenes que reciba del personal penitenciario en el ejercicio legítimo de sus atribuciones.\nc) Colaborar activamente en la consecución de una convivencia ordenada dentro del centro y mantener una actitud de respeto y consideración hacia las autoridades, los funcionarios, trabajadores, colaboradores de instituciones penitenciarias, reclusos y demás personas, tanto dentro como fuera del establecimiento cuando hubiese salido del mismo por causa justificada.\nd) Utilizar adecuadamente los medios materiales que se pongan a su disposición y las instalaciones del establecimiento.\ne) Observar una adecuada higiene y aseo personal, corrección en el vestir y acatar las medidas higiénicas y sanitarias establecidas a estos efectos.\nf) Realizar las prestaciones personales obligatorias impuestas por la Administración penitenciaria para el buen orden y limpieza de los establecimientos.\ng) Participar en las actividades formativas, educativas y laborales definidas en función de sus carencias para la preparación de la vida en libertad."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"La relación jurídico-penitenciaria\"]\n  R --> G0[\"LOGP\"]\n  G0 --> G0_0[\"Art. 3\"]\n  G0 --> G0_1[\"Art. 4\"]\n  G0 --> G0_2[\"Art. 5\"]\n  G0 --> G0_3[\"Art. 6\"]\n  R --> G1[\"Reglamento Penitenciario\"]\n  G1 --> G1_0[\"Art. 4. Derechos\"]\n  G1 --> G1_1[\"Art. 5. Deberes\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "La relación jurídico-penitenciaria",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 3",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 4",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 5",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 6",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 4. Derechos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 5. Deberes",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      }
+    ]
   },
   "flashcards": [
     {

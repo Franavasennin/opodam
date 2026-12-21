@@ -172,10 +172,223 @@
       "contenido": "1. Para fijar la ubicación y el diseño de las instalaciones psiquiátricas, deberán tenerse en cuenta, como elementos determinantes, factores tales como los criterios terapéuticos, la necesidad de favorecer el esparcimiento y la utilización del ocio por parte de los pacientes internados, así como la disposición de espacio suficiente para el adecuado desarrollo de las actividades terapéuticas y rehabilitadoras.\n2. La Administración Penitenciaria procurará que la distribución territorial de las instalaciones psiquiátricas penitenciarias favorezca la rehabilitación de los enfermos a través del arraigo en su entorno familiar, mediante los correspondientes acuerdos y convenios con las Administraciones sanitarias competentes."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Formas especiales de ejecución de la pena de \"]\n  R --> G0[\"Código Penal\"]\n  G0 --> G0_0[\"Art. 35\"]\n  G0 --> G0_1[\"Art. 36\"]\n  G0 --> G0_2[\"Art. 37\"]\n  G0 --> G0_3[\"Art. 38\"]\n  G0 --> G0_4[\"Art. 49\"]\n  G0 --> G0_5[\"Art. 80\"]\n  G0 --> G0_6[\"Art. 81\"]\n  G0 --> G0_7[\"Art. 82\"]\n  R --> G1[\"Reglamento Penitenciario\"]\n  G1 --> G1_0[\"Art. 163. Concepto\"]\n  G1 --> G1_1[\"Art. 164. Funcionamiento\"]\n  G1 --> G1_2[\"Art. 165. Concepto\"]\n  G1 --> G1_3[\"Art. 166. Creación\"]\n  G1 --> G1_4[\"Art. 167. Selección y destino\"]\n  G1 --> G1_5[\"Art. 168. Centros o Departamentos Mixtos\"]\n  G1 --> G1_6[\"Art. 169. Voluntariedad\"]\n  G1 --> G1_7[\"Art. 170. Comunidad terapéutica\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Formas especiales de ejecución de la pena de ",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Código Penal",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 35",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 36",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 37",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 38",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 49",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 80",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 81",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 82",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 163. Concepto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 164. Funcionamiento",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Art. 165. Concepto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Art. 166. Creación",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Art. 167. Selección y destino",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_5",
+        "texto": "Art. 168. Centros o Departamentos Mixtos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_6",
+        "texto": "Art. 169. Voluntariedad",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_7",
+        "texto": "Art. 170. Comunidad terapéutica",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_2"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_3"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_4"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_5"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_6"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_7"
+      }
+    ]
   },
   "flashcards": [
     {

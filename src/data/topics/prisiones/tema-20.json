@@ -156,10 +156,124 @@
       "contenido": "1. Cuando, después de pronunciada sentencia firme, se aprecie en el penado una situación duradera de trastorno mental grave que le impida conocer el sentido de la pena, el Juez de Vigilancia Penitenciaria suspenderá la ejecución de la pena privativa de libertad que se le hubiera impuesto, garantizando que reciba la asistencia médica precisa, para lo cual podrá decretar la imposición de una medida de seguridad privativa de libertad de las previstas en este Código que no podrá ser, en ningún caso, más gravosa que la pena sustituida. Si se tratase de una pena de distinta naturaleza, el Juez de Vigilancia Penitenciaria apreciará si la situación del penado le permite conocer el sentido de la pena y, en su caso, suspenderá la ejecución imponiendo las medidas de seguridad que estime necesarias.\nEl Juez de Vigilancia comunicará al ministerio fiscal, con suficiente antelación, la próxima extinción de la pena o medida de seguridad impuesta, a efectos de lo previsto por la disposición adicional primera de este Código.\n2. Restablecida la salud mental del penado, éste cumplirá la sentencia si la pena no hubiere prescrito, sin perjuicio de que el Juez o Tribunal, por razones de equidad, pueda dar por extinguida la condena o reducir su duración, en la medida en que el cumplimiento de la pena resulte innecesario o contraproducente.\nSe modifica el apartado 1 por el art. único.19 de la Ley Orgánica 15/2003, de 25 de noviembre. Ref. BOE-A-2003-21538"
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"De las personas criminalmente responsables de\"]\n  R --> G0[\"Código Penal\"]\n  G0 --> G0_0[\"Art. 27\"]\n  G0 --> G0_1[\"Art. 28\"]\n  G0 --> G0_2[\"Art. 29\"]\n  G0 --> G0_3[\"Art. 30\"]\n  G0 --> G0_4[\"Art. 31\"]\n  G0 --> G0_5[\"Art. 31 bis\"]\n  G0 --> G0_6[\"Art. 31 ter\"]\n  G0 --> G0_7[\"Art. 31 quater\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "De las personas criminalmente responsables de",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Código Penal",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 27",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 28",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 29",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 30",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 31",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 31 bis",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 31 ter",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 31 quater",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      }
+    ]
   },
   "flashcards": [
     {

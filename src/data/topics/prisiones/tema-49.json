@@ -20,10 +20,113 @@
       "contenido": "Densidad: relación objetiva entre el número de personas y el espacio disponible. Hacinamiento: experiencia subjetiva de falta de espacio, que genera estrés. El hacinamiento se asocia con ansiedad, irritabilidad, agresividad, deterioro de la salud y mayor número de incidentes.\nEfectos psicológicos de la reclusión: ansiedad, depresión, sentimientos de indefensión y desamparo, pérdida de la autoestima, despersonalización, problemas del sueño, alteraciones de la percepción del tiempo y deterioro de las relaciones familiares y sociales.\nFactores determinantes: duración de la condena, situación procesal (preventivo o penado), edad, personalidad, experiencia carcelaria previa, apoyo familiar, tipo de centro y de módulo, y condiciones materiales.\nConsecuencias físicas y psicosociales: problemas de salud, consumo de sustancias, aislamiento y pérdida de habilidades sociales, y pérdida de contacto con la comunidad y con el mercado laboral.\nPrisionización: Clemmer (1940) llamó así al proceso por el que el interno asimila, en mayor o menor grado, las costumbres, la cultura y el código de la prisión. Cuanto más tiempo permanece, más se prisioniza.\nSocialización: el interno aprende un rol y unas normas propias de la prisión (socialización en la institución). Este proceso puede dificultar la reinserción, pues el interno pierde habilidades para vivir en libertad."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Organización social de la prisión\"]\n  R --> G0[\"La prisión como institución total\"]\n  G0 --> G0_0[\"La prisión como institución total\"]\n  R --> G1[\"Control formal e informal\"]\n  G1 --> G1_0[\"Control formal e informal\"]\n  R --> G2[\"Código del recluso, jerga y subculturas \"]\n  G2 --> G2_0[\"Código del recluso, jerga y subculturas carcelarias\"]\n  R --> G3[\"Hacinamiento, efectos psicológicos y pri\"]\n  G3 --> G3_0[\"Hacinamiento, efectos psicológicos y prisionización\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Organización social de la prisión",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "La prisión como institución total",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "La prisión como institución total",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Control formal e informal",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Control formal e informal",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "Código del recluso, jerga y subculturas ",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Código del recluso, jerga y subculturas carcelarias",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3",
+        "texto": "Hacinamiento, efectos psicológicos y pri",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_0",
+        "texto": "Hacinamiento, efectos psicológicos y prisionización",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g2"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g3"
+      },
+      {
+        "desde": "g3",
+        "hasta": "g3_0"
+      }
+    ]
   },
   "flashcards": [
     {

@@ -152,10 +152,223 @@
       "contenido": "1. Todos los internos tendrán derecho a dirigirse a una confesión religiosa registrada para solicitar su asistencia siempre que ésta se preste con respeto a los derechos de las restantes personas. En los Centros podrá habilitarse un espacio para la práctica de los ritos religiosos.\n2. Ningún interno podrá ser obligado a asistir o participar en los actos de una confesión religiosa.\n3. La Autoridad penitenciaria facilitará que los fieles puedan respetar la alimentación, los ritos y los días de fiesta de su respectiva confesión, siempre que lo permitan las disponibilidades presupuestarias, la seguridad y vida del Centro y los derechos fundamentales de los restantes internos.\n4. En todo lo relativo a la asistencia religiosa de los internos se estará a lo establecido en los acuerdos firmados por el Estado español con las diferentes confesiones religiosas."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Prestaciones de la Administración Penitenciar\"]\n  R --> G0[\"LOGP\"]\n  G0 --> G0_0[\"Art. 19\"]\n  G0 --> G0_1[\"Art. 20\"]\n  G0 --> G0_2[\"Art. 21\"]\n  G0 --> G0_3[\"Art. 22\"]\n  G0 --> G0_4[\"Art. 36\"]\n  G0 --> G0_5[\"Art. 37\"]\n  G0 --> G0_6[\"Art. 38\"]\n  G0 --> G0_7[\"Art. 39\"]\n  R --> G1[\"Reglamento Penitenciario\"]\n  G1 --> G1_0[\"Art. 207. Asistencia integral\"]\n  G1 --> G1_1[\"Art. 208. Prestaciones sanitarias\"]\n  G1 --> G1_2[\"Art. 209. Modelo de atención sanitaria\"]\n  G1 --> G1_3[\"Art. 210. Asistencia obligatoria en casos de urgencia v\"]\n  G1 --> G1_4[\"Art. 211. Investigaciones médicas\"]\n  G1 --> G1_5[\"Art. 212. Equipo sanitario\"]\n  G1 --> G1_6[\"Art. 213. Enfermerías y otras dependencias sanitarias\"]\n  G1 --> G1_7[\"Art. 214. Apertura de la historia clínica\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Prestaciones de la Administración Penitenciar",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 19",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 20",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 21",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 22",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 36",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 37",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 38",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 39",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 207. Asistencia integral",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 208. Prestaciones sanitarias",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Art. 209. Modelo de atención sanitaria",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Art. 210. Asistencia obligatoria en casos de urgencia v",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Art. 211. Investigaciones médicas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_5",
+        "texto": "Art. 212. Equipo sanitario",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_6",
+        "texto": "Art. 213. Enfermerías y otras dependencias sanitarias",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_7",
+        "texto": "Art. 214. Apertura de la historia clínica",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_2"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_3"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_4"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_5"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_6"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_7"
+      }
+    ]
   },
   "flashcards": [
     {

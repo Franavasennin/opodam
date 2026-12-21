@@ -24,10 +24,135 @@
       "contenido": "La conducta adictiva se caracteriza por un consumo compulsivo de una sustancia o por una conducta repetida a pesar de sus consecuencias negativas, con tolerancia (necesidad de dosis mayores) y síndrome de abstinencia al interrumpirla.\nEn el medio penitenciario es frecuente la presencia de internos con problemas de drogodependencia. La drogadicción se asocia con la comisión de delitos y con el deterioro de la salud.\nLa respuesta de la Administración penitenciaria combina prevención, programas libres de drogas, programas de reducción del daño (por ejemplo, mantenimiento con metadona), tratamiento de las enfermedades asociadas y derivación a recursos comunitarios para la deshabituación y la reinserción.\nLos internos con drogodependencias se atienden en unidades y módulos específicos, con apoyo de organizaciones no gubernamentales y participación voluntaria del interno."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El comportamiento social\"]\n  R --> G0[\"El comportamiento social y la asertivida\"]\n  G0 --> G0_0[\"El comportamiento social y la asertividad\"]\n  R --> G1[\"Habilidades sociales\"]\n  G1 --> G1_0[\"Habilidades sociales\"]\n  R --> G2[\"Evaluación de las habilidades sociales y\"]\n  G2 --> G2_0[\"Evaluación de las habilidades sociales y de sus déficit\"]\n  R --> G3[\"Entrenamiento en habilidades sociales y \"]\n  G3 --> G3_0[\"Entrenamiento en habilidades sociales y ámbito penitenc\"]\n  R --> G4[\"La conducta adictiva en prisión\"]\n  G4 --> G4_0[\"La conducta adictiva en prisión\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El comportamiento social",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "El comportamiento social y la asertivida",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "El comportamiento social y la asertividad",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Habilidades sociales",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Habilidades sociales",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "Evaluación de las habilidades sociales y",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Evaluación de las habilidades sociales y de sus déficit",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3",
+        "texto": "Entrenamiento en habilidades sociales y ",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_0",
+        "texto": "Entrenamiento en habilidades sociales y ámbito penitenc",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4",
+        "texto": "La conducta adictiva en prisión",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_0",
+        "texto": "La conducta adictiva en prisión",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g2"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g3"
+      },
+      {
+        "desde": "g3",
+        "hasta": "g3_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g4"
+      },
+      {
+        "desde": "g4",
+        "hasta": "g4_0"
+      }
+    ]
   },
   "flashcards": [
     {

@@ -48,10 +48,157 @@
       "contenido": "Cuando la Junta de Tratamiento acuerde denegar el permiso solicitado por el interno, se notificará a éste la decisión motivada con indicación expresa de su derecho a acudir en vía de queja al Juez de Vigilancia Penitenciaria."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Los permisos de salida\"]\n  R --> G0[\"LOGP\"]\n  G0 --> G0_0[\"Art. 47\"]\n  G0 --> G0_1[\"Art. 48\"]\n  R --> G1[\"Reglamento Penitenciario\"]\n  G1 --> G1_0[\"Art. 154. Permisos ordinarios\"]\n  G1 --> G1_1[\"Art. 155. Permisos extraordinarios\"]\n  G1 --> G1_2[\"Art. 156. Informe del Equipo Técnico\"]\n  G1 --> G1_3[\"Art. 157. Suspensión y revocación de permisos de salida\"]\n  G1 --> G1_4[\"Art. 158. Compatibilidad de permisos ordinarios y extra\"]\n  G1 --> G1_5[\"Art. 159. Permisos de salida de preventivos\"]\n  G1 --> G1_6[\"Art. 160. Iniciación e instrucción\"]\n  G1 --> G1_7[\"Art. 161. Concesión\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Los permisos de salida",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 47",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 48",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 154. Permisos ordinarios",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 155. Permisos extraordinarios",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Art. 156. Informe del Equipo Técnico",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Art. 157. Suspensión y revocación de permisos de salida",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Art. 158. Compatibilidad de permisos ordinarios y extra",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_5",
+        "texto": "Art. 159. Permisos de salida de preventivos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_6",
+        "texto": "Art. 160. Iniciación e instrucción",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_7",
+        "texto": "Art. 161. Concesión",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_2"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_3"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_4"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_5"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_6"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_7"
+      }
+    ]
   },
   "flashcards": [
     {

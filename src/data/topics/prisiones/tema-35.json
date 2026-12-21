@@ -72,10 +72,146 @@
       "contenido": "1. El traslado de un penado desde un Establecimiento de régimen ordinario o abierto a un Establecimiento de régimen cerrado o a uno de los departamentos especiales contemplados en este Capítulo, competerá al Centro Directivo mediante resolución motivada, previa propuesta razonada de la Junta de Tratamiento contenida en el ejemplar de clasificación o, en su caso, en el de regresión de grado. De este acuerdo se dará conocimiento al Juez de Vigilancia Penitenciaria dentro de las setenta y dos horas siguientes a su adopción.\n2. En el mismo plazo, se notificará al penado dicha resolución, mediante entrega de copia de la misma, con expresión del recurso que puede interponer ante el Juez de Vigilancia, conforme a lo dispuesto en el artículo 76.2, f) de la Ley Orgánica General Penitenciaria.\n3. Mediando motín, agresión física con arma u objeto peligroso, toma de rehenes o intento violento de evasión, el traslado del penado a un Establecimiento de régimen cerrado podrá acordarse por el Centro Directivo, aunque no se haya producido resolución clasificatoria en primer grado, que, en todo caso, deberá efectuarse dentro de los catorce días siguientes, dando cuenta inmediatamente del traslado al Juez de Vigilancia."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El régimen cerrado\"]\n  R --> G0[\"LOGP\"]\n  G0 --> G0_0[\"Art. 10\"]\n  R --> G1[\"Reglamento Penitenciario\"]\n  G1 --> G1_0[\"Art. 80. Clases de Establecimientos de régimen abierto\"]\n  G1 --> G1_1[\"Art. 81. Criterios de destino\"]\n  G1 --> G1_2[\"Art. 82. Régimen abierto restringido\"]\n  G1 --> G1_3[\"Art. 83. Objetivos y principios del régimen abierto\"]\n  G1 --> G1_4[\"Art. 84. Modalidades de vida en régimen abierto\"]\n  G1 --> G1_5[\"Art. 85. Ingreso en un Establecimiento de régimen abier\"]\n  G1 --> G1_6[\"Art. 86. Salidas del Establecimiento\"]\n  G1 --> G1_7[\"Art. 87. Salidas de fin de semana\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El régimen cerrado",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 10",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 80. Clases de Establecimientos de régimen abierto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Art. 81. Criterios de destino",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Art. 82. Régimen abierto restringido",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Art. 83. Objetivos y principios del régimen abierto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Art. 84. Modalidades de vida en régimen abierto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_5",
+        "texto": "Art. 85. Ingreso en un Establecimiento de régimen abier",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_6",
+        "texto": "Art. 86. Salidas del Establecimiento",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_7",
+        "texto": "Art. 87. Salidas de fin de semana",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_2"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_3"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_4"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_5"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_6"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_7"
+      }
+    ]
   },
   "flashcards": [
     {

@@ -252,10 +252,124 @@
       "contenido": "Los pagos que se efectúen por el penado por uno o varios de los delitos a que se refieren los artículos 361 al 372 se imputarán por el orden siguiente:\n1.º A la reparación del daño causado e indemnización de perjuicios.\n2.º A la indemnización del Estado por el importe de los gastos que se hayan hecho por su cuenta en la causa.\n3.º A la multa.\n4.º A las costas del acusador particular o privado cuando se imponga en la sentencia su pago.\n5.º A las demás costas procesales, incluso las de la defensa del procesado, sin preferencia entre los interesados.\nSe modifica por el art. único.199 de la Ley Orgánica 1/2015, de 30 de marzo. Ref. BOE-A-2015-3439."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Principales delitos 1\"]\n  R --> G0[\"Código Penal\"]\n  G0 --> G0_0[\"Art. 138\"]\n  G0 --> G0_1[\"Art. 139\"]\n  G0 --> G0_2[\"Art. 140\"]\n  G0 --> G0_3[\"Art. 140 bis\"]\n  G0 --> G0_4[\"Art. 141\"]\n  G0 --> G0_5[\"Art. 142\"]\n  G0 --> G0_6[\"Art. 142 bis\"]\n  G0 --> G0_7[\"Art. 143\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Principales delitos 1",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Código Penal",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 138",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 139",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 140",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 140 bis",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 141",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 142",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 142 bis",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 143",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      }
+    ]
   },
   "flashcards": [
     {

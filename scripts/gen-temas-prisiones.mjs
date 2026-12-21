@@ -208,6 +208,32 @@ const titSeccion = (clave, b) => {
   return `${NORMAS[clave][1]} · Art. ${n}${b.nombre ? '. ' + b.nombre : ''}`
 }
 
+
+// Esquema y mapa mental automáticos: estructura del tema (norma → artículos/apartados) a partir de las secciones.
+const limpia = (x, n = 55) => x.replace(/["\[\]{}()<>#;|]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n)
+function estructura(titulo, secciones) {
+  const grupos = new Map()
+  for (const sec of secciones) {
+    const [g, ...r] = sec.titulo.split(' · ')
+    const h = r.join(' · ').replace(/^Art\. /, 'Art. ') || sec.titulo
+    if (!grupos.has(g)) grupos.set(g, [])
+    grupos.get(g).push(h)
+  }
+  const gs = [...grupos.entries()].slice(0, 8).map(([g, hs]) => [limpia(g, 40), hs.slice(0, 8).map(h => limpia(h))])
+  const raiz = limpia(titulo.split(/[.:]/)[0], 45)
+  let code = 'graph LR\n  R["' + raiz + '"]'
+  const nodos = [{ id: 'root', texto: raiz, nivel: 0, x: 0, y: 0 }], aristas = []
+  gs.forEach(([g, hs], i) => {
+    code += `\n  R --> G${i}["${g}"]`
+    nodos.push({ id: 'g' + i, texto: g, nivel: 1, x: 0, y: 0 }); aristas.push({ desde: 'root', hasta: 'g' + i })
+    hs.forEach((h, j) => {
+      code += `\n  G${i} --> G${i}_${j}["${h}"]`
+      nodos.push({ id: `g${i}_${j}`, texto: h, nivel: 2, x: 0, y: 0 }); aristas.push({ desde: 'g' + i, hasta: `g${i}_${j}` })
+    })
+  })
+  return { esquemas: [{ tipo: 'mermaid', titulo: 'Estructura del tema', codigo: code }], mapaMental: { nodos, aristas } }
+}
+
 fs.mkdirSync(OUT, { recursive: true })
 let totalPreg = 0
 for (let n = 1; n <= temas.length; n++) {
@@ -235,8 +261,7 @@ for (let n = 1; n <= temas.length; n++) {
     titulo: t.titulo.replace(/\s+/g, ' ').replace('pen/a', 'pena').trim(),
     bloque: t.bloqueIdx === 0 ? 'general' : 'especifico',
     secciones,
-    esquemas: [],
-    mapaMental: { nodos: [], aristas: [] },
+    ...estructura(t.titulo, secciones),
     flashcards: flashcards(n, preguntas),
     preguntas,
   }

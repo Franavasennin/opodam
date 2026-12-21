@@ -8,5 +8,5 @@ export const OPOSICIONES_PUBLICAS = [
   { slug: 'guardia-civil', nombre: 'Guardia Civil', descripcion: 'Ingreso en el Cuerpo de la Guardia Civil', numTemas: 25 },
   { slug: 'aux-judicial', nombre: 'Auxiliar Judicial', descripcion: 'Administración de Justicia', numTemas: 29 },
   { slug: 'tramitacion-judicial', nombre: 'Tramitación Judicial', descripcion: 'Administración de Justicia', numTemas: 31 },
-  { slug: 'prisiones', nombre: 'Ayudantes de Instituciones Penitenciarias', descripcion: 'Secretaría General de Instituciones Penitenciarias', numTemas: 50, indice: './prisiones.json' },
+  { slug: 'prisiones', nombre: 'Ayudantes de Instituciones Penitenciarias', descripcion: 'Secretaría General de Instituciones Penitenciarias', numTemas: 50 },
 ]

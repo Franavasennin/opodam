@@ -24,10 +24,113 @@
       "contenido": "La actividad penitenciaria se desarrollará con las garantías y dentro de los límites establecidos por la Ley, los reglamentos y las sentencias judiciales."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El Derecho Penitenciario\"]\n  R --> G0[\"Apuntes\"]\n  G0 --> G0_0[\"Concepto, contenido y fuentes del Derecho Penitenciario\"]\n  G0 --> G0_1[\"Evolución histórica de la legislación penitenciaria esp\"]\n  R --> G1[\"Constitución\"]\n  G1 --> G1_0[\"Art. 25\"]\n  R --> G2[\"LOGP\"]\n  G2 --> G2_0[\"Art. 1\"]\n  G2 --> G2_1[\"Art. 2\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El Derecho Penitenciario",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Apuntes",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Concepto, contenido y fuentes del Derecho Penitenciario",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Evolución histórica de la legislación penitenciaria esp",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Constitución",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Art. 25",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "LOGP",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Art. 1",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_1",
+        "texto": "Art. 2",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g2"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_0"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_1"
+      }
+    ]
   },
   "flashcards": [
     {

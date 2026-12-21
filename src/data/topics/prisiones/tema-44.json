@@ -92,10 +92,124 @@
       "contenido": "1. Los funcionarios penitenciarios, dada la naturaleza de sus funciones, prestarán sus servicios en un régimen horario específico.\n2. Por necesidades excepcionales y justificadas podrá exigirse a los funcionarios penitenciarios un número mayor de horas de servicio que las establecidas con carácter general a los demás funcionarios, debiendo, en tal caso, ser compensados con igual número de horas libres en cuanto las necesidades del servicio lo permitan, o bien retribuidos mediante los complementos legalmente establecidos."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"El modelo organizativo penitenciario\"]\n  R --> G0[\"Reglamento Penitenciario\"]\n  G0 --> G0_0[\"Art. 265. Estructura\"]\n  G0 --> G0_1[\"Art. 266. Eficacia de los acuerdos\"]\n  G0 --> G0_2[\"Art. 267. Régimen jurídico de los órganos colegiados\"]\n  G0 --> G0_3[\"Art. 268. Sesiones\"]\n  G0 --> G0_4[\"Art. 269. Sustituciones\"]\n  G0 --> G0_5[\"Art. 270. Composición\"]\n  G0 --> G0_6[\"Art. 271. Funciones\"]\n  G0 --> G0_7[\"Art. 272. Composición\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "El modelo organizativo penitenciario",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Reglamento Penitenciario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Art. 265. Estructura",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Art. 266. Eficacia de los acuerdos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Art. 267. Régimen jurídico de los órganos colegiados",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Art. 268. Sesiones",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_4",
+        "texto": "Art. 269. Sustituciones",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_5",
+        "texto": "Art. 270. Composición",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_6",
+        "texto": "Art. 271. Funciones",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_7",
+        "texto": "Art. 272. Composición",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_4"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_5"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_6"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_7"
+      }
+    ]
   },
   "flashcards": [
     {

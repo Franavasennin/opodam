@@ -16,10 +16,69 @@
       "contenido": "Actos jurídicos de la Unión (art. 288 TFUE):\n- El reglamento tiene alcance general, es obligatorio en todos sus elementos y directamente aplicable en cada Estado miembro.\n- La directiva obliga al Estado destinatario en cuanto al resultado que debe conseguirse, dejando a las autoridades nacionales la elección de la forma y los medios. Debe transponerse al ordenamiento interno.\n- La decisión es obligatoria en todos sus elementos; si designa destinatarios, solo obliga a estos.\n- Las recomendaciones y los dictámenes no son vinculantes.\nPrincipios de relación con los ordenamientos nacionales: primacía del Derecho de la Unión, efecto directo y responsabilidad del Estado por incumplimiento.\nEn España, la adhesión se articula a través del artículo 93 de la Constitución, que permite autorizar mediante ley orgánica la celebración de tratados por los que se atribuya a una organización internacional el ejercicio de competencias derivadas de la Constitución. Corresponde a las Cortes Generales o al Gobierno, según los casos, garantizar el cumplimiento de estos tratados y de las resoluciones emanadas de los organismos internacionales.\nEfectos sobre la organización del Estado: las Comunidades Autónomas ejecutan el Derecho de la Unión en el ámbito de sus competencias, y el Estado responde ante la Unión del cumplimiento (la Constitución no ha previsto un mecanismo propio, pero el Estado puede repercutir la responsabilidad a la Administración autora del incumplimiento). Las Cortes Generales cuentan con la Comisión Mixta para la Unión Europea."
     }
   ],
-  "esquemas": [],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"La Unión Europea\"]\n  R --> G0[\"Apuntes\"]\n  G0 --> G0_0[\"Origen y Tratados de la Unión Europea\"]\n  G0 --> G0_1[\"Las instituciones de la Unión art. 13 TUE\"]\n  G0 --> G0_2[\"Derecho de la Unión y efectos sobre el Estado español\"]"
+    }
+  ],
   "mapaMental": {
-    "nodos": [],
-    "aristas": []
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "La Unión Europea",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Apuntes",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Origen y Tratados de la Unión Europea",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Las instituciones de la Unión art. 13 TUE",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Derecho de la Unión y efectos sobre el Estado español",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      }
+    ]
   },
   "flashcards": [
     {
