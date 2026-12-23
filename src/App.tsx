@@ -21,7 +21,7 @@ function RootOrCallback() {
   return <Landing />
 }
 
-// Landing pública (lazy: arrastra Three.js, no debe ir en el bundle inicial)
+// Landing pública (lazy: no debe ir en el bundle inicial)
 const Landing = lazy(() => import('./pages/Landing'))
 
 // Onboarding (no protegidas)

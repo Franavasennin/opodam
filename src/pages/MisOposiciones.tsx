@@ -1,7 +1,6 @@
 // src/pages/MisOposiciones.tsx
 import { useNavigate } from 'react-router-dom'
 import { OPOSICIONES } from '../data/oposiciones'
-import { activarTrial } from '../services/supabase'
 import { getActiveSlug } from '../services/storage'
 import { useOposicionStore } from '../stores/oposicion'
 import { usePuedeVerPrivadas } from '../stores/sesion'
@@ -27,10 +26,8 @@ export default function MisOposiciones() {
   const disponibles = visibles.filter(op => op.disponible)
   const proximamente = visibles.filter(op => !op.disponible)
 
-  async function handleEntrar(slug: string) {
+  function handleEntrar(slug: string) {
     useOposicionStore.getState().activar(slug)
-    // Marca trial_start (lo lee BannerTrial en el dashboard) antes de navegar.
-    await activarTrial().catch(() => { /* fail-open: no bloquea la navegación */ })
     navigate(`/oposicion/${slug}`)
   }
 

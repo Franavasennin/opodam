@@ -10,12 +10,27 @@ test.describe('Landing pública', () => {
   test('muestra el hero y el CTA de acceso', async ({ page }) => {
     await page.goto('/')
     await expect(page.getByRole('heading', { name: /Prepara tu oposición/i })).toBeVisible()
-    await expect(page.getByRole('button', { name: /Entrar gratis/i })).toBeVisible()
+    await expect(page.getByRole('link', { name: 'Crear cuenta' }).first()).toBeVisible()
+  })
+
+  test('la pregunta de muestra se corrige y se puede pasar a otra', async ({ page }) => {
+    await page.goto('/')
+    const pregunta = page.getByRole('region', { name: 'Pregunta de muestra' })
+    await pregunta.getByRole('button', { name: 'Gastos' }).click()
+    await expect(pregunta.getByRole('status')).toHaveText('Es «Tributos». Art. 134.7 CE.')
+    // Ya respondida: otra opción no cambia el resultado.
+    await pregunta.getByRole('button', { name: 'Tributos' }).click({ force: true })
+    await expect(pregunta.getByRole('status')).toHaveText('Es «Tributos». Art. 134.7 CE.')
+
+    await pregunta.getByRole('button', { name: 'Otra pregunta' }).click()
+    await expect(pregunta.getByRole('heading', { name: /escala de Glasgow/ })).toBeVisible()
+    await pregunta.getByRole('button', { name: '3 puntos' }).click()
+    await expect(pregunta.getByRole('status')).toContainText('Correcta.')
   })
 
   test('el CTA lleva al onboarding de acceso', async ({ page }) => {
     await page.goto('/')
-    await page.getByRole('button', { name: /Entrar gratis/i }).click()
+    await page.getByRole('link', { name: 'Crear cuenta' }).first().click()
     await expect(page).toHaveURL(/\/onboarding\/email$/)
     await expect(page.getByRole('button', { name: /Entrar con Google/i })).toBeVisible()
     await expect(page.getByPlaceholder('tu@email.com')).toBeVisible()

@@ -70,6 +70,8 @@ function supabaseAdmin() {
 }
 
 exports.SLUGS_A_LA_VENTA = SLUGS_A_LA_VENTA
+// Los reutiliza stripe-portal.cjs
+Object.assign(exports, { corsHeaders, obtenerUsuarioDesdeJWT, supabaseAdmin })
 
 exports.handler = async function (event) {
   if (event.httpMethod === 'OPTIONS') {
@@ -116,13 +118,14 @@ exports.handler = async function (event) {
     try {
       const db = supabaseAdmin()
       if (db) {
-        await db.query('oposicion_subscriptions', 'UPSERT', '', {
+        const alta = await db.query('oposicion_subscriptions', 'UPSERT', 'on_conflict=user_id,oposicion_slug', {
           user_id: usuario.id,
           oposicion_slug,
           status: 'active',
           current_period_end: new Date(Date.now() + 1000 * 60 * 60 * 24 * 365 * 10).toISOString(),
           updated_at: new Date().toISOString(),
         })
+        if (!alta.ok) throw new Error(`Supabase alta beta: HTTP ${alta.status}`)
         await db.query('profiles', 'PATCH', `id=eq.${usuario.id}`, { rol: 'beta' })
       }
       return {
@@ -131,48 +134,73 @@ exports.handler = async function (event) {
         body: JSON.stringify({ url: `${origin}/oposicion/${oposicion_slug}?checkout=success` })
       }
     } catch (error) {
+      // Sin seguir hacia el pago: a una cuenta beta no se le cobra.
       console.error('[stripe-checkout bypass error]', error)
+      return { statusCode: 500, headers: corsHeaders(event), body: JSON.stringify({ error: 'No se pudo activar el acceso' }) }
     }
   }
 
   try {
     const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY)
     const db = supabaseAdmin()
+    if (!db) throw new Error('Supabase no configurado')
+
+    const { ok, status, data } = await db.query(
+      'oposicion_subscriptions', 'GET',
+      `user_id=eq.${usuario.id}&stripe_customer_id=not.is.null&select=oposicion_slug,stripe_customer_id,stripe_subscription_id`
+    )
+    // Sin saber si ya paga, no se le vuelve a cobrar.
+    if (!ok) throw new Error(`Supabase lectura: HTTP ${status}`)
+
+    const previa = data.find(f => f.oposicion_slug === oposicion_slug && f.stripe_subscription_id)
 
     // Reusar stripe_customer_id si el usuario ya compró otra oposición
-    let stripeCustomerId = null
-    if (db) {
-      const { ok, data } = await db.query(
-        'oposicion_subscriptions', 'GET',
-        `user_id=eq.${usuario.id}&stripe_customer_id=not.is.null&limit=1&select=stripe_customer_id`
-      )
-      if (ok && data && data.length > 0 && data[0].stripe_customer_id) {
-        stripeCustomerId = data[0].stripe_customer_id
-      }
-    }
+    let stripeCustomerId = (previa || data[0])?.stripe_customer_id
 
     if (!stripeCustomerId) {
       const customer = await stripe.customers.create({
         email: usuario.email || undefined,
         metadata: { supabase_user_id: usuario.id },
-      })
+        // Dos pestañas a la vez obtienen el mismo cliente.
+      }, { idempotencyKey: `cliente-${usuario.id}-${usuario.email || ''}` })
       stripeCustomerId = customer.id
     }
+
+    // Se pregunta a Stripe y no solo a la BD: el webhook puede no haber guardado aún el pago.
+    const [subs, abiertas] = await Promise.all([
+      stripe.subscriptions.list({ customer: stripeCustomerId, status: 'all', limit: 100 }),
+      stripe.checkout.sessions.list({ customer: stripeCustomerId, status: 'open', limit: 100 }),
+    ])
+    const esDeAqui = x => x.metadata?.oposicion_slug === oposicion_slug
+
+    // Suscripción viva a esta oposición (impagada, en pausa…): se arregla en el portal, no pagando otra.
+    // Las anteriores a este cambio no llevan metadata y se reconocen por la fila guardada.
+    if (subs.data.some(s => (esDeAqui(s) || s.id === previa?.stripe_subscription_id)
+      && !['canceled', 'incomplete_expired'].includes(s.status))) {
+      const portal = await stripe.billingPortal.sessions.create({
+        customer: stripeCustomerId,
+        return_url: `${process.env.URL || 'https://opodam.netlify.app'}/oposicion/${oposicion_slug}`,
+      })
+      return { statusCode: 200, headers: corsHeaders(event), body: JSON.stringify({ url: portal.url }) }
+    }
+
+    // Un pago a medias se retoma: dos sesiones abiertas podrían pagarse las dos.
+    const abierta = abiertas.data.find(s => esDeAqui(s) && s.url)
+    if (abierta) return { statusCode: 200, headers: corsHeaders(event), body: JSON.stringify({ url: abierta.url }) }
 
     // Permite price_id por oposición (STRIPE_PRICE_ID_CGPC) o precio global
     const priceEnvKey = `STRIPE_PRICE_ID_${oposicion_slug.toUpperCase().replace(/-/g, '_')}`
     const priceId = process.env[priceEnvKey] || process.env.STRIPE_PRICE_ID
 
+    const metadata = { supabase_user_id: usuario.id, oposicion_slug }
     const session = await stripe.checkout.sessions.create({
       customer: stripeCustomerId,
       mode: 'subscription',
       line_items: [{ price: priceId, quantity: 1 }],
       success_url: `${origin}/oposicion/${oposicion_slug}?checkout=success`,
       cancel_url:  `${origin}/oposicion/${oposicion_slug}?checkout=cancel`,
-      metadata: {
-        supabase_user_id: usuario.id,
-        oposicion_slug,
-      },
+      metadata,
+      subscription_data: { metadata },
     })
 
     return {
@@ -185,7 +213,7 @@ exports.handler = async function (event) {
     return {
       statusCode: 500,
       headers: corsHeaders(event),
-      body: JSON.stringify({ error: 'Error creando sesión de pago', detail: String(err?.message || err) }),
+      body: JSON.stringify({ error: 'Error creando sesión de pago' }),
     }
   }
 }

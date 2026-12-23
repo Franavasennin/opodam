@@ -149,7 +149,7 @@ export class SupabaseFalso {
       trial_start: null,
     })
     for (const slug of opts.suscripciones ?? []) {
-      this.bd.oposicion_subscriptions.push({ user_id: u.id, oposicion_slug: slug, status: 'active' })
+      this.bd.oposicion_subscriptions.push({ user_id: u.id, oposicion_slug: slug, status: 'active', stripe_subscription_id: `sub_${slug}` })
     }
     return this
   }

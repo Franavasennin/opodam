@@ -1,6 +1,7 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { exportarProgreso, importarProgreso } from '../services/storage'
-import { enviarMagicLink, cerrarSesion } from '../services/supabase'
+import { abrirPortalSuscripcion, cerrarSesion, enviarMagicLink, suscripcionesDePago } from '../services/supabase'
+import { OPOSICIONES } from '../data/oposiciones'
 import { sincronizar } from '../services/sync'
 import { Icon } from '../components/ui/Icon'
 import { BotonTema } from '../components/ui/BotonTema'
@@ -25,6 +26,31 @@ export function Perfil() {
   const [syncing, setSyncing] = useState(false)
   const [mensaje, setMensaje] = useState<Aviso | null>(null)
   const [ultimoSync, setUltimoSync] = useState<string | null>(null)
+  const [suscripciones, setSuscripciones] = useState<string[]>([])
+  const [abriendo, setAbriendo] = useState<string | null>(null)
+
+  useEffect(() => {
+    if (!usuario) return
+    suscripcionesDePago().then(setSuscripciones).catch(e => {
+      console.error('[Perfil] suscripciones:', e)
+      setMensaje({ tipo: 'error', texto: 'No se han podido cargar tus suscripciones. Recarga la página para gestionarlas.' })
+    })
+    // Al volver atrás desde Stripe el navegador puede restaurar la página con el botón bloqueado.
+    const alVolver = () => setAbriendo(null)
+    window.addEventListener('pageshow', alVolver)
+    return () => window.removeEventListener('pageshow', alVolver)
+  }, [usuario])
+
+  async function handleGestionar(slug: string) {
+    setAbriendo(slug)
+    try {
+      await abrirPortalSuscripcion(slug)
+    } catch (e) {
+      console.error('[Perfil] portal:', e)
+      setAbriendo(null)
+      setMensaje({ tipo: 'error', texto: 'No se ha podido abrir la gestión de tu suscripción. Inténtalo de nuevo en un minuto.' })
+    }
+  }
 
   async function handleMagicLink() {
     if (!email.includes('@')) { setMensaje({ tipo: 'error', texto: 'Introduce un email válido' }); return }
@@ -138,6 +164,28 @@ export function Perfil() {
             </>
           )}
         </div>
+
+        {usuario && suscripciones.length > 0 && (
+          <section aria-labelledby="titulo-suscripciones" className="card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, padding: 18 }}>
+            <h2 id="titulo-suscripciones" className="eyebrow" style={{ margin: '0 0 4px' }}>Suscripciones</h2>
+            {suscripciones.map(slug => {
+              const nombre = OPOSICIONES.find(op => op.slug === slug)?.nombre ?? slug
+              return (
+                <div key={slug} className="flex items-center justify-between flex-wrap" style={{ gap: '4px 12px', padding: '8px 0' }}>
+                  <span style={{ fontSize: 14, fontWeight: 600 }}>{nombre}</span>
+                  <button type="button" onClick={() => handleGestionar(slug)} disabled={abriendo !== null}
+                    aria-label={`Gestionar o cancelar ${nombre}`}
+                    className="btn-editorial btn-sec" style={{ opacity: abriendo ? 0.5 : 1 }}>
+                    {abriendo === slug ? 'Abriendo Stripe…' : 'Gestionar o cancelar'}
+                  </button>
+                </div>
+              )
+            })}
+            <p style={{ fontSize: 13, color: 'var(--mute)', margin: '6px 0 0' }}>
+              La baja se confirma en Stripe. Conservas el acceso hasta el final del mes pagado.
+            </p>
+          </section>
+        )}
 
         <div className="card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, padding: 18 }}>
           <div className="eyebrow" style={{ marginBottom: 12 }}>Apariencia</div>

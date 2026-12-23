@@ -10,14 +10,17 @@ interface Props {
 
 export function BannerPaywall({ slug, nombreOposicion }: Props) {
   const [cargando, setCargando] = useState(false)
+  const [fallo, setFallo] = useState(false)
 
   async function handleSuscribirse() {
     setCargando(true)
+    setFallo(false)
     try {
       await iniciarCheckout(slug)
     } catch (e) {
       console.error('[BannerPaywall]', e)
       setCargando(false)
+      setFallo(true)
     }
   }
 
@@ -67,6 +70,12 @@ export function BannerPaywall({ slug, nombreOposicion }: Props) {
           {cargando ? 'Redirigiendo…' : 'Suscribirme ahora'}
         </button>
       </div>
+
+      {fallo && (
+        <p role="alert" style={{ margin: 0, fontSize: 14, fontWeight: 600 }}>
+          No se ha podido abrir el pago. Espera un momento y vuelve a intentarlo.
+        </p>
+      )}
 
       <div style={{ fontSize: 12, opacity: 0.75 }}>
         Cancela cuando quieras · Sin permanencia · Pago seguro con Stripe

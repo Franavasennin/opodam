@@ -14,26 +14,28 @@ function supabaseAdmin() {
   const url = process.env.VITE_SUPABASE_URL
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY
   if (!url || !key) return null
+  // Todos lanzan si Supabase falla: el handler responde 500 y Stripe reintenta el evento.
+  const exigirOk = (r, op) => { if (!r.ok) throw new Error(`Supabase ${op}: HTTP ${r.status}`) }
   return {
-    async upsert(table, body) {
-      const r = await fetch(`${url}/rest/v1/${table}`, {
+    // onConflict: sin él PostgREST solo mira la clave primaria y una fila ya existente da 409.
+    async upsert(table, onConflict, body) {
+      const r = await fetch(`${url}/rest/v1/${table}?on_conflict=${onConflict}`, {
         method: 'POST',
         headers: {
           apikey: key,
           Authorization: `Bearer ${key}`,
           'Content-Type': 'application/json',
-          Prefer: 'resolution=merge-duplicates,return=representation',
+          Prefer: 'resolution=merge-duplicates,return=minimal',
         },
         body: JSON.stringify(body),
       })
-      const text = await r.text()
-      return { ok: r.ok, status: r.status, data: text ? JSON.parse(text) : null }
+      exigirOk(r, 'upsert')
     },
     async selectBy(table, column, value) {
       const r = await fetch(`${url}/rest/v1/${table}?${column}=eq.${encodeURIComponent(value)}&select=*`, {
         headers: { apikey: key, Authorization: `Bearer ${key}` },
       })
-      if (!r.ok) return []
+      exigirOk(r, 'select')
       return r.json()
     },
     async update(table, filters, body) {
@@ -47,9 +49,20 @@ function supabaseAdmin() {
         },
         body: JSON.stringify(body),
       })
-      return { ok: r.ok, status: r.status }
+      exigirOk(r, 'update')
     },
   }
+}
+
+// Las versiones recientes de la API de Stripe llevan la fecha en cada item, no en la suscripción.
+function finPeriodo(sub) {
+  const seg = sub.items?.data?.[0]?.current_period_end ?? sub.current_period_end
+  return seg ? new Date(seg * 1000).toISOString() : null
+}
+
+function estadoLocal(sub) {
+  if (sub.status === 'trialing') return 'active'
+  return ['active', 'past_due', 'canceled'].includes(sub.status) ? sub.status : 'inactive'
 }
 
 exports.handler = async function (event) {
@@ -100,21 +113,25 @@ exports.handler = async function (event) {
         }
 
         let periodEnd = null
+        let status = 'active'
         if (subscriptionId) {
-          try {
-            const sub = await stripe.subscriptions.retrieve(subscriptionId)
-            periodEnd = sub.current_period_end
-              ? new Date(sub.current_period_end * 1000).toISOString()
-              : null
-          } catch { /* continuar sin period_end */ }
+          const sub = await stripe.subscriptions.retrieve(subscriptionId)
+          // Alta atrasada o reintentada de algo ya cancelado: no reabre el acceso
+          // ni pisa una suscripción posterior a la misma oposición.
+          if (['canceled', 'incomplete_expired'].includes(sub.status)) {
+            console.warn(`[stripe-webhook] Alta ignorada, ${subscriptionId} ya está cancelada`)
+            break
+          }
+          periodEnd = finPeriodo(sub)
+          status = estadoLocal(sub)
         }
 
-        await db.upsert('oposicion_subscriptions', {
+        await db.upsert('oposicion_subscriptions', 'user_id,oposicion_slug', {
           user_id: userId,
           oposicion_slug: oposicionSlug,
           stripe_customer_id: customerId,
           stripe_subscription_id: subscriptionId,
-          status: 'active',
+          status,
           current_period_end: periodEnd,
           updated_at: now,
         })
@@ -141,7 +158,8 @@ exports.handler = async function (event) {
       }
 
       case 'customer.subscription.updated': {
-        const sub = stripeEvent.data.object
+        // El estado actual, no el del evento: un reintento puede llegar días después.
+        const sub = await stripe.subscriptions.retrieve(stripeEvent.data.object.id)
         const customerId = sub.customer
 
         const rows = await db.selectBy('oposicion_subscriptions', 'stripe_customer_id', customerId)
@@ -150,19 +168,12 @@ exports.handler = async function (event) {
           break
         }
 
-        const status = sub.status === 'active' ? 'active'
-          : sub.status === 'past_due' ? 'past_due'
-          : sub.status === 'canceled' ? 'canceled'
-          : 'inactive'
-
-        const periodEnd = sub.current_period_end
-          ? new Date(sub.current_period_end * 1000).toISOString()
-          : null
+        const status = estadoLocal(sub)
 
         await db.update(
           'oposicion_subscriptions',
           `stripe_customer_id=eq.${encodeURIComponent(customerId)}&stripe_subscription_id=eq.${encodeURIComponent(sub.id)}`,
-          { status, current_period_end: periodEnd, updated_at: now }
+          { status, current_period_end: finPeriodo(sub), updated_at: now }
         )
 
         console.log(`[stripe-webhook] Suscripción actualizada: customer=${customerId}, status=${status}`)

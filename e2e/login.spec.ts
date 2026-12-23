@@ -51,6 +51,39 @@ test.describe('Login — Google OAuth', () => {
   })
 })
 
+test.describe('Suscripción', () => {
+  test('desde el perfil se abre la baja en Stripe de la oposición elegida', async ({ page, supa }) => {
+    supa.alta(ALUMNA, { suscripciones: ['cgpc', 'prisiones'] })
+    await supa.conSesion(ALUMNA)
+    let pedida: unknown = null
+    await page.route('**/.netlify/functions/stripe-portal', route => {
+      pedida = route.request().postDataJSON()
+      return route.fulfill({ json: { url: '/terminos?portal' } })
+    })
+
+    await page.goto('/oposicion/cgpc/perfil')
+    await page.getByRole('button', { name: /Gestionar o cancelar Ayudantes/ }).click()
+
+    await expect(page).toHaveURL(/\?portal$/)
+    expect(pedida).toEqual({ oposicion_slug: 'prisiones' })
+  })
+
+  test('si el portal falla se avisa y se puede reintentar; sin pago no aparece', async ({ page, supa }) => {
+    supa.alta(ALUMNA, { suscripciones: ['cgpc'] })
+    await supa.conSesion(ALUMNA)
+    await page.goto('/oposicion/cgpc/perfil')
+    const boton = page.getByRole('button', { name: /Gestionar o cancelar/ })
+    await boton.click() // el fixture responde 503 a las funciones
+    await expect(page.getByRole('status')).toContainText('No se ha podido abrir')
+    await expect(boton).toBeEnabled()
+
+    supa.bd.oposicion_subscriptions = []
+    await page.reload()
+    await expect(page.getByText('Apariencia')).toBeVisible()
+    await expect(boton).toHaveCount(0)
+  })
+})
+
 test.describe('Cerrar sesión', () => {
   test('desde el perfil cierra la sesión y la ruta protegida manda al login', async ({ page, supa }) => {
     supa.alta(ALUMNA, { suscripciones: ['cgpc'] })

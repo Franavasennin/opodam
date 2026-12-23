@@ -74,14 +74,14 @@ function buildHtml(op, temas, preguntas) {
       <ol type="A" style="margin:0 0 12px;padding-left:20px;color:#3a3631;">
         ${(p.opciones ?? []).map((o, i) => `<li${i === p.respuestaCorrecta ? ' style="font-weight:700;color:#b8492f;"' : ''}>${escapeHtml(o)}</li>`).join('\n        ')}
       </ol>
-      <p style="font-size:13px;color:#7b756b;margin:0;"><strong>Explicación:</strong> ${escapeHtml(p.explicacion ?? '')}</p>
+      <p style="font-size:13px;color:#69635a;margin:0;"><strong>Explicación:</strong> ${escapeHtml(p.explicacion ?? '')}</p>
     </article>`).join('\n')
 
   const jsonLd = buildJsonLd(op, temas, preguntas)
 
   return pagina({ title, description, url, jsonLd, cuerpo: `    <h1>${escapeHtml(op.nombre)}</h1>
     <p>${escapeHtml(description)}</p>
-    <a class="cta" href="${BASE_URL}/onboarding/email">Empezar gratis</a>
+    <a class="cta" href="${BASE_URL}/onboarding/email">Crear cuenta</a>
 
     <h2>Temario completo (${temas.length} temas)</h2>
     <ul>
@@ -155,7 +155,7 @@ function pagina({ title, description, url, jsonLd, cuerpo }) {
     body { margin:0; background:#f6f4ed; color:#1a1815; font-family: system-ui, -apple-system, sans-serif; }
     .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
     a.cta { display:inline-block; background:#1a1815; color:#fbfaf5; text-decoration:none; padding:12px 22px; border-radius:10px; font-weight:700; margin-top:8px; }
-    a.back { color:#7b756b; text-decoration:none; font-size:14px; }
+    a.back { color:#69635a; text-decoration:none; font-size:14px; }
     h1 { font-size: 28px; margin-bottom: 8px; }
     h2 { font-size: 18px; margin-top: 40px; }
     ul { padding-left: 20px; line-height: 1.7; }

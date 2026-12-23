@@ -34,8 +34,8 @@ export const OPOSICIONES: Oposicion[] = [
   },
   {
     slug: 'policia-local',
-    nombre: 'Policia Local',
-    descripcion: 'Cuerpos de Policia Local',
+    nombre: 'Policía Local',
+    descripcion: 'Cuerpos de Policía Local',
     disponible: true,
     color: '#1d4ed8',
     numTemas: 37,
@@ -87,6 +87,7 @@ export const OPOSICIONES: Oposicion[] = [
     disponible: true,
     color: '#475569',
     numTemas: 50,
+    ocultar: ['supuestos'], // aún no hay ninguno escrito
     penalizacionPorError: 1 / 3,
   },
   {

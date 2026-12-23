@@ -146,8 +146,38 @@ export async function iniciarCheckout(slug: string): Promise<void> {
     },
     body: JSON.stringify({ oposicion_slug: slug }),
   })
+  const json = await res.json().catch(() => ({}))
+  if (!res.ok || !json.url) throw new Error(json.error || 'No se pudo abrir el pago')
+  window.location.href = json.url
+}
+
+/** Oposiciones con una suscripción de pago viva, también impagada o en pausa (las cuentas beta no tienen cobro que cancelar). */
+export async function suscripcionesDePago(): Promise<string[]> {
+  if (!supabase) return []
+  const { data: { session } } = await supabase.auth.getSession()
+  if (!session?.user) return []
+  const { data, error } = await supabase
+    .from('oposicion_subscriptions')
+    .select('oposicion_slug, stripe_subscription_id')
+    .eq('user_id', session.user.id)
+    .in('status', ['active', 'past_due', 'inactive'])
+  if (error) throw new Error(error.message)
+  return data.filter(s => s.stripe_subscription_id).map(s => s.oposicion_slug as string)
+}
+
+/** Lleva al portal de Stripe para cancelar la suscripción a esa oposición. Lanza si no se puede abrir. */
+export async function abrirPortalSuscripcion(slug: string): Promise<void> {
+  const { data: { session } } = await supabase!.auth.getSession()
+  if (!session) throw new Error('No hay sesión activa')
+  const base = import.meta.env.VITE_FUNCTIONS_URL || '/.netlify/functions'
+  const res = await fetch(`${base}/stripe-portal`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${session.access_token}` },
+    body: JSON.stringify({ oposicion_slug: slug }),
+  })
   const json = await res.json()
-  if (json.url) window.location.href = json.url
+  if (!res.ok || !json.url) throw new Error(json.error ?? 'Respuesta sin URL')
+  window.location.href = json.url
 }
 
 export async function crearPerfil(oposiciones: string[]): Promise<{ error: string | null }> {
@@ -166,21 +196,3 @@ export async function crearPerfil(oposiciones: string[]): Promise<{ error: strin
   return { error: error ? error.message : null }
 }
 
-/** Marca el inicio del trial (now() del servidor) si aún no estaba marcado. */
-export async function activarTrial(): Promise<void> {
-  if (!supabase) return
-  const user = await obtenerUsuario()
-  if (!user) return
-  // Solo escribe si trial_start es null, para no reiniciar la cuenta atrás
-  const { data } = await supabase
-    .from('profiles')
-    .select('trial_start')
-    .eq('id', user.id)
-    .single()
-  if (data && data.trial_start == null) {
-    await supabase
-      .from('profiles')
-      .update({ trial_start: new Date().toISOString() })
-      .eq('id', user.id)
-  }
-}

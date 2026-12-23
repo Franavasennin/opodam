@@ -15,6 +15,8 @@ const RE_ARTICULO = /^(ART[IÍ]CULO|Art[ií]culo)\s+(\d+)\s*\.?\s*/
 const RE_CORTE_LEGAL = /(?=(?:ART[IÍ]CULO|Art[ií]culo)\s+\d+|T[IÍ]TULO\s+(?:PRELIMINAR|[IVXLCDM]+|\d+)|CAP[IÍ]TULO\s+(?:PRIMERO|SEGUNDO|TERCERO|CUARTO|QUINTO|[IVXLCDM]+|\d+)|SECCI[OÓ]N\s+(?:[IVXLCDM]+|\d+)|DISPOSICI[OÓ]N\s+(?:ADICIONAL|TRANSITORIA|DEROGATORIA|FINAL)|BIBLIOGRAF[IÍ]A)/g
 
 const RE_LISTA = /^(\s*[-•·*▪◦➔]|\s*[a-zñ]\)|\s*\d+\)|\s*[IVXLCDM]+\))\s+/i
+// ponytail: heurística; un apartado con otro verbo se sigue viendo como epígrafe.
+const RE_VERBO = /(?:^|\s)(?:[Ss]e|[Nn]o|es|son|está|están|tiene|tienen|corresponde|(?:reside|emana|reconoce|garantiza|establece|regula|determina|comprende)n?|podrá|podrán|[a-záéíóúñ]+(?:rá|rán))(?=[\s,.;:])/
 const RE_NUM_HEAD = /^(\d+(?:\.\d+)*)\.?\s+(.+)$/
 
 function normalizar(raw: string): string {
@@ -32,9 +34,16 @@ function contar(re: RegExp, txt: string): number { const m = txt.match(re); retu
 // ─────────────────────────── MODO LEGAL ───────────────────────────
 function parsearLegal(limpio: string): BloqueTeoria[] {
   const partes = limpio.split(RE_CORTE_LEGAL).map(p => p.trim()).filter(Boolean)
-  return partes.map((parte): BloqueTeoria => {
+  return partes.flatMap((parte): BloqueTeoria | BloqueTeoria[] => {
     const art = parte.match(RE_ARTICULO)
-    if (art) return { tipo: 'articulo', etiqueta: `Artículo ${art[2]}`, texto: parte.slice(art[0].length).trim() }
+    if (art) {
+      // Cada apartado («1. …») en su propio párrafo.
+      const [primero, ...resto] = parte.slice(art[0].length).trim().split(/\n\s*(?=\d{1,2}\.\s)/)
+      return [
+        { tipo: 'articulo', etiqueta: `Artículo ${art[2]}`, texto: primero.trim() },
+        ...resto.map((t): BloqueTeoria => ({ tipo: 'parrafo', texto: t.trim() })),
+      ]
+    }
     if (/^BIBLIOGRAF[IÍ]A/i.test(parte)) return { tipo: 'biblio', texto: parte.replace(/^BIBLIOGRAF[IÍ]A\s*[•:.-]?\s*/i, '').trim() }
     if (RE_ESTRUCTURA.test(parte) && parte.length <= 110) return { tipo: 'estructura', texto: parte }
     return { tipo: 'parrafo', texto: parte }
@@ -57,7 +66,7 @@ function parsearApuntes(limpio: string): BloqueTeoria[] {
   const flush = () => { flushP(); flushL() }
 
   let prev: string | null = null
-  for (const l of lineas) {
+  for (const [i, l] of lineas.entries()) {
     if (!l) continue
     if (l === prev) continue // líneas duplicadas consecutivas (cabeceras repetidas)
     prev = l
@@ -68,10 +77,18 @@ function parsearApuntes(limpio: string): BloqueTeoria[] {
 
     // Epígrafe numerado: "1.", "1.1", "2.GESTIÓN…"
     const mn = l.match(RE_NUM_HEAD)
+    // Un apartado de ley no es un epígrafe: es una frase con verbo, o sigue en minúscula en la línea siguiente.
+    const siguiente = lineas[i + 1] ?? ''
+    const continua = /^[a-záéíóúñü]/.test(siguiente) && !RE_LISTA.test(siguiente) && !/^o\s/.test(siguiente)
+    if (mn && !esCaps(mn[2]) && (continua || (/[.;,:]$/.test(l) && RE_VERBO.test(mn[2])))) {
+      flush()
+      parrafo.push(l)
+      continue
+    }
     if (mn && mn[2].length <= 80 && !/[.;]\s/.test(mn[2])) {
       flush()
       const depth = (mn[1].match(/\./g) || []).length // 0 → "1", 1 → "1.1"
-      const texto = mn[2].replace(/[.:]+$/, '').trim()
+      const texto = l.replace(/[.:]+$/, '').trim()
       bloques.push({ tipo: depth >= 1 ? 'subtitulo' : 'estructura', texto })
       continue
     }
@@ -98,7 +115,8 @@ function parsearApuntes(limpio: string): BloqueTeoria[] {
 function trocearTexto(texto: string, max = 480): string[] {
   const t = texto.replace(/\s+/g, ' ').trim()
   if (t.length <= max) return [t]
-  const frases = t.match(/[^.!?]+[.!?]+|\S[^.!?]*$/g) ?? [t]
+  // No corta tras el número que abre un apartado ni tras una abreviatura: «1.», «art.», «núm.».
+  const frases = t.split(/(?<=[.!?])(?<!(?:(?:^|[.:;!?]\s)\d{1,2}|\barts?|\bnúm|\bpág)\.)\s+/i)
   const out: string[] = []
   let buf = ''
   const empuja = (s: string) => {
@@ -114,7 +132,7 @@ function trocearTexto(texto: string, max = 480): string[] {
   }
   for (const f of frases) {
     if (buf && (buf + f).length > max) { empuja(buf); buf = f }
-    else buf += f
+    else buf += (buf ? ' ' : '') + f
   }
   if (buf.trim()) empuja(buf)
   return out

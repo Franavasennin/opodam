@@ -17,7 +17,7 @@
    - Pricing: **Recurring**, `19,90 EUR`, intervalo **Monthly**.
    - Guarda y copia el **Price ID** → `price_live_XXXXXXXX`.
 3. (Opcional, precio distinto por oposición) crea un price por cada slug y usa
-   `STRIPE_PRICE_ID_<SLUG>` (ver paso 3). Si no, un único `STRIPE_PRICE_ID` sirve para todas.
+   `STRIPE_PRICE_ID_<SLUG>` (ver paso 4). Si no, un único `STRIPE_PRICE_ID` sirve para todas.
 4. **Developers → API keys** → copia la **Secret key** live → `sk_live_XXXXXXXX`.
 
 ## 2. Stripe — webhook
@@ -29,7 +29,14 @@
    - `customer.subscription.deleted`
 4. Crea el endpoint y copia el **Signing secret** → `whsec_live_XXXXXXXX`.
 
-## 3. Netlify — variables de entorno
+## 3. Stripe — portal de cliente (cancelaciones)
+Sin esto, «Gestionar o cancelar» del perfil da error.
+1. **Settings → Billing → Customer portal**, en **Live mode** (y aparte en modo test si lo pruebas ahí).
+2. Activa **Cancel subscriptions** y elige **Cancel at end of billing period**: es lo que
+   prometen los términos. Con «Cancel immediately» se perdería el mes ya pagado.
+3. Guarda. No hay variables de entorno nuevas: `stripe-portal.cjs` usa las del paso 4.
+
+## 4. Netlify — variables de entorno
 Site → **Site configuration → Environment variables**. Marca scope
 **Functions/Runtime** (Production). Nombres EXACTOS (los lee el código):
 
@@ -51,7 +58,7 @@ Site → **Site configuration → Environment variables**. Marca scope
 
 Tras guardar las variables, **redeploy** del sitio (las functions leen env en arranque).
 
-## 4. Prueba de extremo a extremo
+## 5. Prueba de extremo a extremo
 1. Inicia sesión en producción con una cuenta NO incluida en `BETA_TESTERS`.
 2. Entra en una oposición sin suscripción → debe verse el **BannerPaywall**;
    intentar abrir `/oposicion/<slug>/tests` debe **redirigir al dashboard** (gating OK).
@@ -60,13 +67,15 @@ Tras guardar las variables, **redeploy** del sitio (las functions leen env en ar
 4. Stripe → Webhooks → **Event deliveries**: confirma `200` en `checkout.session.completed`.
 5. Supabase → tabla `oposicion_subscriptions`: debe aparecer la fila con `status='active'`.
 6. Recarga la app: el banner desaparece y el contenido queda accesible.
+7. **Perfil → Gestionar o cancelar** → confirma en Stripe: la fila sigue `active` y el acceso
+   se mantiene; al terminar el periodo pasa a `canceled`.
 
-## 5. Cancelaciones / impagos (automático)
+## 6. Cancelaciones / impagos (automático)
 - El webhook ya maneja `customer.subscription.updated` (→ `past_due`/`active`) y
   `customer.subscription.deleted` (→ `canceled`). El gating usa `active|past_due`
   como acceso válido; `canceled`/`inactive` → vuelve a mostrar el paywall.
 
-## 6. Antes de cobrar de verdad (checklist legal/producto)
+## 7. Antes de cobrar de verdad (checklist legal/producto)
 - [ ] Términos de uso, privacidad y política de reembolsos publicados.
 - [ ] Stripe pasado de **test → live** (claves, price y webhook live).
 - [ ] Verificación de contenido jurídico (riesgo de producto).

@@ -23,7 +23,7 @@ test('dashboard → tema → test → flashcards, y el progreso se refleja en to
   // ── Dashboard: alumna nueva ──
   await page.goto('/oposicion/cgpc')
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
-  await expect(page.getByText(/Temas estudiados\s*0 \/ 45/)).toBeVisible()
+  await expect(page.getByText(/Temas estudiados\s*0\s*\/ 45/)).toBeVisible()
 
   // ── Temario → tema 1 (teoría) ──
   await lateral(page).getByRole('link', { name: 'Temario' }).click()
@@ -77,7 +77,7 @@ test('dashboard → tema → test → flashcards, y el progreso se refleja en to
   // ── De vuelta al dashboard: métricas actualizadas ──
   await lateral(page).getByRole('link', { name: 'Resumen' }).click()
   await expect(page).toHaveURL(/\/oposicion\/cgpc$/)
-  await expect(page.getByText(/Temas estudiados\s*1 \/ 45/)).toBeVisible()
+  await expect(page.getByText(/Temas estudiados\s*1\s*\/ 45/)).toBeVisible()
 
   // ── Repaso global: las recién marcadas "Fácil" no vencen hoy ──
   await lateral(page).getByRole('link', { name: 'Flashcards' }).click()

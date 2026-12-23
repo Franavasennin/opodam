@@ -1,5 +1,5 @@
 // src/pages/OposicionDashboard.tsx
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router-dom'
 import { OPOSICIONES } from '../data/oposiciones'
 import { obtenerTopics } from '../data/topics'
@@ -8,16 +8,13 @@ import { CuentaAtras } from '../components/ui/CuentaAtras'
 import { PanelEnRiesgo } from '../components/ui/PanelEnRiesgo'
 import { PanelPreExamen } from '../components/ui/PanelPreExamen'
 import { PanelPlan } from '../components/ui/PanelPlan'
-import { obtenerPerfil } from '../services/supabase'
 import { useSesionStore } from '../stores/sesion'
-import { BannerTrial } from '../components/ui/BannerTrial'
 import { BannerPaywall } from '../components/promo/BannerPaywall'
 import { BienvenidaGuiada } from '../components/ui/BienvenidaGuiada'
 import { pedirPermiso, comprobarRacha } from '../services/notificaciones'
 import { Icon, type NombreIcono } from '../components/ui/Icon'
 import { FluidCounter } from '../components/ui/FluidCounter'
 import { TiltCard3D } from '../components/ui/TiltCard3D'
-import type { Perfil } from '../types'
 
 const MENU: { icono: NombreIcono; label: string; sub: string; path: string; soloSlugs?: string[] }[] = [
   { icono: 'temario',       label: 'Temario', sub: 'Estudia los temas', path: 'temario' },
@@ -61,8 +58,6 @@ export default function OposicionDashboard() {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-  const [perfil, setPerfil] = useState<Perfil | null>(null)
-  useEffect(() => { obtenerPerfil().then(setPerfil) }, [])
 
   if (!oposicion?.disponible) {
     return (
@@ -89,7 +84,6 @@ export default function OposicionDashboard() {
 
   return (
     <div className="min-h-screen fade-up" style={{ background: 'var(--bg)' }}>
-      {perfil && <BannerTrial trialStart={perfil.trial_start ?? null} rol={perfil.rol} />}
       {/* ════════ MÓVIL ════════ */}
       <div className="lg:hidden">
         <header
@@ -196,7 +190,7 @@ export default function OposicionDashboard() {
             </TiltCard3D>
 
             <TiltCard3D maxTilt={7} glowColor="rgba(44, 106, 67, 0.15)">
-              <div className="eyebrow" style={{ marginBottom: 8 }}>Temas dominados</div>
+              <div className="eyebrow" style={{ marginBottom: 8 }}>Temas estudiados</div>
               <div className="num-display" style={{ fontSize: 34, color: 'var(--ink)' }}>
                 <FluidCounter value={estudiados} decimals={0} />
                 <span style={{ fontSize: 20, color: 'var(--mute)', marginLeft: 4 }}>/ {total}</span>
