@@ -1,0 +1,580 @@
+{
+  "id": 45,
+  "titulo": "Internet: navegadores, asistentes de IA en el puesto de trabajo, uso responsable y riesgos.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Internet · Conceptos",
+      "contenido": "Internet es la red de redes, basada en los protocolos TCP/IP. La web (WWW) es un servicio sobre Internet. URL: dirección de un recurso. DNS: traduce nombres de dominio a direcciones IP. HTTP y HTTPS (este cifra la comunicación). Correo: SMTP para enviar; POP3 (descarga) e IMAP (mantiene en el servidor y sincroniza) para recibir. Intranet: red privada de la organización; extranet: parte accesible a terceros autorizados."
+    },
+    {
+      "titulo": "Navegadores · Funciones",
+      "contenido": "Microsoft Edge, Chrome, Firefox, Safari. Pestañas (Ctrl+T abre, Ctrl+W cierra, Ctrl+Mayús+T reabre), Favoritos o marcadores (Ctrl+D), Historial (Ctrl+H), Descargas (Ctrl+J), actualizar (F5), navegación privada o InPrivate (no guarda historial ni cookies en el equipo, pero no oculta la navegación a la red). Caché: copia local para cargar antes. Cookies: datos que guardan los sitios. Extensiones: amplían funciones."
+    },
+    {
+      "titulo": "Inteligencia artificial · Asistentes en el puesto de trabajo",
+      "contenido": "La IA generativa crea texto, imágenes o código a partir de instrucciones (prompts). Los asistentes ayudan a redactar, resumir, traducir o buscar información. Riesgos: respuestas inventadas que parecen ciertas (alucinaciones), sesgos, fuga de datos personales o reservados, vulneración de derechos de autor y exceso de confianza."
+    },
+    {
+      "titulo": "Inteligencia artificial · Uso responsable",
+      "contenido": "Verificar siempre el resultado; no introducir datos personales ni información reservada en herramientas no autorizadas; usar las aprobadas por la organización; mantener supervisión humana en las decisiones; avisar del uso de IA cuando proceda. La UE regula la materia con el Reglamento (UE) 2024/1689 de Inteligencia Artificial, con un enfoque basado en el riesgo: prácticas prohibidas, sistemas de alto riesgo, obligaciones de transparencia y riesgo mínimo."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Internet\"]\n  R --> G0[\"Internet\"]\n  G0 --> G0_0[\"Conceptos\"]\n  R --> G1[\"Navegadores\"]\n  G1 --> G1_0[\"Funciones\"]\n  R --> G2[\"Inteligencia artificial\"]\n  G2 --> G2_0[\"Asistentes en el puesto de trabajo\"]\n  G2 --> G2_1[\"Uso responsable\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Internet",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Internet",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Conceptos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Navegadores",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Funciones",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "Inteligencia artificial",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Asistentes en el puesto de trabajo",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_1",
+        "texto": "Uso responsable",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "root",
+        "hasta": "g2"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_0"
+      },
+      {
+        "desde": "g2",
+        "hasta": "g2_1"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f45-01",
+      "pregunta": "El servicio que traduce nombres de dominio a direcciones IP es:",
+      "respuesta": "DNS. Sistema de nombres de dominio."
+    },
+    {
+      "id": "f45-02",
+      "pregunta": "La navegación privada o InPrivate:",
+      "respuesta": "No guarda historial ni cookies en el equipo al cerrar. Solo afecta a lo que queda en el equipo."
+    },
+    {
+      "id": "f45-03",
+      "pregunta": "La red privada de una organización basada en tecnologías de Internet es:",
+      "respuesta": "Una intranet. La extranet abre parte a terceros autorizados."
+    },
+    {
+      "id": "f45-04",
+      "pregunta": "Una dirección IP identifica:",
+      "respuesta": "Un dispositivo en una red. Direccionamiento."
+    },
+    {
+      "id": "f45-05",
+      "pregunta": "El programa que permite ver páginas web es:",
+      "respuesta": "El navegador. Edge, Chrome, Firefox."
+    },
+    {
+      "id": "f45-06",
+      "pregunta": "F5 en el navegador:",
+      "respuesta": "Recarga la página. Actualizar."
+    },
+    {
+      "id": "f45-07",
+      "pregunta": "La caché del navegador:",
+      "respuesta": "Guarda copias de elementos para cargar antes las páginas. Almacén temporal."
+    },
+    {
+      "id": "f45-08",
+      "pregunta": "Un riesgo de la IA generativa es:",
+      "respuesta": "Producir información falsa con apariencia convincente. Alucinaciones."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p45-01",
+      "enunciado": "El servicio que traduce nombres de dominio a direcciones IP es:",
+      "opciones": [
+        "DNS",
+        "DHCP",
+        "SMTP",
+        "FTP"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Sistema de nombres de dominio.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-02",
+      "enunciado": "El protocolo que cifra la comunicación entre navegador y servidor web es:",
+      "opciones": [
+        "DNS",
+        "POP3",
+        "HTTP",
+        "HTTPS"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "HTTPS usa TLS.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-03",
+      "enunciado": "¿Qué protocolo se usa para enviar correo electrónico?",
+      "opciones": [
+        "IMAP",
+        "SMTP",
+        "HTTP",
+        "POP3"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "IMAP y POP3 sirven para recibir.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-04",
+      "enunciado": "A diferencia de POP3, el protocolo IMAP:",
+      "opciones": [
+        "Solo sirve para enviar",
+        "Mantiene los mensajes en el servidor y los sincroniza",
+        "No permite carpetas",
+        "Borra siempre el correo del servidor"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Permite ver el mismo buzón en varios dispositivos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-05",
+      "enunciado": "La navegación privada o InPrivate:",
+      "opciones": [
+        "Cifra todo el disco",
+        "Impide cualquier malware",
+        "Oculta la navegación a la organización y al proveedor",
+        "No guarda historial ni cookies en el equipo al cerrar"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Solo afecta a lo que queda en el equipo.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p45-06",
+      "enunciado": "El atajo para reabrir la última pestaña cerrada es:",
+      "opciones": [
+        "Ctrl + W",
+        "Alt + T",
+        "Ctrl + T",
+        "Ctrl + Mayús + T"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Ctrl+T abre una nueva y Ctrl+W cierra.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-07",
+      "enunciado": "Las respuestas inventadas con apariencia de ciertas que genera una IA se llaman:",
+      "opciones": [
+        "Cookies",
+        "Latencias",
+        "Sesgos de red",
+        "Alucinaciones"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Obligan a verificar el resultado.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-08",
+      "enunciado": "¿Qué conducta es un uso responsable de un asistente de IA en la oficina?",
+      "opciones": [
+        "Delegar en él la decisión final",
+        "Firmar sin leer lo que redacta",
+        "Pegar expedientes completos en cualquier chat público",
+        "Verificar la respuesta y no introducir datos personales en herramientas no autorizadas"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Supervisión humana y protección de datos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-09",
+      "enunciado": "La red privada de una organización basada en tecnologías de Internet es:",
+      "opciones": [
+        "Un cortafuegos",
+        "Una extranet pública",
+        "Un buscador",
+        "Una intranet"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "La extranet abre parte a terceros autorizados.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-10",
+      "enunciado": "La norma europea que regula la inteligencia artificial con un enfoque basado en el riesgo es:",
+      "opciones": [
+        "El Reglamento (UE) 2016/679",
+        "El Reglamento (UE) 2024/1689",
+        "El Reglamento (UE) 910/2014",
+        "La Directiva 95/46/CE"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "El 2016/679 es el de protección de datos.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p45-11",
+      "enunciado": "Los pequeños archivos que un sitio web guarda en el equipo del usuario son:",
+      "opciones": [
+        "Extensiones",
+        "Cookies",
+        "Controladores",
+        "Complementos"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Guardan preferencias o sesiones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-12",
+      "enunciado": "¿Qué significa URL?",
+      "opciones": [
+        "Localizador uniforme de recursos",
+        "Unidad de red local",
+        "Usuario registrado en línea",
+        "Utilidad de recarga lenta"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Dirección de un recurso.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-13",
+      "enunciado": "Una dirección IP identifica:",
+      "opciones": [
+        "Una tecla",
+        "Un usuario del correo",
+        "Un archivo dentro de una carpeta",
+        "Un dispositivo en una red"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Direccionamiento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-14",
+      "enunciado": "El protocolo básico de la web es:",
+      "opciones": [
+        "POP3",
+        "SMTP",
+        "HTTP",
+        "SNMP"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Transferencia de hipertexto.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-15",
+      "enunciado": "TCP/IP es:",
+      "opciones": [
+        "Un lenguaje de ofimática",
+        "Un navegador",
+        "El conjunto de protocolos en que se basa Internet",
+        "Un antivirus"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Familia de protocolos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-16",
+      "enunciado": "El lenguaje de marcado de las páginas web es:",
+      "opciones": [
+        "SQL",
+        "HTML",
+        "COBOL",
+        "SMTP"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "HyperText Markup Language.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-17",
+      "enunciado": "El programa que permite ver páginas web es:",
+      "opciones": [
+        "El navegador",
+        "El compilador",
+        "El cortafuegos",
+        "El controlador"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Edge, Chrome, Firefox.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-18",
+      "enunciado": "Ctrl + D en el navegador:",
+      "opciones": [
+        "Descarga la página",
+        "Cierra la ventana",
+        "Añade la página a favoritos",
+        "Abre el historial"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Marcador.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-19",
+      "enunciado": "Ctrl + H en el navegador abre:",
+      "opciones": [
+        "Los favoritos",
+        "La ayuda",
+        "Las descargas",
+        "El historial"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "History.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-20",
+      "enunciado": "Ctrl + J abre:",
+      "opciones": [
+        "Las descargas",
+        "La impresión",
+        "El historial",
+        "Una pestaña nueva"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Descargas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-21",
+      "enunciado": "F5 en el navegador:",
+      "opciones": [
+        "Recarga la página",
+        "Abre favoritos",
+        "Cierra la pestaña",
+        "Borra el historial"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Actualizar.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-22",
+      "enunciado": "Ctrl + F en el navegador:",
+      "opciones": [
+        "Busca texto en la página actual",
+        "Abre favoritos",
+        "Cambia de fuente",
+        "Guarda la página"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Find.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-23",
+      "enunciado": "El candado junto a la dirección indica:",
+      "opciones": [
+        "Que no hay publicidad",
+        "Que no hay cookies",
+        "Que la web es oficial",
+        "Que la conexión está cifrada, no que el sitio sea de fiar"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "HTTPS.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-24",
+      "enunciado": "Una extensión del navegador:",
+      "opciones": [
+        "Es un cable de red",
+        "Es una copia de seguridad",
+        "Es un tipo de dominio",
+        "Añade funciones al navegador"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Complemento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-25",
+      "enunciado": "La caché del navegador:",
+      "opciones": [
+        "Guarda copias de elementos para cargar antes las páginas",
+        "Guarda las contraseñas del sistema operativo",
+        "Traduce páginas",
+        "Bloquea virus"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Almacén temporal.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-26",
+      "enunciado": "Un buscador sirve para:",
+      "opciones": [
+        "Localizar información en la web mediante palabras clave",
+        "Enviar correo certificado",
+        "Cifrar discos",
+        "Instalar controladores obligatoriamente"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Motor de búsqueda.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-27",
+      "enunciado": "Buscar una frase entre comillas:",
+      "opciones": [
+        "Devuelve resultados con esa expresión exacta",
+        "Excluye la frase",
+        "Busca solo imágenes",
+        "Traduce la frase"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Búsqueda exacta.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-28",
+      "enunciado": "Las instrucciones que se dan a un asistente de IA se llaman:",
+      "opciones": [
+        "Macros de sistema",
+        "Prompts",
+        "Parches",
+        "Cookies"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Indicaciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-29",
+      "enunciado": "Un riesgo de la IA generativa es:",
+      "opciones": [
+        "Producir información falsa con apariencia convincente",
+        "Romper el monitor",
+        "Borrar la BIOS siempre",
+        "Eliminar Internet"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Alucinaciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-30",
+      "enunciado": "En el Reglamento europeo de IA, el nivel más restrictivo son las:",
+      "opciones": [
+        "Prácticas prohibidas",
+        "Obligaciones de transparencia",
+        "Aplicaciones de riesgo mínimo",
+        "Recomendaciones voluntarias"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Enfoque por riesgo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-31",
+      "enunciado": "Antes de usar en el trabajo un texto generado por IA hay que:",
+      "opciones": [
+        "Firmarlo sin leer",
+        "Atribuirlo a una norma",
+        "Publicarlo tal cual",
+        "Revisarlo y contrastarlo"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Supervisión humana.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p45-32",
+      "enunciado": "La dirección de correo consta de:",
+      "opciones": [
+        "Solo un dominio",
+        "Usuario, el signo @ y dominio",
+        "Usuario y contraseña",
+        "Una dirección IP sin nombre"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "usuario@dominio.",
+      "dificultad": "normal"
+    }
+  ]
+}

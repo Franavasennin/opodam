@@ -2,8 +2,6 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { useProgress } from '../hooks/useProgress'
 import { obtenerTopics } from '../data/topics'
 import { estadoDominio, diasEntre, type EstadoDominio } from '../services/dominio'
-import type { Bloque } from '../types'
-
 const CHIP: Record<Exclude<EstadoDominio, 'nuevo'>, { texto: string; punto: string; color: string; bg: string }> = {
   dominado: { texto: 'Dominado', punto: 'var(--ok)', color: 'var(--accent)', bg: 'var(--accent-soft)' },
   riesgo:   { texto: 'En riesgo', punto: 'var(--gold)', color: 'var(--gold)', bg: 'color-mix(in srgb, var(--gold) 14%, transparent)' },
@@ -16,10 +14,9 @@ export function Temario() {
   const { slug } = useParams<{ slug: string }>()
   const { TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
 
-  const grupos: Record<Bloque, Array<typeof TEMAS_META[number]>> = {
-    general: TEMAS_META.filter(t => t.bloque === 'general'),
-    especifico: TEMAS_META.filter(t => t.bloque === 'especifico'),
-  }
+  // 'general' y 'especifico' tienen nombre fijo; otras oposiciones ponen el del bloque.
+  const bloques = [...new Set(TEMAS_META.map(t => t.bloque))]
+  const NOMBRES: Record<string, string> = { general: 'Bloque general', especifico: 'Bloque específico' }
 
   function renderTema(meta: typeof TEMAS_META[number]) {
     const p = progreso.temas[String(meta.id)]
@@ -73,22 +70,18 @@ export function Temario() {
       </header>
 
       <div className="max-w-2xl mx-auto px-4 pt-4 pb-12" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-        <section>
-          <div className="flex items-baseline justify-between px-1 mb-3">
-            <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>Bloque general</h2>
-            <span className="eyebrow">{grupos.general.length} temas</span>
-          </div>
-          <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{grupos.general.map(renderTema)}</div>
-        </section>
-        {grupos.especifico.length > 0 && (
-          <section>
-            <div className="flex items-baseline justify-between px-1 mb-3">
-              <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>Bloque específico</h2>
-              <span className="eyebrow">{grupos.especifico.length} temas</span>
-            </div>
-            <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{grupos.especifico.map(renderTema)}</div>
-          </section>
-        )}
+        {bloques.map(bloque => {
+          const temas = TEMAS_META.filter(t => t.bloque === bloque)
+          return (
+            <section key={bloque}>
+              <div className="flex items-baseline justify-between px-1 mb-3">
+                <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>{NOMBRES[bloque] ?? bloque}</h2>
+                <span className="eyebrow">{temas.length} temas</span>
+              </div>
+              <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
+            </section>
+          )
+        })}
       </div>
     </div>
   )

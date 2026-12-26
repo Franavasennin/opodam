@@ -1,0 +1,582 @@
+{
+  "id": 23,
+  "titulo": "Explorador de Windows: carpetas, archivos, búsqueda, Este equipo, Acceso rápido, accesorios y herramientas.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Explorador de archivos · Ventana",
+      "contenido": "Se abre con Windows+E. Tiene pestañas, barra de direcciones, cuadro de búsqueda, barra de comandos, panel de navegación a la izquierda y área de contenido. En Windows 11 la antigua sección «Acceso rápido» aparece dentro de Inicio, donde se ven las carpetas ancladas y los archivos recientes. «Este equipo» muestra unidades y carpetas del equipo. Vistas: iconos, lista, detalles, mosaicos y contenido."
+    },
+    {
+      "titulo": "Explorador de archivos · Carpetas y archivos",
+      "contenido": "Nueva carpeta: Ctrl+Mayús+N. Cambiar nombre: F2. Copiar Ctrl+C, cortar Ctrl+X, pegar Ctrl+V, deshacer Ctrl+Z. Selección salteada con Ctrl y consecutiva con Mayús. Supr envía a la Papelera de reciclaje; Mayús+Supr elimina sin pasar por ella. Arrastrar dentro de la misma unidad mueve; a otra unidad copia. Los nombres no admiten \\ / : * ? \" < > |. La extensión indica el tipo de archivo (.docx, .xlsx, .accdb, .pdf, .zip)."
+    },
+    {
+      "titulo": "Explorador de archivos · Búsqueda",
+      "contenido": "El cuadro de búsqueda busca en la carpeta actual y sus subcarpetas. Comodines: * sustituye a cualquier número de caracteres y ? a uno solo. Se puede filtrar por tipo, fecha de modificación o tamaño."
+    },
+    {
+      "titulo": "Accesorios y herramientas del sistema · Utilidades",
+      "contenido": "Accesorios: Bloc de notas, Paint, Calculadora, Recortes, Mapa de caracteres. Herramientas del sistema: Liberador de espacio en disco (elimina archivos innecesarios), Desfragmentar y optimizar unidades, Administrador de tareas, Información del sistema, Restaurar sistema (vuelve a un punto de restauración sin borrar documentos), Símbolo del sistema y Terminal. Sensor de almacenamiento: libera espacio automáticamente."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Explorador de Windows\"]\n  R --> G0[\"Explorador de archivos\"]\n  G0 --> G0_0[\"Ventana\"]\n  G0 --> G0_1[\"Carpetas y archivos\"]\n  G0 --> G0_2[\"Búsqueda\"]\n  R --> G1[\"Accesorios y herramientas del sistema\"]\n  G1 --> G1_0[\"Utilidades\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Explorador de Windows",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Explorador de archivos",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Ventana",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Carpetas y archivos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Búsqueda",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Accesorios y herramientas del sistema",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Utilidades",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f23-01",
+      "pregunta": "¿Qué combinación abre el Explorador de archivos?",
+      "respuesta": "Windows + E. Windows+E."
+    },
+    {
+      "id": "f23-02",
+      "pregunta": "¿Cuál de estos caracteres NO puede usarse en el nombre de un archivo?",
+      "respuesta": "?. No se admiten \\ / : * ? \" < > |."
+    },
+    {
+      "id": "f23-03",
+      "pregunta": "El Liberador de espacio en disco sirve para:",
+      "respuesta": "Eliminar archivos innecesarios. Borra temporales y otros archivos prescindibles."
+    },
+    {
+      "id": "f23-04",
+      "pregunta": "Alt + flecha izquierda en el Explorador:",
+      "respuesta": "Vuelve a la ubicación anterior. Atrás."
+    },
+    {
+      "id": "f23-05",
+      "pregunta": "La tecla F5 en el Explorador:",
+      "respuesta": "Actualiza el contenido. Refrescar."
+    },
+    {
+      "id": "f23-06",
+      "pregunta": "Para ver las extensiones de archivo en Windows 11 se activa en:",
+      "respuesta": "Ver > Mostrar > Extensiones de nombre de archivo. Menú Ver del Explorador."
+    },
+    {
+      "id": "f23-07",
+      "pregunta": "En el nombre de un archivo, el punto final suele separar:",
+      "respuesta": "El nombre de la extensión. La extensión indica el tipo."
+    },
+    {
+      "id": "f23-08",
+      "pregunta": "La herramienta que reorganiza fragmentos en discos magnéticos es:",
+      "respuesta": "Desfragmentar y optimizar unidades. En SSD se aplica otra optimización."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p23-01",
+      "enunciado": "¿Qué combinación abre el Explorador de archivos?",
+      "opciones": [
+        "Alt + E",
+        "Windows + F",
+        "Ctrl + E",
+        "Windows + E"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Windows+E.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-02",
+      "enunciado": "La tecla para cambiar el nombre del archivo seleccionado es:",
+      "opciones": [
+        "F1",
+        "F2",
+        "F6",
+        "F4"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "F2 activa el cambio de nombre.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-03",
+      "enunciado": "Para eliminar un archivo sin enviarlo a la Papelera de reciclaje se usa:",
+      "opciones": [
+        "Alt + Supr",
+        "Supr dos veces",
+        "Ctrl + Supr",
+        "Mayús + Supr"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Mayús+Supr elimina de forma definitiva.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-04",
+      "enunciado": "Al arrastrar un archivo entre dos carpetas de la misma unidad, por defecto:",
+      "opciones": [
+        "Se comprime",
+        "Se copia",
+        "Se crea un acceso directo",
+        "Se mueve"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Entre unidades distintas se copia.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-05",
+      "enunciado": "¿Cuál de estos caracteres NO puede usarse en el nombre de un archivo?",
+      "opciones": [
+        "-",
+        "&",
+        "?",
+        "_"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "No se admiten \\ / : * ? \" < > |.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-06",
+      "enunciado": "En una búsqueda, el comodín * representa:",
+      "opciones": [
+        "Cualquier número de caracteres",
+        "Un solo carácter",
+        "Solo números",
+        "El tipo de archivo"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Un solo carácter es ?.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-07",
+      "enunciado": "Para seleccionar varios archivos no consecutivos se hace clic con la tecla:",
+      "opciones": [
+        "Alt",
+        "Tab",
+        "Mayús",
+        "Ctrl"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Mayús selecciona rangos consecutivos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-08",
+      "enunciado": "La herramienta que devuelve el equipo a un estado anterior sin borrar los documentos es:",
+      "opciones": [
+        "Restaurar sistema",
+        "Desfragmentador",
+        "Mapa de caracteres",
+        "Liberador de espacio en disco"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Usa puntos de restauración.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-09",
+      "enunciado": "El Liberador de espacio en disco sirve para:",
+      "opciones": [
+        "Eliminar archivos innecesarios",
+        "Reorganizar fragmentos",
+        "Formatear unidades",
+        "Crear particiones"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Borra temporales y otros archivos prescindibles.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-10",
+      "enunciado": "¿Qué atajo crea una carpeta nueva en el Explorador?",
+      "opciones": [
+        "Ctrl + Mayús + N",
+        "Windows + N",
+        "Ctrl + N",
+        "Alt + N"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Ctrl+N abre una ventana nueva.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-11",
+      "enunciado": "La extensión .accdb corresponde a:",
+      "opciones": [
+        "Una plantilla de Word",
+        "Una base de datos de Access",
+        "Un libro de Excel",
+        "Un archivo comprimido"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Access usa .accdb.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-12",
+      "enunciado": "En Windows 11, «Este equipo» muestra:",
+      "opciones": [
+        "El historial de navegación",
+        "La Papelera de reciclaje",
+        "Solo los archivos recientes",
+        "Las unidades y carpetas principales del equipo"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Da acceso a las unidades de almacenamiento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-13",
+      "enunciado": "Alt + flecha izquierda en el Explorador:",
+      "opciones": [
+        "Vuelve a la ubicación anterior",
+        "Sube un nivel",
+        "Cierra la pestaña",
+        "Renombra"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Atrás.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-14",
+      "enunciado": "Alt + flecha arriba en el Explorador:",
+      "opciones": [
+        "Sube a la carpeta contenedora",
+        "Vuelve atrás",
+        "Selecciona todo",
+        "Abre propiedades"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Subir un nivel.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-15",
+      "enunciado": "Alt + Intro sobre un archivo muestra:",
+      "opciones": [
+        "El menú Inicio",
+        "Sus propiedades",
+        "Su vista previa de impresión",
+        "La Papelera"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Propiedades.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-16",
+      "enunciado": "Ctrl + W en el Explorador:",
+      "opciones": [
+        "Abre una ventana nueva",
+        "Cierra la pestaña o ventana actual",
+        "Copia la ruta",
+        "Actualiza"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Cerrar.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-17",
+      "enunciado": "La tecla F5 en el Explorador:",
+      "opciones": [
+        "Actualiza el contenido",
+        "Elimina",
+        "Renombra",
+        "Busca"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Refrescar.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-18",
+      "enunciado": "La extensión .zip identifica:",
+      "opciones": [
+        "Un ejecutable",
+        "Una imagen",
+        "Una carpeta comprimida",
+        "Una hoja de cálculo"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Archivo comprimido.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-19",
+      "enunciado": "La extensión .exe corresponde a:",
+      "opciones": [
+        "Un archivo ejecutable",
+        "Un documento de texto",
+        "Una base de datos",
+        "Un vídeo"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Programa.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-20",
+      "enunciado": "La extensión .pdf corresponde a:",
+      "opciones": [
+        "Hoja de cálculo",
+        "Documento de formato portátil",
+        "Presentación",
+        "Audio"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Conserva el diseño.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-21",
+      "enunciado": "Para ver las extensiones de archivo en Windows 11 se activa en:",
+      "opciones": [
+        "Ver > Mostrar > Extensiones de nombre de archivo",
+        "Panel de sonido",
+        "Propiedades de la impresora",
+        "Inicio > Apagar"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Menú Ver del Explorador.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-22",
+      "enunciado": "Los archivos ocultos:",
+      "opciones": [
+        "No pueden abrirse nunca",
+        "No ocupan espacio",
+        "Están borrados",
+        "Pueden mostrarse desde las opciones de vista"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Atributo oculto.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-23",
+      "enunciado": "El atributo de solo lectura:",
+      "opciones": [
+        "Lo comprime",
+        "Lo oculta",
+        "Cifra el archivo",
+        "Avisa o impide guardar cambios sobre el archivo original"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Atributo del archivo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-24",
+      "enunciado": "La ruta C:\\Datos\\informe.docx indica:",
+      "opciones": [
+        "El archivo informe.docx dentro de la carpeta Datos de la unidad C",
+        "Una dirección web",
+        "Una impresora",
+        "Un usuario"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Ruta absoluta.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-25",
+      "enunciado": "En el nombre de un archivo, el punto final suele separar:",
+      "opciones": [
+        "La unidad de la carpeta",
+        "El nombre de la extensión",
+        "El usuario del equipo",
+        "La carpeta del archivo"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "La extensión indica el tipo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-26",
+      "enunciado": "Al copiar y pegar un archivo en la misma carpeta:",
+      "opciones": [
+        "Se sobrescribe sin aviso",
+        "Se borra",
+        "Se crea un duplicado con la palabra «copia» en el nombre",
+        "Se mueve a otra unidad"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Windows evita nombres repetidos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-27",
+      "enunciado": "Mantener Ctrl mientras se arrastra un archivo:",
+      "opciones": [
+        "Lo copia",
+        "Lo mueve",
+        "Lo elimina",
+        "Lo imprime"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Mayús lo mueve.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-28",
+      "enunciado": "Mantener Mayús mientras se arrastra un archivo a otra unidad:",
+      "opciones": [
+        "Lo mueve",
+        "Lo copia",
+        "Crea acceso directo",
+        "Lo comprime"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Fuerza el movimiento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-29",
+      "enunciado": "La herramienta que reorganiza fragmentos en discos magnéticos es:",
+      "opciones": [
+        "Restaurar sistema",
+        "Mapa de caracteres",
+        "Liberador de espacio",
+        "Desfragmentar y optimizar unidades"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "En SSD se aplica otra optimización.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-30",
+      "enunciado": "La herramienta para insertar símbolos que no están en el teclado es:",
+      "opciones": [
+        "El Mapa de caracteres",
+        "La Terminal",
+        "El Liberador de espacio",
+        "El Administrador de tareas"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Accesorio.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-31",
+      "enunciado": "El Administrador de tareas permite:",
+      "opciones": [
+        "Diseñar gráficos",
+        "Enviar correo",
+        "Editar documentos",
+        "Finalizar procesos y ver el rendimiento"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Gestión de procesos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-32",
+      "enunciado": "¿Qué aplicación abre y edita texto sin formato?",
+      "opciones": [
+        "Bloc de notas",
+        "Fotos",
+        "Recortes",
+        "Calculadora"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Archivos .txt.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p23-33",
+      "enunciado": "Fijar una carpeta en el Acceso rápido sirve para:",
+      "opciones": [
+        "Tenerla siempre a mano en el panel de navegación",
+        "Duplicarla",
+        "Protegerla con contraseña",
+        "Comprimirla"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Anclar.",
+      "dificultad": "normal"
+    }
+  ]
+}

@@ -28,6 +28,9 @@ const TITULOS_CATEGORIA = {
   'razonamiento-logico': 'razonamiento lógico y abstracto (silogismos, deducción)',
   'ortografia-calculo': 'ortografía y cálculo matemático',
   'razonamiento-mecanico': 'razonamiento mecánico descrito en texto (sin imágenes)',
+  'aux-administrativas': 'aptitudes administrativas (orden alfabético, cotejo de códigos, archivo)',
+  'aux-numericas': 'aptitudes numéricas (series, porcentajes, proporciones)',
+  'aux-verbales': 'aptitudes verbales (sinónimos, antónimos, analogías, ortografía)',
 }
 
 function buildPrompt(payload) {

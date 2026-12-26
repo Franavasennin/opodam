@@ -1,0 +1,571 @@
+{
+  "id": 42,
+  "titulo": "Excel 365: libros, hojas, celdas, fórmulas, funciones, gráficos y datos.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Excel 365 · Libros, hojas y celdas",
+      "contenido": "Un libro (.xlsx; .xlsm con macros; .xltx plantilla) contiene hojas. Cada hoja tiene 1.048.576 filas y 16.384 columnas (última columna XFD). La celda es la intersección de columna y fila (A1). Un rango se expresa A1:B5. Cuadro de nombres y barra de fórmulas. F2 edita la celda; Alt+Intro hace un salto de línea dentro de ella; Ctrl+; inserta la fecha actual. Inmovilizar paneles fija filas o columnas al desplazarse."
+    },
+    {
+      "titulo": "Excel 365 · Fórmulas y referencias",
+      "contenido": "Toda fórmula empieza por =. Referencia relativa (A1) cambia al copiar; absoluta ($A$1) no cambia; mixta ($A1 o A$1) fija solo una parte. F4 alterna los tipos. Operadores: + - * / ^ y & para unir texto. Errores: #DIV/0! división por cero; #N/A valor no disponible; #¿NOMBRE? nombre no reconocido; #¡REF! referencia no válida; #¡VALOR! tipo de dato incorrecto; #¡NUM! número no válido; ##### columna estrecha."
+    },
+    {
+      "titulo": "Excel 365 · Funciones habituales",
+      "contenido": "SUMA, PROMEDIO, MAX, MIN, CONTAR (celdas con números), CONTARA (celdas no vacías), CONTAR.BLANCO, CONTAR.SI, SUMAR.SI, SI, Y, O, BUSCARV, BUSCARX, REDONDEAR, HOY, AHORA, CONCAT, IZQUIERDA, DERECHA, MAYUSC, LARGO. En español los argumentos se separan con punto y coma."
+    },
+    {
+      "titulo": "Excel 365 · Gráficos y gestión de datos",
+      "contenido": "Gráficos: columnas, líneas, circular (partes de un total, una sola serie), barras, dispersión. F11 crea un gráfico en una hoja nueva. Datos: ordenar, filtrar, formato condicional, validación de datos (limita lo que se puede escribir), tablas (Ctrl+T), tablas dinámicas (resumen y análisis), texto en columnas y quitar duplicados."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Excel 365\"]\n  R --> G0[\"Excel 365\"]\n  G0 --> G0_0[\"Libros, hojas y celdas\"]\n  G0 --> G0_1[\"Fórmulas y referencias\"]\n  G0 --> G0_2[\"Funciones habituales\"]\n  G0 --> G0_3[\"Gráficos y gestión de datos\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Excel 365",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Excel 365",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Libros, hojas y celdas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Fórmulas y referencias",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Funciones habituales",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Gráficos y gestión de datos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f42-01",
+      "pregunta": "En Excel, la referencia $A$1 es:",
+      "respuesta": "Absoluta. El símbolo $ fija columna y fila."
+    },
+    {
+      "id": "f42-02",
+      "pregunta": "El error #DIV/0! aparece cuando:",
+      "respuesta": "Se divide entre cero o entre una celda vacía. Columna estrecha muestra #####."
+    },
+    {
+      "id": "f42-03",
+      "pregunta": "La herramienta que limita lo que puede escribirse en una celda es:",
+      "respuesta": "Validación de datos. La validación restringe la entrada."
+    },
+    {
+      "id": "f42-04",
+      "pregunta": "¿Qué función busca un valor en la primera columna de un rango y devuelve otro de la misma fila?",
+      "respuesta": "BUSCARV. BUSCARV busca en vertical."
+    },
+    {
+      "id": "f42-05",
+      "pregunta": "¿Qué devuelve =MAX(3;9;1)?",
+      "respuesta": "9. El mayor valor."
+    },
+    {
+      "id": "f42-06",
+      "pregunta": "=SUMAR.SI sirve para:",
+      "respuesta": "Sumar las celdas que cumplen un criterio. Suma condicional."
+    },
+    {
+      "id": "f42-07",
+      "pregunta": "Al copiar =$A$1*B1 de C1 a C2 se obtiene:",
+      "respuesta": "=$A$1*B2. La absoluta no cambia."
+    },
+    {
+      "id": "f42-08",
+      "pregunta": "Cuando una celda muestra ##### normalmente significa que:",
+      "respuesta": "La columna es demasiado estrecha. Basta ensanchar la columna."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p42-01",
+      "enunciado": "En Excel, la referencia $A$1 es:",
+      "opciones": [
+        "Circular",
+        "Relativa",
+        "Absoluta",
+        "Mixta"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El símbolo $ fija columna y fila.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-02",
+      "enunciado": "¿Qué referencia fija la columna pero no la fila?",
+      "opciones": [
+        "$B$3",
+        "B3",
+        "$B3",
+        "B$3"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El $ delante de la letra fija la columna.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-03",
+      "enunciado": "La tecla que alterna entre referencia relativa, absoluta y mixta al editar es:",
+      "opciones": [
+        "F5",
+        "F9",
+        "F2",
+        "F4"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "F4.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-04",
+      "enunciado": "La función CONTARA cuenta:",
+      "opciones": [
+        "Las celdas no vacías",
+        "Solo las celdas con números",
+        "Las celdas en blanco",
+        "Las celdas que cumplen un criterio"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "CONTAR cuenta solo números.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-05",
+      "enunciado": "El error #DIV/0! aparece cuando:",
+      "opciones": [
+        "Se divide entre cero o entre una celda vacía",
+        "La columna es estrecha",
+        "El nombre de la función está mal escrito",
+        "Se ha borrado una celda referida"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Columna estrecha muestra #####.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-06",
+      "enunciado": "Si se escribe mal el nombre de una función, Excel muestra:",
+      "opciones": [
+        "#¡REF!",
+        "#N/A",
+        "#¿NOMBRE?",
+        "#¡VALOR!"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "No reconoce el nombre.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-07",
+      "enunciado": "¿Cuál es la fórmula correcta para sumar el rango A1:A5?",
+      "opciones": [
+        "=SUMA(A1;A5)",
+        "SUMA(A1:A5)",
+        "=SUMA(A1:A5)",
+        "=SUMAR(A1-A5)"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "A1;A5 sumaría solo dos celdas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-08",
+      "enunciado": "Para representar la parte de cada concepto sobre un total, con una sola serie, el gráfico más adecuado es:",
+      "opciones": [
+        "De líneas",
+        "De dispersión",
+        "De cotizaciones",
+        "Circular"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El circular muestra proporciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-09",
+      "enunciado": "La herramienta que limita lo que puede escribirse en una celda es:",
+      "opciones": [
+        "Filtro avanzado",
+        "Validación de datos",
+        "Proteger libro",
+        "Formato condicional"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "La validación restringe la entrada.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-10",
+      "enunciado": "El resumen interactivo de grandes volúmenes de datos se hace con:",
+      "opciones": [
+        "Una macro de impresión",
+        "La inmovilización de paneles",
+        "Una tabla dinámica",
+        "Un comentario"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Permite agrupar y totalizar arrastrando campos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-11",
+      "enunciado": "La última columna de una hoja de Excel es:",
+      "opciones": [
+        "XXX",
+        "IV",
+        "ZZ",
+        "XFD"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "16.384 columnas, hasta XFD.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p42-12",
+      "enunciado": "Dentro de una celda, un salto de línea se inserta con:",
+      "opciones": [
+        "Mayús + Intro",
+        "Ctrl + Intro",
+        "Alt + Intro",
+        "Tab"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Alt+Intro.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-13",
+      "enunciado": "¿Qué función busca un valor en la primera columna de un rango y devuelve otro de la misma fila?",
+      "opciones": [
+        "REDONDEAR",
+        "CONCAT",
+        "CONTAR.SI",
+        "BUSCARV"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "BUSCARV busca en vertical.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-14",
+      "enunciado": "La intersección de una fila y una columna es:",
+      "opciones": [
+        "Una celda",
+        "Un rango de hojas",
+        "Un libro",
+        "Un gráfico"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Unidad básica.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-15",
+      "enunciado": "Las columnas de Excel se identifican con:",
+      "opciones": [
+        "Colores",
+        "Símbolos",
+        "Números romanos",
+        "Letras"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Las filas con números.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-16",
+      "enunciado": "¿Qué devuelve =PROMEDIO(A1:A4) si las celdas valen 2, 4, 6 y 8?",
+      "opciones": [
+        "20",
+        "5",
+        "4",
+        "6"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "(2+4+6+8)/4 = 5.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-17",
+      "enunciado": "¿Qué devuelve =MAX(3;9;1)?",
+      "opciones": [
+        "3",
+        "1",
+        "13",
+        "9"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El mayor valor.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-18",
+      "enunciado": "La fórmula =SI(B2>=5;\"Apto\";\"No apto\") con B2=4 devuelve:",
+      "opciones": [
+        "FALSO",
+        "4",
+        "Apto",
+        "No apto"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "4 no es mayor o igual que 5.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-19",
+      "enunciado": "Para unir el texto de A1 y B1 se usa:",
+      "opciones": [
+        "=SUMA(A1;B1)",
+        "=A1+B1",
+        "=A1&B1",
+        "=A1*B1"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El operador & concatena.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-20",
+      "enunciado": "=CONTAR.SI(A1:A10;\">100\") cuenta:",
+      "opciones": [
+        "Las celdas vacías",
+        "Todas las celdas",
+        "La suma de valores superiores a 100",
+        "Las celdas con valor superior a 100"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Cuenta con criterio.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-21",
+      "enunciado": "=SUMAR.SI sirve para:",
+      "opciones": [
+        "Redondear",
+        "Sumar las celdas que cumplen un criterio",
+        "Contar celdas vacías",
+        "Buscar un valor"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Suma condicional.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-22",
+      "enunciado": "=REDONDEAR(3,456;2) devuelve:",
+      "opciones": [
+        "3",
+        "3,46",
+        "3,45",
+        "3,5"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Dos decimales: el 6 redondea hacia arriba.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-23",
+      "enunciado": "La función HOY() devuelve:",
+      "opciones": [
+        "El año",
+        "La fecha actual",
+        "La hora exacta solamente",
+        "El día de la semana en texto"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Se actualiza al recalcular.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-24",
+      "enunciado": "Al copiar =A1+B1 de C1 a C2 se obtiene:",
+      "opciones": [
+        "=B1+C1",
+        "=A1+B1",
+        "=A2+B2",
+        "=A1+B2"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Referencias relativas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-25",
+      "enunciado": "Al copiar =$A$1*B1 de C1 a C2 se obtiene:",
+      "opciones": [
+        "=$A$1*B1",
+        "=$A$2*B2",
+        "=A2*B2",
+        "=$A$1*B2"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "La absoluta no cambia.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-26",
+      "enunciado": "¿Qué signo inicia una fórmula?",
+      "opciones": [
+        ":",
+        "@",
+        "#",
+        "="
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Igual.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-27",
+      "enunciado": "¿Qué operador eleva a una potencia?",
+      "opciones": [
+        "&",
+        "%",
+        "*",
+        "^"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Acento circunflejo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-28",
+      "enunciado": "El error #¡REF! indica:",
+      "opciones": [
+        "Nombre mal escrito",
+        "División por cero",
+        "Una referencia no válida, por ejemplo a una celda eliminada",
+        "Columna estrecha"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Referencia rota.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-29",
+      "enunciado": "Cuando una celda muestra ##### normalmente significa que:",
+      "opciones": [
+        "El valor es cero",
+        "Hay un error de sintaxis",
+        "La hoja está protegida",
+        "La columna es demasiado estrecha"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Basta ensanchar la columna.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-30",
+      "enunciado": "El formato condicional sirve para:",
+      "opciones": [
+        "Aplicar formato a las celdas según su valor o una regla",
+        "Bloquear la hoja",
+        "Importar datos",
+        "Crear macros"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Resalta automáticamente.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-31",
+      "enunciado": "Los filtros permiten:",
+      "opciones": [
+        "Mostrar solo las filas que cumplen un criterio",
+        "Borrar filas definitivamente",
+        "Ordenar hojas",
+        "Crear gráficos 3D"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Las demás quedan ocultas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-32",
+      "enunciado": "Para fijar la fila de encabezados al desplazarse se usa:",
+      "opciones": [
+        "Inmovilizar paneles",
+        "Validación",
+        "Combinar celdas",
+        "Ajustar texto"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Vista > Inmovilizar.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p42-33",
+      "enunciado": "Ajustar texto en una celda:",
+      "opciones": [
+        "Cambia el tipo de dato",
+        "Borra el sobrante",
+        "Reduce el número de columnas",
+        "Muestra el contenido en varias líneas dentro de la celda"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Aumenta la altura de fila.",
+      "dificultad": "normal"
+    }
+  ]
+}

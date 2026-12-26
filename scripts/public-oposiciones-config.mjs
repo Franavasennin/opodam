@@ -9,4 +9,6 @@ export const OPOSICIONES_PUBLICAS = [
   { slug: 'aux-judicial', nombre: 'Auxiliar Judicial', descripcion: 'Administración de Justicia', numTemas: 29 },
   { slug: 'tramitacion-judicial', nombre: 'Tramitación Judicial', descripcion: 'Administración de Justicia', numTemas: 31 },
   { slug: 'prisiones', nombre: 'Ayudantes de Instituciones Penitenciarias', descripcion: 'Secretaría General de Instituciones Penitenciarias', numTemas: 50 },
+  { slug: 'administrativo-age', nombre: 'Administrativo del Estado (C1)', descripcion: 'Cuerpo General Administrativo de la AGE', numTemas: 45 },
+  { slug: 'auxiliar-age', nombre: 'Auxiliar Administrativo del Estado (C2)', descripcion: 'Cuerpo General Auxiliar de la AGE', numTemas: 28 },
 ]

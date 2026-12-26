@@ -17,9 +17,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import { cargarNorma, seleccionar } from './lib-boe.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const OUT = path.join(ROOT, 'src/data/topics/prisiones')
-const MANUAL = path.join(ROOT, 'scripts/prisiones-manual')
-const PREG = path.join(ROOT, 'scripts/prisiones-preguntas')
+let OUT = path.join(ROOT, 'src/data/topics/prisiones')
+let MANUAL = path.join(ROOT, 'scripts/prisiones-manual')
+let PREG = path.join(ROOT, 'scripts/prisiones-preguntas')
 
 export const NORMAS = {
   CE: ['BOE-A-1978-31229', 'Constitución'],
@@ -108,8 +108,23 @@ const args = process.argv.slice(2)
 const CHECK = args.includes('--check')
 const soloTemas = args.filter(a => /^\d+$/.test(a)).map(Number)
 
-const prisiones = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/prisiones.json'), 'utf8'))
-const temas = prisiones.bloques.flatMap((b, bi) => b.temas.map(t => ({ ...t, bloqueIdx: bi })))
+// --opo=age: mismo motor para Administrativo AGE; cambia carpetas, normas, artículos y programa.
+const opo = args.find(a => a.startsWith('--opo='))?.slice(6)
+const m = opo ? await import('./age.mjs') : null
+const AGE = m && (opo === 'aux' ? { ...m.AUX, NORMAS: m.NORMAS } : m)
+if (AGE) {
+  OUT = path.join(ROOT, 'src/data/topics', opo === 'aux' ? 'auxiliar-age' : 'administrativo-age')
+  MANUAL = path.join(ROOT, 'scripts/age-manual')
+  PREG = path.join(ROOT, 'scripts/age-preguntas')
+  for (const [mapa, nuevo] of [[NORMAS, AGE.NORMAS], [SEL, AGE.SEL]]) {
+    for (const k of Object.keys(mapa)) delete mapa[k]
+    Object.assign(mapa, nuevo)
+  }
+}
+const temas = AGE
+  ? AGE.BLOQUES.flatMap(([bloque, titulos]) => titulos.map(titulo => ({ titulo, bloque })))
+  : JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/prisiones.json'), 'utf8'))
+    .bloques.flatMap((b, bi) => b.temas.map(t => ({ ...t, bloque: bi === 0 ? 'general' : 'especifico' })))
 
 const normaCache = new Map()
 async function norma(clave) {
@@ -149,7 +164,20 @@ function rng(seed) {
   }
 }
 
+// Administrativo y Auxiliar guardan apuntes y preguntas en scripts/age-{apuntes,preguntas}*.mjs,
+// cada uno { nºTema: [...] }; los archivos que comparten tema se suman.
+async function cargarBanco(prefijo) {
+  const banco = {}
+  for (const f of fs.readdirSync(path.join(ROOT, 'scripts')).filter(f => f.startsWith(prefijo) && f.endsWith('.mjs')).sort()) {
+    const mod = (await import(pathToFileURL(path.join(ROOT, 'scripts', f)).href)).default
+    for (const [k, v] of Object.entries(mod)) (banco[k] ??= []).push(...v)
+  }
+  return banco
+}
+const BANCOS = AGE && { [MANUAL]: await cargarBanco('age-apuntes'), [PREG]: await cargarBanco('age-preguntas') }
+
 async function cargarModulo(dir, n) {
+  if (BANCOS) return BANCOS[dir][n] ?? null
   const f = path.join(dir, `tema-${String(n).padStart(2, '0')}.mjs`)
   if (!fs.existsSync(f)) return null
   return (await import(pathToFileURL(f).href)).default
@@ -168,7 +196,7 @@ async function construirPreguntas(n, tuplas) {
     const id = `p${String(n).padStart(2, '0')}-${String(k).padStart(2, '0')}`
     if (!enun || !ok || !Array.isArray(malas) || malas.length !== 3 || !expl) { fallo(n, `${id} mal formada`); continue }
     const todas = [ok, ...malas]
-    if (new Set(todas.map(plano)).size !== 4) { fallo(n, `${id} opciones repetidas: ${enun.slice(0, 50)}`); continue }
+    if (new Set(todas.map(o => o.toLowerCase().trim())).size !== 4) { fallo(n, `${id} opciones repetidas: ${enun.slice(0, 50)}`); continue }
     if (vistos.has(plano(enun))) { fallo(n, `${id} enunciado repetido`); continue }
     vistos.add(plano(enun))
     if (clave) {
@@ -239,7 +267,9 @@ let totalPreg = 0
 for (let n = 1; n <= temas.length; n++) {
   if (soloTemas.length && !soloTemas.includes(n)) continue
   const t = temas[n - 1]
-  const secciones = [...((await cargarModulo(MANUAL, n)) || [])]
+  const origen = AGE?.ORIGEN[n] ?? [n]
+  const reunir = async dir => (await Promise.all(origen.map(o => cargarModulo(dir, o)))).flatMap(x => x || [])
+  const secciones = await reunir(MANUAL)
   for (const [clave, spec] of SEL[n] || []) {
     const nm = await norma(clave)
     if (spec.startsWith('#')) {
@@ -253,13 +283,13 @@ for (let n = 1; n <= temas.length; n++) {
     for (const b of arts) secciones.push({ titulo: titSeccion(clave, b), contenido: b.parrafos.join('\n') })
   }
   if (!secciones.length) fallo(n, 'sin contenido (falta scripts/prisiones-manual/tema-NN.mjs)')
-  const tuplas = (await cargarModulo(PREG, n)) || []
+  const tuplas = await reunir(PREG)
   const preguntas = await construirPreguntas(n, tuplas)
   totalPreg += preguntas.length
   const tema = {
     id: n,
     titulo: t.titulo.replace(/\s+/g, ' ').replace('pen/a', 'pena').trim(),
-    bloque: t.bloqueIdx === 0 ? 'general' : 'especifico',
+    bloque: AGE ? 'general' : t.bloque,
     secciones,
     ...estructura(t.titulo, secciones),
     flashcards: flashcards(n, preguntas),
@@ -270,8 +300,8 @@ for (let n = 1; n <= temas.length; n++) {
 }
 
 if (!CHECK && !soloTemas.length) {
-  const meta = temas.map((t, i) => `  { id: ${i + 1}, titulo: ${JSON.stringify(t.titulo.replace(/\s+/g, ' ').replace('pen/a', 'pena').trim())}, bloque: '${t.bloqueIdx === 0 ? 'general' : 'especifico'}' },`).join('\n')
-  fs.writeFileSync(path.join(OUT, 'index.ts'), `// Generado por scripts/gen-temas-prisiones.mjs — no editar a mano.
+  const meta = temas.map((t, i) => `  { id: ${i + 1}, titulo: ${JSON.stringify(t.titulo.replace(/\s+/g, ' ').replace('pen/a', 'pena').trim())}, bloque: ${JSON.stringify(t.bloque)} },`).join('\n')
+  fs.writeFileSync(path.join(OUT, 'index.ts'), `// Generado por scripts/gen-temas-prisiones.mjs${AGE ? ' --opo=age' : ''} — no editar a mano.
 import type { Tema } from '../../../types'
 
 export const TEMAS_META = [

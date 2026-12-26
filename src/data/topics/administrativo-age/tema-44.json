@@ -1,0 +1,528 @@
+{
+  "id": 44,
+  "titulo": "Outlook 365: correo, reglas, libreta de direcciones, Teams y OneDrive.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Outlook 365 · Correo",
+      "contenido": "Carpetas: Bandeja de entrada, Borradores, Elementos enviados, Elementos eliminados, Correo no deseado. Campos Para (destinatarios), CC (copia visible) y CCO (copia oculta: el resto no los ve). Responder contesta al remitente; Responder a todos, al remitente y demás destinatarios; Reenviar envía a terceros e incluye los adjuntos (la respuesta no los incluye). Enviar Ctrl+Intro; responder Ctrl+R; responder a todos Ctrl+Mayús+R."
+    },
+    {
+      "titulo": "Outlook 365 · Reglas y libreta",
+      "contenido": "Las reglas actúan automáticamente sobre los mensajes según condiciones (remitente, asunto) para moverlos, marcarlos o reenviarlos. Respuestas automáticas para ausencias. Libreta de direcciones: contactos personales y lista global de la organización; grupos o listas de contactos para escribir a varios a la vez. Incluye calendario y tareas."
+    },
+    {
+      "titulo": "Entorno colaborativo · Teams y OneDrive",
+      "contenido": "Teams: chat, equipos y canales (estándar, privados y compartidos), reuniones con vídeo y pantalla compartida y archivos compartidos, que se guardan en SharePoint (canales) o en OneDrive (chats). OneDrive: almacenamiento personal en la nube; sincroniza con el Explorador; Archivos a petición deja ver archivos sin descargarlos; se comparten por vínculo con permisos de lectura o edición; historial de versiones y papelera. Permite la coautoría en tiempo real."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Outlook 365\"]\n  R --> G0[\"Outlook 365\"]\n  G0 --> G0_0[\"Correo\"]\n  G0 --> G0_1[\"Reglas y libreta\"]\n  R --> G1[\"Entorno colaborativo\"]\n  G1 --> G1_0[\"Teams y OneDrive\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Outlook 365",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Outlook 365",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Correo",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Reglas y libreta",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Entorno colaborativo",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Teams y OneDrive",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f44-01",
+      "pregunta": "En un correo, los destinatarios del campo CCO:",
+      "respuesta": "No son visibles para el resto de destinatarios. CCO es copia oculta."
+    },
+    {
+      "id": "f44-02",
+      "pregunta": "El atajo para enviar un mensaje en Outlook es:",
+      "respuesta": "Ctrl + Intro. Ctrl+Intro envía."
+    },
+    {
+      "id": "f44-03",
+      "pregunta": "La función de OneDrive que permite ver los archivos sin descargarlos al equipo es:",
+      "respuesta": "Archivos a petición. Se descargan al abrirlos."
+    },
+    {
+      "id": "f44-04",
+      "pregunta": "La combinación para responder a todos es:",
+      "respuesta": "Ctrl + Mayús + R. Ctrl+R responde solo al remitente."
+    },
+    {
+      "id": "f44-05",
+      "pregunta": "La marca de seguimiento de un mensaje sirve para:",
+      "respuesta": "Recordar que requiere una acción. Bandera de seguimiento."
+    },
+    {
+      "id": "f44-06",
+      "pregunta": "Una lista o grupo de contactos permite:",
+      "respuesta": "Enviar a varias personas escribiendo un solo destinatario. Distribución."
+    },
+    {
+      "id": "f44-07",
+      "pregunta": "¿Qué carpeta conserva copia de lo que se ha remitido?",
+      "respuesta": "Elementos enviados. Copia de envío."
+    },
+    {
+      "id": "f44-08",
+      "pregunta": "En Teams, un canal es:",
+      "respuesta": "Un apartado de un equipo dedicado a un tema o proyecto. Organiza conversaciones."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p44-01",
+      "enunciado": "En un correo, los destinatarios del campo CCO:",
+      "opciones": [
+        "No son visibles para el resto de destinatarios",
+        "Reciben el mensaje sin adjuntos",
+        "Ven a todos pero no pueden responder",
+        "Reciben el mensaje con retraso"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "CCO es copia oculta.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-02",
+      "enunciado": "Al reenviar un mensaje con archivos adjuntos:",
+      "opciones": [
+        "Los adjuntos se eliminan",
+        "Solo se envían al remitente original",
+        "Los adjuntos se incluyen en el reenvío",
+        "Se envían como enlace obligatorio"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "La respuesta no los incluye; el reenvío sí.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-03",
+      "enunciado": "Para mover automáticamente a una carpeta los mensajes de un remitente se usa:",
+      "opciones": [
+        "Una categoría manual",
+        "Una firma",
+        "Una regla",
+        "Una respuesta automática"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Las reglas actúan según condiciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-04",
+      "enunciado": "El atajo para enviar un mensaje en Outlook es:",
+      "opciones": [
+        "Ctrl + S",
+        "F5",
+        "Alt + Intro",
+        "Ctrl + Intro"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Ctrl+Intro envía.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-05",
+      "enunciado": "La opción «Responder a todos» envía la contestación:",
+      "opciones": [
+        "Solo al remitente",
+        "Al remitente y a los demás destinatarios visibles",
+        "A toda la libreta de direcciones",
+        "Solo a los destinatarios en CCO"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "No alcanza a quienes iban en copia oculta.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-06",
+      "enunciado": "Los archivos compartidos en un canal de Teams se guardan en:",
+      "opciones": [
+        "SharePoint",
+        "La Bandeja de entrada",
+        "El disco C: de cada miembro",
+        "La Papelera"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Los de chats se guardan en OneDrive.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p44-07",
+      "enunciado": "La función de OneDrive que permite ver los archivos sin descargarlos al equipo es:",
+      "opciones": [
+        "Vista protegida",
+        "Archivos a petición",
+        "Autocorrección",
+        "Sincronización manual"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Se descargan al abrirlos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-08",
+      "enunciado": "La edición simultánea de un documento por varias personas se llama:",
+      "opciones": [
+        "Fusión de libros",
+        "Combinación de correspondencia",
+        "Control de versiones manual",
+        "Coautoría"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Funciona con archivos en OneDrive o SharePoint.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-09",
+      "enunciado": "¿Dónde quedan los mensajes redactados y aún no enviados?",
+      "opciones": [
+        "En Elementos eliminados",
+        "En Borradores",
+        "En Elementos enviados",
+        "En Correo no deseado"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Carpeta Borradores.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-10",
+      "enunciado": "La combinación para responder a todos es:",
+      "opciones": [
+        "Alt + R",
+        "Ctrl + Mayús + R",
+        "Ctrl + R",
+        "Ctrl + F"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Ctrl+R responde solo al remitente.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-11",
+      "enunciado": "La firma de Outlook:",
+      "opciones": [
+        "Cifra el correo",
+        "Es un certificado obligatorio",
+        "Borra adjuntos",
+        "Añade automáticamente un texto al final de los mensajes"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Configurable.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-12",
+      "enunciado": "La respuesta automática se usa para:",
+      "opciones": [
+        "Archivar todo",
+        "Reenviar virus",
+        "Bloquear la cuenta",
+        "Avisar de una ausencia a quienes escriben"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Fuera de la oficina.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-13",
+      "enunciado": "La marca de seguimiento de un mensaje sirve para:",
+      "opciones": [
+        "Eliminarlo",
+        "Enviarlo a todos",
+        "Marcarlo como spam",
+        "Recordar que requiere una acción"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Bandera de seguimiento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-14",
+      "enunciado": "Un mensaje marcado como correo no deseado se mueve a:",
+      "opciones": [
+        "Calendario",
+        "Borradores",
+        "La carpeta Correo no deseado",
+        "Elementos enviados"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Spam.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-15",
+      "enunciado": "Para ver los mensajes agrupados por hilo se activa la vista de:",
+      "opciones": [
+        "Conversación",
+        "Calendario",
+        "Tareas",
+        "Contactos"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Agrupa respuestas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-16",
+      "enunciado": "Una lista o grupo de contactos permite:",
+      "opciones": [
+        "Programar el equipo",
+        "Comprimir adjuntos",
+        "Ocultar el remitente",
+        "Enviar a varias personas escribiendo un solo destinatario"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Distribución.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-17",
+      "enunciado": "En el calendario, convocar a otras personas se hace creando:",
+      "opciones": [
+        "Una regla",
+        "Una reunión con invitados",
+        "Un borrador",
+        "Una tarea privada"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Permite ver disponibilidad.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-18",
+      "enunciado": "El acuse de lectura informa de:",
+      "opciones": [
+        "Que se ha impreso",
+        "Que se ha reenviado",
+        "Que el destinatario ha abierto el mensaje, si accede a enviarlo",
+        "Que el correo es seguro"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "No es garantía absoluta.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-19",
+      "enunciado": "¿Qué carpeta conserva copia de lo que se ha remitido?",
+      "opciones": [
+        "Correo no deseado",
+        "Borradores",
+        "Bandeja de entrada",
+        "Elementos enviados"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Copia de envío.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-20",
+      "enunciado": "La Bandeja de salida contiene:",
+      "opciones": [
+        "Los eliminados",
+        "Los mensajes pendientes de enviarse",
+        "Los recibidos",
+        "Los archivados"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Por ejemplo, sin conexión.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-21",
+      "enunciado": "Teams permite:",
+      "opciones": [
+        "Chatear, reunirse y colaborar en archivos",
+        "Solo enviar faxes",
+        "Gestionar bases de datos relacionales",
+        "Desfragmentar discos"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Colaboración.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-22",
+      "enunciado": "En Teams, un canal es:",
+      "opciones": [
+        "Una regla de correo",
+        "Una impresora",
+        "Un tipo de archivo",
+        "Un apartado de un equipo dedicado a un tema o proyecto"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Organiza conversaciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-23",
+      "enunciado": "En una reunión de Teams se puede:",
+      "opciones": [
+        "Borrar el correo ajeno",
+        "Formatear el equipo de otros sin permiso",
+        "Cambiar el sistema operativo",
+        "Compartir pantalla y levantar la mano"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Funciones de reunión.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-24",
+      "enunciado": "Al compartir un archivo de OneDrive se puede:",
+      "opciones": [
+        "Conceder permiso de solo lectura o de edición",
+        "Solo enviar copia impresa",
+        "Transferir la cuenta",
+        "Impedir siempre el acceso"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Vínculos con permisos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-25",
+      "enunciado": "El historial de versiones de OneDrive permite:",
+      "opciones": [
+        "Restaurar Windows",
+        "Recuperar contraseñas",
+        "Ver el historial del navegador",
+        "Recuperar una versión anterior de un archivo"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Versionado.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-26",
+      "enunciado": "El icono de nube junto a un archivo de OneDrive indica que:",
+      "opciones": [
+        "Está solo en línea y se descarga al abrirlo",
+        "Está dañado",
+        "Está cifrado por virus",
+        "Está en la Papelera"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Archivos a petición.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-27",
+      "enunciado": "Los archivos eliminados de OneDrive:",
+      "opciones": [
+        "Se convierten en PDF",
+        "Van a una papelera desde la que pueden recuperarse un tiempo",
+        "Desaparecen al instante sin remedio",
+        "Se envían por correo"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Papelera de reciclaje.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-28",
+      "enunciado": "Las reglas de Outlook se aplican:",
+      "opciones": [
+        "Únicamente a los borradores",
+        "Solo a mano uno a uno",
+        "Automáticamente a los mensajes que cumplen las condiciones",
+        "Solo los lunes"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Condiciones, acciones y excepciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-29",
+      "enunciado": "Archivar un mensaje:",
+      "opciones": [
+        "Lo mueve a la carpeta Archivo sin eliminarlo",
+        "Lo borra definitivamente",
+        "Lo reenvía",
+        "Lo imprime"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Despeja la bandeja.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p44-30",
+      "enunciado": "Programar el envío de un mensaje permite:",
+      "opciones": [
+        "Que se envíe dos veces",
+        "Que no tenga asunto",
+        "Que salga en la fecha y hora elegidas",
+        "Que se borre solo"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Entrega diferida.",
+      "dificultad": "normal"
+    }
+  ]
+}

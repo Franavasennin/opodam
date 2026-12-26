@@ -1,0 +1,625 @@
+{
+  "id": 21,
+  "titulo": "Informática básica: hardware, software, almacenamiento, sistemas operativos y seguridad de la información.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Informática básica · Hardware y software",
+      "contenido": "Hardware: componentes físicos. Software: programas. El software de sistema (sistema operativo, controladores) gestiona el equipo; el de aplicación sirve para tareas concretas (procesador de textos, navegador).\nPlaca base: conecta los componentes. CPU o microprocesador: ejecuta las instrucciones; incluye la unidad de control y la unidad aritmético-lógica (ALU), además de registros y memoria caché.\nPeriféricos de entrada: teclado, ratón, escáner. De salida: monitor, impresora, altavoces. De entrada y salida: pantalla táctil, impresora multifunción."
+    },
+    {
+      "titulo": "Informática básica · Memorias y almacenamiento",
+      "contenido": "RAM: memoria de trabajo, de lectura y escritura y volátil (se borra al apagar). ROM: memoria no volátil que guarda el firmware (BIOS/UEFI). Caché: muy rápida y pequeña, junto al procesador.\nAlmacenamiento: discos duros magnéticos (HDD), unidades de estado sólido (SSD, sin partes móviles, más rápidas), memorias USB, tarjetas y discos ópticos (CD, DVD, Blu-ray). En la nube: OneDrive y similares. NAS: almacenamiento conectado a la red. RAID combina varios discos para rendimiento o redundancia; RAID 0 reparte sin redundancia y RAID 1 duplica."
+    },
+    {
+      "titulo": "Informática básica · Unidades de medida",
+      "contenido": "Bit: unidad mínima (0 o 1). Byte: 8 bits. 1 KB = 1.024 bytes (en sentido binario, KiB), 1 MB = 1.024 KB, 1 GB = 1.024 MB, 1 TB = 1.024 GB. La velocidad del procesador se mide en hercios (GHz)."
+    },
+    {
+      "titulo": "Informática básica · Sistemas operativos",
+      "contenido": "El sistema operativo gestiona el hardware, los procesos, la memoria, los archivos y los usuarios, y ofrece la interfaz. Ejemplos: Windows, Linux (software libre), macOS, Android e iOS. El núcleo (kernel) es su parte central. Controlador (driver): programa que permite usar un dispositivo."
+    },
+    {
+      "titulo": "Seguridad · Principios y amenazas",
+      "contenido": "Propiedades de la información: confidencialidad (solo accede quien debe), integridad (no se altera sin autorización) y disponibilidad (está accesible cuando se necesita); se añaden autenticidad y trazabilidad.\nMalware: virus (infecta archivos y necesita ejecutarse), gusano (se propaga solo por la red), troyano (aparenta ser legítimo), ransomware (cifra y pide rescate), spyware (espía), keylogger (registra pulsaciones), adware.\nIngeniería social: phishing (correo fraudulento), smishing (SMS), vishing (voz)."
+    },
+    {
+      "titulo": "Seguridad · Medidas de protección",
+      "contenido": "Copias de seguridad (completa, incremental: cambios desde la última copia; diferencial: cambios desde la última completa). Regla 3-2-1: tres copias, en dos soportes distintos y una fuera de la oficina. Antivirus, cortafuegos (filtra el tráfico), actualizaciones, contraseñas largas y únicas, autenticación multifactor, cifrado, bloqueo de la sesión al ausentarse. La firma electrónica garantiza identidad e integridad."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Informática básica\"]\n  R --> G0[\"Informática básica\"]\n  G0 --> G0_0[\"Hardware y software\"]\n  G0 --> G0_1[\"Memorias y almacenamiento\"]\n  G0 --> G0_2[\"Unidades de medida\"]\n  G0 --> G0_3[\"Sistemas operativos\"]\n  R --> G1[\"Seguridad\"]\n  G1 --> G1_0[\"Principios y amenazas\"]\n  G1 --> G1_1[\"Medidas de protección\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Informática básica",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Informática básica",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Hardware y software",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Memorias y almacenamiento",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Unidades de medida",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Sistemas operativos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Seguridad",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Principios y amenazas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Medidas de protección",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      },
+      {
+        "desde": "root",
+        "hasta": "g1"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_0"
+      },
+      {
+        "desde": "g1",
+        "hasta": "g1_1"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f21-01",
+      "pregunta": "¿Cuál de las siguientes memorias es volátil?",
+      "respuesta": "La memoria RAM. La RAM pierde su contenido al apagar el equipo."
+    },
+    {
+      "id": "f21-02",
+      "pregunta": "Una unidad SSD, frente a un disco duro magnético:",
+      "respuesta": "No tiene partes móviles y suele ser más rápida. El SSD almacena en memoria flash."
+    },
+    {
+      "id": "f21-03",
+      "pregunta": "A diferencia de un virus, un gusano:",
+      "respuesta": "Se propaga por sí mismo a través de la red. El gusano no necesita que el usuario ejecute un archivo infectado para extenderse."
+    },
+    {
+      "id": "f21-04",
+      "pregunta": "¿Qué nivel RAID duplica los datos en dos discos?",
+      "respuesta": "RAID 1. RAID 1 es el espejo; RAID 0 reparte sin redundancia."
+    },
+    {
+      "id": "f21-05",
+      "pregunta": "El firmware que arranca un PC moderno se denomina:",
+      "respuesta": "UEFI. Sustituye a la BIOS clásica."
+    },
+    {
+      "id": "f21-06",
+      "pregunta": "La frecuencia del procesador se mide en:",
+      "respuesta": "Hercios. Habitualmente gigahercios."
+    },
+    {
+      "id": "f21-07",
+      "pregunta": "¿Qué dispositivo conecta redes distintas y encamina paquetes?",
+      "respuesta": "El router. Encaminador."
+    },
+    {
+      "id": "f21-08",
+      "pregunta": "La autenticación multifactor combina:",
+      "respuesta": "Dos o más factores de distinta naturaleza. Algo que se sabe, se tiene o se es."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p21-01",
+      "enunciado": "¿Cuál de las siguientes memorias es volátil?",
+      "opciones": [
+        "La memoria RAM",
+        "La memoria ROM",
+        "Una memoria USB",
+        "Un disco SSD"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "La RAM pierde su contenido al apagar el equipo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-02",
+      "enunciado": "¿Cuántos bits forman un byte?",
+      "opciones": [
+        "8",
+        "4",
+        "16",
+        "1.024"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Un byte son 8 bits.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-03",
+      "enunciado": "La parte de la CPU que realiza las operaciones de cálculo y comparación es:",
+      "opciones": [
+        "La unidad aritmético-lógica (ALU)",
+        "La unidad de control",
+        "La memoria ROM",
+        "El bus de direcciones"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "La ALU ejecuta operaciones aritméticas y lógicas; la unidad de control dirige la ejecución.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-04",
+      "enunciado": "¿Cuál de estos dispositivos es de entrada?",
+      "opciones": [
+        "El escáner",
+        "El monitor",
+        "El altavoz",
+        "La impresora láser"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "El escáner introduce información en el equipo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-05",
+      "enunciado": "Una unidad SSD, frente a un disco duro magnético:",
+      "opciones": [
+        "No tiene partes móviles y suele ser más rápida",
+        "Es volátil",
+        "Solo permite lectura",
+        "Usa un láser para leer los datos"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "El SSD almacena en memoria flash.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-06",
+      "enunciado": "El programa que permite al sistema operativo utilizar un dispositivo se llama:",
+      "opciones": [
+        "Compilador",
+        "Navegador",
+        "Cortafuegos",
+        "Controlador (driver)"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El controlador hace de intermediario entre el sistema y el hardware.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-07",
+      "enunciado": "La propiedad por la que la información solo es accesible a quien está autorizado es la:",
+      "opciones": [
+        "Confidencialidad",
+        "Integridad",
+        "Trazabilidad",
+        "Disponibilidad"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Confidencialidad, integridad y disponibilidad son las tres propiedades básicas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-08",
+      "enunciado": "El malware que cifra los archivos y pide un rescate se denomina:",
+      "opciones": [
+        "Adware",
+        "Keylogger",
+        "Ransomware",
+        "Spyware"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El ransomware secuestra la información mediante cifrado.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-09",
+      "enunciado": "A diferencia de un virus, un gusano:",
+      "opciones": [
+        "No puede causar daños",
+        "Necesita infectar siempre un documento",
+        "Se propaga por sí mismo a través de la red",
+        "Solo afecta al hardware"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El gusano no necesita que el usuario ejecute un archivo infectado para extenderse.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p21-10",
+      "enunciado": "Un correo que suplanta a una entidad para robar credenciales es un ataque de:",
+      "opciones": [
+        "Smishing",
+        "Adware",
+        "Vishing",
+        "Phishing"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Vishing usa la voz y smishing los SMS.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-11",
+      "enunciado": "Una copia de seguridad incremental guarda:",
+      "opciones": [
+        "Solo el sistema operativo",
+        "Todos los datos cada vez",
+        "Los cambios desde la última copia completa",
+        "Los cambios realizados desde la última copia, sea completa o incremental"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "La que guarda los cambios desde la última completa es la diferencial.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p21-12",
+      "enunciado": "El elemento que filtra el tráfico entre el equipo o la red y el exterior es:",
+      "opciones": [
+        "El antivirus de arranque",
+        "El desfragmentador",
+        "El navegador",
+        "El cortafuegos"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El firewall permite o bloquea conexiones según reglas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-13",
+      "enunciado": "¿Qué nivel RAID duplica los datos en dos discos?",
+      "opciones": [
+        "RAID 6",
+        "RAID 1",
+        "RAID 0",
+        "RAID 5"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "RAID 1 es el espejo; RAID 0 reparte sin redundancia.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p21-14",
+      "enunciado": "¿Cuál de los siguientes es software libre?",
+      "opciones": [
+        "Microsoft 365",
+        "macOS",
+        "Windows 11",
+        "Linux"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El núcleo Linux se distribuye con licencia libre.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-15",
+      "enunciado": "¿Qué componente ejecuta las instrucciones de los programas?",
+      "opciones": [
+        "El disco duro",
+        "La fuente de alimentación",
+        "El microprocesador",
+        "El monitor"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Es la CPU.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-16",
+      "enunciado": "¿Qué memoria es la más rápida de estas?",
+      "opciones": [
+        "El disco magnético",
+        "El SSD",
+        "La RAM",
+        "La caché del procesador"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Está junto a los núcleos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-17",
+      "enunciado": "El firmware que arranca un PC moderno se denomina:",
+      "opciones": [
+        "SMTP",
+        "DNS",
+        "GPU",
+        "UEFI"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Sustituye a la BIOS clásica.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-18",
+      "enunciado": "¿Cuál es un periférico de salida?",
+      "opciones": [
+        "El escáner",
+        "El micrófono",
+        "El ratón",
+        "La impresora"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Entrega información al usuario.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-19",
+      "enunciado": "¿Cuál es un periférico de entrada y salida?",
+      "opciones": [
+        "El teclado",
+        "El altavoz",
+        "El proyector",
+        "La pantalla táctil"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Recibe y muestra información.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-20",
+      "enunciado": "Un terabyte equivale, en sentido binario, a:",
+      "opciones": [
+        "1.024 MB",
+        "100 GB",
+        "1.000 MB",
+        "1.024 GB"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Múltiplo siguiente al gigabyte.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-21",
+      "enunciado": "La frecuencia del procesador se mide en:",
+      "opciones": [
+        "Píxeles",
+        "Vatios",
+        "Hercios",
+        "Bytes"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Habitualmente gigahercios.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-22",
+      "enunciado": "El sistema binario utiliza:",
+      "opciones": [
+        "Diez dígitos",
+        "Dieciséis símbolos",
+        "Ocho dígitos",
+        "Dos dígitos: 0 y 1"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Base 2.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-23",
+      "enunciado": "El puerto habitual para conectar periféricos de forma universal es:",
+      "opciones": [
+        "Jack de 6,35",
+        "USB",
+        "VGA",
+        "RJ-11"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Universal Serial Bus.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-24",
+      "enunciado": "El conector HDMI transmite:",
+      "opciones": [
+        "Solo datos de red",
+        "Solo audio analógico",
+        "Solo corriente",
+        "Vídeo y audio digital"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Interfaz multimedia.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-25",
+      "enunciado": "¿Qué dispositivo conecta redes distintas y encamina paquetes?",
+      "opciones": [
+        "El router",
+        "La tarjeta de sonido",
+        "El escáner",
+        "El plóter"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Encaminador.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-26",
+      "enunciado": "La red de área local se abrevia:",
+      "opciones": [
+        "LAN",
+        "PAN",
+        "MAN",
+        "WAN"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Local Area Network.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-27",
+      "enunciado": "La tecnología de red inalámbrica local es:",
+      "opciones": [
+        "Ethernet por cable",
+        "SATA",
+        "HDMI",
+        "Wi-Fi"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Estándares IEEE 802.11.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-28",
+      "enunciado": "El software que se distribuye permitiendo usar, estudiar, modificar y copiar es:",
+      "opciones": [
+        "Software propietario",
+        "Software libre",
+        "Malware",
+        "Shareware"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Las cuatro libertades.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-29",
+      "enunciado": "La autenticación multifactor combina:",
+      "opciones": [
+        "Dos usuarios",
+        "El mismo PIN dos veces",
+        "Dos contraseñas iguales",
+        "Dos o más factores de distinta naturaleza"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Algo que se sabe, se tiene o se es.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-30",
+      "enunciado": "Un ataque que satura un servicio para dejarlo inaccesible es:",
+      "opciones": [
+        "Una denegación de servicio",
+        "Un phishing",
+        "Un keylogger",
+        "Una firma digital"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Afecta a la disponibilidad.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-31",
+      "enunciado": "El programa que aparenta ser útil pero oculta funciones maliciosas es:",
+      "opciones": [
+        "Un parche",
+        "Un gusano",
+        "Un controlador",
+        "Un troyano"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Caballo de Troya.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-32",
+      "enunciado": "La firma electrónica se basa en:",
+      "opciones": [
+        "La dirección IP",
+        "Criptografía de clave pública y privada",
+        "La contraseña del correo",
+        "Una imagen de la firma"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Criptografía asimétrica.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-33",
+      "enunciado": "¿Cuál es la contraseña más robusta?",
+      "opciones": [
+        "123456",
+        "Una frase larga y única con distintos tipos de caracteres",
+        "El nombre propio",
+        "La fecha de nacimiento"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Longitud y unicidad.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p21-34",
+      "enunciado": "¿Qué copia de seguridad copia en cada ejecución la totalidad de los datos seleccionados?",
+      "opciones": [
+        "La diferencial",
+        "La incremental",
+        "La completa",
+        "La de registro"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Es la base de las demás.",
+      "dificultad": "normal"
+    }
+  ]
+}

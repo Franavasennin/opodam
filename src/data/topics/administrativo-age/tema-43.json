@@ -1,0 +1,545 @@
+{
+  "id": 43,
+  "titulo": "Access 365: tablas, consultas, formularios, informes y relaciones.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Access 365 · Objetos",
+      "contenido": "Gestor de bases de datos relacionales. Archivo .accdb (.accde compilado). Objetos: tablas (guardan los datos), consultas (preguntan y modifican), formularios (entrada y vista en pantalla), informes (presentación e impresión), macros y módulos (VBA)."
+    },
+    {
+      "titulo": "Access 365 · Tablas",
+      "contenido": "Registro: fila. Campo: columna. Vistas Diseño y Hoja de datos. Tipos de datos: Texto corto (hasta 255 caracteres), Texto largo, Número, Fecha/Hora, Moneda, Autonumeración, Sí/No, Objeto OLE, Hipervínculo, Datos adjuntos y Calculado. Clave principal: identifica de forma única cada registro; no admite nulos ni duplicados."
+    },
+    {
+      "titulo": "Access 365 · Relaciones",
+      "contenido": "Relacionan tablas mediante campos comunes: la clave principal de una con la clave externa de otra. Tipos: uno a uno, uno a varios y varios a varios (se resuelve con una tabla intermedia). La integridad referencial impide registros huérfanos; puede actualizar o eliminar en cascada."
+    },
+    {
+      "titulo": "Access 365 · Consultas, formularios e informes",
+      "contenido": "Consultas de selección, con parámetros, de referencias cruzadas y de acción (creación de tabla, actualización, datos anexados y eliminación). Vistas Diseño, Hoja de datos y SQL. Los criterios en la misma fila se combinan con Y; en filas distintas, con O. Formularios: pueden tener subformularios. Informes: permiten agrupar, ordenar y totalizar."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Access 365\"]\n  R --> G0[\"Access 365\"]\n  G0 --> G0_0[\"Objetos\"]\n  G0 --> G0_1[\"Tablas\"]\n  G0 --> G0_2[\"Relaciones\"]\n  G0 --> G0_3[\"Consultas, formularios e informes\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Access 365",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Access 365",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Objetos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Tablas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Relaciones",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Consultas, formularios e informes",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f43-01",
+      "pregunta": "En Access, el objeto que almacena los datos es:",
+      "respuesta": "La tabla. Los demás objetos trabajan sobre las tablas."
+    },
+    {
+      "id": "f43-02",
+      "pregunta": "El tipo Texto corto admite como máximo:",
+      "respuesta": "255 caracteres. Para textos mayores se usa Texto largo."
+    },
+    {
+      "id": "f43-03",
+      "pregunta": "¿Cuál es una consulta de acción?",
+      "respuesta": "La de datos anexados. Las de acción modifican datos."
+    },
+    {
+      "id": "f43-04",
+      "pregunta": "En la cuadrícula de una consulta, los criterios escritos en la misma fila se combinan con:",
+      "respuesta": "Y. En filas distintas se combinan con O."
+    },
+    {
+      "id": "f43-05",
+      "pregunta": "El objeto pensado para introducir y ver datos en pantalla de forma cómoda es:",
+      "respuesta": "El formulario. Interfaz de datos."
+    },
+    {
+      "id": "f43-06",
+      "pregunta": "La vista Hoja de datos muestra:",
+      "respuesta": "Los registros en filas y los campos en columnas. Vista tabular."
+    },
+    {
+      "id": "f43-07",
+      "pregunta": "El tipo de dato adecuado para un importe económico es:",
+      "respuesta": "Moneda. Precisión monetaria."
+    },
+    {
+      "id": "f43-08",
+      "pregunta": "La «Regla de validación» sirve para:",
+      "respuesta": "Limitar los valores que se pueden introducir. Controla la entrada."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p43-01",
+      "enunciado": "En Access, el objeto que almacena los datos es:",
+      "opciones": [
+        "La tabla",
+        "La consulta",
+        "El formulario",
+        "El informe"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Los demás objetos trabajan sobre las tablas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-02",
+      "enunciado": "La clave principal de una tabla:",
+      "opciones": [
+        "Identifica de forma única cada registro y no admite duplicados",
+        "Puede repetirse",
+        "Puede quedar vacía",
+        "Solo puede ser de tipo texto"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "No admite nulos ni repetidos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-03",
+      "enunciado": "En una tabla de Access, cada fila representa:",
+      "opciones": [
+        "Un tipo de datos",
+        "Una consulta",
+        "Un campo",
+        "Un registro"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Las columnas son campos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-04",
+      "enunciado": "El tipo Texto corto admite como máximo:",
+      "opciones": [
+        "1.024 caracteres",
+        "65.535 caracteres",
+        "64 caracteres",
+        "255 caracteres"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Para textos mayores se usa Texto largo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-05",
+      "enunciado": "Una relación varios a varios se resuelve:",
+      "opciones": [
+        "Eliminando la integridad referencial",
+        "Con una tabla intermedia",
+        "Con dos claves principales en la misma columna",
+        "Con un formulario"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Se descompone en dos relaciones uno a varios.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-06",
+      "enunciado": "La integridad referencial sirve para:",
+      "opciones": [
+        "Evitar registros huérfanos en la tabla relacionada",
+        "Comprimir la base",
+        "Cifrar los datos",
+        "Ordenar los registros"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Garantiza la coherencia entre tablas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-07",
+      "enunciado": "¿Cuál es una consulta de acción?",
+      "opciones": [
+        "La de parámetros",
+        "La de selección",
+        "La de referencias cruzadas",
+        "La de datos anexados"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Las de acción modifican datos.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p43-08",
+      "enunciado": "Para presentar datos agrupados y listos para imprimir se usa:",
+      "opciones": [
+        "Un informe",
+        "Una relación",
+        "Un módulo",
+        "Una macro"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "El informe está pensado para impresión.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-09",
+      "enunciado": "El tipo de datos que numera automáticamente los registros es:",
+      "opciones": [
+        "Sí/No",
+        "Autonumeración",
+        "Calculado",
+        "Número decimal"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Genera valores únicos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-10",
+      "enunciado": "En la cuadrícula de una consulta, los criterios escritos en la misma fila se combinan con:",
+      "opciones": [
+        "NO",
+        "Y",
+        "O",
+        "XOR"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "En filas distintas se combinan con O.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-11",
+      "enunciado": "La extensión de una base de datos de Access actual es:",
+      "opciones": [
+        ".accdb",
+        ".mdbx",
+        ".xlsx",
+        ".dbf"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": ".accdb.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-12",
+      "enunciado": "Access es un sistema de gestión de bases de datos:",
+      "opciones": [
+        "Relacional",
+        "Gráfico",
+        "De hojas de cálculo",
+        "Documental de texto"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Tablas relacionadas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-13",
+      "enunciado": "El objeto pensado para introducir y ver datos en pantalla de forma cómoda es:",
+      "opciones": [
+        "El informe",
+        "El módulo",
+        "El formulario",
+        "La macro"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Interfaz de datos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-14",
+      "enunciado": "Las consultas sirven para:",
+      "opciones": [
+        "Crear usuarios de Windows",
+        "Imprimir etiquetas exclusivamente",
+        "Guardar físicamente las imágenes únicamente",
+        "Seleccionar, calcular o modificar datos según criterios"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Preguntas a la base.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-15",
+      "enunciado": "En la vista Diseño de una tabla se definen:",
+      "opciones": [
+        "El diseño de impresión",
+        "Los campos, sus tipos de datos y propiedades",
+        "Los registros uno a uno",
+        "Las macros de inicio"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Estructura.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-16",
+      "enunciado": "La vista Hoja de datos muestra:",
+      "opciones": [
+        "Las relaciones gráficas",
+        "El código SQL",
+        "El diseño del informe",
+        "Los registros en filas y los campos en columnas"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Vista tabular.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-17",
+      "enunciado": "Una clave externa (foránea) es:",
+      "opciones": [
+        "Un campo calculado",
+        "Un índice de texto",
+        "Un campo que referencia la clave principal de otra tabla",
+        "Una contraseña de la base"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Establece la relación.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-18",
+      "enunciado": "La relación entre un departamento y sus muchos empleados es:",
+      "opciones": [
+        "Varios a varios",
+        "Sin relación",
+        "Uno a uno",
+        "Uno a varios"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Cada empleado en un departamento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-19",
+      "enunciado": "El tipo de dato adecuado para un importe económico es:",
+      "opciones": [
+        "Moneda",
+        "Texto corto",
+        "Sí/No",
+        "Hipervínculo"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Precisión monetaria.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-20",
+      "enunciado": "El tipo Sí/No almacena:",
+      "opciones": [
+        "Textos largos",
+        "Valores lógicos",
+        "Fechas",
+        "Imágenes"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Booleano.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-21",
+      "enunciado": "La propiedad «Valor predeterminado» de un campo:",
+      "opciones": [
+        "Impide editar",
+        "Rellena automáticamente un valor en los registros nuevos",
+        "Cifra el campo",
+        "Ordena la tabla"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Ahorra tecleo.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-22",
+      "enunciado": "La «Regla de validación» sirve para:",
+      "opciones": [
+        "Limitar los valores que se pueden introducir",
+        "Crear relaciones",
+        "Dar formato al informe",
+        "Exportar datos"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Controla la entrada.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-23",
+      "enunciado": "La «Máscara de entrada»:",
+      "opciones": [
+        "Elimina duplicados",
+        "Oculta la tabla",
+        "Calcula totales",
+        "Fija el patrón con el que deben teclearse los datos"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Teléfonos, códigos.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-24",
+      "enunciado": "En SQL, la instrucción para consultar datos es:",
+      "opciones": [
+        "SELECT",
+        "GET",
+        "FIND",
+        "OPEN"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "SELECT ... FROM ...",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-25",
+      "enunciado": "En SQL, la cláusula que filtra los registros es:",
+      "opciones": [
+        "WHERE",
+        "GROUP",
+        "ORDER BY",
+        "FROM"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Condición.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-26",
+      "enunciado": "En SQL, ORDER BY sirve para:",
+      "opciones": [
+        "Borrar",
+        "Agrupar",
+        "Filtrar",
+        "Ordenar el resultado"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Ascendente por defecto.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-27",
+      "enunciado": "Una consulta de eliminación:",
+      "opciones": [
+        "Borra la base entera",
+        "Borra registros que cumplen los criterios",
+        "Cambia tipos de datos",
+        "Solo oculta registros"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Es de acción.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-28",
+      "enunciado": "Una consulta de actualización:",
+      "opciones": [
+        "Imprime datos",
+        "Importa ficheros",
+        "Añade tablas nuevas",
+        "Modifica en bloque valores de registros existentes"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "De acción.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-29",
+      "enunciado": "El criterio Como \"A*\" devuelve:",
+      "opciones": [
+        "Los que terminan en A",
+        "Los valores que empiezan por A",
+        "Los de un solo carácter",
+        "Los vacíos"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "El asterisco es comodín.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-30",
+      "enunciado": "El criterio Es Nulo selecciona:",
+      "opciones": [
+        "Los duplicados",
+        "Los registros sin valor en el campo",
+        "Los textos cortos",
+        "Los ceros"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Nulo no es cero ni cadena vacía.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p43-31",
+      "enunciado": "La eliminación en cascada:",
+      "opciones": [
+        "Borra la relación",
+        "Borra los registros relacionados al borrar el registro principal",
+        "Impide borrar",
+        "Comprime la base"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Opción de integridad referencial.",
+      "dificultad": "normal"
+    }
+  ]
+}

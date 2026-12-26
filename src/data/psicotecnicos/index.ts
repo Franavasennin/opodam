@@ -8,6 +8,15 @@ export const CATEGORIAS = [
   { id: 'razonamiento-mecanico', titulo: 'Razonamiento mecánico' },
 ] as const
 
+// El examen de Auxiliar AGE pide estas tres aptitudes, con banco propio.
+const CATEGORIAS_AUX = [
+  { id: 'aux-administrativas', titulo: 'Aptitud administrativa' },
+  { id: 'aux-numericas', titulo: 'Aptitud numérica' },
+  { id: 'aux-verbales', titulo: 'Aptitud verbal' },
+] as const
+
+export const categoriasDe = (slug?: string) => (slug === 'auxiliar-age' ? CATEGORIAS_AUX : CATEGORIAS)
+
 export type CategoriaId = typeof CATEGORIAS[number]['id']
 
 export async function cargarCategoria(id: string): Promise<PreguntaTest[]> {

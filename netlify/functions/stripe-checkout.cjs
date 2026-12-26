@@ -12,6 +12,7 @@ const { comprobarLimite } = require('./_ratelimit.cjs')
 const SLUGS_A_LA_VENTA = [
   'cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil',
   'aux-judicial', 'tramitacion-judicial', 'prisiones', 'security-plus', 'aws-security',
+  'administrativo-age', 'auxiliar-age',
 ]
 
 function resolverOrigen(event) {

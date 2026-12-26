@@ -1,0 +1,558 @@
+{
+  "id": 39,
+  "titulo": "Windows: entorno gráfico, ventanas, iconos, menús, escritorio y menú inicio.",
+  "bloque": "general",
+  "secciones": [
+    {
+      "titulo": "Windows 11 · Escritorio y barra de tareas",
+      "contenido": "El escritorio contiene iconos, accesos directos y el fondo. La barra de tareas está en la parte inferior, con Inicio y las aplicaciones centrados por defecto (se pueden alinear a la izquierda desde Configuración > Personalización > Barra de tareas). A la derecha están el área de notificación, la red, el sonido, la batería y la fecha y hora. Un acceso directo es un enlace (lleva una flecha); borrarlo no borra el elemento original."
+    },
+    {
+      "titulo": "Windows 11 · Menú Inicio",
+      "contenido": "Se abre con la tecla Windows o el botón Inicio. Muestra un cuadro de búsqueda, las aplicaciones ancladas, el acceso a Todas las aplicaciones, la sección de recomendados, la cuenta de usuario y el botón de encendido (suspender, apagar, reiniciar)."
+    },
+    {
+      "titulo": "Windows 11 · Ventanas y cuadros de diálogo",
+      "contenido": "Una ventana tiene barra de título y botones de minimizar, maximizar o restaurar y cerrar. Al pasar el ratón por maximizar aparecen los diseños de acoplamiento (Snap). Los cuadros de diálogo piden datos o confirmación y sus controles son botones de opción (solo una elección), casillas de verificación (varias), listas desplegables y cuadros de texto. El menú contextual se abre con el botón derecho (o Mayús+F10)."
+    },
+    {
+      "titulo": "Windows 11 · Atajos de teclado",
+      "contenido": "Windows+E: Explorador. Windows+D: mostrar escritorio. Windows+L: bloquear. Windows+I: Configuración. Windows+R: Ejecutar. Windows+S: buscar. Windows+A: configuración rápida. Windows+N: notificaciones y calendario. Windows+V: historial del Portapapeles. Windows+Tab: Vista de tareas. Alt+Tab: cambiar de ventana. Alt+F4: cerrar ventana. Ctrl+Mayús+Esc: Administrador de tareas. Windows+Mayús+S: recorte de pantalla. Windows+flechas: acoplar ventanas. Windows+Ctrl+D: nuevo escritorio virtual."
+    }
+  ],
+  "esquemas": [
+    {
+      "tipo": "mermaid",
+      "titulo": "Estructura del tema",
+      "codigo": "graph LR\n  R[\"Windows\"]\n  R --> G0[\"Windows 11\"]\n  G0 --> G0_0[\"Escritorio y barra de tareas\"]\n  G0 --> G0_1[\"Menú Inicio\"]\n  G0 --> G0_2[\"Ventanas y cuadros de diálogo\"]\n  G0 --> G0_3[\"Atajos de teclado\"]"
+    }
+  ],
+  "mapaMental": {
+    "nodos": [
+      {
+        "id": "root",
+        "texto": "Windows",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0",
+        "texto": "Windows 11",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_0",
+        "texto": "Escritorio y barra de tareas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_1",
+        "texto": "Menú Inicio",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_2",
+        "texto": "Ventanas y cuadros de diálogo",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_3",
+        "texto": "Atajos de teclado",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "aristas": [
+      {
+        "desde": "root",
+        "hasta": "g0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_0"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_1"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_2"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_3"
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "f39-01",
+      "pregunta": "En Windows 11, ¿qué combinación de teclas bloquea el equipo?",
+      "respuesta": "Windows + L. Windows+L bloquea la sesión."
+    },
+    {
+      "id": "f39-02",
+      "pregunta": "En Windows 11, por defecto, el botón Inicio aparece:",
+      "respuesta": "Centrado en la barra de tareas, junto a las aplicaciones. Se puede alinear a la izquierda desde Configuración."
+    },
+    {
+      "id": "f39-03",
+      "pregunta": "Al eliminar un acceso directo del escritorio:",
+      "respuesta": "Se elimina solo el enlace, no el elemento original. El acceso directo es un enlace."
+    },
+    {
+      "id": "f39-04",
+      "pregunta": "¿Qué combinación abre el cuadro Ejecutar?",
+      "respuesta": "Windows + R. Run."
+    },
+    {
+      "id": "f39-05",
+      "pregunta": "Alt + F4 sirve para:",
+      "respuesta": "Cerrar la ventana activa. Si no hay ventanas, muestra opciones de apagado."
+    },
+    {
+      "id": "f39-06",
+      "pregunta": "Los botones de opción de un cuadro de diálogo permiten:",
+      "respuesta": "Elegir una sola alternativa del grupo. Excluyentes."
+    },
+    {
+      "id": "f39-07",
+      "pregunta": "La herramienta para cambiar fondo, colores y tema está en:",
+      "respuesta": "Configuración > Personalización. Personalización."
+    },
+    {
+      "id": "f39-08",
+      "pregunta": "Windows + flecha izquierda:",
+      "respuesta": "Acopla la ventana a la mitad izquierda. Snap."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "p39-01",
+      "enunciado": "En Windows 11, ¿qué combinación de teclas bloquea el equipo?",
+      "opciones": [
+        "Ctrl + L",
+        "Alt + F4",
+        "Windows + B",
+        "Windows + L"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Windows+L bloquea la sesión.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-02",
+      "enunciado": "¿Qué hace la combinación Windows + D?",
+      "opciones": [
+        "Abre el Explorador de archivos",
+        "Abre Descargas",
+        "Muestra u oculta el escritorio",
+        "Cierra la sesión"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Windows+D minimiza o restaura todas las ventanas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-03",
+      "enunciado": "Para abrir Configuración en Windows 11 se usa:",
+      "opciones": [
+        "Windows + P",
+        "Ctrl + I",
+        "Windows + C",
+        "Windows + I"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Windows+I abre Configuración.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-04",
+      "enunciado": "El Administrador de tareas se abre directamente con:",
+      "opciones": [
+        "Ctrl + Alt + T",
+        "Ctrl + Mayús + Esc",
+        "Alt + Esc",
+        "Windows + T"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Ctrl+Mayús+Esc lo abre sin pasos intermedios.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-05",
+      "enunciado": "En Windows 11, por defecto, el botón Inicio aparece:",
+      "opciones": [
+        "En la esquina superior izquierda",
+        "Centrado en la barra de tareas, junto a las aplicaciones",
+        "En el área de notificación",
+        "En el escritorio como icono"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Se puede alinear a la izquierda desde Configuración.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-06",
+      "enunciado": "Las casillas de verificación de un cuadro de diálogo permiten:",
+      "opciones": [
+        "Desplegar una lista",
+        "Elegir solo una opción de un grupo",
+        "Marcar varias opciones a la vez",
+        "Escribir texto libre"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "La elección única corresponde a los botones de opción.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-07",
+      "enunciado": "El historial del Portapapeles se abre con:",
+      "opciones": [
+        "Windows + V",
+        "Ctrl + V",
+        "Windows + H",
+        "Windows + X"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Windows+V muestra los elementos copiados.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-08",
+      "enunciado": "¿Qué combinación cambia entre las ventanas abiertas?",
+      "opciones": [
+        "Alt + F4",
+        "Mayús + Tab",
+        "Ctrl + Tab",
+        "Alt + Tab"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Alt+Tab conmuta entre ventanas; Ctrl+Tab cambia de pestaña.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-09",
+      "enunciado": "Al eliminar un acceso directo del escritorio:",
+      "opciones": [
+        "Se envían ambos a la Papelera",
+        "Se borra el archivo original",
+        "Se desinstala el programa",
+        "Se elimina solo el enlace, no el elemento original"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "El acceso directo es un enlace.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-10",
+      "enunciado": "La combinación Windows + Mayús + S permite:",
+      "opciones": [
+        "Capturar un recorte de la pantalla",
+        "Suspender el equipo",
+        "Abrir la búsqueda",
+        "Guardar todas las ventanas"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Abre la herramienta de recorte.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-11",
+      "enunciado": "¿Qué atajo abre el menú contextual desde el teclado?",
+      "opciones": [
+        "Ctrl + F10",
+        "Alt + F10",
+        "F2",
+        "Mayús + F10"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "También la tecla de menú contextual.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-12",
+      "enunciado": "Windows + Ctrl + D sirve para:",
+      "opciones": [
+        "Cerrar el escritorio virtual actual",
+        "Mostrar el escritorio",
+        "Crear un nuevo escritorio virtual",
+        "Duplicar la pantalla"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Para cerrar el escritorio virtual es Windows+Ctrl+F4.",
+      "dificultad": "dificil"
+    },
+    {
+      "id": "p39-13",
+      "enunciado": "¿Qué combinación abre el cuadro Ejecutar?",
+      "opciones": [
+        "Ctrl + R",
+        "Windows + R",
+        "Windows + J",
+        "Windows + E"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Run.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-14",
+      "enunciado": "¿Qué combinación abre la búsqueda de Windows?",
+      "opciones": [
+        "Windows + S",
+        "Windows + T",
+        "Windows + K",
+        "Alt + S"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Search.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-15",
+      "enunciado": "Windows + A abre:",
+      "opciones": [
+        "El Explorador",
+        "El Administrador de tareas",
+        "La Papelera",
+        "La Configuración rápida"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Wi-Fi, volumen, batería.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-16",
+      "enunciado": "Windows + N abre:",
+      "opciones": [
+        "La red",
+        "El Bloc de notas",
+        "Una ventana nueva",
+        "Notificaciones y calendario"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Centro de notificaciones.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-17",
+      "enunciado": "Alt + F4 sirve para:",
+      "opciones": [
+        "Imprimir",
+        "Cerrar la ventana activa",
+        "Cambiar de usuario",
+        "Minimizar todo"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Si no hay ventanas, muestra opciones de apagado.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-18",
+      "enunciado": "Windows + Tab muestra:",
+      "opciones": [
+        "La Vista de tareas",
+        "El Portapapeles",
+        "El menú Inicio",
+        "La Configuración"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Ventanas y escritorios.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-19",
+      "enunciado": "La tecla Impr Pant sirve para:",
+      "opciones": [
+        "Bloquear el teclado",
+        "Imprimir el documento activo",
+        "Capturar la pantalla",
+        "Pausar el equipo"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Según configuración abre Recortes.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-20",
+      "enunciado": "El área de notificación se sitúa habitualmente:",
+      "opciones": [
+        "En el extremo derecho de la barra de tareas",
+        "En la esquina superior del escritorio",
+        "Dentro de la Papelera",
+        "En el Explorador"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Junto al reloj.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-21",
+      "enunciado": "Los botones de opción de un cuadro de diálogo permiten:",
+      "opciones": [
+        "Cerrar el cuadro",
+        "Elegir una sola alternativa del grupo",
+        "Marcar todas",
+        "Escribir texto"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Excluyentes.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-22",
+      "enunciado": "Maximizar una ventana significa:",
+      "opciones": [
+        "Ocultarla en la barra de tareas",
+        "Cerrarla",
+        "Ampliarla hasta ocupar toda la pantalla disponible",
+        "Duplicarla"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Restaurar la devuelve al tamaño anterior.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-23",
+      "enunciado": "Minimizar una ventana:",
+      "opciones": [
+        "La oculta dejando su icono en la barra de tareas",
+        "Borra el archivo",
+        "La envía a la Papelera",
+        "Cierra el programa"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Sigue en ejecución.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-24",
+      "enunciado": "El menú contextual se muestra normalmente con:",
+      "opciones": [
+        "La tecla Esc",
+        "La rueda",
+        "Doble clic izquierdo",
+        "El botón derecho del ratón"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Opciones según el elemento.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-25",
+      "enunciado": "La herramienta para cambiar fondo, colores y tema está en:",
+      "opciones": [
+        "Panel de impresoras",
+        "Configuración > Cuentas",
+        "Configuración > Red",
+        "Configuración > Personalización"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Personalización.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-26",
+      "enunciado": "Para desinstalar aplicaciones en Windows 11 se va a:",
+      "opciones": [
+        "Configuración > Sistema > Sonido",
+        "El Bloc de notas",
+        "Configuración > Aplicaciones",
+        "La barra de direcciones"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Aplicaciones instaladas.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-27",
+      "enunciado": "La Papelera de reciclaje:",
+      "opciones": [
+        "Comprime carpetas",
+        "Es una unidad de red",
+        "Borra al instante",
+        "Guarda temporalmente los elementos eliminados y permite restaurarlos"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Se puede vaciar.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-28",
+      "enunciado": "¿Qué hace el modo Suspensión?",
+      "opciones": [
+        "Apaga y cierra todos los programas",
+        "Formatea el disco",
+        "Mantiene la sesión en memoria con bajo consumo",
+        "Cierra la sesión"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Reanudación rápida.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-29",
+      "enunciado": "Windows + flecha izquierda:",
+      "opciones": [
+        "Acopla la ventana a la mitad izquierda",
+        "Cierra la ventana",
+        "Retrocede en el navegador",
+        "Cambia de idioma"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Snap.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-30",
+      "enunciado": "Windows + punto (.) abre:",
+      "opciones": [
+        "El Administrador de tareas",
+        "La calculadora",
+        "El cuadro Ejecutar",
+        "El panel de emojis y símbolos"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "También con punto y coma.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-31",
+      "enunciado": "Las actualizaciones del sistema se gestionan en:",
+      "opciones": [
+        "Windows Update",
+        "El Portapapeles",
+        "La Vista de tareas",
+        "El Mapa de caracteres"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Parches de seguridad.",
+      "dificultad": "normal"
+    },
+    {
+      "id": "p39-32",
+      "enunciado": "Ctrl + Alt + Supr muestra:",
+      "opciones": [
+        "La pantalla de seguridad con opciones como bloquear o Administrador de tareas",
+        "La impresión",
+        "Las propiedades del disco",
+        "El escritorio"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Pantalla de seguridad.",
+      "dificultad": "normal"
+    }
+  ]
+}
