@@ -79,10 +79,10 @@ test('dashboard → tema → test → flashcards, y el progreso se refleja en to
   await expect(page).toHaveURL(/\/oposicion\/cgpc$/)
   await expect(page.getByText(/Temas estudiados\s*1\s*\/ 45/)).toBeVisible()
 
-  // ── Repaso global: las recién marcadas "Fácil" no vencen hoy ──
+  // ── Repaso global: las recién marcadas "Fácil" no vencen hoy, así que se ofrecen nuevas ──
   await lateral(page).getByRole('link', { name: 'Flashcards' }).click()
   await expect(page).toHaveURL(/\/oposicion\/cgpc\/flashcards$/)
-  await expect(page.getByText('Sin flashcards pendientes hoy.')).toBeVisible()
+  await expect(page.getByText('Tarjeta nueva')).toBeVisible()
 })
 
 test('entrar por enlace directo a otra oposición usa el progreso de esa oposición', async ({ page, supa }) => {

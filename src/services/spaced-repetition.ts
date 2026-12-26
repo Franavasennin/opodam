@@ -113,3 +113,48 @@ export function inicializarFlashcards(ids: string[]): void {
   }
   saveProgreso(p)
 }
+
+/** Previsualiza los días hasta el próximo repaso para cada calificación. */
+export function previsualizarIntervalos(
+  estado: EstadoFlashcard | undefined,
+  hoy: string = new Date().toISOString().slice(0, 10),
+): Record<Calificacion, number> {
+  const base: EstadoFlashcard = estado ?? { proximoRepaso: hoy, nivel: 0, intervalo: 1 }
+  return {
+    dificil: calcularProximoRepaso(base, 'dificil', hoy).intervalo,
+    dudoso: calcularProximoRepaso(base, 'dudoso', hoy).intervalo,
+    facil: calcularProximoRepaso(base, 'facil', hoy).intervalo,
+  }
+}
+
+/**
+ * Retención media estimada de las flashcards (0-100) y retraso máximo en días.
+ * Penaliza tarjetas vencidas hace muchos días para no dar un 100% falso.
+ */
+export function resumenRetencionFlashcards(
+  estados: Record<string, EstadoFlashcard>,
+  hoy: string = new Date().toISOString().slice(0, 10),
+): { retencionPct: number; vencidas: number; retrasoMaxDias: number } {
+  const lista = Object.values(estados)
+  if (lista.length === 0) return { retencionPct: 0, vencidas: 0, retrasoMaxDias: 0 }
+  let suma = 0
+  let vencidas = 0
+  let retrasoMaxDias = 0
+  for (const e of lista) {
+    const ref = e.ultimaRevision ?? e.proximoRepaso
+    const diasDesdeRef = ref ? diasEntre(ref, hoy) : 0
+    const s = Math.max(1, e.stability ?? e.intervalo ?? 1)
+    const r = Math.pow(1 + (19 / 81) * (diasDesdeRef / s), -0.5)
+    suma += r
+    if (e.proximoRepaso <= hoy) {
+      vencidas++
+      const retraso = diasEntre(e.proximoRepaso, hoy)
+      if (retraso > retrasoMaxDias) retrasoMaxDias = retraso
+    }
+  }
+  return {
+    retencionPct: Math.round((suma / lista.length) * 100),
+    vencidas,
+    retrasoMaxDias,
+  }
+}

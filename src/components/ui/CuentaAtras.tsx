@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Icon } from './Icon'
 import { obtenerConvocatoria, type Convocatoria } from '../../services/convocatorias'
+import { setFechaExamen } from '../../services/storage'
 
 function diasRestantes(iso: string): number {
   const hoy = new Date(); hoy.setHours(0, 0, 0, 0)
@@ -24,11 +25,13 @@ interface Props { slug: string }
 export function CuentaAtras({ slug }: Props) {
   const [conv, setConv] = useState<Convocatoria | null>(null)
   const [cargando, setCargando] = useState(true)
+  const [editandoFecha, setEditandoFecha] = useState(false)
+  const [fechaInput, setFechaInput] = useState('')
 
   useEffect(() => {
     let vivo = true
     setTimeout(() => { if (vivo) setCargando(true) }, 0)
-    obtenerConvocatoria(slug).then(c => { if (vivo) { setConv(c); setCargando(false) } })
+    obtenerConvocatoria(slug).then(c => { if (vivo) { setConv(c); setFechaInput(c.fechaExamen ?? ''); setCargando(false) } })
     return () => { vivo = false }
   }, [slug])
 
@@ -37,14 +40,21 @@ export function CuentaAtras({ slug }: Props) {
   }
   if (!conv) return null
 
-  const fuenteLabel = conv.fuente === 'BOE' ? 'BOE' : 'BOC'
+  const fuenteLabel = conv.fuente === 'OFICIAL' ? 'guía oficial' : conv.fuente
+  const textoEnlace = conv.etiquetaEnlace ? `${conv.etiquetaEnlace} ↗` : `Ver en el ${fuenteLabel} ↗`
   const Enlace = (
     <a href={conv.boletinUrl} target="_blank" rel="noopener noreferrer"
-      style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 14, fontWeight: 600, color: 'var(--accent-strong)', textDecoration: 'underline', whiteSpace: 'nowrap' }}
+      style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 13.5, fontWeight: 600, color: 'var(--accent-strong)', textDecoration: 'underline', whiteSpace: 'nowrap' }}
       onClick={e => e.stopPropagation()}>
-      Ver en el {fuenteLabel} ↗
+      {textoEnlace}
     </a>
   )
+
+  function guardarFecha() {
+    setFechaExamen(slug, fechaInput)
+    setEditandoFecha(false)
+    obtenerConvocatoria(slug).then(c => setConv(c))
+  }
 
   // 1) Hay fecha de examen → cuenta atrás real
   if (conv.estado === 'activa' && conv.fechaExamen) {
@@ -53,7 +63,7 @@ export function CuentaAtras({ slug }: Props) {
     const titulo = hoy ? '¡Hoy es el examen!' : vencido ? 'Examen finalizado' : `Faltan ${dias} días`
     const cuenta = !hoy && !vencido
     return (
-      <div style={{ ...card, padding: cuenta ? '16px 18px' : card.padding, gap: 16 }}>
+      <div style={{ ...card, padding: cuenta ? '16px 18px' : card.padding, gap: 16, flexWrap: 'wrap' }}>
         {cuenta ? (
           <div style={{ textAlign: 'center', minWidth: 64 }}>
             <div className="num-display" style={{ fontSize: 56, lineHeight: 0.95, color: 'var(--accent-strong)' }}>{dias}</div>
@@ -62,25 +72,55 @@ export function CuentaAtras({ slug }: Props) {
         ) : (
           <span style={{ display: 'inline-flex', color: 'var(--accent-strong)' }}><Icon nombre={hoy ? 'diana' : 'tiempo'} size={26} /></span>
         )}
-        <div style={{ flex: 1, minWidth: 0 }}>
+        <div style={{ flex: 1, minWidth: 160 }}>
           <div style={{ fontSize: 16, fontWeight: 600, color: 'var(--ink)' }}>{cuenta ? 'para el examen' : titulo}</div>
           <div style={{ fontSize: 14, color: 'var(--mute)', marginTop: 2 }}>Examen el {formatear(conv.fechaExamen)}</div>
+          {conv.fuente === 'OFICIAL' && (
+            <button type="button" onClick={() => setEditandoFecha(v => !v)} style={{ background: 'none', border: 0, padding: 0, marginTop: 4, fontSize: 12, color: 'var(--accent)', cursor: 'pointer', textDecoration: 'underline' }}>
+              {editandoFecha ? 'Cancelar' : 'Cambiar fecha objetivo'}
+            </button>
+          )}
+          {editandoFecha && (
+            <div style={{ display: 'flex', gap: 6, marginTop: 8, alignItems: 'center' }}>
+              <input type="date" value={fechaInput} onChange={e => setFechaInput(e.target.value)} style={{ fontSize: 12.5, padding: '4px 8px', borderRadius: 8, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)' }} />
+              <button type="button" onClick={guardarFecha} className="btn-editorial btn-acc" style={{ height: 30, padding: '0 10px', fontSize: 12 }}>Guardar</button>
+            </div>
+          )}
         </div>
         {Enlace}
       </div>
     )
   }
 
-  // 2) Convocatoria activa pero sin fecha de examen confirmada
+  // 2) Convocatoria activa o certificación bajo demanda sin fecha fijada
   if (conv.estado === 'activa') {
+    const esCert = conv.fuente === 'OFICIAL'
     return (
-      <div style={card}>
-        <span style={{ display: 'inline-flex', color: 'var(--accent-strong)' }}><Icon nombre="alerta" size={22} /></span>
-        <div style={{ flex: 1, minWidth: 0 }}>
-          <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--ink)' }}>Convocatoria activa</div>
-          <div style={{ fontSize: 14, color: 'var(--mute)', marginTop: 2, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-            {conv.fechaPublicacion ? `Publicada el ${conv.fechaPublicacion} · ` : ''}consulta la fecha del examen en el {fuenteLabel}
+      <div style={{ ...card, flexWrap: 'wrap' }}>
+        <span style={{ display: 'inline-flex', color: 'var(--accent-strong)' }}><Icon nombre={esCert ? 'calendario' : 'alerta'} size={22} /></span>
+        <div style={{ flex: 1, minWidth: 180 }}>
+          <div style={{ fontSize: 14, fontWeight: 600, color: 'var(--ink)' }}>
+            {esCert ? 'Certificación bajo demanda' : 'Convocatoria activa'}
           </div>
+          <div style={{ fontSize: 13.5, color: 'var(--mute)', marginTop: 2 }}>
+            {esCert
+              ? 'Examen disponible todo el año (Pearson VUE). Fija tu fecha objetivo para calcular tu ritmo.'
+              : `${conv.fechaPublicacion ? `Publicada el ${conv.fechaPublicacion} · ` : ''}consulta la fecha del examen en el ${fuenteLabel}`}
+          </div>
+          {esCert && (
+            <div style={{ marginTop: 6 }}>
+              {!editandoFecha ? (
+                <button type="button" onClick={() => setEditandoFecha(true)} style={{ background: 'none', border: 0, padding: 0, fontSize: 12.5, fontWeight: 600, color: 'var(--accent)', cursor: 'pointer', textDecoration: 'underline' }}>
+                  + Fijar fecha de examen objetivo
+                </button>
+              ) : (
+                <div style={{ display: 'flex', gap: 6, marginTop: 4, alignItems: 'center' }}>
+                  <input type="date" value={fechaInput} onChange={e => setFechaInput(e.target.value)} style={{ fontSize: 12.5, padding: '4px 8px', borderRadius: 8, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)' }} />
+                  <button type="button" onClick={guardarFecha} className="btn-editorial btn-acc" style={{ height: 30, padding: '0 10px', fontSize: 12 }}>Guardar</button>
+                </div>
+              )}
+            </div>
+          )}
         </div>
         {Enlace}
       </div>

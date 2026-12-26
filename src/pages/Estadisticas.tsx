@@ -2,7 +2,7 @@ import { useParams, useNavigate } from 'react-router-dom'
 import { useProgress } from '../hooks/useProgress'
 import { obtenerTopics } from '../data/topics'
 import { PanelDebilidades } from '../components/ui/PanelDebilidades'
-import { flashcardsPendientesHoy } from '../services/spaced-repetition'
+import { flashcardsPendientesHoy, resumenRetencionFlashcards } from '../services/spaced-repetition'
 import { retencionMediaGlobal, dominioTema } from '../services/dominio'
 import { tasaFalsosSeguros, totalConfianza } from '../services/calibracion'
 import {
@@ -34,7 +34,11 @@ export function Estadisticas() {
   const { progreso } = useProgress()
   const horas = Math.floor(progreso.tiempoTotalSegundos / 3600)
   const mins  = Math.floor((progreso.tiempoTotalSegundos % 3600) / 60)
-  const retencion = retencionMediaGlobal(progreso.temas ?? {})
+  const retencionTemas = retencionMediaGlobal(progreso.temas ?? {})
+  const fcResumen = resumenRetencionFlashcards(progreso.flashcards ?? {})
+  const retencion = fcResumen.vencidas > 0 && retencionTemas > 0
+    ? Math.min(retencionTemas, fcResumen.retencionPct)
+    : (retencionTemas || fcResumen.retencionPct)
   const cal = progreso.calibracion ?? { seguroAcierto: 0, seguroFallo: 0, dudoAcierto: 0, dudoFallo: 0 }
   const falsosSeguros = tasaFalsosSeguros(cal)
 
@@ -192,31 +196,35 @@ export function Estadisticas() {
             <div className="num-display" style={{ fontSize: 34, color: 'var(--accent)', lineHeight: 1 }}>
               <FluidCounter value={progreso.racha.dias} decimals={0} />
             </div>
-            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>Días de racha</div>
+            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>Días de racha (módulo)</div>
           </TiltCard3D>
           <TiltCard3D maxTilt={6} glowColor="rgba(196, 162, 90, 0.16)" className="text-center">
             <div className="num-display font-mono" style={{ fontSize: 32, color: 'var(--accent)', lineHeight: 1 }}>
               {horas}h {mins}m
             </div>
-            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>Tiempo total de estudio</div>
+            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>Tiempo en este módulo</div>
           </TiltCard3D>
           <TiltCard3D maxTilt={6} glowColor="rgba(44, 106, 67, 0.16)" className="text-center">
             <div className="num-display" style={{ fontSize: 34, color: 'var(--accent)', lineHeight: 1 }}>
               <FluidCounter value={flashcardsPendientesHoy(progreso.flashcards).length} decimals={0} />
             </div>
-            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>Flashcards pendientes</div>
+            <div style={{ fontSize: 12, color: 'var(--mute)', marginTop: 6 }}>
+              Flashcards vencidas{fcResumen.retrasoMaxDias > 0 ? ` (máx. ${fcResumen.retrasoMaxDias}d)` : ''}
+            </div>
           </TiltCard3D>
         </div>
 
-        {retencion > 0 && (
+        {(retencion > 0 || fcResumen.vencidas > 0) && (
           <div className="card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, padding: 18 }}>
             <div className="flex items-center justify-between" style={{ marginBottom: 10 }}>
-              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 7 }}><Icon nombre="psicotecnicos" size={14} /> Retención media</div>
+              <div className="eyebrow" style={{ display: 'flex', alignItems: 'center', gap: 7 }}><Icon nombre="psicotecnicos" size={14} /> Retención estimada</div>
               <span className="num-display" style={{ fontSize: 22, color: retencion >= 70 ? 'var(--accent)' : retencion >= 40 ? 'var(--gold)' : 'var(--warn)' }}>{retencion}%</span>
             </div>
             <div className="bar"><div className="bar-fill" style={{ width: `${retencion}%`, background: retencion >= 70 ? 'var(--accent)' : retencion >= 40 ? 'var(--gold)' : 'var(--warn)' }} /></div>
             <p style={{ fontSize: 12, color: 'var(--mute)', margin: '10px 0 0' }}>
-              Estimación de cuánto recuerdas de lo estudiado según el tiempo desde tu última revisión. Repasar a tiempo la sube.
+              {fcResumen.vencidas > 0
+                ? `Tienes ${fcResumen.vencidas} flashcards vencidas${fcResumen.retrasoMaxDias > 0 ? ` (hasta ${fcResumen.retrasoMaxDias} días de retraso)` : ''}. Repasarlas a tiempo sube tu retención real.`
+                : 'Estimación de cuánto recuerdas de lo estudiado según el tiempo desde tu última revisión. Repasar a tiempo la sube.'}
             </p>
           </div>
         )}

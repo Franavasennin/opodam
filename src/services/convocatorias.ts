@@ -2,11 +2,14 @@
 // Fuente base: /convocatorias.json (estático, se actualiza sin recompilar).
 // Para cuerpos estatales (Guardia Civil) consulta además en vivo el BOE.
 
+import { getFechaExamen } from './storage'
+
 export interface Convocatoria {
   estado: 'activa' | 'parada' | 'sin-convocatoria'
   fechaExamen: string | null
-  fuente: 'BOE' | 'BOC'
+  fuente: 'BOE' | 'BOC' | 'OFICIAL'
   boletinUrl: string
+  etiquetaEnlace?: string
   tituloBOE?: string
   fechaPublicacion?: string
 }
@@ -33,6 +36,17 @@ async function cargarJson(): Promise<Record<string, Convocatoria>> {
 export async function obtenerConvocatoria(slug: string): Promise<Convocatoria> {
   const json = await cargarJson()
   const base: Convocatoria = { ...POR_DEFECTO, ...(json[slug] ?? {}) }
+
+  // Fecha personal configurada por el alumno (prioritaria si no hay fecha oficial)
+  const fechaPersonal = getFechaExamen(slug)
+  if (!base.fechaExamen && fechaPersonal) {
+    base.fechaExamen = fechaPersonal
+  }
+
+  // Certificaciones internacionales: no consultan BOE/BOC.
+  if (base.fuente === 'OFICIAL') {
+    return base
+  }
 
   // Comprobación en vivo: BOE (estatales) o BOC (canarios).
   const fnUrl = base.fuente === 'BOE'

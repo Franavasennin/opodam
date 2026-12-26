@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useProgress } from '../hooks/useProgress'
 import { obtenerTopics } from '../data/topics'
@@ -8,14 +9,39 @@ const CHIP: Record<Exclude<EstadoDominio, 'nuevo'>, { texto: string; punto: stri
   olvidado: { texto: 'Repasar', punto: 'var(--err)', color: 'var(--warn)', bg: 'color-mix(in srgb, var(--warn) 14%, transparent)' },
 }
 
+const DOMINIOS_POR_SLUG: Record<string, Record<string, { nombre: string; peso: number }>> = {
+  'security-plus': {
+    '1': { nombre: '1. Conceptos generales de seguridad', peso: 12 },
+    '2': { nombre: '2. Amenazas, vulnerabilidades y mitigaciones', peso: 22 },
+    '3': { nombre: '3. Arquitectura de seguridad', peso: 18 },
+    '4': { nombre: '4. Operaciones de seguridad', peso: 28 },
+    '5': { nombre: '5. Gestión y supervisión del programa', peso: 20 },
+  },
+  'aws-security': {
+    '1': { nombre: '1. Detección', peso: 16 },
+    '2': { nombre: '2. Respuesta a incidentes', peso: 14 },
+    '3': { nombre: '3. Seguridad de la infraestructura', peso: 18 },
+    '4': { nombre: '4. Gestión de identidades y accesos (IAM)', peso: 20 },
+    '5': { nombre: '5. Protección de datos', peso: 18 },
+    '6': { nombre: '6. Fundamentos de seguridad y gobernanza', peso: 14 },
+  },
+}
+
 export function Temario() {
   const { progreso } = useProgress()
   const navigate = useNavigate()
   const { slug } = useParams<{ slug: string }>()
   const { TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
+  const [busqueda, setBusqueda] = useState('')
 
+  const q = busqueda.trim().toLowerCase()
+  const filtrados = q
+    ? TEMAS_META.filter(t => t.titulo.toLowerCase().includes(q) || String(t.id).includes(q))
+    : TEMAS_META
+
+  const dominiosCert = slug ? DOMINIOS_POR_SLUG[slug] : undefined
   // 'general' y 'especifico' tienen nombre fijo; otras oposiciones ponen el del bloque.
-  const bloques = [...new Set(TEMAS_META.map(t => t.bloque))]
+  const bloques = [...new Set(filtrados.map(t => t.bloque))]
   const NOMBRES: Record<string, string> = { general: 'Bloque general', especifico: 'Bloque específico' }
 
   function renderTema(meta: typeof TEMAS_META[number]) {
@@ -45,6 +71,7 @@ export function Temario() {
             {p?.ultimaRevision
               ? (() => { const d = diasEntre(p.ultimaRevision); return d === 0 ? 'Revisado hoy' : `Hace ${d} día${d === 1 ? '' : 's'}` })()
               : 'Sin estudiar'}
+            {aciertos > 0 && ` · ${aciertos}% acierto`}
           </p>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 4, flexShrink: 0 }}>
@@ -67,21 +94,53 @@ export function Temario() {
       >
         <button onClick={() => navigate(`/oposicion/${slug}`)} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, cursor: 'pointer', color: 'var(--ink)', fontSize: 16 }}>←</button>
         <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '-0.01em' }}>Temario</span>
+        <span className="num-display" style={{ marginLeft: 'auto', fontSize: 12, color: 'var(--mute)' }}>{filtrados.length}/{TEMAS_META.length}</span>
       </header>
 
-      <div className="max-w-2xl mx-auto px-4 pt-4 pb-12" style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-        {bloques.map(bloque => {
-          const temas = TEMAS_META.filter(t => t.bloque === bloque)
-          return (
-            <section key={bloque}>
-              <div className="flex items-baseline justify-between px-1 mb-3">
-                <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>{NOMBRES[bloque] ?? bloque}</h2>
-                <span className="eyebrow">{temas.length} temas</span>
-              </div>
-              <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
-            </section>
-          )
-        })}
+      <div className="max-w-2xl mx-auto px-4 pt-4 pb-12" style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
+        <input
+          type="search"
+          value={busqueda}
+          onChange={e => setBusqueda(e.target.value)}
+          placeholder="Buscar tema por título o número…"
+          aria-label="Buscar en el temario"
+          style={{ width: '100%', padding: '10px 14px', borderRadius: 12, border: '1px solid var(--border)', background: 'var(--surface)', color: 'var(--ink)', fontSize: 13.5 }}
+        />
+
+        {dominiosCert ? (
+          Object.entries(dominiosCert).map(([num, info]) => {
+            const temas = filtrados.filter(t => t.titulo.startsWith(`${num}.`))
+            if (!temas.length) return null
+            return (
+              <section key={num}>
+                <div className="flex items-baseline justify-between gap-2 px-1 mb-3">
+                  <h2 className="display" style={{ margin: 0, fontSize: 20, letterSpacing: '-0.01em' }}>{info.nombre}</h2>
+                  <span className="pill" style={{ fontSize: 11.5, flexShrink: 0 }}>{info.peso}% examen · {temas.length} temas</span>
+                </div>
+                <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
+              </section>
+            )
+          })
+        ) : (
+          bloques.map(bloque => {
+            const temas = filtrados.filter(t => t.bloque === bloque)
+            return (
+              <section key={bloque}>
+                <div className="flex items-baseline justify-between px-1 mb-3">
+                  <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>{NOMBRES[bloque] ?? bloque}</h2>
+                  <span className="eyebrow">{temas.length} temas</span>
+                </div>
+                <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
+              </section>
+            )
+          })
+        )}
+
+        {filtrados.length === 0 && (
+          <p style={{ textAlign: 'center', fontSize: 13.5, color: 'var(--mute)', padding: '24px 0' }}>
+            No hay temas que coincidan con «{busqueda}».
+          </p>
+        )}
       </div>
     </div>
   )

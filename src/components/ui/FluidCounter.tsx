@@ -13,22 +13,25 @@ interface FluidCounterProps {
 export function FluidCounter({
   value,
   decimals = 2,
-  duration = 1100,
+  duration = 250,
   className = '',
   suffix = '',
 }: FluidCounterProps) {
   const spanRef = useRef<HTMLSpanElement>(null)
-  const prevValueRef = useRef(0)
+  const prevValueRef = useRef(value)
+  const esPrimerRender = useRef(true)
 
   useEffect(() => {
-    const startVal = prevValueRef.current
     const targetVal = value
-    if (movimientoReducido()) {
+    if (esPrimerRender.current || movimientoReducido()) {
+      esPrimerRender.current = false
       prevValueRef.current = targetVal
       if (spanRef.current) spanRef.current.textContent = nota(targetVal, decimals) + suffix
       return
     }
 
+    const startVal = prevValueRef.current
+    if (startVal === targetVal) return
     let startTime: number | null = null
     let animId: number
 
@@ -37,13 +40,12 @@ export function FluidCounter({
       const elapsed = now - startTime
       const progress = Math.min(elapsed / duration, 1)
 
-      // Spring-like exponential deceleration (Emil Kowalski style)
       const ease = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress)
       const current = startVal + (targetVal - startVal) * ease
-      prevValueRef.current = current
+      prevValueRef.current = progress === 1 ? targetVal : current
 
       if (spanRef.current) {
-        spanRef.current.textContent = nota(current, decimals) + suffix
+        spanRef.current.textContent = nota(progress === 1 ? targetVal : current, decimals) + suffix
       }
 
       if (progress < 1) {
@@ -60,7 +62,7 @@ export function FluidCounter({
       ref={spanRef}
       className={`num-display tabular-nums tracking-tight font-mono ${className}`}
     >
-      {nota(0, decimals) + suffix}
+      {nota(value, decimals) + suffix}
     </span>
   )
 }

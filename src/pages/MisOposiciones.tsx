@@ -92,9 +92,10 @@ export default function MisOposiciones() {
                 }}>
                   <Icon nombre={GLYPH[op.slug] ?? 'temario'} size={26} />
                   <div style={{
-                    position: 'absolute', bottom: 8, left: 0, right: 0, textAlign: 'center',
-                    fontFamily: "'JetBrains Mono', monospace", fontSize: 12, color: 'var(--mute)', letterSpacing: '0.06em',
-                  }}>{op.slug.toUpperCase()}</div>
+                    position: 'absolute', bottom: 8, left: 4, right: 4, textAlign: 'center',
+                    fontFamily: "'JetBrains Mono', monospace", fontSize: 10.5, color: 'var(--mute)', letterSpacing: '0.04em',
+                    overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
+                  }}>{op.codigoCorto ?? op.slug.toUpperCase()}</div>
                 </div>
                 <div style={{ flex: 1, padding: '14px 14px 12px', minWidth: 0 }}>
                   <div className="eyebrow" style={{ marginBottom: 4 }}>Nº {String(i + 1).padStart(2, '0')}</div>

@@ -11,7 +11,7 @@ interface Props {
 }
 
 function formatear(iso: string): string {
-  try { return new Date(`${iso}T00:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long' }) }
+  try { return new Date(`${iso}T00:00:00`).toLocaleDateString('es-ES', { day: 'numeric', month: 'long', year: 'numeric' }) }
   catch { return iso }
 }
 

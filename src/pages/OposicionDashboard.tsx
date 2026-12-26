@@ -8,6 +8,7 @@ import { CuentaAtras } from '../components/ui/CuentaAtras'
 import { PanelEnRiesgo } from '../components/ui/PanelEnRiesgo'
 import { PanelPreExamen } from '../components/ui/PanelPreExamen'
 import { PanelPlan } from '../components/ui/PanelPlan'
+import { PanelHoy } from '../components/ui/PanelHoy'
 import { useSesionStore } from '../stores/sesion'
 import { BannerPaywall } from '../components/promo/BannerPaywall'
 import { BienvenidaGuiada } from '../components/ui/BienvenidaGuiada'
@@ -20,6 +21,7 @@ const MENU: { icono: NombreIcono; label: string; sub: string; path: string; solo
   { icono: 'temario',       label: 'Temario', sub: 'Estudia los temas', path: 'temario' },
   { icono: 'flashcards',    label: 'Flashcards', sub: 'Repaso rápido', path: 'flashcards' },
   { icono: 'tests',         label: 'Tests y simulacros', sub: 'Practica preguntas', path: 'tests' },
+  { icono: 'tirita',        label: 'Cuaderno de errores', sub: 'Repasa tus fallos', path: 'repaso-errores' },
   { icono: 'tutor',         label: 'Tutor', sub: 'Pregunta sobre todo el temario', path: 'tutor' },
   { icono: 'psicotecnicos', label: 'Psicotécnicos', sub: 'Aptitudes y razonamiento', path: 'psicotecnicos' },
   { icono: 'supuestos',     label: 'Supuestos prácticos', sub: 'Casos tipo examen', path: 'supuestos' },
@@ -117,6 +119,7 @@ export default function OposicionDashboard() {
           <button onClick={() => ir('sesion-diaria')} className="btn-editorial btn-acc tactile-press" style={{ width: '100%', marginTop: 16 }}>
             <Icon nombre="rayo" size={18} /> Iniciar sesión diaria
           </button>
+          <div style={{ marginTop: 16 }}><PanelHoy slug={slug!} progreso={progreso} metas={TEMAS_META} /></div>
           <div style={{ marginTop: 16 }}><CuentaAtras slug={slug!} /></div>
           <div style={{ marginTop: 12 }}><PanelPlan slug={slug!} temas={temasObj} total={total} /></div>
 
@@ -160,7 +163,7 @@ export default function OposicionDashboard() {
           </div>
         </header>
 
-        <main className="px-8 py-7" style={{ maxWidth: 1100 }}>
+        <main className="px-8 py-7" style={{ maxWidth: 1280 }}>
           {/* Saludo */}
           <div className="eyebrow" style={{ marginBottom: 12 }}>{oposicion.nombre}</div>
           <h1 className="display" style={{ margin: 0, fontSize: 44, lineHeight: 1.02, letterSpacing: '-0.02em' }}>
@@ -199,8 +202,9 @@ export default function OposicionDashboard() {
             </TiltCard3D>
           </div>
 
-          {/* Cuenta atrás examen + plan inverso (P1.6) */}
-          <div style={{ marginTop: 20 }}><CuentaAtras slug={slug!} /></div>
+          {/* Cuenta atrás examen + plan inverso (P1.6) + Hoy (P2) */}
+          <div style={{ marginTop: 20 }}><PanelHoy slug={slug!} progreso={progreso} metas={TEMAS_META} /></div>
+          <div style={{ marginTop: 16 }}><CuentaAtras slug={slug!} /></div>
           <div style={{ marginTop: 12 }}><PanelPlan slug={slug!} temas={temasObj} total={total} /></div>
 
           {/* Paywall */}

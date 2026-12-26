@@ -24,6 +24,7 @@ export const NAV_OPOSICION: ItemNav[] = [
   { label: 'Temario',            labelCorta: 'Temario', seg: 'temario',       icono: 'temario' },
   { label: 'Flashcards',  seg: 'flashcards',    icono: 'flashcards' },
   { label: 'Tests y simulacros', labelCorta: 'Tests',   seg: 'tests',         icono: 'tests' },
+  { label: 'Cuaderno de errores', labelCorta: 'Errores', seg: 'repaso-errores', icono: 'tirita' },
   { label: 'Tutor',   seg: 'tutor',         icono: 'tutor' },
   { label: 'Psicotécnicos',   seg: 'psicotecnicos', icono: 'psicotecnicos' },
   { label: 'Supuestos',   seg: 'supuestos',     icono: 'supuestos' },

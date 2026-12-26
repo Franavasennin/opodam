@@ -3,6 +3,7 @@ import { Icon } from '../ui/Icon'
 import type { Node, Edge } from '@xyflow/react'
 import '@xyflow/react/dist/style.css'
 import type { Tema } from '../../types'
+import { mermaidAMapa } from './mermaidAMapa'
 
 interface Props { tema: Tema; onSeleccion?: (label: string) => void }
 
@@ -162,8 +163,14 @@ function nodeStyle(isRoot: boolean): React.CSSProperties {
 }
 
 export function MapaMentalTab({ tema, onSeleccion }: Props) {
-  const rawNodos = tema.mapaMental?.nodos ?? []
-  const rawAristas = tema.mapaMental?.aristas ?? []
+  let rawNodos = tema.mapaMental?.nodos ?? []
+  let rawAristas = tema.mapaMental?.aristas ?? []
+
+  if (!rawNodos.length && tema.esquemas?.length) {
+    const generado = mermaidAMapa(tema.esquemas)
+    rawNodos = generado.nodos
+    rawAristas = generado.aristas
+  }
 
   if (!rawNodos.length) {
     return <p className="text-sm text-center py-8" style={{ color: 'var(--mute)' }}>Mapa mental no disponible.</p>

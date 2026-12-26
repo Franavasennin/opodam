@@ -2,12 +2,17 @@ import { useEffect, useRef, useState } from 'react'
 import { Icon } from '../components/ui/Icon'
 import { useNavigate, useParams } from 'react-router-dom'
 import { OPOSICIONES } from '../data/oposiciones'
+import { obtenerTopics } from '../data/topics'
 import { buscar } from '../services/retrieval'
 import { preguntarTutor, type MensajeTutor, type ContextoTema } from '../services/tutor'
 import { cargarHistorialGlobal, guardarHistorialGlobal } from '../services/tutorHistorial'
 import { generarTestDuda, generarFlashcardsDuda, type FlashcardGenerada } from '../services/practica'
 import { MotorTest, type PreguntaTest } from '../components/test/MotorTest'
 import { tituloCorto, MAX_MENSAJE } from '../services/formato'
+import { useProgress } from '../hooks/useProgress'
+import { construirPerfilAlumno } from '../services/perfilAlumno'
+import { preguntasEnCuaderno } from '../services/errores'
+import { getPreguntaCorrecta } from '../types'
 
 const topbar: React.CSSProperties = {
   height: 52, borderBottom: '1px solid var(--border-soft)',
@@ -17,16 +22,22 @@ const topbar: React.CSSProperties = {
 interface Fuente { temaId: number; titulo: string }
 interface Msg { role: 'user' | 'assistant'; content: string; fuentes?: Fuente[] }
 
+interface ContextoExtra { secciones: Array<{ titulo: string; contenido: string }>; temaId?: number }
+
 export default function TutorGlobal() {
   const navigate = useNavigate()
   const { slug } = useParams<{ slug: string }>()
   const oposicion = OPOSICIONES.find(op => op.slug === slug)
   const nombre = oposicion?.nombre ?? 'tu oposición'
+  const { cargarTema, TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
+  const { progreso } = useProgress()
 
+  const [temaFiltro, setTemaFiltro] = useState<number>(0) // 0 = todo el temario
   const [mensajes, setMensajes] = useState<Msg[]>([])
   const [input, setInput] = useState('')
   const [cargando, setCargando] = useState(false)
   const [error, setError] = useState<string | null>(null)
+  const [ultimoFallo, setUltimoFallo] = useState<{ texto: string; extra?: ContextoExtra } | null>(null)
   const finRef = useRef<HTMLDivElement | null>(null)
 
   const [ultimaDuda, setUltimaDuda] = useState('')
@@ -44,42 +55,110 @@ export default function TutorGlobal() {
     })
   }, [slug])
 
-  async function enviar() {
-    const texto = input.trim()
+  async function enviarTexto(textoInput: string, contextoExtra?: ContextoExtra, base: Msg[] = mensajes) {
+    const texto = textoInput.trim()
     if (!texto || cargando || !slug) return
     setError(null)
-    const previos: Msg[] = [...mensajes, { role: 'user', content: texto }]
+    setUltimoFallo(null)
+    const previos: Msg[] = [...base, { role: 'user', content: texto }]
     setMensajes(previos)
     setInput('')
     setCargando(true)
 
-    // 1) Recuperar fragmentos relevantes de TODA la oposición
-    const hits = await buscar(slug, texto, 6)
+    let seccionesCtx: Array<{ titulo: string; contenido: string }> = contextoExtra?.secciones ?? []
     const fuentes: Fuente[] = []
-    for (const h of hits) {
-      if (!fuentes.some(f => f.temaId === h.temaId)) fuentes.push({ temaId: h.temaId, titulo: tituloCorto(h.titulo) })
+
+    if (temaFiltro > 0) {
+      const tema = await cargarTema(temaFiltro).catch(() => null)
+      if (tema) {
+        fuentes.push({ temaId: tema.id, titulo: tituloCorto(tema.titulo) })
+        seccionesCtx = [
+          ...seccionesCtx,
+          ...(tema.secciones ?? []).map(s => ({
+            titulo: s.titulo || `Tema ${tema.id} · ${tituloCorto(tema.titulo)}`,
+            contenido: s.contenido,
+          })),
+        ]
+      }
+    } else {
+      // 1) Recuperar fragmentos relevantes de TODA la oposición
+      const hits = await buscar(slug, texto, 6)
+      for (const h of hits) {
+        if (!fuentes.some(f => f.temaId === h.temaId)) fuentes.push({ temaId: h.temaId, titulo: tituloCorto(h.titulo) })
+      }
+      if (hits.length > 0) {
+        seccionesCtx = [
+          ...seccionesCtx,
+          ...hits.map(h => ({ titulo: `Tema ${h.temaId} · ${tituloCorto(h.titulo)}`, contenido: h.texto })),
+        ]
+      } else if (seccionesCtx.length === 0 && TEMAS_META.length > 0) {
+        // Fallback si el índice de búsqueda no está disponible: cargar hasta 3 temas
+        const muestra = TEMAS_META.slice(0, 3)
+        const cargados = await Promise.all(muestra.map(m => cargarTema(m.id).catch(() => null)))
+        for (const t of cargados) {
+          if (!t) continue
+          fuentes.push({ temaId: t.id, titulo: tituloCorto(t.titulo) })
+          const contenido = (t.secciones ?? []).map(s => s.contenido).join('\n\n').slice(0, 4000)
+          if (contenido) seccionesCtx.push({ titulo: `Tema ${t.id} · ${tituloCorto(t.titulo)}`, contenido })
+        }
+      }
     }
 
-    const contextoTexto = hits.map(h => `Tema ${h.temaId} · ${tituloCorto(h.titulo)}\n${h.texto}`).join('\n\n')
+    const contextoTexto = seccionesCtx.map(s => `${s.titulo}\n${s.contenido}`).join('\n\n')
     setUltimaDuda(texto)
     setUltimoContexto(contextoTexto)
 
-    // 2) Construir contexto con los fragmentos y llamar al tutor existente
+    const perfilAlumno = construirPerfilAlumno(progreso, TEMAS_META)
     const contexto: ContextoTema = {
       oposicion: slug,
-      temaId: 0,
-      titulo: `Tutor de ${nombre}`,
-      secciones: hits.map(h => ({ titulo: `Tema ${h.temaId} · ${tituloCorto(h.titulo)}`, contenido: h.texto })),
+      temaId: contextoExtra?.temaId ?? temaFiltro,
+      titulo: temaFiltro > 0
+        ? `Tema ${temaFiltro} · ${tituloCorto(TEMAS_META.find(m => m.id === temaFiltro)?.titulo ?? nombre)}`
+        : `Tutor de ${nombre}`,
+      secciones: seccionesCtx,
       flashcards: [],
       preguntas: [],
+      perfilAlumno,
     }
     const historial: MensajeTutor[] = previos.map(m => ({ role: m.role, content: m.content }))
     const { content, error: err } = await preguntarTutor(historial, contexto)
     setCargando(false)
-    if (err || !content) { setError('No se pudo contactar con el tutor, inténtalo de nuevo.'); return }
+    if (err || !content) {
+      setUltimoFallo({ texto, extra: contextoExtra })
+      const detalle = err && !err.startsWith('HTTP') ? ` (${err})` : ''
+      setError(`No se pudo contactar con el tutor${detalle}. Comprueba tu conexión o inténtalo de nuevo.`)
+      return
+    }
     const nuevos: Msg[] = [...previos, { role: 'assistant', content, fuentes }]
     setMensajes(nuevos)
     if (slug) guardarHistorialGlobal(slug, nuevos.map(m => ({ role: m.role, content: m.content })))
+  }
+
+  const enviar = () => enviarTexto(input)
+
+  async function explicarUltimoError() {
+    const errores = preguntasEnCuaderno()
+    if (errores.length > 0) {
+      const primero = errores[0]
+      const tema = await cargarTema(primero.temaId).catch(() => null)
+      const preg = tema?.preguntas.find(p => p.id === primero.id)
+      if (preg && tema) {
+        const correcta = preg.opciones[getPreguntaCorrecta(preg)] ?? ''
+        await enviarTexto(
+          `Explícame mi error en esta pregunta del Tema ${tema.id} (${tituloCorto(tema.titulo)}): "${preg.enunciado}". La respuesta correcta es "${correcta}". ¿Por qué es esa y cuál es la trampa habitual?`,
+          {
+            temaId: tema.id,
+            secciones: [{
+              titulo: `Pregunta fallada · Tema ${tema.id}`,
+              contenido: `Enunciado: ${preg.enunciado}\nCorrecta: ${correcta}\nExplicación: ${preg.explicacion}\n\n${(tema.secciones ?? []).map(s => s.contenido).join('\n').slice(0, 4000)}`,
+            }],
+          }
+        )
+        return
+      }
+    }
+    const temaObj = temaFiltro > 0 ? TEMAS_META.find(m => m.id === temaFiltro) : TEMAS_META[0]
+    await enviarTexto(`Explícame los errores más frecuentes y las trampas de examen en ${temaObj ? tituloCorto(temaObj.titulo) : nombre}.`)
   }
 
   async function accionTest() {
@@ -128,7 +207,18 @@ export default function TutorGlobal() {
       <header className="sticky top-0 z-10 flex items-center gap-3 px-4" style={topbar}>
         <button onClick={() => navigate(`/oposicion/${slug}`)} style={{ background: 'none', border: 0, minHeight: 44, minWidth: 44, cursor: 'pointer', color: 'var(--ink)', fontSize: 16 }}>←</button>
         <span style={{ fontWeight: 600, fontSize: 14, letterSpacing: '-0.01em' }}>Tutor</span>
-        <span className="num-display" style={{ fontSize: 12, color: 'var(--mute)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>· {nombre}</span>
+        <span className="num-display" style={{ fontSize: 12, color: 'var(--mute)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', flex: 1 }}>· {nombre}</span>
+        <select
+          aria-label="Contexto del tema"
+          value={temaFiltro}
+          onChange={e => setTemaFiltro(Number(e.target.value))}
+          style={{ maxWidth: 190, fontSize: 12, padding: '6px 10px', borderRadius: 10, border: '1px solid var(--border)', background: 'var(--surface)', color: 'var(--ink)' }}
+        >
+          <option value={0}>Todo el temario</option>
+          {TEMAS_META.map(m => (
+            <option key={m.id} value={m.id}>T{m.id} · {tituloCorto(m.titulo).slice(0, 28)}</option>
+          ))}
+        </select>
       </header>
 
       <main className="flex-1 overflow-y-auto px-4 py-4">
@@ -136,9 +226,38 @@ export default function TutorGlobal() {
           {mensajes.length === 0 && !cargando && (
             <div className="card" style={{ background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 16, padding: 16 }}>
               <p style={{ margin: '0 0 4px', fontSize: 13.5, fontWeight: 600, color: 'var(--ink)', display: 'flex', alignItems: 'center', gap: 6 }}>Hola, soy tu tutor <Icon nombre="tutor" size={16} /></p>
-              <p style={{ margin: 0, fontSize: 12.5, color: 'var(--mute)', lineHeight: 1.5 }}>
-                Pregúntame cualquier duda de <strong>todo el temario</strong> de {nombre}. Busco la respuesta en los temas y te digo de cuál sale.
+              <p style={{ margin: '0 0 12px', fontSize: 12.5, color: 'var(--mute)', lineHeight: 1.5 }}>
+                Pregúntame cualquier duda de <strong>{temaFiltro > 0 ? `Tema ${temaFiltro}` : 'todo el temario'}</strong> de {nombre}. Busco la respuesta en los temas y te digo de cuál sale.
               </p>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+                <button
+                  type="button"
+                  onClick={explicarUltimoError}
+                  disabled={cargando}
+                  className="tactile-press"
+                  style={{ fontSize: 12.5, fontWeight: 600, padding: '7px 12px', borderRadius: 999, cursor: 'pointer', background: 'var(--accent-soft)', color: 'var(--accent)', border: '1px solid var(--accent)' }}
+                >
+                  Explícame mi error
+                </button>
+                <button
+                  type="button"
+                  onClick={() => enviarTexto(`Ponme 3 preguntas tipo examen sobre ${temaFiltro > 0 ? `el Tema ${temaFiltro}` : nombre} y corrígeme.`)}
+                  disabled={cargando}
+                  className="tactile-press"
+                  style={{ fontSize: 12.5, fontWeight: 600, padding: '7px 12px', borderRadius: 999, cursor: 'pointer', background: 'var(--bg)', color: 'var(--ink-soft)', border: '1px solid var(--border)' }}
+                >
+                  3 preguntas tipo examen
+                </button>
+                <button
+                  type="button"
+                  onClick={() => enviarTexto(`Resume los conceptos clave y trampas habituales ${temaFiltro > 0 ? `del Tema ${temaFiltro}` : `de ${nombre}`}.`)}
+                  disabled={cargando}
+                  className="tactile-press"
+                  style={{ fontSize: 12.5, fontWeight: 600, padding: '7px 12px', borderRadius: 999, cursor: 'pointer', background: 'var(--bg)', color: 'var(--ink-soft)', border: '1px solid var(--border)' }}
+                >
+                  Puntos clave y trampas
+                </button>
+              </div>
             </div>
           )}
           {mensajes.map((m, i) => (
@@ -177,7 +296,20 @@ export default function TutorGlobal() {
             </div>
           ))}
           {cargando && <div style={{ marginRight: 'auto', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', padding: '10px 14px', fontSize: 13.5, color: 'var(--mute)' }}>El tutor está buscando en el temario…</div>}
-          {error && <div className="rounded-xl px-3 py-2 text-xs" style={{ background: 'var(--warn-soft)', color: 'var(--warn)' }}>{error}</div>}
+          {error && (
+            <div className="rounded-xl px-3 py-2 text-xs flex items-center justify-between gap-2" style={{ background: 'var(--warn-soft)', color: 'var(--warn)' }}>
+              <span>{error}</span>
+              {ultimoFallo && (
+                <button
+                  type="button"
+                  onClick={() => enviarTexto(ultimoFallo.texto, ultimoFallo.extra, mensajes.slice(0, -1))}
+                  style={{ fontWeight: 700, textDecoration: 'underline', background: 'none', border: 0, color: 'inherit', cursor: 'pointer', flexShrink: 0 }}
+                >
+                  Reintentar
+                </button>
+              )}
+            </div>
+          )}
           <div ref={finRef} />
         </div>
       </main>

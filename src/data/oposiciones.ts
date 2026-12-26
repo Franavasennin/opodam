@@ -1,4 +1,11 @@
 // src/data/oposiciones.ts
+export interface ConfigSimulacro {
+  preguntas: number
+  duracionMinutos: number
+  notaAprobado: number
+  escalaMax: number
+}
+
 export interface Oposicion {
   slug: string
   nombre: string
@@ -6,6 +13,12 @@ export interface Oposicion {
   disponible: boolean
   color: string
   numTemas?: number
+  /** 'oposicion' (defecto) o 'certificacion' (CompTIA, AWS, etc.). */
+  tipo?: 'oposicion' | 'certificacion'
+  /** Código corto para insignias estrechas (ej. 'SEC+', 'AWS'). */
+  codigoCorto?: string
+  /** Reglas del examen oficial para el simulacro. */
+  simulacro?: ConfigSimulacro
   /** Segmentos de sección a ocultar para esta oposición (p. ej. 'psicotecnicos'). */
   ocultar?: string[]
   /**
@@ -117,6 +130,15 @@ export const OPOSICIONES: Oposicion[] = [
     disponible: true,
     color: '#dc2626',
     numTemas: 30,
+    tipo: 'certificacion',
+    codigoCorto: 'SEC+',
+    penalizacionPorError: 0,
+    simulacro: {
+      preguntas: 90,
+      duracionMinutos: 90,
+      notaAprobado: 750,
+      escalaMax: 900,
+    },
     ocultar: ['psicotecnicos', 'supuestos', 'entrevista', 'personalidad'],
     privado: true,
   },
@@ -127,6 +149,15 @@ export const OPOSICIONES: Oposicion[] = [
     disponible: true,
     color: '#f97316',
     numTemas: 16,
+    tipo: 'certificacion',
+    codigoCorto: 'AWS',
+    penalizacionPorError: 0,
+    simulacro: {
+      preguntas: 65,
+      duracionMinutos: 170,
+      notaAprobado: 750,
+      escalaMax: 1000,
+    },
     ocultar: ['psicotecnicos', 'supuestos', 'entrevista', 'personalidad'],
     privado: true,
   },

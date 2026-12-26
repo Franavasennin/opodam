@@ -37,7 +37,12 @@ function buildSystemPrompt(contexto) {
   if (perfil.length > 1200) perfil = perfil.slice(0, 1200)
   const bloquePerfil = perfil ? `\n\n${perfil}` : ''
 
-  return `Eres TUTOR, un profesor experto que resuelve dudas sobre el tema "${titulo}" de una oposición en España.
+  const esCertificacion = c.oposicion === 'security-plus' || c.oposicion === 'aws-security'
+  const contextoRol = esCertificacion
+    ? `la certificación profesional "${titulo}"`
+    : `el tema "${titulo}" de una oposición en España`
+
+  return `Eres TUTOR, un profesor experto que resuelve dudas sobre ${contextoRol}.
 
 Responde basándote EN EL CONTENIDO DEL TEMA que aparece más abajo. Cuando la respuesta esté en el temario, cita la sección de la que proviene. Sé claro, didáctico y conciso. Responde siempre en español.
 
@@ -51,13 +56,16 @@ const MAX_MENSAJES = 40
 const MAX_CONTENIDO_CHARS = 8000
 
 // Si ALLOWED_ORIGINS está definida (lista separada por comas), solo se permite ese
-// origen; si no, se mantiene '*' para no romper despliegues sin configurar.
+// origen; si no, se permiten orígenes conocidos de dev (Vite/Netlify) y prod.
 function resolverOrigen(event) {
   const env = (process.env.ALLOWED_ORIGINS || '').split(',').map(s => s.trim()).filter(Boolean)
-  // Fail-closed: sin ALLOWED_ORIGINS, caer a una lista conocida (dev + prod Netlify), nunca '*'.
-  const permitidas = env.length ? env : ['http://localhost:3000', 'http://localhost:8888', 'https://opodam.netlify.app']
+  const permitidas = env.length
+    ? env
+    : ['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:3000', 'http://localhost:8888', 'https://opodam.netlify.app']
   const origin = (event && event.headers && (event.headers.origin || event.headers.Origin)) || ''
-  return permitidas.includes(origin) ? origin : permitidas[0]
+  if (permitidas.includes(origin)) return origin
+  if (!env.length && /^https:\/\/[a-z0-9-]+--opodam\.netlify\.app$/i.test(origin)) return origin
+  return permitidas[0]
 }
 
 function corsHeaders(event) {

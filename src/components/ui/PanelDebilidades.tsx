@@ -1,6 +1,6 @@
 import { useNavigate, useParams } from 'react-router-dom'
 import { Icon } from './Icon'
-import { TEMAS_META } from '../../data/topics'
+import { obtenerTopics } from '../../data/topics'
 import { calcularDebilidades, totalPreguntasRespondidas } from '../../services/adaptativo'
 import type { Progreso } from '../../types'
 
@@ -11,6 +11,7 @@ interface Props {
 export function PanelDebilidades({ rendimiento }: Props) {
   const navigate = useNavigate()
   const { slug } = useParams<{ slug: string }>()
+  const { TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
   const total    = totalPreguntasRespondidas(rendimiento)
   const debiles  = calcularDebilidades(rendimiento, 5)
 

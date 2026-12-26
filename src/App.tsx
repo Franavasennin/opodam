@@ -1,5 +1,5 @@
 import { useEffect, Suspense, lazy } from 'react'
-import { Routes, Route, Navigate } from 'react-router-dom'
+import { Routes, Route, Link } from 'react-router-dom'
 import { RutaConSesion, RutaOposicion } from './components/layout/RutaProtegida'
 import { sincronizar } from './services/sync'
 import { migrarProgresoLegado } from './services/storage'
@@ -122,9 +122,19 @@ export default function App() {
         <Route path="/privacidad" element={<Privacidad />} />
         <Route path="/reembolsos" element={<Reembolsos />} />
 
-        {/* Redirecciones */}
+        {/* Redirecciones / 404 */}
         <Route path="/" element={<RootOrCallback />} />
-        <Route path="*" element={<Navigate to="/mis-oposiciones" replace />} />
+        <Route path="*" element={
+          <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center" style={{ background: 'var(--bg)' }}>
+            <h1 className="display" style={{ fontSize: 32, margin: '0 0 8px', color: 'var(--ink)' }}>Página no encontrada</h1>
+            <p style={{ fontSize: 14, color: 'var(--mute)', margin: '0 0 20px', maxWidth: 360 }}>
+              El enlace que has abierto no existe o ha cambiado de ubicación.
+            </p>
+            <Link to="/mis-oposiciones" className="btn-editorial btn-acc" style={{ textDecoration: 'none' }}>
+              Ir a mis módulos
+            </Link>
+          </div>
+        } />
         </Routes>
         </DesktopShell>
       </Suspense>
