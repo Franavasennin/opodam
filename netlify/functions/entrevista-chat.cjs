@@ -2,7 +2,7 @@
 // Entrenador de entrevista personal de oposición (Groq). Turnos + informe final.
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const MODEL = 'llama-3.3-70b-versatile'
+const MODEL = 'openai/gpt-oss-120b'
 const MEMORIA_MENSAJES = 12
 const MAX_MENSAJES = 60
 const MAX_CONTENIDO_CHARS = 8000
@@ -77,7 +77,8 @@ exports.handler = async function (event) {
     model: MODEL,
     messages: [{ role: 'system', content: buildSystemPrompt({ cuerpo, modo }) }, ...recientes],
     temperature: 0.6,
-    max_tokens: 1024,
+    max_tokens: 2048, // incluye los tokens de razonamiento del modelo
+    reasoning_effort: 'low',
   }
   const controller = new AbortController()
   const timeout = setTimeout(() => controller.abort(), 25000)

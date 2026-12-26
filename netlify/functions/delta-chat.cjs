@@ -3,7 +3,7 @@
 // Requiere la variable de entorno GROQ_API_KEY en Netlify.
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const MODEL = 'llama-3.3-70b-versatile'
+const MODEL = 'openai/gpt-oss-120b'
 const MEMORIA_MENSAJES = 20
 
 const BAREMOS = {
@@ -183,7 +183,8 @@ exports.handler = async function (event) {
     model: MODEL,
     messages: [{ role: 'system', content: systemPrompt }, ...recientes],
     temperature: 0.6,
-    max_tokens: 1024,
+    max_tokens: 2048, // incluye los tokens de razonamiento del modelo
+    reasoning_effort: 'low',
   }
 
   if (typeof fetch !== 'function') {

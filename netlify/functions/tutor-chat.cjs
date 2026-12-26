@@ -3,7 +3,7 @@
 // Proxy a Groq Cloud. Reutiliza la variable de entorno GROQ_API_KEY.
 
 const GROQ_URL = 'https://api.groq.com/openai/v1/chat/completions'
-const MODEL = 'llama-3.3-70b-versatile'
+const MODEL = 'openai/gpt-oss-120b'
 const MEMORIA_MENSAJES = 10
 const MAX_CONTEXTO_CHARS = 90000 // recorte de seguridad (cabe de sobra en 128k tokens)
 
@@ -124,7 +124,8 @@ exports.handler = async function (event) {
     model: MODEL,
     messages: [{ role: 'system', content: systemPrompt }, ...recientes],
     temperature: 0.4,
-    max_tokens: 1024,
+    max_tokens: 2048, // incluye los tokens de razonamiento del modelo
+    reasoning_effort: 'low',
   }
 
   const controller = new AbortController()
