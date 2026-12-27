@@ -1,5 +1,8 @@
 import { describe, it, expect, vi, afterEach } from 'vitest'
-import { fusionar, temasQueMencionan, decodificarVector, type Puntuado } from './retrieval'
+import { buscar, fusionar, temasQueMencionan, decodificarVector, type Puntuado } from './retrieval'
+
+// Sin modelo semántico, el tutor depende solo de BM25.
+vi.mock('@xenova/transformers', () => ({ pipeline: async () => { throw new Error('sin modelo') } }))
 
 describe('decodificarVector', () => {
   it('base64 int8 → Float32 dividido por 127', () => {
@@ -38,5 +41,18 @@ describe('temasQueMencionan', () => {
     vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => ({ chunks }) })))
     expect(await temasQueMencionan('prueba', 'iam')).toEqual([9])
     expect(await temasQueMencionan('prueba', 'autenticacion (')).toEqual([4])
+  })
+})
+
+describe('buscar', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('sin búsqueda semántica devuelve primero lo más relevante, no lo primero del temario', async () => {
+    const chunks = [
+      { t: 1, ti: '', c: 'Controles de detección. Se apoya en IAM entre otros muchos servicios de registro y auditoría' },
+      { t: 9, ti: '', c: 'IAM: usuarios IAM y roles IAM' },
+    ]
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => ({ chunks }) })))
+    expect((await buscar('orden', '¿Qué es IAM?', 1)).map(r => r.temaId)).toEqual([9])
   })
 })

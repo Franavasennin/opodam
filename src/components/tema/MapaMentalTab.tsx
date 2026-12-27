@@ -25,7 +25,7 @@ function buildLayout(rawNodos: NodoMapa[], rawAristas: AristaMapa[]): { nodes: N
     return { nodes: rawNodos.map(n => ({ ...n, style: nodeStyle(n.id === '0' || n.id === 'root') }) as Node), edges }
   }
 
-  const nodos = rawNodos.map(n => ({ id: n.id, label: n.texto ?? n.label ?? n.id }))
+  const nodos = rawNodos.map(n => ({ id: n.id, label: n.texto ?? n.label ?? n.data?.label ?? n.id }))
   const { posiciones, raices } = disponerArbol(nodos, edges)
   const nodes: Node[] = nodos.map(n => ({
     id: n.id,

@@ -24,7 +24,7 @@
     {
       "tipo": "mermaid",
       "titulo": "Estructura del tema",
-      "codigo": "graph LR\n  R[\"Word 365\"]\n  R --> G0[\"Word 365\"]\n  G0 --> G0_0[\"Interfaz y vistas\"]\n  G0 --> G0_1[\"Ficheros e impresión\"]\n  G0 --> G0_2[\"Formato y estructura\"]\n  G0 --> G0_3[\"Herramientas\"]"
+      "codigo": "graph LR\n  R[\"Word 365\"]\n  R --> G0[\"Interfaz y vistas\"]\n  G0 --> G0_0[\"Cinta de opciones: Archivo, Inicio, Insertar, Dibujar, Diseño…\"]\n  G0 --> G0_1[\"Barra de acceso rápido personalizable\"]\n  G0 --> G0_2[\"Barra de estado: página y palabras\"]\n  G0 --> G0_3[\"Vistas: Impresión, Lectura, Web, Esquema y Borrador\"]\n  R --> G1[\"Ficheros e impresión\"]\n  G1 --> G1_0[\"Formatos: .docx, .dotx, .docm y .pdf\"]\n  G1 --> G1_1[\"Guardar Ctrl+G · Guardar como F12\"]\n  G1 --> G1_2[\"Abrir Ctrl+A · Nuevo Ctrl+U\"]\n  G1 --> G1_3[\"Imprimir Ctrl+P: copias, intervalo, orientación\"]\n  G1 --> G1_4[\"Autoguardado con OneDrive o SharePoint\"]\n  R --> G2[\"Formato y estructura\"]\n  G2 --> G2_0[\"Negrita Ctrl+N · Cursiva Ctrl+K · Subrayado Ctrl+S\"]\n  G2 --> G2_1[\"Alinear: izquierda Ctrl+Q · centro Ctrl+T · derecha Ctrl+D · justificar Ctrl+J\"]\n  G2 --> G2_2[\"Estilos de título y tabla de contenido\"]\n  G2 --> G2_3[\"Saltos de página (Ctrl+Intro) y de sección\"]\n  G2 --> G2_4[\"Encabezado, pie, notas, tablas, columnas y viñetas\"]\n  R --> G3[\"Herramientas\"]\n  G3 --> G3_0[\"Buscar Ctrl+B · Reemplazar Ctrl+L\"]\n  G3 --> G3_1[\"Ortografía y gramática F7\"]\n  G3 --> G3_2[\"Control de cambios y comentarios\"]\n  G3 --> G3_3[\"Combinar correspondencia\"]\n  G3 --> G3_4[\"Copiar formato y Archivo > Opciones\"]"
     }
   ],
   "mapaMental": {
@@ -38,35 +38,161 @@
       },
       {
         "id": "g0",
-        "texto": "Word 365",
+        "texto": "Interfaz y vistas",
         "nivel": 1,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_0",
-        "texto": "Interfaz y vistas",
+        "texto": "Cinta de opciones: Archivo, Inicio, Insertar, Dibujar, Diseño…",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_1",
-        "texto": "Ficheros e impresión",
+        "texto": "Barra de acceso rápido personalizable",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_2",
-        "texto": "Formato y estructura",
+        "texto": "Barra de estado: página y palabras",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_3",
+        "texto": "Vistas: Impresión, Lectura, Web, Esquema y Borrador",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1",
+        "texto": "Ficheros e impresión",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Formatos: .docx, .dotx, .docm y .pdf",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Guardar Ctrl+G · Guardar como F12",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Abrir Ctrl+A · Nuevo Ctrl+U",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Imprimir Ctrl+P: copias, intervalo, orientación",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_4",
+        "texto": "Autoguardado con OneDrive o SharePoint",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "Formato y estructura",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Negrita Ctrl+N · Cursiva Ctrl+K · Subrayado Ctrl+S",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_1",
+        "texto": "Alinear: izquierda Ctrl+Q · centro Ctrl+T · derecha Ctrl+D · justificar Ctrl+J",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_2",
+        "texto": "Estilos de título y tabla de contenido",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_3",
+        "texto": "Saltos de página (Ctrl+Intro) y de sección",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_4",
+        "texto": "Encabezado, pie, notas, tablas, columnas y viñetas",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3",
         "texto": "Herramientas",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_0",
+        "texto": "Buscar Ctrl+B · Reemplazar Ctrl+L",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_1",
+        "texto": "Ortografía y gramática F7",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_2",
+        "texto": "Control de cambios y comentarios",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_3",
+        "texto": "Combinar correspondencia",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_4",
+        "texto": "Copiar formato y Archivo > Opciones",
         "nivel": 2,
         "x": 0,
         "y": 0
@@ -74,24 +200,119 @@
     ],
     "aristas": [
       {
-        "desde": "root",
-        "hasta": "g0"
+        "id": "e1",
+        "source": "root",
+        "target": "g0"
       },
       {
-        "desde": "g0",
-        "hasta": "g0_0"
+        "id": "e2",
+        "source": "g0",
+        "target": "g0_0"
       },
       {
-        "desde": "g0",
-        "hasta": "g0_1"
+        "id": "e3",
+        "source": "g0",
+        "target": "g0_1"
       },
       {
-        "desde": "g0",
-        "hasta": "g0_2"
+        "id": "e4",
+        "source": "g0",
+        "target": "g0_2"
       },
       {
-        "desde": "g0",
-        "hasta": "g0_3"
+        "id": "e5",
+        "source": "g0",
+        "target": "g0_3"
+      },
+      {
+        "id": "e6",
+        "source": "root",
+        "target": "g1"
+      },
+      {
+        "id": "e7",
+        "source": "g1",
+        "target": "g1_0"
+      },
+      {
+        "id": "e8",
+        "source": "g1",
+        "target": "g1_1"
+      },
+      {
+        "id": "e9",
+        "source": "g1",
+        "target": "g1_2"
+      },
+      {
+        "id": "e10",
+        "source": "g1",
+        "target": "g1_3"
+      },
+      {
+        "id": "e11",
+        "source": "g1",
+        "target": "g1_4"
+      },
+      {
+        "id": "e12",
+        "source": "root",
+        "target": "g2"
+      },
+      {
+        "id": "e13",
+        "source": "g2",
+        "target": "g2_0"
+      },
+      {
+        "id": "e14",
+        "source": "g2",
+        "target": "g2_1"
+      },
+      {
+        "id": "e15",
+        "source": "g2",
+        "target": "g2_2"
+      },
+      {
+        "id": "e16",
+        "source": "g2",
+        "target": "g2_3"
+      },
+      {
+        "id": "e17",
+        "source": "g2",
+        "target": "g2_4"
+      },
+      {
+        "id": "e18",
+        "source": "root",
+        "target": "g3"
+      },
+      {
+        "id": "e19",
+        "source": "g3",
+        "target": "g3_0"
+      },
+      {
+        "id": "e20",
+        "source": "g3",
+        "target": "g3_1"
+      },
+      {
+        "id": "e21",
+        "source": "g3",
+        "target": "g3_2"
+      },
+      {
+        "id": "e22",
+        "source": "g3",
+        "target": "g3_3"
+      },
+      {
+        "id": "e23",
+        "source": "g3",
+        "target": "g3_4"
       }
     ]
   },

@@ -78,201 +78,407 @@
       "tipo": "mermaid",
       "titulo": "Procesos declarativos: ordinario y verbal",
       "codigo": "graph TD\n  P[Procesos declarativos] --> O[Juicio ordinario art. 249]\n  P --> V[Juicio verbal]\n  O --> O1[Mas de 15.000 euros y materias del art. 249]\n  O --> O2[Demanda art. 399 - contestacion 20 dias]\n  O --> O3[Audiencia previa]\n  O --> O4[Juicio - sentencia 20 dias]\n  V --> V1[Hasta 15.000 euros]\n  V --> V2[Contestacion 10 dias]\n  V --> V3[Vista - sentencia 10 dias]"
+    },
+    {
+      "tipo": "mermaid",
+      "titulo": "Medios adecuados de solución de controversias (LO 1/2025)",
+      "codigo": "graph LR\n  R[\"MASC · LO 1/2025\"]\n  R --> G0[\"Art. 2 · Concepto\"]\n  G0 --> G0_0[\"Actividad negociadora de buena fe para una solución extrajudicial\"]\n  G0 --> G0_1[\"Por las partes o con un tercero neutral\"]\n  R --> G1[\"Art. 3 · Ámbito de aplicación\"]\n  G1 --> G1_0[\"Asuntos civiles y mercantiles, también transfronterizos\"]\n  G1 --> G1_1[\"Excluidos: laboral, penal, concursal y sector público\"]\n  R --> G2[\"Art. 5 · Requisito de procedibilidad\"]\n  G2 --> G2_0[\"Sin intento previo no se admite la demanda\"]\n  G2 --> G2_1[\"Excepciones: derechos fundamentales, filiación, tutela sumaria de la posesión, juicio cambiario…\"]\n  G2 --> G2_2[\"No hace falta: demanda ejecutiva, cautelares previas, diligencias preliminares\"]\n  R --> G3[\"Art. 6 · Asistencia letrada\"]\n  G3 --> G3_0[\"Voluntaria, salvo en la oferta vinculante de más de 2.000 euros\"]\n  R --> G4[\"Art. 7 · Efectos de la negociación\"]\n  G4 --> G4_0[\"Interrumpe la prescripción o suspende la caducidad\"]\n  G4 --> G4_1[\"Sin respuesta en 30 días naturales, el plazo vuelve a correr\"]\n  G4 --> G4_2[\"Demanda en el plazo de un año\"]\n  R --> G5[\"Art. 10 · Acreditación\"]\n  G5 --> G5_0[\"Documento firmado por ambas partes o prueba de recepción\"]\n  G5 --> G5_1[\"Con tercero neutral: documento que este expide\"]\n  G5 --> G5_2[\"Termina sin acuerdo: 30 días sin respuesta o 3 meses desde la primera reunión\"]\n  R --> G6[\"Art. 13 · Validez y eficacia del acuerdo\"]\n  G6 --> G6_0[\"Vinculante; solo cabe la acción de nulidad\"]\n  G6 --> G6_1[\"Título ejecutivo: escritura pública, homologación judicial o conciliación registral\"]\n  R --> G7[\"Medios regulados\"]\n  G7 --> G7_0[\"Art. 17 · Oferta vinculante confidencial: un mes para aceptarla\"]\n  G7 --> G7_1[\"Art. 18 · Opinión de persona experta independiente: no vinculante\"]\n  G7 --> G7_2[\"Art. 19 · Derecho colaborativo: abogados acreditados que renuncian a los tribunales\"]"
     }
   ],
   "mapaMental": {
     "nodos": [
       {
         "id": "root",
-        "data": {
-          "label": "Procedimientos declarativos LEC 1/2000"
-        },
-        "position": {
-          "x": 0,
-          "y": 0
-        }
+        "texto": "MASC y procesos declarativos",
+        "nivel": 0,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n1",
-        "data": {
-          "label": "Tutela jurisdiccional (art. 5)"
-        },
-        "position": {
-          "x": -320,
-          "y": -130
-        }
+        "id": "g0",
+        "texto": "MASC (LO 1/2025)",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n2",
-        "data": {
-          "label": "Capacidad para ser parte (art. 6)"
-        },
-        "position": {
-          "x": -320,
-          "y": -30
-        }
+        "id": "g0_0",
+        "texto": "Art. 2 · Concepto",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n3",
-        "data": {
-          "label": "Capacidad procesal (art. 7)"
-        },
-        "position": {
-          "x": -320,
-          "y": 70
-        }
+        "id": "g0_1",
+        "texto": "Art. 3 · Ámbito: civil y mercantil",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n4",
-        "data": {
-          "label": "Legitimacion (art. 11)"
-        },
-        "position": {
-          "x": -150,
-          "y": 160
-        }
+        "id": "g0_2",
+        "texto": "Art. 5 · Requisito de procedibilidad",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n5",
-        "data": {
-          "label": "Competencia objetiva: materia y cuantia"
-        },
-        "position": {
-          "x": 150,
-          "y": 160
-        }
+        "id": "g0_3",
+        "texto": "Art. 6 · Asistencia letrada",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n6",
-        "data": {
-          "label": "Competencia funcional (art. 61)"
-        },
-        "position": {
-          "x": 320,
-          "y": -130
-        }
+        "id": "g0_4",
+        "texto": "Art. 7 · Efectos: prescripción y caducidad",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n7",
-        "data": {
-          "label": "Competencia territorial y sumision (arts. 50-56)"
-        },
-        "position": {
-          "x": 320,
-          "y": -30
-        }
+        "id": "g0_5",
+        "texto": "Art. 10 · Acreditación del intento",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n8",
-        "data": {
-          "label": "Declinatoria (art. 63)"
-        },
-        "position": {
-          "x": 320,
-          "y": 70
-        }
+        "id": "g0_6",
+        "texto": "Art. 13 · Validez y eficacia del acuerdo",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n9",
-        "data": {
-          "label": "Juicio ordinario (art. 249, +15.000 euros)"
-        },
-        "position": {
-          "x": 0,
-          "y": -180
-        }
+        "id": "g0_7",
+        "texto": "Art. 17 · Oferta vinculante confidencial",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n10",
-        "data": {
-          "label": "Audiencia previa"
-        },
-        "position": {
-          "x": 0,
-          "y": 240
-        }
+        "id": "g0_8",
+        "texto": "Art. 18 · Opinión de persona experta independiente",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n11",
-        "data": {
-          "label": "Juicio verbal (hasta 15.000 euros)"
-        },
-        "position": {
-          "x": -300,
-          "y": 240
-        }
+        "id": "g0_9",
+        "texto": "Art. 19 · Derecho colaborativo",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       },
       {
-        "id": "n12",
-        "data": {
-          "label": "Incidentes: previo o especial pronunciamiento"
-        },
-        "position": {
-          "x": 300,
-          "y": 240
-        }
+        "id": "g1",
+        "texto": "Tutela, capacidad y legitimación",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_0",
+        "texto": "Tutela jurisdiccional (LEC 5)",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_1",
+        "texto": "Capacidad para ser parte (LEC 6)",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_2",
+        "texto": "Capacidad procesal (LEC 7)",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g1_3",
+        "texto": "Legitimación",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2",
+        "texto": "Reglas de competencia",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_0",
+        "texto": "Competencia objetiva: materia y cuantía",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_1",
+        "texto": "Competencia funcional (LEC 61)",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_2",
+        "texto": "Competencia territorial: fuero general y sumisión",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g2_3",
+        "texto": "Declinatoria (LEC 63)",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3",
+        "texto": "Juicio ordinario",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_0",
+        "texto": "Materias del 249 LEC o más de 15.000 euros",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_1",
+        "texto": "Demanda y contestación en 20 días",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_2",
+        "texto": "Audiencia previa",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g3_3",
+        "texto": "Juicio y sentencia en 20 días",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4",
+        "texto": "Juicio verbal",
+        "nivel": 1,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_0",
+        "texto": "Hasta 15.000 euros",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_1",
+        "texto": "Contestación en 10 días",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_2",
+        "texto": "Vista y sentencia en 10 días",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_3",
+        "texto": "Sin abogado ni procurador por debajo de 2.000 euros",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g4_4",
+        "texto": "Cuestiones incidentales",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
       }
     ],
     "aristas": [
       {
         "id": "e1",
         "source": "root",
-        "target": "n1"
+        "target": "g0"
       },
       {
         "id": "e2",
-        "source": "root",
-        "target": "n2"
+        "source": "g0",
+        "target": "g0_0"
       },
       {
         "id": "e3",
-        "source": "root",
-        "target": "n3"
+        "source": "g0",
+        "target": "g0_1"
       },
       {
         "id": "e4",
-        "source": "root",
-        "target": "n4"
+        "source": "g0",
+        "target": "g0_2"
       },
       {
         "id": "e5",
-        "source": "root",
-        "target": "n5"
+        "source": "g0",
+        "target": "g0_3"
       },
       {
         "id": "e6",
-        "source": "root",
-        "target": "n6"
+        "source": "g0",
+        "target": "g0_4"
       },
       {
         "id": "e7",
-        "source": "root",
-        "target": "n7"
+        "source": "g0",
+        "target": "g0_5"
       },
       {
         "id": "e8",
-        "source": "root",
-        "target": "n8"
+        "source": "g0",
+        "target": "g0_6"
       },
       {
         "id": "e9",
-        "source": "root",
-        "target": "n9"
+        "source": "g0",
+        "target": "g0_7"
       },
       {
         "id": "e10",
-        "source": "n9",
-        "target": "n10"
+        "source": "g0",
+        "target": "g0_8"
       },
       {
         "id": "e11",
-        "source": "root",
-        "target": "n11"
+        "source": "g0",
+        "target": "g0_9"
       },
       {
         "id": "e12",
         "source": "root",
-        "target": "n12"
+        "target": "g1"
+      },
+      {
+        "id": "e13",
+        "source": "g1",
+        "target": "g1_0"
+      },
+      {
+        "id": "e14",
+        "source": "g1",
+        "target": "g1_1"
+      },
+      {
+        "id": "e15",
+        "source": "g1",
+        "target": "g1_2"
+      },
+      {
+        "id": "e16",
+        "source": "g1",
+        "target": "g1_3"
+      },
+      {
+        "id": "e17",
+        "source": "root",
+        "target": "g2"
+      },
+      {
+        "id": "e18",
+        "source": "g2",
+        "target": "g2_0"
+      },
+      {
+        "id": "e19",
+        "source": "g2",
+        "target": "g2_1"
+      },
+      {
+        "id": "e20",
+        "source": "g2",
+        "target": "g2_2"
+      },
+      {
+        "id": "e21",
+        "source": "g2",
+        "target": "g2_3"
+      },
+      {
+        "id": "e22",
+        "source": "root",
+        "target": "g3"
+      },
+      {
+        "id": "e23",
+        "source": "g3",
+        "target": "g3_0"
+      },
+      {
+        "id": "e24",
+        "source": "g3",
+        "target": "g3_1"
+      },
+      {
+        "id": "e25",
+        "source": "g3",
+        "target": "g3_2"
+      },
+      {
+        "id": "e26",
+        "source": "g3",
+        "target": "g3_3"
+      },
+      {
+        "id": "e27",
+        "source": "root",
+        "target": "g4"
+      },
+      {
+        "id": "e28",
+        "source": "g4",
+        "target": "g4_0"
+      },
+      {
+        "id": "e29",
+        "source": "g4",
+        "target": "g4_1"
+      },
+      {
+        "id": "e30",
+        "source": "g4",
+        "target": "g4_2"
+      },
+      {
+        "id": "e31",
+        "source": "g4",
+        "target": "g4_3"
+      },
+      {
+        "id": "e32",
+        "source": "g4",
+        "target": "g4_4"
       }
     ]
   },

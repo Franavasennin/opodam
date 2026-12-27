@@ -124,7 +124,7 @@ function bm25(idx: IndiceCargado, consulta: string): Puntuado[] {
     }
     if (score > 0) out.push({ i, score })
   }
-  return out
+  return out.sort((x, y) => y.score - x.score)
 }
 
 function coseno(a: Float32Array, b: Float32Array): number {
