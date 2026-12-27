@@ -1,7 +1,7 @@
 import { useNavigate, useParams } from 'react-router-dom'
 import { Icon } from './Icon'
 import { obtenerTopics } from '../../data/topics'
-import { calcularDebilidades, totalPreguntasRespondidas } from '../../services/adaptativo'
+import { puntosDebiles, totalPreguntasRespondidas } from '../../services/adaptativo'
 import type { Progreso } from '../../types'
 
 interface Props {
@@ -13,7 +13,7 @@ export function PanelDebilidades({ rendimiento }: Props) {
   const { slug } = useParams<{ slug: string }>()
   const { TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
   const total    = totalPreguntasRespondidas(rendimiento)
-  const debiles  = calcularDebilidades(rendimiento, 5)
+  const debiles  = puntosDebiles(rendimiento, 5)
 
   if (total < 10 || debiles.length === 0) return null
 

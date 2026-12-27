@@ -12,6 +12,8 @@ import { PanelHoy } from '../components/ui/PanelHoy'
 import { useSesionStore } from '../stores/sesion'
 import { BannerPaywall } from '../components/promo/BannerPaywall'
 import { BienvenidaGuiada } from '../components/ui/BienvenidaGuiada'
+import { esEstudiado } from '../services/plan'
+import { totalPreguntasRespondidas } from '../services/adaptativo'
 import { pedirPermiso, comprobarRacha } from '../services/notificaciones'
 import { Icon, type NombreIcono } from '../components/ui/Icon'
 import { FluidCounter } from '../components/ui/FluidCounter'
@@ -76,11 +78,13 @@ export default function OposicionDashboard() {
   // ── métricas reales ──
   const temasObj = progreso.temas ?? {}
   const total = oposicion.numTemas ?? Object.keys(temasObj).length
-  const estudiados = Object.values(temasObj).filter(t => (t.vueltas ?? 0) > 0 || t.teoriaLeida).length
+  const estudiados = Object.values(temasObj).filter(esEstudiado).length
+  const leidos = Object.values(temasObj).filter(t => t.teoriaLeida && !esEstudiado(t)).length
   const conAciertos = Object.values(temasObj).filter(t => (t.porcentajeAciertos ?? 0) > 0)
   const aciertosMedia = conAciertos.length
     ? Math.round(conAciertos.reduce((a, t) => a + (t.porcentajeAciertos ?? 0), 0) / conAciertos.length)
     : 0
+  const hayTests = conAciertos.length > 0 || totalPreguntasRespondidas(progreso.rendimientoPorTema ?? {}) > 0
   const racha = progreso.racha?.dias ?? 0
   const progresoPct = total ? Math.round((estudiados / total) * 100) : 0
 
@@ -129,7 +133,7 @@ export default function OposicionDashboard() {
             </div>
           )}
 
-          <BienvenidaGuiada esNuevo={estudiados === 0 && aciertosMedia === 0} />
+          <BienvenidaGuiada esNuevo={estudiados === 0 && leidos === 0 && !hayTests} />
           <div style={{ marginTop: 16 }}><PanelPreExamen temas={temasObj} metas={TEMAS_META} /></div>
           <div style={{ marginTop: 16 }}><PanelEnRiesgo temas={temasObj} metas={TEMAS_META} /></div>
           <div className="eyebrow" style={{ margin: '22px 4px 10px' }}>Tu preparación</div>
@@ -187,9 +191,9 @@ export default function OposicionDashboard() {
             <TiltCard3D maxTilt={7} glowColor="rgba(196, 162, 90, 0.15)">
               <div className="eyebrow" style={{ marginBottom: 8 }}>Aciertos medios</div>
               <div className="num-display" style={{ fontSize: 34, color: 'var(--ink)' }}>
-                <FluidCounter value={aciertosMedia} decimals={0} suffix="%" />
+                {hayTests ? <FluidCounter value={aciertosMedia} decimals={0} suffix="%" /> : '—'}
               </div>
-              <div style={{ fontSize: 12.5, color: 'var(--mute)', marginTop: 4 }}>en tus tests y simulacros</div>
+              <div style={{ fontSize: 12.5, color: 'var(--mute)', marginTop: 4 }}>{hayTests ? 'en tus tests y simulacros' : 'aún no has hecho tests'}</div>
             </TiltCard3D>
 
             <TiltCard3D maxTilt={7} glowColor="rgba(44, 106, 67, 0.15)">
@@ -198,7 +202,7 @@ export default function OposicionDashboard() {
                 <FluidCounter value={estudiados} decimals={0} />
                 <span style={{ fontSize: 20, color: 'var(--mute)', marginLeft: 4 }}>/ {total}</span>
               </div>
-              <div style={{ fontSize: 12.5, color: 'var(--mute)', marginTop: 4 }}>{progresoPct}% del temario oficial</div>
+              <div style={{ fontSize: 12.5, color: 'var(--mute)', marginTop: 4 }}>{progresoPct}% del temario{leidos > 0 && ` · ${leidos} más con la teoría leída`}</div>
             </TiltCard3D>
           </div>
 

@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest'
-import { calcularDebilidades, generarSesionDiaria, totalPreguntasRespondidas } from '../../src/services/adaptativo'
+import { calcularDebilidades, puntosDebiles, generarSesionDiaria, totalPreguntasRespondidas } from '../../src/services/adaptativo'
 import type { Progreso } from '../../src/types'
 
 beforeEach(() => localStorage.clear())
@@ -50,5 +50,13 @@ describe('totalPreguntasRespondidas', () => {
   })
   it('devuelve 0 si no hay datos', () => {
     expect(totalPreguntasRespondidas({})).toBe(0)
+  })
+})
+
+describe('puntosDebiles', () => {
+  it('no llama débil a un tema con buen acierto', () => {
+    const r = { '1': { aciertos: 9, errores: 1, total: 10 }, '2': { aciertos: 5, errores: 5, total: 10 } }
+    expect(calcularDebilidades(r)).toEqual([2, 1])
+    expect(puntosDebiles(r)).toEqual([2])
   })
 })

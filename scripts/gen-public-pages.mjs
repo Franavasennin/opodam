@@ -25,7 +25,12 @@ function leerTemas(slug, numTemas) {
     if (!existsSync(ruta)) continue
     try {
       const d = JSON.parse(readFileSync(ruta, 'utf8'))
-      temas.push({ id: d.id ?? i, titulo: d.titulo ?? `Tema ${i}`, preguntas: d.preguntas ?? [] })
+      temas.push({ id: d.id ?? i, titulo: d.titulo ?? `Tema ${i}`, preguntas: (d.preguntas ?? []).map(p => ({
+        ...p,
+        // La lista ya pone la letra; algunos bancos la repiten dentro del texto.
+        opciones: (p.opciones ?? []).map(o => o.replace(/^[a-d]\) /, '')),
+        respuestaCorrecta: p.respuestaCorrecta ?? p.correcta,
+      })) })
     } catch { /* fichero incompleto, se omite */ }
   }
   return temas

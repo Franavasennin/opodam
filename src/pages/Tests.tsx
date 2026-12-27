@@ -152,7 +152,7 @@ export function Tests() {
           ¿Cómo quieres <span className="display-italic" style={{ color: 'var(--accent)' }}>practicar?</span>
         </h2>
         <p style={{ margin: '0 0 16px', fontSize: 13.5, color: 'var(--mute)' }}>
-          Banco: <strong style={{ color: 'var(--ink)' }}>{tema.preguntas.length} preguntas</strong> · el test saca {PREGUNTAS_POR_TEST} al azar cada vez.
+          Banco: <strong style={{ color: 'var(--ink)' }}>{tema.preguntas.length} preguntas</strong> · {tema.preguntas.length > PREGUNTAS_POR_TEST ? `el test saca ${PREGUNTAS_POR_TEST} al azar cada vez.` : 'el test las incluye todas.'}
         </p>
 
         <button onClick={() => elegirModo('normal')} className="card"

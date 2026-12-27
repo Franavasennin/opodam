@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useProgress } from '../hooks/useProgress'
 import { obtenerTopics } from '../data/topics'
 import { estadoDominio, diasEntre, type EstadoDominio } from '../services/dominio'
+import { temasQueMencionan } from '../services/retrieval'
 const CHIP: Record<Exclude<EstadoDominio, 'nuevo'>, { texto: string; punto: string; color: string; bg: string }> = {
   dominado: { texto: 'Dominado', punto: 'var(--ok)', color: 'var(--accent)', bg: 'var(--accent-soft)' },
   riesgo:   { texto: 'En riesgo', punto: 'var(--gold)', color: 'var(--gold)', bg: 'color-mix(in srgb, var(--gold) 14%, transparent)' },
@@ -27,16 +28,31 @@ const DOMINIOS_POR_SLUG: Record<string, Record<string, { nombre: string; peso: n
   },
 }
 
+const nTemas = (n: number) => `${n} ${n === 1 ? 'tema' : 'temas'}`
+
 export function Temario() {
   const { progreso } = useProgress()
   const navigate = useNavigate()
   const { slug } = useParams<{ slug: string }>()
   const { TEMAS_META } = obtenerTopics(slug ?? 'cgpc')
   const [busqueda, setBusqueda] = useState('')
+  const [enContenido, setEnContenido] = useState<{ q: string; ids: number[] }>({ q: '', ids: [] })
 
   const q = busqueda.trim().toLowerCase()
+  // El índice de texto solo se descarga si se busca una palabra (3+ letras).
+  useEffect(() => {
+    if (!slug || q.length < 3) return
+    let vivo = true
+    const espera = setTimeout(() => {
+      temasQueMencionan(slug, q).then(ids => { if (vivo) setEnContenido({ q, ids }) })
+    }, 250)
+    return () => { vivo = false; clearTimeout(espera) }
+  }, [slug, q])
+
+  const idsContenido = enContenido.q === q ? enContenido.ids : []
+  const porTitulo = (t: typeof TEMAS_META[number]) => t.titulo.toLowerCase().includes(q) || String(t.id).includes(q)
   const filtrados = q
-    ? TEMAS_META.filter(t => t.titulo.toLowerCase().includes(q) || String(t.id).includes(q))
+    ? TEMAS_META.filter(t => porTitulo(t) || idsContenido.includes(t.id))
     : TEMAS_META
 
   const dominiosCert = slug ? DOMINIOS_POR_SLUG[slug] : undefined
@@ -72,6 +88,7 @@ export function Temario() {
               ? (() => { const d = diasEntre(p.ultimaRevision); return d === 0 ? 'Revisado hoy' : `Hace ${d} día${d === 1 ? '' : 's'}` })()
               : 'Sin estudiar'}
             {aciertos > 0 && ` · ${aciertos}% acierto`}
+            {q && !porTitulo(meta) && ' · aparece en el contenido'}
           </p>
         </div>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 4, flexShrink: 0 }}>
@@ -102,7 +119,7 @@ export function Temario() {
           type="search"
           value={busqueda}
           onChange={e => setBusqueda(e.target.value)}
-          placeholder="Buscar tema por título o número…"
+          placeholder="Buscar por título, número o contenido…"
           aria-label="Buscar en el temario"
           style={{ width: '100%', padding: '10px 14px', borderRadius: 12, border: '1px solid var(--border)', background: 'var(--surface)', color: 'var(--ink)', fontSize: 13.5 }}
         />
@@ -115,7 +132,7 @@ export function Temario() {
               <section key={num}>
                 <div className="flex items-baseline justify-between gap-2 px-1 mb-3">
                   <h2 className="display" style={{ margin: 0, fontSize: 20, letterSpacing: '-0.01em' }}>{info.nombre}</h2>
-                  <span className="pill" style={{ fontSize: 11.5, flexShrink: 0 }}>{info.peso}% examen · {temas.length} temas</span>
+                  <span className="pill" style={{ fontSize: 11.5, flexShrink: 0 }}>{info.peso}% examen · {nTemas(temas.length)}</span>
                 </div>
                 <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
               </section>
@@ -128,7 +145,7 @@ export function Temario() {
               <section key={bloque}>
                 <div className="flex items-baseline justify-between px-1 mb-3">
                   <h2 className="display" style={{ margin: 0, fontSize: 22, letterSpacing: '-0.01em' }}>{NOMBRES[bloque] ?? bloque}</h2>
-                  <span className="eyebrow">{temas.length} temas</span>
+                  <span className="eyebrow">{nTemas(temas.length)}</span>
                 </div>
                 <div className="stagger" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{temas.map(renderTema)}</div>
               </section>

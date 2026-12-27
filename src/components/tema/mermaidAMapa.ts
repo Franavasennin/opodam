@@ -26,7 +26,7 @@ function extraerIdYLabel(token: string): { id: string; label?: string } | null {
 
 /**
  * Convierte el primer esquema Mermaid (graph/flowchart) de un tema en nodos y aristas
- * jerárquicos para ReactFlow cuando `tema.mapaMental.nodos` está vacío.
+ * cuando `tema.mapaMental.nodos` está vacío.
  */
 export function mermaidAMapa(esquemas: EsquemaMermaid[]): { nodos: NodoMapa[]; aristas: AristaMapa[] } {
   if (!esquemas.length) return { nodos: [], aristas: [] }
@@ -74,60 +74,7 @@ export function mermaidAMapa(esquemas: EsquemaMermaid[]): { nodos: NodoMapa[]; a
 
   if (etiquetas.size === 0) return { nodos: [], aristas: [] }
 
-  // Layout jerárquico top-down por niveles (BFS desde raíces)
-  const hijos = new Map<string, string[]>()
-  const padres = new Map<string, number>()
-  for (const id of etiquetas.keys()) {
-    hijos.set(id, [])
-    padres.set(id, 0)
-  }
-  for (const a of aristas) {
-    if (a.source && a.target && hijos.has(a.source) && hijos.has(a.target)) {
-      hijos.get(a.source)!.push(a.target)
-      padres.set(a.target, (padres.get(a.target) ?? 0) + 1)
-    }
-  }
-
-  const raices = [...etiquetas.keys()].filter(id => (padres.get(id) ?? 0) === 0)
-  const inicio = raices.length ? raices : [[...etiquetas.keys()][0]]
-
-  const nivel = new Map<string, number>()
-  const cola: string[] = []
-  for (const r of inicio) {
-    nivel.set(r, 0)
-    cola.push(r)
-  }
-  while (cola.length) {
-    const cur = cola.shift()!
-    const lv = nivel.get(cur) ?? 0
-    for (const h of hijos.get(cur) ?? []) {
-      if (!nivel.has(h)) {
-        nivel.set(h, lv + 1)
-        cola.push(h)
-      }
-    }
-  }
-
-  const porNivel = new Map<number, string[]>()
-  for (const id of etiquetas.keys()) {
-    const lv = nivel.get(id) ?? 1
-    if (!porNivel.has(lv)) porNivel.set(lv, [])
-    porNivel.get(lv)!.push(id)
-  }
-
-  const SEP_X = 220
-  const SEP_Y = 120
-  const nodos: NodoMapa[] = []
-  for (const [lv, ids] of porNivel.entries()) {
-    const anchoTotal = (ids.length - 1) * SEP_X
-    ids.forEach((id, idx) => {
-      nodos.push({
-        id,
-        data: { label: etiquetas.get(id) ?? id },
-        position: { x: Math.round(idx * SEP_X - anchoTotal / 2), y: lv * SEP_Y },
-      })
-    })
-  }
+  const nodos: NodoMapa[] = [...etiquetas].map(([id, label]) => ({ id, label }))
 
   return { nodos, aristas }
 }

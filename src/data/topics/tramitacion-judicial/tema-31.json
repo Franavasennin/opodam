@@ -38,72 +38,572 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "Archivo judicial y documentacion judicial" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "RD 937/2003, de 18 de julio" }, "position": { "x": -320, "y": -130 } },
-      { "id": "n2", "data": { "label": "Doble significado: documental y fisico" }, "position": { "x": -320, "y": -30 } },
-      { "id": "n3", "data": { "label": "Documento judicial (art. 1.4)" }, "position": { "x": -320, "y": 70 } },
-      { "id": "n4", "data": { "label": "Archivo de gestion (5 anos / 1 ano)" }, "position": { "x": -150, "y": 160 } },
-      { "id": "n5", "data": { "label": "Archivo territorial (1 por CCAA)" }, "position": { "x": 150, "y": 160 } },
-      { "id": "n6", "data": { "label": "Archivo Central (TS, AN)" }, "position": { "x": 320, "y": -130 } },
-      { "id": "n7", "data": { "label": "Remision: anual + relacion (art. 13)" }, "position": { "x": 320, "y": -30 } },
-      { "id": "n8", "data": { "label": "Nuevas tecnologias (art. 3)" }, "position": { "x": 320, "y": 70 } },
-      { "id": "n9", "data": { "label": "Entra en vigor a los 6 meses" }, "position": { "x": 0, "y": -180 } },
-      { "id": "n10", "data": { "label": "Junta de expurgo: organo administrativo" }, "position": { "x": 0, "y": 240 } },
-      { "id": "n11", "data": { "label": "Una por CCAA; preside un magistrado" }, "position": { "x": -300, "y": 240 } },
-      { "id": "n12", "data": { "label": "Resoluciones: fin a la via administrativa" }, "position": { "x": 300, "y": 240 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "Archivo judicial y documentacion judicial"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "RD 937/2003, de 18 de julio"
+        },
+        "position": {
+          "x": -320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "Doble significado: documental y fisico"
+        },
+        "position": {
+          "x": -320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Documento judicial (art. 1.4)"
+        },
+        "position": {
+          "x": -320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Archivo de gestion (5 anos / 1 ano)"
+        },
+        "position": {
+          "x": -150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Archivo territorial (1 por CCAA)"
+        },
+        "position": {
+          "x": 150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Archivo Central (TS, AN)"
+        },
+        "position": {
+          "x": 320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Remision: anual + relacion (art. 13)"
+        },
+        "position": {
+          "x": 320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Nuevas tecnologias (art. 3)"
+        },
+        "position": {
+          "x": 320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Entra en vigor a los 6 meses"
+        },
+        "position": {
+          "x": 0,
+          "y": -180
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Junta de expurgo: organo administrativo"
+        },
+        "position": {
+          "x": 0,
+          "y": 240
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Una por CCAA; preside un magistrado"
+        },
+        "position": {
+          "x": -300,
+          "y": 240
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Resoluciones: fin a la via administrativa"
+        },
+        "position": {
+          "x": 300,
+          "y": 240
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "root", "target": "n2" },
-      { "id": "e3", "source": "root", "target": "n3" },
-      { "id": "e4", "source": "n1", "target": "n4" },
-      { "id": "e5", "source": "n1", "target": "n5" },
-      { "id": "e6", "source": "n1", "target": "n6" },
-      { "id": "e7", "source": "root", "target": "n7" },
-      { "id": "e8", "source": "root", "target": "n8" },
-      { "id": "e9", "source": "n1", "target": "n9" },
-      { "id": "e10", "source": "root", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "n10", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "root",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "root",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "n1",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "n1",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "n1",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "root",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "root",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "n1",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "root",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "n10",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t31-f01", "pregunta": "¿Qué Real Decreto regula la modernización de los archivos judiciales?", "respuesta": "El Real Decreto 937/2003, de 18 de julio." },
-    { "id": "t31-f02", "pregunta": "¿Cuándo entra en vigor el RD 937/2003?", "respuesta": "A los seis meses de su publicación en el Boletín Oficial del Estado." },
-    { "id": "t31-f03", "pregunta": "¿Qué doble significado tiene la expresión \"archivo judicial\"?", "respuesta": "El conjunto orgánico de documentos judiciales y el espacio físico en que se custodian y clasifican." },
-    { "id": "t31-f04", "pregunta": "¿Qué se considera documento judicial (art. 1.4)?", "respuesta": "Tanto las actuaciones procesales como los documentos aportados por las partes o terceros, cualquiera que sea su soporte." },
-    { "id": "t31-f05", "pregunta": "¿Cuántas clases de archivos judiciales establece el art. 4?", "respuesta": "Tres: de gestión, territoriales y el Archivo Judicial Central." },
-    { "id": "t31-f06", "pregunta": "¿Cuál es la regla general de permanencia en el Archivo de Gestión?", "respuesta": "Cinco años desde la incoación, reducible a un año para los procedimientos con sentencia firme." },
-    { "id": "t31-f07", "pregunta": "¿A quién corresponde la ordenación y custodia del Archivo de Gestión?", "respuesta": "Al secretario judicial (hoy letrado de la Administración de Justicia)." },
-    { "id": "t31-f08", "pregunta": "¿Cuántos archivos territoriales hay por comunidad autónoma?", "respuesta": "Al menos uno en cada una." },
-    { "id": "t31-f09", "pregunta": "¿De quién depende el Archivo Judicial Territorial?", "respuesta": "Del Presidente del Tribunal Superior de Justicia de la comunidad autónoma." },
-    { "id": "t31-f10", "pregunta": "¿A qué órgano está adscrito el Archivo Judicial Central?", "respuesta": "A la Sala de Gobierno del Tribunal Supremo." },
-    { "id": "t31-f11", "pregunta": "¿A qué archivos es común el régimen de acceso del art. 12?", "respuesta": "A los archivos judiciales territoriales y al Central." },
-    { "id": "t31-f12", "pregunta": "¿Con qué periodicidad mínima se formaliza la remisión de documentación (art. 13)?", "respuesta": "Como mínimo con carácter anual, acompañada de una relación de los procedimientos." },
-    { "id": "t31-f13", "pregunta": "¿Quién aprueba los programas y aplicaciones informáticas (art. 3)?", "respuesta": "El Consejo General del Poder Judicial, a propuesta del Ministerio de Justicia o de las CCAA competentes." },
-    { "id": "t31-f14", "pregunta": "¿Qué naturaleza tienen las juntas de expurgo?", "respuesta": "Son órganos colegiados de naturaleza administrativa, no judicial." },
-    { "id": "t31-f15", "pregunta": "¿Dónde se constituye una junta de expurgo?", "respuesta": "Una en cada comunidad autónoma, adscrita al Ministerio de Justicia." },
-    { "id": "t31-f16", "pregunta": "¿Quién preside la junta de expurgo?", "respuesta": "Un magistrado designado por el Presidente del TSJ, con voto dirimente de los empates." },
-    { "id": "t31-f17", "pregunta": "¿Cuántas veces al año se reúne la junta de expurgo en sesión ordinaria?", "respuesta": "Una vez al año, sin perjuicio de las sesiones extraordinarias que acuerde el presidente." },
-    { "id": "t31-f18", "pregunta": "¿Qué efecto tienen las resoluciones de la junta de expurgo?", "respuesta": "Todas ponen fin a la vía administrativa." },
-    { "id": "t31-f19", "pregunta": "¿Qué plazo tienen los interesados para recuperar documentos aportados (art. 16)?", "respuesta": "Dos meses desde la publicación; transcurrido, se les tiene por decaídos en su derecho." },
-    { "id": "t31-f20", "pregunta": "¿Cuándo procede la destrucción en lugar de la enajenación?", "respuesta": "Cuando no sea posible o aconsejable la enajenación o los documentos no estén en soporte de papel." }
+    {
+      "id": "t31-f01",
+      "pregunta": "¿Qué Real Decreto regula la modernización de los archivos judiciales?",
+      "respuesta": "El Real Decreto 937/2003, de 18 de julio."
+    },
+    {
+      "id": "t31-f02",
+      "pregunta": "¿Cuándo entra en vigor el RD 937/2003?",
+      "respuesta": "A los seis meses de su publicación en el Boletín Oficial del Estado."
+    },
+    {
+      "id": "t31-f03",
+      "pregunta": "¿Qué doble significado tiene la expresión \"archivo judicial\"?",
+      "respuesta": "El conjunto orgánico de documentos judiciales y el espacio físico en que se custodian y clasifican."
+    },
+    {
+      "id": "t31-f04",
+      "pregunta": "¿Qué se considera documento judicial (art. 1.4)?",
+      "respuesta": "Tanto las actuaciones procesales como los documentos aportados por las partes o terceros, cualquiera que sea su soporte."
+    },
+    {
+      "id": "t31-f05",
+      "pregunta": "¿Cuántas clases de archivos judiciales establece el art. 4?",
+      "respuesta": "Tres: de gestión, territoriales y el Archivo Judicial Central."
+    },
+    {
+      "id": "t31-f06",
+      "pregunta": "¿Cuál es la regla general de permanencia en el Archivo de Gestión?",
+      "respuesta": "Cinco años desde la incoación, reducible a un año para los procedimientos con sentencia firme."
+    },
+    {
+      "id": "t31-f07",
+      "pregunta": "¿A quién corresponde la ordenación y custodia del Archivo de Gestión?",
+      "respuesta": "Al secretario judicial (hoy letrado de la Administración de Justicia)."
+    },
+    {
+      "id": "t31-f08",
+      "pregunta": "¿Cuántos archivos territoriales hay por comunidad autónoma?",
+      "respuesta": "Al menos uno en cada una."
+    },
+    {
+      "id": "t31-f09",
+      "pregunta": "¿De quién depende el Archivo Judicial Territorial?",
+      "respuesta": "Del Presidente del Tribunal Superior de Justicia de la comunidad autónoma."
+    },
+    {
+      "id": "t31-f10",
+      "pregunta": "¿A qué órgano está adscrito el Archivo Judicial Central?",
+      "respuesta": "A la Sala de Gobierno del Tribunal Supremo."
+    },
+    {
+      "id": "t31-f11",
+      "pregunta": "¿A qué archivos es común el régimen de acceso del art. 12?",
+      "respuesta": "A los archivos judiciales territoriales y al Central."
+    },
+    {
+      "id": "t31-f12",
+      "pregunta": "¿Con qué periodicidad mínima se formaliza la remisión de documentación (art. 13)?",
+      "respuesta": "Como mínimo con carácter anual, acompañada de una relación de los procedimientos."
+    },
+    {
+      "id": "t31-f13",
+      "pregunta": "¿Quién aprueba los programas y aplicaciones informáticas (art. 3)?",
+      "respuesta": "El Consejo General del Poder Judicial, a propuesta del Ministerio de Justicia o de las CCAA competentes."
+    },
+    {
+      "id": "t31-f14",
+      "pregunta": "¿Qué naturaleza tienen las juntas de expurgo?",
+      "respuesta": "Son órganos colegiados de naturaleza administrativa, no judicial."
+    },
+    {
+      "id": "t31-f15",
+      "pregunta": "¿Dónde se constituye una junta de expurgo?",
+      "respuesta": "Una en cada comunidad autónoma, adscrita al Ministerio de Justicia."
+    },
+    {
+      "id": "t31-f16",
+      "pregunta": "¿Quién preside la junta de expurgo?",
+      "respuesta": "Un magistrado designado por el Presidente del TSJ, con voto dirimente de los empates."
+    },
+    {
+      "id": "t31-f17",
+      "pregunta": "¿Cuántas veces al año se reúne la junta de expurgo en sesión ordinaria?",
+      "respuesta": "Una vez al año, sin perjuicio de las sesiones extraordinarias que acuerde el presidente."
+    },
+    {
+      "id": "t31-f18",
+      "pregunta": "¿Qué efecto tienen las resoluciones de la junta de expurgo?",
+      "respuesta": "Todas ponen fin a la vía administrativa."
+    },
+    {
+      "id": "t31-f19",
+      "pregunta": "¿Qué plazo tienen los interesados para recuperar documentos aportados (art. 16)?",
+      "respuesta": "Dos meses desde la publicación; transcurrido, se les tiene por decaídos en su derecho."
+    },
+    {
+      "id": "t31-f20",
+      "pregunta": "¿Cuándo procede la destrucción en lugar de la enajenación?",
+      "respuesta": "Cuando no sea posible o aconsejable la enajenación o los documentos no estén en soporte de papel."
+    }
   ],
   "preguntas": [
-    { "id": "t31-q01", "enunciado": "El Real Decreto de Modernización de los Archivos Judiciales es de:", "opciones": ["18 de junio", "18 de julio", "30 de junio"], "correcta": 1, "explicacion": "Es el RD 937/2003, de 18 de julio.", "explicaciones": ["No es de 18 de junio.", "Correcto: de 18 de julio.", "No es de 30 de junio."] },
-    { "id": "t31-q02", "enunciado": "El RD 937/2003 entra en vigor:", "opciones": ["Al día siguiente de su publicación", "A los 6 meses de su publicación en el BOE", "A los 20 días de su publicación"], "correcta": 1, "explicacion": "La entrada en vigor se produce a los seis meses.", "explicaciones": ["No entra en vigor al día siguiente.", "Correcto: a los 6 meses de su publicación en el BOE.", "No es la vacatio legis general de 20 días."] },
-    { "id": "t31-q03", "enunciado": "Las clases de archivos judiciales del art. 4 son:", "opciones": ["Dos", "Tres", "Cuatro"], "correcta": 1, "explicacion": "De gestión, territoriales y Central.", "explicaciones": ["No son dos.", "Correcto: tres clases.", "No son cuatro."] },
-    { "id": "t31-q04", "enunciado": "Se considera documento judicial (art. 1.4):", "opciones": ["Solo las actuaciones procesales", "Tanto las actuaciones procesales como lo aportado por partes o terceros", "Solo lo aportado por las partes"], "correcta": 1, "explicacion": "Con independencia del soporte material.", "explicaciones": ["No solo las actuaciones procesales.", "Correcto: las actuaciones procesales y lo aportado por partes o terceros.", "No se limita a lo aportado por las partes."] },
-    { "id": "t31-q05", "enunciado": "La regla general de permanencia en el Archivo de Gestión es de:", "opciones": ["Cinco años desde la incoación", "Diez años", "Un año en todo caso"], "correcta": 0, "explicacion": "El plazo se reduce a un año para los procedimientos con sentencia firme.", "explicaciones": ["Correcto: cinco años desde la incoación.", "No son diez años.", "El año es el plazo especial para resoluciones firmes, no la regla general."] },
-    { "id": "t31-q06", "enunciado": "La ordenación y custodia del Archivo de Gestión corresponde:", "opciones": ["Al titular del órgano judicial", "Al secretario judicial (LAJ)", "Al juez decano"], "correcta": 1, "explicacion": "Conforme a los arts. 287 y 473.3 LOPJ.", "explicaciones": ["No corresponde al titular del órgano judicial.", "Correcto: al secretario judicial, hoy letrado de la Administración de Justicia.", "No corresponde al juez decano."] },
-    { "id": "t31-q07", "enunciado": "El Archivo Judicial Territorial existe:", "opciones": ["Uno como mínimo en cada comunidad autónoma", "Uno por provincia", "Uno por partido judicial"], "correcta": 0, "explicacion": "Depende del Presidente del TSJ.", "explicaciones": ["Correcto: al menos uno en cada comunidad autónoma.", "No se establece uno por provincia.", "No se establece uno por partido judicial."] },
-    { "id": "t31-q08", "enunciado": "El Archivo Judicial Central está adscrito a:", "opciones": ["La Sala de Gobierno del Tribunal Supremo", "La Audiencia Nacional", "El Consejo General del Poder Judicial"], "correcta": 0, "explicacion": "Abarca la documentación del TS, la AN y órganos de ámbito nacional.", "explicaciones": ["Correcto: a la Sala de Gobierno del Tribunal Supremo.", "Comprende documentación de la AN pero no está adscrito a ella.", "No está adscrito al CGPJ."] },
-    { "id": "t31-q09", "enunciado": "El régimen de acceso del art. 12 es común a:", "opciones": ["Los archivos de gestión y territoriales", "Los archivos territoriales y central", "Los tres tipos de archivo"], "correcta": 1, "explicacion": "El art. 12 unifica el acceso al territorial y al central.", "explicaciones": ["No incluye al de gestión.", "Correcto: a los archivos territoriales y central.", "El de gestión tiene su propio régimen (art. 7)."] },
-    { "id": "t31-q10", "enunciado": "La remisión de documentación del archivo de gestión se formaliza, como mínimo:", "opciones": ["Mensualmente", "Con carácter anual", "Cada cinco años"], "correcta": 1, "explicacion": "Según el art. 13, en función del volumen de gestión.", "explicaciones": ["No es mensual.", "Correcto: como mínimo con carácter anual.", "No es cada cinco años."] },
-    { "id": "t31-q11", "enunciado": "Las juntas de expurgo se constituyen:", "opciones": ["En cada provincia", "En cada partido judicial", "En cada comunidad autónoma"], "correcta": 2, "explicacion": "Adscritas al Ministerio de Justicia, con sede en la presidencia del TSJ.", "explicaciones": ["No se constituyen por provincia.", "No se constituyen por partido judicial.", "Correcto: una en cada comunidad autónoma."] },
-    { "id": "t31-q12", "enunciado": "Las juntas de expurgo tienen naturaleza:", "opciones": ["Judicial", "Administrativa", "Consultiva sin resolución propia"], "correcta": 1, "explicacion": "Son órganos colegiados administrativos, no judiciales.", "explicaciones": ["No tienen naturaleza judicial.", "Correcto: naturaleza administrativa.", "Sí adoptan resoluciones que ponen fin a la vía administrativa."] },
-    { "id": "t31-q13", "enunciado": "La junta de expurgo está presidida por:", "opciones": ["Un magistrado designado por el Presidente del TSJ", "El Fiscal General del Estado", "El Gerente Territorial del Ministerio de Justicia"], "correcta": 0, "explicacion": "El presidente tiene voto dirimente de los empates.", "explicaciones": ["Correcto: un magistrado designado por el Presidente del TSJ.", "El Fiscal General del Estado no la preside.", "El Gerente Territorial es vocal, no presidente."] },
-    { "id": "t31-q14", "enunciado": "Las resoluciones de la junta de expurgo:", "opciones": ["Ponen fin a la vía administrativa", "Solo ponen fin a la vía si acuerdan la destrucción", "Son siempre recurribles en alzada"], "correcta": 0, "explicacion": "Todas ellas agotan la vía administrativa.", "explicaciones": ["Correcto: todas ponen fin a la vía administrativa.", "No se limita a los acuerdos de destrucción.", "Al agotar la vía, no cabe alzada."] },
-    { "id": "t31-q15", "enunciado": "El plazo para que los interesados recuperen documentos aportados (art. 16) es de:", "opciones": ["Un mes", "Dos meses", "Seis meses"], "correcta": 1, "explicacion": "Transcurrido, se les tiene por decaídos en su derecho.", "explicaciones": ["No es de un mes.", "Correcto: dos meses desde la publicación.", "No es de seis meses."] }
+    {
+      "id": "t31-q01",
+      "enunciado": "El Real Decreto de Modernización de los Archivos Judiciales es de:",
+      "opciones": [
+        "18 de junio",
+        "18 de julio",
+        "30 de junio",
+        "30 de julio"
+      ],
+      "explicacion": "Es el RD 937/2003, de 18 de julio.",
+      "explicaciones": [
+        "No es de 18 de junio.",
+        "Correcto: de 18 de julio.",
+        "No es de 30 de junio.",
+        "No es correcto. Es el RD 937/2003, de 18 de julio."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q02",
+      "enunciado": "El RD 937/2003 entra en vigor:",
+      "opciones": [
+        "Al día siguiente de su publicación",
+        "A los 6 meses de su publicación en el BOE",
+        "A los 20 días de su publicación",
+        "Al año de su publicación"
+      ],
+      "explicacion": "La entrada en vigor se produce a los seis meses.",
+      "explicaciones": [
+        "No entra en vigor al día siguiente.",
+        "Correcto: a los 6 meses de su publicación en el BOE.",
+        "No es la vacatio legis general de 20 días.",
+        "No es correcto. La entrada en vigor se produce a los seis meses."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q03",
+      "enunciado": "Las clases de archivos judiciales del art. 4 son:",
+      "opciones": [
+        "Dos",
+        "Tres",
+        "Cuatro",
+        "Cinco"
+      ],
+      "explicacion": "De gestión, territoriales y Central.",
+      "explicaciones": [
+        "No son dos.",
+        "Correcto: tres clases.",
+        "No son cuatro.",
+        "No es correcto. De gestión, territoriales y Central."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q04",
+      "enunciado": "Se considera documento judicial (art. 1.4):",
+      "opciones": [
+        "Solo las actuaciones procesales",
+        "Tanto las actuaciones procesales como lo aportado por partes o terceros",
+        "Solo lo aportado por las partes",
+        "Solo las sentencias firmes"
+      ],
+      "explicacion": "Con independencia del soporte material.",
+      "explicaciones": [
+        "No solo las actuaciones procesales.",
+        "Correcto: las actuaciones procesales y lo aportado por partes o terceros.",
+        "No se limita a lo aportado por las partes.",
+        "No es correcto. Con independencia del soporte material."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q05",
+      "enunciado": "La regla general de permanencia en el Archivo de Gestión es de:",
+      "opciones": [
+        "Cinco años desde la incoación",
+        "Diez años",
+        "Un año en todo caso",
+        "Dos años desde la sentencia"
+      ],
+      "explicacion": "El plazo se reduce a un año para los procedimientos con sentencia firme.",
+      "explicaciones": [
+        "Correcto: cinco años desde la incoación.",
+        "No son diez años.",
+        "El año es el plazo especial para resoluciones firmes, no la regla general.",
+        "No es correcto. El plazo se reduce a un año para los procedimientos con sentencia firme."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t31-q06",
+      "enunciado": "La ordenación y custodia del Archivo de Gestión corresponde:",
+      "opciones": [
+        "Al titular del órgano judicial",
+        "Al secretario judicial (LAJ)",
+        "Al juez decano",
+        "Al Archivo Histórico Nacional"
+      ],
+      "explicacion": "Conforme a los arts. 287 y 473.3 LOPJ.",
+      "explicaciones": [
+        "No corresponde al titular del órgano judicial.",
+        "Correcto: al secretario judicial, hoy letrado de la Administración de Justicia.",
+        "No corresponde al juez decano.",
+        "No es correcto. Conforme a los arts. 287 y 473.3 LOPJ."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q07",
+      "enunciado": "El Archivo Judicial Territorial existe:",
+      "opciones": [
+        "Uno como mínimo en cada comunidad autónoma",
+        "Uno por provincia",
+        "Uno por partido judicial",
+        "Solo en Madrid y Barcelona"
+      ],
+      "explicacion": "Depende del Presidente del TSJ.",
+      "explicaciones": [
+        "Correcto: al menos uno en cada comunidad autónoma.",
+        "No se establece uno por provincia.",
+        "No se establece uno por partido judicial.",
+        "No es correcto. Depende del Presidente del TSJ."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t31-q08",
+      "enunciado": "El Archivo Judicial Central está adscrito a:",
+      "opciones": [
+        "La Sala de Gobierno del Tribunal Supremo",
+        "La Audiencia Nacional",
+        "El Consejo General del Poder Judicial",
+        "El Ministerio de Cultura"
+      ],
+      "explicacion": "Abarca la documentación del TS, la AN y órganos de ámbito nacional.",
+      "explicaciones": [
+        "Correcto: a la Sala de Gobierno del Tribunal Supremo.",
+        "Comprende documentación de la AN pero no está adscrito a ella.",
+        "No está adscrito al CGPJ.",
+        "No es correcto. Abarca la documentación del TS, la AN y órganos de ámbito nacional."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t31-q09",
+      "enunciado": "El régimen de acceso del art. 12 es común a:",
+      "opciones": [
+        "Los archivos de gestión y territoriales",
+        "Los archivos territoriales y central",
+        "Los tres tipos de archivo",
+        "El archivo central y el de gestión"
+      ],
+      "explicacion": "El art. 12 unifica el acceso al territorial y al central.",
+      "explicaciones": [
+        "No incluye al de gestión.",
+        "Correcto: a los archivos territoriales y central.",
+        "El de gestión tiene su propio régimen (art. 7).",
+        "No es correcto. El art. 12 unifica el acceso al territorial y al central."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q10",
+      "enunciado": "La remisión de documentación del archivo de gestión se formaliza, como mínimo:",
+      "opciones": [
+        "Mensualmente",
+        "Con carácter anual",
+        "Cada cinco años",
+        "Cada seis meses"
+      ],
+      "explicacion": "Según el art. 13, en función del volumen de gestión.",
+      "explicaciones": [
+        "No es mensual.",
+        "Correcto: como mínimo con carácter anual.",
+        "No es cada cinco años.",
+        "No es correcto. Según el art. 13, en función del volumen de gestión."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q11",
+      "enunciado": "Las juntas de expurgo se constituyen:",
+      "opciones": [
+        "En cada provincia",
+        "En cada partido judicial",
+        "En cada comunidad autónoma",
+        "En cada municipio"
+      ],
+      "explicacion": "Adscritas al Ministerio de Justicia, con sede en la presidencia del TSJ.",
+      "explicaciones": [
+        "No se constituyen por provincia.",
+        "No se constituyen por partido judicial.",
+        "Correcto: una en cada comunidad autónoma.",
+        "No es correcto. Adscritas al Ministerio de Justicia, con sede en la presidencia del TSJ."
+      ],
+      "respuestaCorrecta": 2
+    },
+    {
+      "id": "t31-q12",
+      "enunciado": "Las juntas de expurgo tienen naturaleza:",
+      "opciones": [
+        "Judicial",
+        "Administrativa",
+        "Consultiva sin resolución propia",
+        "Arbitral"
+      ],
+      "explicacion": "Son órganos colegiados administrativos, no judiciales.",
+      "explicaciones": [
+        "No tienen naturaleza judicial.",
+        "Correcto: naturaleza administrativa.",
+        "Sí adoptan resoluciones que ponen fin a la vía administrativa.",
+        "No es correcto. Son órganos colegiados administrativos, no judiciales."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t31-q13",
+      "enunciado": "La junta de expurgo está presidida por:",
+      "opciones": [
+        "Un magistrado designado por el Presidente del TSJ",
+        "El Fiscal General del Estado",
+        "El Gerente Territorial del Ministerio de Justicia",
+        "El Presidente de la Audiencia Provincial más antigua"
+      ],
+      "explicacion": "El presidente tiene voto dirimente de los empates.",
+      "explicaciones": [
+        "Correcto: un magistrado designado por el Presidente del TSJ.",
+        "El Fiscal General del Estado no la preside.",
+        "El Gerente Territorial es vocal, no presidente.",
+        "No es correcto. El presidente tiene voto dirimente de los empates."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t31-q14",
+      "enunciado": "Las resoluciones de la junta de expurgo:",
+      "opciones": [
+        "Ponen fin a la vía administrativa",
+        "Solo ponen fin a la vía si acuerdan la destrucción",
+        "Son siempre recurribles en alzada",
+        "Requieren aprobación del Consejo de Ministros"
+      ],
+      "explicacion": "Todas ellas agotan la vía administrativa.",
+      "explicaciones": [
+        "Correcto: todas ponen fin a la vía administrativa.",
+        "No se limita a los acuerdos de destrucción.",
+        "Al agotar la vía, no cabe alzada.",
+        "No es correcto. Todas ellas agotan la vía administrativa."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t31-q15",
+      "enunciado": "El plazo para que los interesados recuperen documentos aportados (art. 16) es de:",
+      "opciones": [
+        "Un mes",
+        "Dos meses",
+        "Seis meses",
+        "Quince días"
+      ],
+      "explicacion": "Transcurrido, se les tiene por decaídos en su derecho.",
+      "explicaciones": [
+        "No es de un mes.",
+        "Correcto: dos meses desde la publicación.",
+        "No es de seis meses.",
+        "No es correcto. Transcurrido, se les tiene por decaídos en su derecho."
+      ],
+      "respuestaCorrecta": 1
+    }
   ]
 }

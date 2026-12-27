@@ -38,72 +38,572 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "Procedimientos contencioso-administrativos" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "LJCA 29/1998: control de la Administración" }, "position": { "x": -320, "y": -130 } },
-      { "id": "n2", "data": { "label": "Carácter revisor y unidad jurisdiccional" }, "position": { "x": -320, "y": -30 } },
-      { "id": "n3", "data": { "label": "Competencia territorial art. 14" }, "position": { "x": -320, "y": 70 } },
-      { "id": "n4", "data": { "label": "Legitimación art. 19" }, "position": { "x": -150, "y": 160 } },
-      { "id": "n5", "data": { "label": "Representación y defensa arts. 23-24" }, "position": { "x": 150, "y": 160 } },
-      { "id": "n6", "data": { "label": "Actos impugnables arts. 25 y ss." }, "position": { "x": 320, "y": -130 } },
-      { "id": "n7", "data": { "label": "Interposición: 2 meses art. 45" }, "position": { "x": 320, "y": -30 } },
-      { "id": "n8", "data": { "label": "Demanda y contestación: 20 días" }, "position": { "x": 320, "y": 70 } },
-      { "id": "n9", "data": { "label": "Prueba art. 60: 30 días" }, "position": { "x": 0, "y": -180 } },
-      { "id": "n10", "data": { "label": "Sentencia arts. 67-73: desviación de poder" }, "position": { "x": 0, "y": 240 } },
-      { "id": "n11", "data": { "label": "Terminación: desistimiento, allanamiento" }, "position": { "x": -300, "y": 240 } },
-      { "id": "n12", "data": { "label": "Procedimiento abreviado y especiales" }, "position": { "x": 300, "y": 240 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "Procedimientos contencioso-administrativos"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "LJCA 29/1998: control de la Administración"
+        },
+        "position": {
+          "x": -320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "Carácter revisor y unidad jurisdiccional"
+        },
+        "position": {
+          "x": -320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Competencia territorial art. 14"
+        },
+        "position": {
+          "x": -320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Legitimación art. 19"
+        },
+        "position": {
+          "x": -150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Representación y defensa arts. 23-24"
+        },
+        "position": {
+          "x": 150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Actos impugnables arts. 25 y ss."
+        },
+        "position": {
+          "x": 320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Interposición: 2 meses art. 45"
+        },
+        "position": {
+          "x": 320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Demanda y contestación: 20 días"
+        },
+        "position": {
+          "x": 320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Prueba art. 60: 30 días"
+        },
+        "position": {
+          "x": 0,
+          "y": -180
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Sentencia arts. 67-73: desviación de poder"
+        },
+        "position": {
+          "x": 0,
+          "y": 240
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Terminación: desistimiento, allanamiento"
+        },
+        "position": {
+          "x": -300,
+          "y": 240
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Procedimiento abreviado y especiales"
+        },
+        "position": {
+          "x": 300,
+          "y": 240
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "root", "target": "n2" },
-      { "id": "e3", "source": "root", "target": "n3" },
-      { "id": "e4", "source": "n3", "target": "n4" },
-      { "id": "e5", "source": "n3", "target": "n5" },
-      { "id": "e6", "source": "root", "target": "n6" },
-      { "id": "e7", "source": "root", "target": "n7" },
-      { "id": "e8", "source": "n7", "target": "n8" },
-      { "id": "e9", "source": "root", "target": "n9" },
-      { "id": "e10", "source": "root", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "n7", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "root",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "root",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "n3",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "n3",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "root",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "root",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "n7",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "root",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "root",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "n7",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t22-f01", "pregunta": "¿Qué ley regula la jurisdicción contencioso-administrativa?", "respuesta": "La Ley 29/1998, de 13 de julio, Reguladora de la Jurisdicción Contencioso-Administrativa (LJCA)." },
-    { "id": "t22-f02", "pregunta": "¿Cómo se configura esta jurisdicción respecto de la Administración?", "respuesta": "Como revisora de una actuación previa, sin poder crear derecho nuevo no contenido en el acto." },
-    { "id": "t22-f03", "pregunta": "¿En qué artículo se delimita el ámbito del recurso?", "respuesta": "En el artículo 1 de la LJCA." },
-    { "id": "t22-f04", "pregunta": "¿Quién aprecia la falta de jurisdicción y con qué trámite?", "respuesta": "Sus órganos, de oficio, previa audiencia de las partes y del Ministerio Fiscal por plazo común de 10 días." },
-    { "id": "t22-f05", "pregunta": "¿En qué artículo se regula la legitimación?", "respuesta": "En el artículo 19 de la LJCA." },
-    { "id": "t22-f06", "pregunta": "¿Qué reglas rigen la representación ante órganos colegiados?", "respuesta": "Procurador y abogado son obligatorios (ante unipersonales el procurador es potestativo)." },
-    { "id": "t22-f07", "pregunta": "¿Contra qué actos es admisible el recurso (art. 25)?", "respuesta": "Disposiciones generales, actos que pongan fin a la vía administrativa, la inactividad y la vía de hecho." },
-    { "id": "t22-f08", "pregunta": "¿Qué es la declaración de lesividad (art. 43)?", "respuesta": "El trámite previo por el que la Administración declara lesivo para el interés público un acto propio antes de impugnarlo." },
-    { "id": "t22-f09", "pregunta": "¿Cuál es el plazo general para interponer el recurso?", "respuesta": "Dos meses desde la publicación de la disposición o notificación del acto expreso (seis si es presunto)." },
-    { "id": "t22-f10", "pregunta": "¿En qué plazo debe remitirse el expediente administrativo?", "respuesta": "En el plazo improrrogable de 20 días." },
-    { "id": "t22-f11", "pregunta": "¿Qué multa coercitiva cabe por no remitir el expediente?", "respuesta": "De 300 a 1.200 euros, reiterada cada 20 días." },
-    { "id": "t22-f12", "pregunta": "¿En qué plazo se formula la demanda tras recibir el expediente?", "respuesta": "En el plazo de 20 días (art. 52)." },
-    { "id": "t22-f13", "pregunta": "¿En qué plazo se contesta la demanda?", "respuesta": "En el plazo de 20 días (art. 54), primero por la Administración." },
-    { "id": "t22-f14", "pregunta": "¿Cuál es el plazo de práctica de la prueba?", "respuesta": "30 días (art. 60)." },
-    { "id": "t22-f15", "pregunta": "¿Cuándo habrá lugar a la celebración de la vista?", "respuesta": "Cuando lo pidan las dos partes o el tribunal lo estime necesario." },
-    { "id": "t22-f16", "pregunta": "¿Qué es la desviación de poder?", "respuesta": "El ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento jurídico." },
-    { "id": "t22-f17", "pregunta": "¿En qué plazo se dicta la sentencia?", "respuesta": "En el plazo de 10 días desde que el pleito se declara concluso." },
-    { "id": "t22-f18", "pregunta": "¿Cuáles son otros modos de terminación del procedimiento?", "respuesta": "El desistimiento, el allanamiento, el reconocimiento de pretensiones y la conciliación." },
-    { "id": "t22-f19", "pregunta": "¿En qué plazo puede deducirse recurso por inactividad?", "respuesta": "Transcurridos tres meses desde la reclamación sin acuerdo con la Administración." },
-    { "id": "t22-f20", "pregunta": "¿Qué procedimiento persigue la agilización mediante vista oral?", "respuesta": "El procedimiento abreviado." }
+    {
+      "id": "t22-f01",
+      "pregunta": "¿Qué ley regula la jurisdicción contencioso-administrativa?",
+      "respuesta": "La Ley 29/1998, de 13 de julio, Reguladora de la Jurisdicción Contencioso-Administrativa (LJCA)."
+    },
+    {
+      "id": "t22-f02",
+      "pregunta": "¿Cómo se configura esta jurisdicción respecto de la Administración?",
+      "respuesta": "Como revisora de una actuación previa, sin poder crear derecho nuevo no contenido en el acto."
+    },
+    {
+      "id": "t22-f03",
+      "pregunta": "¿En qué artículo se delimita el ámbito del recurso?",
+      "respuesta": "En el artículo 1 de la LJCA."
+    },
+    {
+      "id": "t22-f04",
+      "pregunta": "¿Quién aprecia la falta de jurisdicción y con qué trámite?",
+      "respuesta": "Sus órganos, de oficio, previa audiencia de las partes y del Ministerio Fiscal por plazo común de 10 días."
+    },
+    {
+      "id": "t22-f05",
+      "pregunta": "¿En qué artículo se regula la legitimación?",
+      "respuesta": "En el artículo 19 de la LJCA."
+    },
+    {
+      "id": "t22-f06",
+      "pregunta": "¿Qué reglas rigen la representación ante órganos colegiados?",
+      "respuesta": "Procurador y abogado son obligatorios (ante unipersonales el procurador es potestativo)."
+    },
+    {
+      "id": "t22-f07",
+      "pregunta": "¿Contra qué actos es admisible el recurso (art. 25)?",
+      "respuesta": "Disposiciones generales, actos que pongan fin a la vía administrativa, la inactividad y la vía de hecho."
+    },
+    {
+      "id": "t22-f08",
+      "pregunta": "¿Qué es la declaración de lesividad (art. 43)?",
+      "respuesta": "El trámite previo por el que la Administración declara lesivo para el interés público un acto propio antes de impugnarlo."
+    },
+    {
+      "id": "t22-f09",
+      "pregunta": "¿Cuál es el plazo general para interponer el recurso?",
+      "respuesta": "Dos meses desde la publicación de la disposición o notificación del acto expreso (seis si es presunto)."
+    },
+    {
+      "id": "t22-f10",
+      "pregunta": "¿En qué plazo debe remitirse el expediente administrativo?",
+      "respuesta": "En el plazo improrrogable de 20 días."
+    },
+    {
+      "id": "t22-f11",
+      "pregunta": "¿Qué multa coercitiva cabe por no remitir el expediente?",
+      "respuesta": "De 300 a 1.200 euros, reiterada cada 20 días."
+    },
+    {
+      "id": "t22-f12",
+      "pregunta": "¿En qué plazo se formula la demanda tras recibir el expediente?",
+      "respuesta": "En el plazo de 20 días (art. 52)."
+    },
+    {
+      "id": "t22-f13",
+      "pregunta": "¿En qué plazo se contesta la demanda?",
+      "respuesta": "En el plazo de 20 días (art. 54), primero por la Administración."
+    },
+    {
+      "id": "t22-f14",
+      "pregunta": "¿Cuál es el plazo de práctica de la prueba?",
+      "respuesta": "30 días (art. 60)."
+    },
+    {
+      "id": "t22-f15",
+      "pregunta": "¿Cuándo habrá lugar a la celebración de la vista?",
+      "respuesta": "Cuando lo pidan las dos partes o el tribunal lo estime necesario."
+    },
+    {
+      "id": "t22-f16",
+      "pregunta": "¿Qué es la desviación de poder?",
+      "respuesta": "El ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento jurídico."
+    },
+    {
+      "id": "t22-f17",
+      "pregunta": "¿En qué plazo se dicta la sentencia?",
+      "respuesta": "En el plazo de 10 días desde que el pleito se declara concluso."
+    },
+    {
+      "id": "t22-f18",
+      "pregunta": "¿Cuáles son otros modos de terminación del procedimiento?",
+      "respuesta": "El desistimiento, el allanamiento, el reconocimiento de pretensiones y la conciliación."
+    },
+    {
+      "id": "t22-f19",
+      "pregunta": "¿En qué plazo puede deducirse recurso por inactividad?",
+      "respuesta": "Transcurridos tres meses desde la reclamación sin acuerdo con la Administración."
+    },
+    {
+      "id": "t22-f20",
+      "pregunta": "¿Qué procedimiento persigue la agilización mediante vista oral?",
+      "respuesta": "El procedimiento abreviado."
+    }
   ],
   "preguntas": [
-    { "id": "t22-q01", "enunciado": "La jurisdicción contencioso-administrativa se regula en la:", "opciones": ["Ley 29/1998", "Ley 36/2011", "Ley 1/2000"], "correcta": 0, "explicacion": "La LJCA es la Ley 29/1998, de 13 de julio.", "explicaciones": ["Correcto: Ley 29/1998 (LJCA).", "La Ley 36/2011 regula la jurisdicción social.", "La Ley 1/2000 es la Ley de Enjuiciamiento Civil."] },
-    { "id": "t22-q02", "enunciado": "Esta jurisdicción se configura como:", "opciones": ["Creadora de derecho nuevo", "Revisora de una actuación previa", "Consultiva"], "correcta": 1, "explicacion": "Es revisora de la actuación administrativa previa, sin crear derecho nuevo.", "explicaciones": ["No crea derecho nuevo no contenido en el acto.", "Correcto: revisora de una actuación previa.", "No tiene carácter consultivo."] },
-    { "id": "t22-q03", "enunciado": "La falta de jurisdicción se aprecia:", "opciones": ["De oficio, con audiencia de las partes y del Fiscal por 10 días", "Solo a instancia de parte", "Sin audiencia alguna"], "correcta": 0, "explicacion": "Se aprecia de oficio, previa audiencia de las partes y del Fiscal por plazo común de 10 días.", "explicaciones": ["Correcto: de oficio con audiencia por 10 días.", "No requiere necesariamente instancia de parte.", "Exige audiencia previa de las partes y del Fiscal."] },
-    { "id": "t22-q04", "enunciado": "Ante órganos colegiados, la representación y defensa exige:", "opciones": ["Procurador y abogado obligatorios", "Solo abogado", "Comparecencia personal"], "correcta": 0, "explicacion": "Ante colegiados procurador y abogado son obligatorios; ante unipersonales el procurador es potestativo.", "explicaciones": ["Correcto: procurador y abogado obligatorios.", "Solo abogado rige ante órganos unipersonales.", "La comparecencia personal no es la regla general."] },
-    { "id": "t22-q05", "enunciado": "El recurso es admisible contra (art. 25):", "opciones": ["Solo actos expresos", "Disposiciones generales, actos, inactividad y vía de hecho", "Solo reglamentos"], "correcta": 1, "explicacion": "El art. 25 admite el recurso contra disposiciones generales, actos, inactividad y vía de hecho.", "explicaciones": ["No se limita a los actos expresos.", "Correcto: disposiciones generales, actos, inactividad y vía de hecho.", "No se limita a los reglamentos."] },
-    { "id": "t22-q06", "enunciado": "La declaración de lesividad (art. 43) la realiza:", "opciones": ["El particular recurrente", "La Administración antes de impugnar un acto propio", "El Ministerio Fiscal"], "correcta": 1, "explicacion": "La Administración declara lesivo el acto propio antes de impugnarlo.", "explicaciones": ["No la realiza el particular.", "Correcto: la Administración respecto de actos propios.", "No corresponde al Ministerio Fiscal."] },
-    { "id": "t22-q07", "enunciado": "El plazo general para interponer el recurso contra acto expreso es de:", "opciones": ["Dos meses", "Seis meses", "Veinte días"], "correcta": 0, "explicacion": "Es de dos meses desde la notificación del acto expreso (seis si es presunto).", "explicaciones": ["Correcto: dos meses.", "Seis meses corresponde al acto presunto.", "Veinte días es el plazo en vía de hecho sin requerimiento."] },
-    { "id": "t22-q08", "enunciado": "El expediente administrativo debe remitirse en plazo improrrogable de:", "opciones": ["20 días", "10 días", "Un mes"], "correcta": 0, "explicacion": "El plazo de remisión es improrrogable de 20 días.", "explicaciones": ["Correcto: 20 días.", "10 días es el plazo de reiteración, no el inicial.", "No es un mes."] },
-    { "id": "t22-q09", "enunciado": "La demanda se formula, recibido el expediente, en plazo de:", "opciones": ["20 días", "10 días", "Dos meses"], "correcta": 0, "explicacion": "El art. 52 fija el plazo de 20 días para deducir la demanda.", "explicaciones": ["Correcto: 20 días.", "10 días corresponde a otros traslados.", "Dos meses es el plazo de interposición del recurso, no de la demanda."] },
-    { "id": "t22-q10", "enunciado": "El plazo de práctica de la prueba es de:", "opciones": ["30 días", "20 días", "10 días"], "correcta": 0, "explicacion": "El art. 60 fija el plazo de práctica de la prueba en 30 días.", "explicaciones": ["Correcto: 30 días.", "20 días es el plazo de demanda y contestación.", "10 días es el plazo de conclusiones."] },
-    { "id": "t22-q11", "enunciado": "La vista habrá lugar cuando:", "opciones": ["Lo pidan las dos partes o el tribunal lo estime necesario", "Lo pida solo el demandante", "Siempre, en todo caso"], "correcta": 0, "explicacion": "Procede cuando la pidan las dos partes o el tribunal lo estime necesario.", "explicaciones": ["Correcto: las dos partes o por necesidad apreciada por el tribunal.", "La sola petición del demandante no basta como regla.", "No es preceptiva en todo caso."] },
-    { "id": "t22-q12", "enunciado": "La desviación de poder es:", "opciones": ["El ejercicio de potestades para fines distintos de los fijados por el ordenamiento", "Un vicio de competencia", "Una causa de inadmisión"], "correcta": 0, "explicacion": "Es el ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento.", "explicaciones": ["Correcto: fines distintos de los fijados por el ordenamiento.", "No es propiamente un vicio de competencia.", "No es una causa de inadmisión, sino de estimación."] },
-    { "id": "t22-q13", "enunciado": "La sentencia se dicta en plazo de:", "opciones": ["10 días desde que el pleito es concluso", "20 días", "Un mes"], "correcta": 0, "explicacion": "Se dicta en plazo de 10 días desde que el pleito se declara concluso.", "explicaciones": ["Correcto: 10 días desde concluso.", "No es 20 días.", "No es un mes."] },
-    { "id": "t22-q14", "enunciado": "No es un modo de terminación del procedimiento:", "opciones": ["El allanamiento", "El desistimiento", "La cuestión prejudicial penal"], "correcta": 2, "explicacion": "Son modos de terminación el desistimiento, allanamiento, reconocimiento y conciliación.", "explicaciones": ["El allanamiento sí es un modo de terminación (art. 75).", "El desistimiento sí lo es (art. 74).", "Correcto: la cuestión prejudicial penal no es un modo de terminación."] },
-    { "id": "t22-q15", "enunciado": "Frente a la vía de hecho, si el requerimiento no se atiende en 10 días:", "opciones": ["Puede deducirse directamente recurso", "Debe esperarse seis meses", "No cabe recurso"], "correcta": 0, "explicacion": "El art. 30 permite deducir directamente recurso si el requerimiento no es atendido en 10 días.", "explicaciones": ["Correcto: puede deducirse directamente recurso.", "No es necesario esperar seis meses.", "Sí cabe recurso."] }
+    {
+      "id": "t22-q01",
+      "enunciado": "La jurisdicción contencioso-administrativa se regula en la:",
+      "opciones": [
+        "Ley 29/1998",
+        "Ley 36/2011",
+        "Ley 1/2000",
+        "Ley 39/2015"
+      ],
+      "explicacion": "La LJCA es la Ley 29/1998, de 13 de julio.",
+      "explicaciones": [
+        "Correcto: Ley 29/1998 (LJCA).",
+        "La Ley 36/2011 regula la jurisdicción social.",
+        "La Ley 1/2000 es la Ley de Enjuiciamiento Civil.",
+        "No es correcto. La LJCA es la Ley 29/1998, de 13 de julio."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q02",
+      "enunciado": "Esta jurisdicción se configura como:",
+      "opciones": [
+        "Creadora de derecho nuevo",
+        "Revisora de una actuación previa",
+        "Consultiva",
+        "Arbitral"
+      ],
+      "explicacion": "Es revisora de la actuación administrativa previa, sin crear derecho nuevo.",
+      "explicaciones": [
+        "No crea derecho nuevo no contenido en el acto.",
+        "Correcto: revisora de una actuación previa.",
+        "No tiene carácter consultivo.",
+        "No es correcto. Es revisora de la actuación administrativa previa, sin crear derecho nuevo."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t22-q03",
+      "enunciado": "La falta de jurisdicción se aprecia:",
+      "opciones": [
+        "De oficio, con audiencia de las partes y del Fiscal por 10 días",
+        "Solo a instancia de parte",
+        "Sin audiencia alguna",
+        "Solo en sentencia firme"
+      ],
+      "explicacion": "Se aprecia de oficio, previa audiencia de las partes y del Fiscal por plazo común de 10 días.",
+      "explicaciones": [
+        "Correcto: de oficio con audiencia por 10 días.",
+        "No requiere necesariamente instancia de parte.",
+        "Exige audiencia previa de las partes y del Fiscal.",
+        "No es correcto. Se aprecia de oficio, previa audiencia de las partes y del Fiscal por plazo común de 10 días."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q04",
+      "enunciado": "Ante órganos colegiados, la representación y defensa exige:",
+      "opciones": [
+        "Procurador y abogado obligatorios",
+        "Solo abogado",
+        "Comparecencia personal",
+        "Solo procurador"
+      ],
+      "explicacion": "Ante colegiados procurador y abogado son obligatorios; ante unipersonales el procurador es potestativo.",
+      "explicaciones": [
+        "Correcto: procurador y abogado obligatorios.",
+        "Solo abogado rige ante órganos unipersonales.",
+        "La comparecencia personal no es la regla general.",
+        "No es correcto. Ante colegiados procurador y abogado son obligatorios; ante unipersonales el procurador es potestativo."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q05",
+      "enunciado": "El recurso es admisible contra (art. 25):",
+      "opciones": [
+        "Solo actos expresos",
+        "Disposiciones generales, actos, inactividad y vía de hecho",
+        "Solo reglamentos",
+        "Solo contratos administrativos"
+      ],
+      "explicacion": "El art. 25 admite el recurso contra disposiciones generales, actos, inactividad y vía de hecho.",
+      "explicaciones": [
+        "No se limita a los actos expresos.",
+        "Correcto: disposiciones generales, actos, inactividad y vía de hecho.",
+        "No se limita a los reglamentos.",
+        "No es correcto. El art. 25 admite el recurso contra disposiciones generales, actos, inactividad y vía de hecho."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t22-q06",
+      "enunciado": "La declaración de lesividad (art. 43) la realiza:",
+      "opciones": [
+        "El particular recurrente",
+        "La Administración antes de impugnar un acto propio",
+        "El Ministerio Fiscal",
+        "El tribunal de oficio"
+      ],
+      "explicacion": "La Administración declara lesivo el acto propio antes de impugnarlo.",
+      "explicaciones": [
+        "No la realiza el particular.",
+        "Correcto: la Administración respecto de actos propios.",
+        "No corresponde al Ministerio Fiscal.",
+        "No es correcto. La Administración declara lesivo el acto propio antes de impugnarlo."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t22-q07",
+      "enunciado": "El plazo general para interponer el recurso contra acto expreso es de:",
+      "opciones": [
+        "Dos meses",
+        "Seis meses",
+        "Veinte días",
+        "Un mes"
+      ],
+      "explicacion": "Es de dos meses desde la notificación del acto expreso (seis si es presunto).",
+      "explicaciones": [
+        "Correcto: dos meses.",
+        "Seis meses corresponde al acto presunto.",
+        "Veinte días es el plazo en vía de hecho sin requerimiento.",
+        "No es correcto. Es de dos meses desde la notificación del acto expreso (seis si es presunto)."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q08",
+      "enunciado": "El expediente administrativo debe remitirse en plazo improrrogable de:",
+      "opciones": [
+        "20 días",
+        "10 días",
+        "Un mes",
+        "Dos meses"
+      ],
+      "explicacion": "El plazo de remisión es improrrogable de 20 días.",
+      "explicaciones": [
+        "Correcto: 20 días.",
+        "10 días es el plazo de reiteración, no el inicial.",
+        "No es un mes.",
+        "No es correcto. El plazo de remisión es improrrogable de 20 días."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q09",
+      "enunciado": "La demanda se formula, recibido el expediente, en plazo de:",
+      "opciones": [
+        "20 días",
+        "10 días",
+        "Dos meses",
+        "Un mes"
+      ],
+      "explicacion": "El art. 52 fija el plazo de 20 días para deducir la demanda.",
+      "explicaciones": [
+        "Correcto: 20 días.",
+        "10 días corresponde a otros traslados.",
+        "Dos meses es el plazo de interposición del recurso, no de la demanda.",
+        "No es correcto. El art. 52 fija el plazo de 20 días para deducir la demanda."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q10",
+      "enunciado": "El plazo de práctica de la prueba es de:",
+      "opciones": [
+        "30 días",
+        "20 días",
+        "10 días",
+        "Dos meses"
+      ],
+      "explicacion": "El art. 60 fija el plazo de práctica de la prueba en 30 días.",
+      "explicaciones": [
+        "Correcto: 30 días.",
+        "20 días es el plazo de demanda y contestación.",
+        "10 días es el plazo de conclusiones.",
+        "No es correcto. El art. 60 fija el plazo de práctica de la prueba en 30 días."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q11",
+      "enunciado": "La vista habrá lugar cuando:",
+      "opciones": [
+        "Lo pidan las dos partes o el tribunal lo estime necesario",
+        "Lo pida solo el demandante",
+        "Siempre, en todo caso",
+        "Lo acuerde el Ministerio Fiscal"
+      ],
+      "explicacion": "Procede cuando la pidan las dos partes o el tribunal lo estime necesario.",
+      "explicaciones": [
+        "Correcto: las dos partes o por necesidad apreciada por el tribunal.",
+        "La sola petición del demandante no basta como regla.",
+        "No es preceptiva en todo caso.",
+        "No es correcto. Procede cuando la pidan las dos partes o el tribunal lo estime necesario."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q12",
+      "enunciado": "La desviación de poder es:",
+      "opciones": [
+        "El ejercicio de potestades para fines distintos de los fijados por el ordenamiento",
+        "Un vicio de competencia",
+        "Una causa de inadmisión",
+        "La omisión del trámite de audiencia"
+      ],
+      "explicacion": "Es el ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento.",
+      "explicaciones": [
+        "Correcto: fines distintos de los fijados por el ordenamiento.",
+        "No es propiamente un vicio de competencia.",
+        "No es una causa de inadmisión, sino de estimación.",
+        "No es correcto. Es el ejercicio de potestades administrativas para fines distintos de los fijados por el ordenamiento."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q13",
+      "enunciado": "La sentencia se dicta en plazo de:",
+      "opciones": [
+        "10 días desde que el pleito es concluso",
+        "20 días",
+        "Un mes",
+        "5 días"
+      ],
+      "explicacion": "Se dicta en plazo de 10 días desde que el pleito se declara concluso.",
+      "explicaciones": [
+        "Correcto: 10 días desde concluso.",
+        "No es 20 días.",
+        "No es un mes.",
+        "No es correcto. Se dicta en plazo de 10 días desde que el pleito se declara concluso."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t22-q14",
+      "enunciado": "No es un modo de terminación del procedimiento:",
+      "opciones": [
+        "El allanamiento",
+        "El desistimiento",
+        "La cuestión prejudicial penal",
+        "La satisfacción extraprocesal"
+      ],
+      "explicacion": "Son modos de terminación el desistimiento, allanamiento, reconocimiento y conciliación.",
+      "explicaciones": [
+        "El allanamiento sí es un modo de terminación (art. 75).",
+        "El desistimiento sí lo es (art. 74).",
+        "Correcto: la cuestión prejudicial penal no es un modo de terminación.",
+        "No es correcto. Son modos de terminación el desistimiento, allanamiento, reconocimiento y conciliación."
+      ],
+      "respuestaCorrecta": 2
+    },
+    {
+      "id": "t22-q15",
+      "enunciado": "Frente a la vía de hecho, si el requerimiento no se atiende en 10 días:",
+      "opciones": [
+        "Puede deducirse directamente recurso",
+        "Debe esperarse seis meses",
+        "No cabe recurso",
+        "Debe formularse recurso de alzada"
+      ],
+      "explicacion": "El art. 30 permite deducir directamente recurso si el requerimiento no es atendido en 10 días.",
+      "explicaciones": [
+        "Correcto: puede deducirse directamente recurso.",
+        "No es necesario esperar seis meses.",
+        "Sí cabe recurso.",
+        "No es correcto. El art. 30 permite deducir directamente recurso si el requerimiento no es atendido en 10 días."
+      ],
+      "respuestaCorrecta": 0
+    }
   ]
 }

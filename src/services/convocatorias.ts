@@ -10,6 +10,7 @@ export interface Convocatoria {
   fuente: 'BOE' | 'BOC' | 'OFICIAL'
   boletinUrl: string
   etiquetaEnlace?: string
+  aviso?: string
   tituloBOE?: string
   fechaPublicacion?: string
 }

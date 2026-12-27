@@ -14,6 +14,14 @@ export function calcularDebilidades(
     .map(([id]) => Number(id))
 }
 
+/** Desde este acierto un tema ya no se presenta como débil (mismo corte que Estadísticas). */
+export const UMBRAL_DEBIL = 0.8
+
+export function puntosDebiles(rendimiento: Progreso['rendimientoPorTema'], limite = 5): number[] {
+  return calcularDebilidades(rendimiento, limite)
+    .filter(id => rendimiento[String(id)].aciertos / rendimiento[String(id)].total < UMBRAL_DEBIL)
+}
+
 // ── Total preguntas respondidas ─────────────────────────────
 export function totalPreguntasRespondidas(
   rendimiento: Progreso['rendimientoPorTema'],

@@ -256,7 +256,7 @@
     {
       "tipo": "mermaid",
       "titulo": "Estructura del tema",
-      "codigo": "graph LR\n  R[\"Principales delitos 1\"]\n  R --> G0[\"Código Penal\"]\n  G0 --> G0_0[\"Art. 138\"]\n  G0 --> G0_1[\"Art. 139\"]\n  G0 --> G0_2[\"Art. 140\"]\n  G0 --> G0_3[\"Art. 140 bis\"]\n  G0 --> G0_4[\"Art. 141\"]\n  G0 --> G0_5[\"Art. 142\"]\n  G0 --> G0_6[\"Art. 142 bis\"]\n  G0 --> G0_7[\"Art. 143\"]"
+      "codigo": "graph LR\n  R[\"Principales delitos 1\"]\n  R --> G0[\"Código Penal\"]\n  G0 --> G0_0[\"Arts. 138-143 bis · Del homicidio y sus formas\"]\n  G0 --> G0_1[\"Arts. 144-146 · Del aborto\"]\n  G0 --> G0_2[\"Arts. 147-156 quinquies · De las lesiones\"]\n  G0 --> G0_3[\"Arts. 163-168 · De las detenciones ilegales y secuestros\"]\n  G0 --> G0_4[\"Arts. 169-171 · De las amenazas\"]\n  G0 --> G0_5[\"Arts. 172-172 quater · De las coacciones\"]\n  G0 --> G0_6[\"Arts. 234-236 · De los hurtos\"]\n  G0 --> G0_7[\"Arts. 237-242 · De los robos\"]\n  G0 --> G0_8[\"Arts. 368-378 · De los delitos contra la salud pública\"]"
     }
   ],
   "mapaMental": {
@@ -277,56 +277,63 @@
       },
       {
         "id": "g0_0",
-        "texto": "Art. 138",
+        "texto": "Arts. 138-143 bis · Del homicidio y sus formas",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_1",
-        "texto": "Art. 139",
+        "texto": "Arts. 144-146 · Del aborto",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_2",
-        "texto": "Art. 140",
+        "texto": "Arts. 147-156 quinquies · De las lesiones",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_3",
-        "texto": "Art. 140 bis",
+        "texto": "Arts. 163-168 · De las detenciones ilegales y secuestros",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_4",
-        "texto": "Art. 141",
+        "texto": "Arts. 169-171 · De las amenazas",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_5",
-        "texto": "Art. 142",
+        "texto": "Arts. 172-172 quater · De las coacciones",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_6",
-        "texto": "Art. 142 bis",
+        "texto": "Arts. 234-236 · De los hurtos",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_7",
-        "texto": "Art. 143",
+        "texto": "Arts. 237-242 · De los robos",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_8",
+        "texto": "Arts. 368-378 · De los delitos contra la salud pública",
         "nivel": 2,
         "x": 0,
         "y": 0
@@ -368,6 +375,10 @@
       {
         "desde": "g0",
         "hasta": "g0_7"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_8"
       }
     ]
   },

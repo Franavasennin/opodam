@@ -14,7 +14,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
-import { cargarNorma, seleccionar } from './lib-boe.mjs'
+import { cargarNorma, rutas, seleccionar } from './lib-boe.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 let OUT = path.join(ROOT, 'src/data/topics/prisiones')
@@ -239,15 +239,43 @@ const titSeccion = (clave, b) => {
 
 // Esquema y mapa mental automáticos: estructura del tema (norma → artículos/apartados) a partir de las secciones.
 const limpia = (x, n = 55) => x.replace(/["\[\]{}()<>#;|]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, n)
-function estructura(titulo, secciones) {
+const recorta = (x, n = 75) => { const t = limpia(x, 999); return t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, '') + '…' }
+
+// Muchas leyes no titulan sus artículos: «Art. 1, Art. 2…» no enseña nada. En ese caso se agrupan por
+// títulos y capítulos oficiales (el nivel más fino que quepa) o, si no los hay, se cita cómo empiezan.
+const MAX_RAMAS = 10
+function ramas(secs) {
+  const sueltos = secs.filter(s => /^Art\. [\d-]+( \w+)?$/.test(s.h))
+  if (sueltos.length < secs.length / 2) return secs.slice(0, 8).map(s => limpia(s.h))
+  const n = s => s.h.replace(/^Art\. /, '')
+  const conInicio = s => sueltos.includes(s) ? recorta(`${s.h} · ${s.contenido.split('\n')[0].replace(/^1\.\s*/, '')}`) : recorta(s.h)
+  if (secs.length <= MAX_RAMAS) return secs.map(conInicio)
+  const fondo = Math.max(...secs.map(s => s.ruta.length))
+  let mejor = null
+  for (let d = 1; d <= fondo; d++) {
+    const gs = []
+    for (const s of secs) {
+      const clave = s.ruta.slice(0, d).join('|')
+      if (gs.at(-1)?.clave === clave) gs.at(-1).secs.push(s)
+      else gs.push({ clave, nombre: s.ruta.slice(0, d).at(-1), secs: [s] })
+    }
+    if (gs.length > 1 && (gs.length <= MAX_RAMAS || !mejor)) mejor = gs
+  }
+  if (!mejor) return secs.slice(0, MAX_RAMAS).map(conInicio)
+  const todas = mejor.flatMap(({ nombre, secs: g }) =>
+    !nombre ? g.map(conInicio) : recorta(`${g.length > 1 ? `Arts. ${n(g[0])}-${n(g.at(-1))}` : g[0].h} · ${nombre}`))
+  return todas.slice(0, MAX_RAMAS)
+}
+
+function estructura(titulo, secciones, rutaDe) {
   const grupos = new Map()
   for (const sec of secciones) {
     const [g, ...r] = sec.titulo.split(' · ')
     const h = r.join(' · ').replace(/^Art\. /, 'Art. ') || sec.titulo
     if (!grupos.has(g)) grupos.set(g, [])
-    grupos.get(g).push(h)
+    grupos.get(g).push({ h, contenido: sec.contenido, ruta: rutaDe.get(sec) ?? [] })
   }
-  const gs = [...grupos.entries()].slice(0, 8).map(([g, hs]) => [limpia(g, 40), hs.slice(0, 8).map(h => limpia(h))])
+  const gs = [...grupos.entries()].slice(0, 8).map(([g, hs]) => [limpia(g, 40), ramas(hs)])
   const raiz = limpia(titulo.split(/[.:]/)[0], 45)
   let code = 'graph LR\n  R["' + raiz + '"]'
   const nodos = [{ id: 'root', texto: raiz, nivel: 0, x: 0, y: 0 }], aristas = []
@@ -270,6 +298,7 @@ for (let n = 1; n <= temas.length; n++) {
   const origen = AGE?.ORIGEN[n] ?? [n]
   const reunir = async dir => (await Promise.all(origen.map(o => cargarModulo(dir, o)))).flatMap(x => x || [])
   const secciones = await reunir(MANUAL)
+  const rutaDe = new Map()
   for (const [clave, spec] of SEL[n] || []) {
     const nm = await norma(clave)
     if (spec.startsWith('#')) {
@@ -280,7 +309,12 @@ for (let n = 1; n <= temas.length; n++) {
     }
     const arts = seleccionar(nm, spec)
     if (!arts.length) fallo(n, `${clave} ${spec}: sin artículos`)
-    for (const b of arts) secciones.push({ titulo: titSeccion(clave, b), contenido: b.parrafos.join('\n') })
+    const rs = rutas(nm)
+    for (const b of arts) {
+      const sec = { titulo: titSeccion(clave, b), contenido: b.parrafos.join('\n') }
+      rutaDe.set(sec, rs.get(b))
+      secciones.push(sec)
+    }
   }
   if (!secciones.length) fallo(n, 'sin contenido (falta scripts/prisiones-manual/tema-NN.mjs)')
   const tuplas = await reunir(PREG)
@@ -291,7 +325,7 @@ for (let n = 1; n <= temas.length; n++) {
     titulo: t.titulo.replace(/\s+/g, ' ').replace('pen/a', 'pena').trim(),
     bloque: AGE ? 'general' : t.bloque,
     secciones,
-    ...estructura(t.titulo, secciones),
+    ...estructura(t.titulo, secciones, rutaDe),
     flashcards: flashcards(n, preguntas),
     preguntas,
   }

@@ -1,5 +1,5 @@
-import { describe, it, expect } from 'vitest'
-import { fusionar, decodificarVector, type Puntuado } from './retrieval'
+import { describe, it, expect, vi, afterEach } from 'vitest'
+import { fusionar, temasQueMencionan, decodificarVector, type Puntuado } from './retrieval'
 
 describe('decodificarVector', () => {
   it('base64 int8 → Float32 dividido por 127', () => {
@@ -24,5 +24,19 @@ describe('fusionar', () => {
     const lex: Puntuado[] = [{ i: 2, score: 5 }, { i: 3, score: 1 }]
     const r = fusionar(lex, [], 0.5, 0.5)
     expect(r[0].i).toBe(2)
+  })
+})
+
+describe('temasQueMencionan', () => {
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('busca al principio de palabra, sin tildes y sin repetir temas', async () => {
+    const chunks = [
+      { t: 9, ti: '', c: 'Roles de IAM y políticas' }, { t: 9, ti: '', c: 'IAM Identity Center' },
+      { t: 2, ti: '', c: 'Un diamante' }, { t: 4, ti: '', c: 'Autenticación (MFA)' },
+    ]
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => ({ chunks }) })))
+    expect(await temasQueMencionan('prueba', 'iam')).toEqual([9])
+    expect(await temasQueMencionan('prueba', 'autenticacion (')).toEqual([4])
   })
 })

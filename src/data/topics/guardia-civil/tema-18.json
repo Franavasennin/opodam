@@ -5,7 +5,7 @@
   "secciones": [
     {
       "titulo": "",
-      "contenido": "TOPOGRAFÍA: FUNDAMENTOS Y REPRESENTACIÓN DEL TERRENO\n\nCOORDENADAS GEOGRÁFICAS\n\nLa Tierra se localiza mediante una red de meridianos (círculos máximos que pasan por los polos, todos iguales entre sí; el meridiano origen es el de Greenwich, 0°) y paralelos (círculos perpendiculares a los meridianos; el mayor es el Ecuador, que divide la Tierra en hemisferio norte y sur). La latitud es la distancia angular entre un punto y el Ecuador (0° a 90° N o S); la longitud es la distancia angular respecto al meridiano de Greenwich (0° a 180° E o W). Los ángulos se miden en grados, minutos (1° = 60') y segundos (1' = 60'').\n\nORIENTACIÓN: ACIMUT, RUMBO Y DECLINACIÓN MAGNÉTICA\n\nEl acimut de una dirección entre dos puntos es el ángulo que forma esa dirección con el Norte geográfico (verdadero), medido en sentido horario. El rumbo es el mismo concepto pero medido respecto al Norte magnético, no al geográfico. La declinación magnética es la diferencia angular entre el Norte geográfico y el magnético en un punto dado; varía de un lugar a otro y con el tiempo (incremento anual), por lo que para pasar de acimut a rumbo (o viceversa) hay que sumar o restar la declinación magnética del lugar y fecha correspondientes. El acimut inverso (o contra-acimut) de una dirección es el de la dirección opuesta: se calcula sumando o restando 180° al acimut original.\n\nUNIDADES ANGULARES\n\nExisten tres sistemas de medida de ángulos, todos equivalentes para una vuelta completa: sistema sexagesimal (360°, cada grado en 60 minutos y cada minuto en 60 segundos), sistema centesimal (400 grados centesimales, división decimal en 100), y sistema milesimal (6.400 milésimas artilleras, el usado en tiro y artillería). Equivalencia: 360° = 400ᵍ = 6.400 milésimas = 2π radianes.\n\nESCALAS\n\nLa escala (E) es la relación constante entre una longitud medida en el plano (P) y su equivalente real en el terreno (T): E = P/T. Un plano a escala 1:1.000 significa que 1 cm en el plano equivale a 1.000 cm (10 m) en el terreno. A mayor denominador, menor detalle pero mayor superficie representada: un plano 1:25.000 representa más terreno que uno 1:1.000 en el mismo tamaño de hoja. Para calcular distancia real: distancia_terreno = distancia_plano × denominador_escala (con las unidades convertidas correctamente, por ejemplo cm en el plano a metros en el terreno dividiendo entre 100).\n\nPLANIMETRÍA, ALTIMETRÍA Y CURVAS DE NIVEL\n\nLa Topografía se divide en planimetría (proyección de cada punto del terreno sobre un plano horizontal, usada para mapas y planos) y altimetría o nivelación (determinación de las alturas respecto a un plano de referencia; en España, el nivel del mar en Alicante). Las curvas de nivel son líneas que unen puntos de igual altitud: se obtienen cortando el terreno con planos horizontales equidistantes (por ejemplo, cada 10 metros) y proyectando esa intersección sobre el plano horizontal. Cuanto más juntas están las curvas de nivel, mayor es la pendiente del terreno en esa zona."
+      "contenido": "TOPOGRAFÍA: FUNDAMENTOS Y REPRESENTACIÓN DEL TERRENO\n\nCOORDENADAS GEOGRÁFICAS\n\nLa Tierra se localiza mediante una red de meridianos (círculos máximos que pasan por los polos, todos iguales entre sí; el meridiano origen es el de Greenwich, 0°) y paralelos (círculos perpendiculares a los meridianos; el mayor es el Ecuador, que divide la Tierra en hemisferio norte y sur). La latitud es la distancia angular entre un punto y el Ecuador (0° a 90° N o S); la longitud es la distancia angular respecto al meridiano de Greenwich (0° a 180° E o W). Los ángulos se miden en grados, minutos (1° = 60') y segundos (1' = 60'').\n\nORIENTACIÓN: ACIMUT, RUMBO Y DECLINACIÓN MAGNÉTICA\n\nEl acimut de una dirección entre dos puntos es el ángulo que forma esa dirección con el Norte geográfico (verdadero), medido en sentido horario. El rumbo es el mismo concepto pero medido respecto al Norte magnético, no al geográfico. La declinación magnética es la diferencia angular entre el Norte geográfico y el magnético en un punto dado; varía de un lugar a otro y con el tiempo (incremento anual), por lo que para pasar de acimut a rumbo (o viceversa) hay que sumar o restar la declinación magnética del lugar y fecha correspondientes: si es oeste se suma al acimut para obtener el rumbo, y si es este se resta. El acimut inverso (o contra-acimut) de una dirección es el de la dirección opuesta: se calcula sumando o restando 180° al acimut original.\n\nUNIDADES ANGULARES\n\nExisten tres sistemas de medida de ángulos, todos equivalentes para una vuelta completa: sistema sexagesimal (360°, cada grado en 60 minutos y cada minuto en 60 segundos), sistema centesimal (400 grados centesimales, división decimal en 100), y sistema milesimal (6.400 milésimas artilleras, el usado en tiro y artillería). Equivalencia: 360° = 400ᵍ = 6.400 milésimas = 2π radianes.\n\nESCALAS\n\nLa escala (E) es la relación constante entre una longitud medida en el plano (P) y su equivalente real en el terreno (T): E = P/T. Un plano a escala 1:1.000 significa que 1 cm en el plano equivale a 1.000 cm (10 m) en el terreno. A mayor denominador, menor detalle pero mayor superficie representada: un plano 1:25.000 representa más terreno que uno 1:1.000 en el mismo tamaño de hoja. Para calcular distancia real: distancia_terreno = distancia_plano × denominador_escala (con las unidades convertidas correctamente, por ejemplo cm en el plano a metros en el terreno dividiendo entre 100).\n\nPLANIMETRÍA, ALTIMETRÍA Y CURVAS DE NIVEL\n\nLa Topografía se divide en planimetría (proyección de cada punto del terreno sobre un plano horizontal, usada para mapas y planos) y altimetría o nivelación (determinación de las alturas respecto a un plano de referencia; en España, el nivel del mar en Alicante). Las curvas de nivel son líneas que unen puntos de igual altitud: se obtienen cortando el terreno con planos horizontales equidistantes (por ejemplo, cada 10 metros) y proyectando esa intersección sobre el plano horizontal. Cuanto más juntas están las curvas de nivel, mayor es la pendiente del terreno en esa zona."
     }
   ],
   "esquemas": [
@@ -63,580 +63,524 @@
   ],
   "preguntas": [
     {
-      "id": "p18-01",
-      "enunciado": "¿Qué representa la diferencia angular entre el meridiano de Greenwich y el meridiano que pasa por un punto determinado en la superficie terrestre?",
+      "id": "p18-R01",
+      "dificultad": "normal",
+      "enunciado": "En un mapa a escala 1:50.000, 1 cm equivale en el terreno a:",
       "opciones": [
-        "a) La latitud del punto.",
-        "b) La longitud del punto.",
-        "c) La altitud del punto.",
-        "d) La declinación magnética del punto."
+        "5 km",
+        "5.000 m",
+        "500 m",
+        "50 m"
       ],
-      "respuestaCorrecta": 1,
-      "explicacion": "La longitud de un punto se define como la distancia angular respecto al meridiano de Greenwich (0°), por lo que la diferencia angular entre este meridiano y el que pasa por el punto en cuestión corresponde a la **longitud del punto** según el sistema de coordenadas geográficas."
+      "respuestaCorrecta": 2,
+      "explicacion": "1 cm × 50.000 = 50.000 cm = 500 m."
     },
     {
-      "id": "p18-02",
-      "enunciado": "Si un plano tiene una escala de 1:5.000, ¿qué distancia real (en metros) corresponde a 2 centímetros medidos en el plano?",
+      "id": "p18-R02",
+      "dificultad": "normal",
+      "enunciado": "En un mapa a escala 1:25.000, dos puntos separados 8 cm distan en el terreno:",
       "opciones": [
-        "a) 10 metros",
-        "b) 50 metros",
-        "c) 100 metros",
-        "d) 200 metros"
+        "20 km",
+        "2 km",
+        "200 m",
+        "3,2 km"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "8 cm × 25.000 = 200.000 cm = 2.000 m."
+    },
+    {
+      "id": "p18-R03",
+      "dificultad": "normal",
+      "enunciado": "Una pista de 500 m, dibujada a escala 1:2.000, mide en el plano:",
+      "opciones": [
+        "250 cm",
+        "25 cm",
+        "2,5 cm",
+        "10 cm"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "50.000 cm : 2.000 = 25 cm."
+    },
+    {
+      "id": "p18-R04",
+      "dificultad": "normal",
+      "enunciado": "Dos cruces distan 3 km y en el mapa están a 6 cm. ¿Cuál es la escala?",
+      "opciones": [
+        "1:50.000",
+        "1:5.000",
+        "1:18.000",
+        "1:20.000"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La escala 1:5.000 indica que 1 cm en el plano equivale a 5.000 cm en el terreno. Para convertir a metros, dividimos entre 100: 5.000 cm = 50 m. Por lo tanto, 2 cm en el plano corresponden a **100 metros** en el terreno (2 × 50)."
+      "explicacion": "300.000 cm : 6 cm = 50.000."
     },
     {
-      "id": "p18-03",
-      "enunciado": "¿Qué sistema de medida angular se utiliza específicamente en aplicaciones de tiro y artillería?",
-      "opciones": [
-        "a) Sistema sexagesimal (grados, minutos, segundos).",
-        "b) Sistema centesimal (grados centesimales).",
-        "c) Sistema milesimal (milésimas artilleras).",
-        "d) Sistema radianes."
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "El **sistema milesimal** (6.400 milésimas artilleras) es el empleado en tiro y artillería, como se menciona en el temario, mientras que los otros sistemas son de uso general (sexagesimal y centesimal) o matemático (radianes)."
-    },
-    {
-      "id": "p18-04",
-      "enunciado": "Si se mide un acimut de 30° desde el Norte geográfico hacia un punto, ¿cuál sería el acimut inverso (contra-acimut) de esa dirección?",
-      "opciones": [
-        "a) 60°",
-        "b) 120°",
-        "c) 210°",
-        "d) 330°"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "El acimut inverso se calcula sumando 180° al acimut original: 30° + 180° = **210°**. Este valor indica la dirección opuesta desde el Norte geográfico."
-    },
-    {
-      "id": "p18-05",
-      "enunciado": "¿Qué tipo de líneas en un mapa topográfico conectan puntos que tienen la misma altitud respecto a un plano de referencia?",
-      "opciones": [
-        "a) Líneas de pendiente.",
-        "b) Curvas de nivel.",
-        "c) Isobaras.",
-        "d) Meridianos."
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Las **curvas de nivel** son líneas que unen puntos de igual altitud en un mapa topográfico, obtenidas al cortar el terreno con planos horizontales equidistantes, como se describe en el temario."
-    },
-    {
-      "id": "p18-06",
-      "enunciado": "En el sistema sexagesimal, ¿a cuántos segundos equivalen 30 minutos?",
-      "opciones": [
-        "a) 1.200 segundos",
-        "b) 1.800 segundos",
-        "c) 3.600 segundos",
-        "d) 60 segundos"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "En el sistema sexagesimal, 1 grado = 60 minutos y 1 minuto = 60 segundos. Por lo tanto, 30 minutos equivalen a 30 × 60 = **1.800 segundos**."
-    },
-    {
-      "id": "p18-07",
-      "enunciado": "Si la declinación magnética en una zona es de 5° oeste, ¿qué operación matemática se debe realizar para convertir un acimut (Norte geográfico) a rumbo (Norte magnético)?",
-      "opciones": [
-        "a) Sumar 5° al acimut.",
-        "b) Restar 5° al acimut.",
-        "c) Multiplicar el acimut por 5°.",
-        "d) Dividir el acimut entre 5°."
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Para convertir un acimut (medido respecto al Norte geográfico) a rumbo (medido respecto al Norte magnético), se **resta** la declinación magnética si esta es oeste (o se suma si es este), según el temario. En este caso, se resta 5°."
-    },
-    {
-      "id": "p18-08",
-      "enunciado": "¿Qué indica la distancia entre dos curvas de nivel consecutivas en un mapa topográfico?",
-      "opciones": [
-        "a) La altitud absoluta del terreno.",
-        "b) La pendiente del terreno.",
-        "c) La orientación del terreno.",
-        "d) La declinación magnética local."
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "La distancia entre curvas de nivel equidistantes refleja la **pendiente del terreno**: cuanto más juntas estén las curvas, mayor será la pendiente (terreno más empinado). Esto se explica en el temario sobre altimetría y curvas de nivel."
-    },
-    {
-      "id": "p18-09",
-      "enunciado": "Si un punto tiene coordenadas geográficas de 40° 30’ N de latitud y 3° 45’ W de longitud, ¿qué meridiano pasa por este punto?",
-      "opciones": [
-        "El meridiano de Greenwich (0°)",
-        "El meridiano 3° 45’ Este",
-        "El meridiano 3° 45’ Oeste",
-        "El paralelo 40° 30’ Norte"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "La longitud indica la distancia angular respecto al meridiano de Greenwich. Un valor de 3° 45’ W significa que el punto se encuentra **3° 45’ al oeste del meridiano de Greenwich**, por lo que el meridiano que pasa por él es el **3° 45’ Oeste**."
-    },
-    {
-      "id": "p18-10",
-      "enunciado": "En el sistema centesimal, ¿a cuántos grados centesimales equivalen 90° del sistema sexagesimal?",
-      "opciones": [
-        "100ᵍ",
-        "200ᵍ",
-        "300ᵍ",
-        "400ᵍ"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "El sistema centesimal divide la circunferencia en **400 grados centesimales** (en lugar de 360°). Por lo tanto, 90° sexagesimales equivalen a **100ᵍ centesimales** (90° × (400ᵍ/360°))."
-    },
-    {
-      "id": "p18-11",
-      "enunciado": "¿Qué tipo de escala se utiliza comúnmente en planos topográficos de detalle urbano, donde se requiere representar con precisión pequeñas áreas?",
+      "id": "p18-R05",
+      "dificultad": "normal",
+      "enunciado": "¿Cuál de estas escalas es mayor (más detalle)?",
       "opciones": [
         "1:5.000",
         "1:25.000",
-        "1:100.000",
-        "1:500"
+        "1:200.000",
+        "1:50.000"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Cuanto menor es el denominador, mayor es la escala."
+    },
+    {
+      "id": "p18-R06",
+      "dificultad": "normal",
+      "enunciado": "¿Qué es una escala gráfica?",
+      "opciones": [
+        "La relación entre dos curvas de nivel",
+        "El ángulo entre dos nortes",
+        "Un segmento dividido que representa distancias reales",
+        "Un quebrado de numerador 1"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Permite medir directamente y sigue siendo válida al ampliar o reducir el mapa."
+    },
+    {
+      "id": "p18-R07",
+      "dificultad": "normal",
+      "enunciado": "¿Qué une una curva de nivel?",
+      "opciones": [
+        "Puntos con la misma declinación",
+        "Puntos de igual altitud",
+        "Puntos de igual temperatura",
+        "Puntos de igual pendiente"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Resulta de cortar el terreno con un plano horizontal."
+    },
+    {
+      "id": "p18-R08",
+      "dificultad": "normal",
+      "enunciado": "¿Qué es la equidistancia?",
+      "opciones": [
+        "La distancia horizontal entre dos curvas",
+        "La diferencia de altitud entre dos curvas consecutivas",
+        "La distancia entre dos meridianos",
+        "La longitud de una curva maestra"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Es constante en todo el mapa y figura en su margen."
+    },
+    {
+      "id": "p18-R09",
+      "dificultad": "normal",
+      "enunciado": "Si las curvas de nivel están muy juntas, el terreno es:",
+      "opciones": [
+        "Una meseta",
+        "Un collado",
+        "Llano",
+        "De fuerte pendiente"
       ],
       "respuestaCorrecta": 3,
-      "explicacion": "Las escalas con **denominador pequeño** (como 1:500) permiten mayor detalle en áreas reducidas, ideales para planos urbanos. A mayor escala (menor denominador), más precisión en la representación del terreno."
+      "explicacion": "Se gana mucha altura en poca distancia horizontal."
     },
     {
-      "id": "p18-12",
-      "enunciado": "Si se observa que las curvas de nivel en una zona están separadas por intervalos de 5 metros y están muy juntas entre sí, ¿qué tipo de terreno se representa?",
+      "id": "p18-R10",
+      "dificultad": "normal",
+      "enunciado": "¿Qué son las curvas maestras o directoras?",
       "opciones": [
-        "Terreno plano",
-        "Terreno con pendiente suave",
-        "Terreno con fuerte pendiente",
-        "Terreno con valles profundos"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "La distancia entre curvas de nivel indica la **pendiente del terreno**: cuánto más juntas estén (a igual intervalo altimétrico), mayor será la pendiente. En este caso, las curvas a **5 metros de intervalo y muy juntas** sugieren un **terreno con fuerte pendiente**."
-    },
-    {
-      "id": "p18-13",
-      "enunciado": "¿Qué sistema de coordenadas geográficas permite localizar un punto en la superficie terrestre mediante dos valores angulares: latitud y longitud?",
-      "opciones": [
-        "Sistema UTM (Universal Transverse Mercator)",
-        "Sistema de coordenadas polares",
-        "Sistema de coordenadas geográficas (latitud-longitud)",
-        "Sistema de proyección cilíndrica de Mercator"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "El **sistema de coordenadas geográficas** utiliza **latitud** (distancia angular respecto al Ecuador) y **longitud** (distancia angular respecto al meridiano de Greenwich) para ubicar cualquier punto en la Tierra sobre una superficie esférica."
-    },
-    {
-      "id": "p18-14",
-      "enunciado": "Si en un mapa se representan curvas de nivel con un intervalo de 10 metros y una de ellas está etiquetada con 150 metros, ¿qué altitud tendrá la curva de nivel siguiente (la más cercana y superior)?",
-      "opciones": [
-        "140 metros",
-        "160 metros",
-        "155 metros",
-        "170 metros"
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Las curvas de nivel se dibujan con **intervalos equidistantes** (en este caso, 10 metros). Si una curva está a 150 metros, la siguiente (superior) estará a **150 + 10 = 160 metros** de altitud."
-    },
-    {
-      "id": "p18-15",
-      "enunciado": "Si un punto tiene coordenadas geográficas de 23° 15’ S de latitud, ¿en qué hemisferio se encuentra?",
-      "opciones": [
-        "a) Hemisferio Norte y Este",
-        "b) Hemisferio Sur y Este",
-        "c) Hemisferio Norte y Oeste",
-        "d) Hemisferio Sur y Oeste"
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "La latitud negativa (23° 15’ S) indica que el punto se ubica en el **hemisferio sur**. El signo de la latitud determina el hemisferio respecto al Ecuador (0°), mientras que la longitud (no especificada aquí) determinaría el Este u Oeste. El temario destaca que la latitud mide la distancia angular desde el Ecuador hacia el Norte o Sur."
-    },
-    {
-      "id": "p18-16",
-      "enunciado": "¿Qué representa gráficamente la distancia entre dos paralelos consecutivos en un mapa topográfico, asumiendo una escala constante?",
-      "opciones": [
-        "a) La diferencia de longitud entre dos meridianos",
-        "b) La variación de altitud entre dos curvas de nivel",
-        "c) La distancia horizontal real entre dos líneas de latitud igual",
-        "d) La pendiente del terreno en esa zona"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "Los paralelos son círculos de latitud constante y su separación en un mapa **refleja la distancia horizontal real** entre ellos (ej: de 23° N a 24° N). Esto se relaciona con la planimetría, donde se proyectan puntos sobre un plano horizontal, ignorando la curvatura terrestre en escalas pequeñas. La opción correcta no confunde con altitud (altimetría) ni con meridianos (longitud)."
-    },
-    {
-      "id": "p18-17",
-      "enunciado": "En el sistema milesimal (usado en artillería), ¿a cuántas milésimas artilleras equivalen 90° del sistema sexagesimal?",
-      "opciones": [
-        "a) 1.600 milésimas",
-        "b) 2.400 milésimas",
-        "c) 3.200 milésimas",
-        "d) 6.400 milésimas"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "El sistema milesimal divide la circunferencia en 6.400 milésimas (6400 = 6.400), donde 360° sexagesimales equivalen a 6.400 milésimas. Por tanto, 90° = (90/360) × 6.400 = 1.600 milésimas. Esto se deriva de la equivalencia total mencionada en el temario: *360° = 6.400 milésimas*."
-    },
-    {
-      "id": "p18-18",
-      "enunciado": "¿Qué tipo de escala se utiliza en un plano topográfico donde se desea representar un terreno de 1 km² con una hoja de 50 cm × 50 cm?",
-      "opciones": [
-        "a) Escala pequeña (ej: 1:5.000)",
-        "b) Escala media (ej: 1:25.000)",
-        "c) Escala grande (ej: 1:1.000)",
-        "d) Escala numérica (ej: 1/50.000)"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "Para representar **1 km²** (100.000 m²) en una hoja de 50 cm × 50 cm (0.25 m²), la escala debe ser **grande** (alto detalle). Una escala como 1:1.000 permite cubrir áreas pequeñas con precisión, mientras que escalas pequeñas (ej: 1:25.000) representan extensiones mayores pero con menos detalle. El temario enfatiza que *a mayor denominador, menor detalle pero mayor superficie representada*."
-    },
-    {
-      "id": "p18-19",
-      "enunciado": "Si en un mapa topográfico las curvas de nivel están etiquetadas con alturas de 100 m, 105 m, 110 m, etc., y una de ellas está interrumpida por un río, ¿qué símbolo adicional se utiliza para representar esta interrupción?",
-      "opciones": [
-        "a) Una línea discontinua en la curva de nivel",
-        "b) Un triángulo apuntando hacia el río",
-        "c) Una letra 'R' dentro de un círculo",
-        "d) Una flecha que cruza la curva de nivel"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "Las curvas de nivel **no pueden cruzarse**, pero si una es interrumpida por un obstáculo como un río, se representa con una **línea discontinua** en el tramo afectado. Esto es parte de la convencionalización en altimetría para indicar que la curva continúa más allá del obstáculo. El temario subraya que las curvas de nivel son líneas cerradas que conectan puntos de igual altitud."
-    },
-    {
-      "id": "p18-20",
-      "enunciado": "¿Qué relación existe entre el intervalo de las curvas de nivel y la pendiente del terreno en una zona donde las curvas están separadas por 20 metros verticales y 400 metros horizontales?",
-      "opciones": [
-        "a) Pendiente del 5% (5‰)",
-        "b) Pendiente del 25% (25‰)",
-        "c) Pendiente del 50% (50‰)",
-        "d) Pendiente del 100% (100‰)"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "La pendiente se calcula como la relación entre la **diferencia de altitud** (20 m) y la **distancia horizontal** (400 m): *pendiente = (20/400) × 100 = 5%*. En topografía, esto se expresa también en milésimas (5‰). El temario vincula la densidad de curvas de nivel con la pendiente: *cuanto más juntas, mayor pendiente*."
-    },
-    {
-      "id": "p18-21",
-      "enunciado": "Si se observa que las curvas de nivel en un mapa topográfico están **equidistantes pero con forma cerrada y sin interrupciones**, ¿qué tipo de terreno representa este patrón?",
-      "opciones": [
-        "a) Laderas con pendiente constante",
-        "b) Una colina o cerro aislado",
-        "c) Una zona plana con ligera inclinación",
-        "d) Un valle estrecho entre dos montañas"
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Curvas de nivel cerradas y sin interrupciones indican un **relieve positivo** (como una colina o cerro), donde el terreno asciende en todas direcciones desde un punto central. El temario describe que las curvas de nivel son líneas que unen puntos de igual altitud, y su forma cerrada refleja un punto alto."
-    },
-    {
-      "id": "p18-22",
-      "enunciado": "¿Qué relación existe entre el **intervalo de las curvas de nivel** y la **precisión altimétrica** en un mapa topográfico donde se representan alturas con un intervalo de **2 metros**?",
-      "opciones": [
-        "a) Cuanto menor sea el intervalo, menor será la precisión en la representación de alturas",
-        "b) El intervalo no afecta a la precisión, solo a la cantidad de curvas dibujadas",
-        "c) Un intervalo de 2 metros garantiza que todas las alturas menores a 1 metro no se representen",
-        "d) El intervalo de 2 metros permite distinguir variaciones de altitud menores a 1 metro con exactitud"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "El temario menciona que las curvas de nivel se obtienen con planos horizontales **equidistantes**, y su intervalo define la resolución altimétrica. **Un intervalo menor (ej. 2 m) aumenta la precisión** para representar variaciones de altitud, permitiendo detectar cambios más sutiles en el terreno."
-    },
-    {
-      "id": "p18-23",
-      "enunciado": "Si se desea representar un terreno de **500 metros de ancho** en un plano con una escala de **1:2.000**, ¿cuántos centímetros medirán en el plano esos 500 metros?",
-      "opciones": [
-        "a) 2,5 cm",
-        "b) 5 cm",
-        "c) 25 cm",
-        "d) 250 cm"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "La escala **1:2.000** significa que **1 cm en el plano = 2.000 cm (20 m) en el terreno**. Para 500 m (50.000 cm), la distancia en el plano será **50.000 cm / 2.000 = 25 cm**. El temario explica que la escala es la relación **P/T**, donde **P = T / denominador_escala** (con unidades coherentes)."
-    },
-    {
-      "id": "p18-24",
-      "enunciado": "¿Qué diferencia existe entre el **acimut de una dirección** (medido desde el Norte geográfico) y el **rumbo de la misma dirección** (medido desde el Norte magnético), cuando la declinación magnética en la zona es de **3° oeste**?",
-      "opciones": [
-        "a) El rumbo se calcula sumando 3° al acimut",
-        "b) El rumbo se calcula restando 3° al acimut",
-        "c) El acimut se calcula sumando 3° al rumbo",
-        "d) El rumbo se calcula multiplicando el acimut por 0,97 (aproximación)"
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "El temario explica que la **declinación magnética es la diferencia angular entre el Norte geográfico y el magnético**. Si el Norte magnético está **3° al oeste** del geográfico, para pasar de **acimut (Norte geográfico) a rumbo (Norte magnético)**, se **resta la declinación** (3°) al acimut. Esto se debe a que el rumbo apunta hacia el Norte magnético, que está desplazado hacia el oeste."
-    },
-    {
-      "id": "p18-25",
-      "enunciado": "¿Qué valor en grados centesimales (⁰ᵍ) equivale a **180°** del sistema sexagesimal?",
-      "opciones": [
-        "a) 100⁰ᵍ",
-        "b) 200⁰ᵍ",
-        "c) 300⁰ᵍ",
-        "d) 400⁰ᵍ"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "El sistema centesimal divide la circunferencia en **400⁰ᵍ** (en lugar de 360°). Por tanto, **180° sexagesimales = (180/360) × 400⁰ᵍ = 100⁰ᵍ**, según la equivalencia entre sistemas angulares mencionada en el temario."
-    },
-    {
-      "id": "p18-26",
-      "enunciado": "¿Qué tipo de escala se utiliza típicamente en un **plano topográfico de detalle urbano** donde se requiere representar con precisión áreas de **100 metros cuadrados** en una hoja de **50 cm × 50 cm**?",
-      "opciones": [
-        "a) Escala pequeña (ej. 1:10.000)",
-        "b) Escala media (ej. 1:2.000)",
-        "c) Escala grande (ej. 1:500)",
-        "d) Escala muy pequeña (ej. 1:50.000)"
-      ],
-      "respuestaCorrecta": 2,
-      "explicacion": "Para representar áreas pequeñas con **alta precisión** (como en urbanismo), se usan **escalas grandes** (denominador pequeño), como **1:500**, que permite detallar elementos de menos de 1 metro en el terreno. Las escalas pequeñas (ej. 1:10.000) son insuficientes para este nivel de detalle."
-    },
-    {
-      "id": "p18-27",
-      "enunciado": "¿Qué representa gráficamente la **distancia horizontal entre dos curvas de nivel consecutivas** en un mapa topográfico, **cuando el intervalo altimétrico es de 10 metros** y la escala del mapa es 1:2.500?",
-      "opciones": [
-        "a) La pendiente media del terreno entre ambas curvas",
-        "b) La altitud exacta del punto medio entre las curvas",
-        "c) La distancia real en el terreno entre los puntos de igual altitud",
-        "d) La diferencia de altitud entre las dos curvas"
+        "Las que delimitan los cursos de agua",
+        "Las que marcan el norte magnético",
+        "Las que unen los vértices geodésicos",
+        "Las que se dibujan más gruesas cada cierto número de curvas y llevan la cota"
       ],
       "respuestaCorrecta": 3,
-      "explicacion": "La distancia **horizontal** entre curvas de nivel consecutivas (con intervalo de 10 m) **no representa directamente la pendiente** (opción a), ni la altitud exacta (opción b), sino que **refleja la diferencia de altitud entre ambas curvas**, que es el **intervalo de las curvas de nivel** (10 m en este caso). La opción c describe una distancia real, pero esta no es lo que representa gráficamente la separación en el mapa; es el **intervalo altimétrico** lo que define la diferencia de altitud entre curvas."
+      "explicacion": "Facilitan la lectura; suelen ser una de cada cinco."
     },
     {
-      "id": "p18-28",
-      "enunciado": "¿Qué valor en **milésimas artilleras** (sistema milesimal) equivale a **270°** del sistema sexagesimal?",
+      "id": "p18-R11",
+      "dificultad": "normal",
+      "enunciado": "En una vaguada, la curva de nivel:",
       "opciones": [
-        "a) 1.600 milésimas",
-        "b) 4.800 milésimas",
-        "c) 3.200 milésimas",
-        "d) 1.200 milésimas"
+        "Presenta el entrante hacia las cotas más altas",
+        "Presenta el entrante hacia las cotas más bajas",
+        "Es siempre recta",
+        "Se cruza con la siguiente"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La equivalencia es **360° = 6.400 milésimas artilleras**. Por tanto, **270° × (6.400 / 360) = 4.800 milésimas**. Sin embargo, **270° = 3/4 de 360°**, y **6.400 × (3/4) = 4.800 milésimas**. *Nota: La opción correcta es **a) 1.600 milésimas** solo si se considera un error en el cálculo previo; el correcto es **4.800 milésimas** (opción b).* **Corrección:** La opción correcta es **b) 4.800 milésimas** (270° × 6400/360 = 4800)."
+      "explicacion": "En la vaguada el vértice apunta hacia arriba, y en la divisoria, hacia abajo."
     },
     {
-      "id": "p18-29",
-      "enunciado": "Si en un mapa topográfico las curvas de nivel tienen un **intervalo de 1 metro** y una está etiquetada con **150 m**, ¿qué altitud tendrá la curva de nivel **inmediatamente superior**?",
+      "id": "p18-R12",
+      "dificultad": "normal",
+      "enunciado": "Unas curvas cerradas cuyas cotas aumentan hacia el interior representan:",
       "opciones": [
-        "a) 151 m",
-        "b) 152 m",
-        "c) **151 m** (intervalo de 1 m)",
-        "d) 149 m"
+        "Una elevación",
+        "Una vaguada",
+        "Un collado",
+        "Una hoya o depresión"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Si las cotas disminuyeran hacia dentro, sería una depresión."
+    },
+    {
+      "id": "p18-R13",
+      "dificultad": "normal",
+      "enunciado": "¿Qué es un collado o puerto?",
+      "opciones": [
+        "La unión de dos ríos",
+        "El punto de paso más bajo entre dos elevaciones",
+        "El fondo de una hoya",
+        "La cima de una montaña"
+      ],
+      "respuestaCorrecta": 1,
+      "explicacion": "Se reconoce por dos series de curvas cerradas enfrentadas."
+    },
+    {
+      "id": "p18-R14",
+      "dificultad": "normal",
+      "enunciado": "Un desnivel de 20 m en 400 m de distancia horizontal supone una pendiente del:",
+      "opciones": [
+        "0,5 %",
+        "50 %",
+        "5 %",
+        "20 %"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "El **intervalo de las curvas de nivel** es la diferencia de altitud entre dos curvas consecutivas. Si el intervalo es **1 metro** y una curva está en **150 m**, la siguiente curva (superior) tendrá **150 m + 1 m = 151 m**."
+      "explicacion": "20 : 400 = 0,05, es decir, un 5 %."
     },
     {
-      "id": "p18-30",
-      "enunciado": "Si un punto tiene coordenadas geográficas de 25° 30’ S de latitud, ¿en qué hemisferio se encuentra este punto y qué representa el valor de la latitud en términos de distancia angular respecto al Ecuador?",
+      "id": "p18-R15",
+      "dificultad": "normal",
+      "enunciado": "Entre dos puntos hay 8 intervalos de curvas con equidistancia de 10 m. ¿Cuál es el desnivel?",
       "opciones": [
-        "a) Hemisferio Norte, 25° 30’ al norte del Ecuador",
-        "b) Hemisferio Sur, 25° 30’ al sur del Ecuador",
-        "c) Hemisferio Este, 25° 30’ al este del Ecuador",
-        "d) Hemisferio Oeste, 25° 30’ al oeste del Ecuador"
+        "80 m",
+        "800 m",
+        "18 m",
+        "8 m"
       ],
-      "respuestaCorrecta": 1,
-      "explicacion": "El punto se encuentra en el **hemisferio sur**, ya que la latitud es sur (S). La latitud de 25° 30’ representa la **distancia angular medida desde el Ecuador hacia el sur**, según el sistema de coordenadas geográficas descrito en el temario."
+      "respuestaCorrecta": 0,
+      "explicacion": "8 intervalos × 10 m."
     },
     {
-      "id": "p18-31",
-      "enunciado": "¿Qué relación existe entre el intervalo de las curvas de nivel (ej. 5 metros) y la **representación gráfica de la pendiente** en un mapa topográfico donde las curvas están muy juntas en una zona?",
+      "id": "p18-R16",
+      "dificultad": "normal",
+      "enunciado": "La latitud se mide desde:",
       "opciones": [
-        "a) Las curvas muy juntas indican un terreno plano y horizontal",
-        "b) Las curvas muy juntas indican un terreno con pendiente suave y constante",
-        "c) Las curvas muy juntas indican un terreno con **pendiente pronunciada** (mayor cambio de altitud en menor distancia horizontal)",
-        "d) Las curvas muy juntas indican la presencia de un accidente geográfico como un valle"
+        "El ecuador",
+        "El trópico de Cáncer",
+        "El Polo Norte",
+        "El meridiano de Greenwich"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Va de 0° a 90°, norte o sur."
+    },
+    {
+      "id": "p18-R17",
+      "dificultad": "normal",
+      "enunciado": "La longitud geográfica se mide desde:",
+      "opciones": [
+        "El meridiano de Greenwich",
+        "El ecuador",
+        "El meridiano 180",
+        "El norte magnético"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Va de 0° a 180°, este u oeste."
+    },
+    {
+      "id": "p18-R18",
+      "dificultad": "normal",
+      "enunciado": "Un punto con latitud 23° 15' S está en:",
+      "opciones": [
+        "El hemisferio norte",
+        "El hemisferio este",
+        "El hemisferio sur",
+        "El círculo polar antártico"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "La proximidad de las curvas de nivel refleja una **pendiente pronunciada**, ya que el mismo intervalo altimétrico (ej. 5 m) se recorre en menor distancia horizontal. Esto se debe a que la **altimetría** (variación vertical) es mayor respecto a la **planimetría** (distancia horizontal), según el concepto de curvas de nivel en el temario."
+      "explicacion": "La S indica latitud sur; la latitud nada dice del este o el oeste."
     },
     {
-      "id": "p18-32",
-      "enunciado": "Si un plano topográfico tiene una escala de **1:10.000** y en él se miden **3 centímetros** entre dos puntos, ¿qué distancia real (en metros) separa a esos dos puntos en el terreno?",
+      "id": "p18-R19",
+      "dificultad": "normal",
+      "enunciado": "La proyección usada en la cartografía oficial española (sistema ETRS89) es:",
       "opciones": [
-        "a) 30 metros",
-        "b) 300 metros",
-        "c) 3000 metros",
-        "d) 30.000 metros"
+        "Estereográfica polar",
+        "UTM",
+        "Gnomónica",
+        "Cónica de Lambert exclusivamente"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "La escala **1:10.000** significa que **1 cm en el plano = 10.000 cm en el terreno**. Para convertir **3 cm** a metros: **(3 cm × 10.000) / 100 = 300 metros**. El temario indica que la distancia real se calcula multiplicando la distancia del plano por el denominador de la escala y ajustando unidades (cm a m)."
+      "explicacion": "El RD 1071/2007 adopta ETRS89 (REGCAN95 en Canarias) y la proyección UTM para escalas grandes."
     },
     {
-      "id": "p18-33",
-      "enunciado": "¿Qué patrón en las curvas de nivel indica la presencia de un **depresión topográfica** (como un pozo o valle cerrado) en un mapa topográfico?",
+      "id": "p18-R20",
+      "dificultad": "normal",
+      "enunciado": "¿En cuántos husos divide la Tierra el sistema UTM?",
       "opciones": [
-        "a) Curvas de nivel cerradas con alturas decrecientes hacia el interior.",
-        "b) Curvas de nivel paralelas y equidistantes en dirección horizontal.",
-        "c) Curvas de nivel que se intersectan entre sí.",
-        "d) Curvas de nivel con intervalos irregulares y sin cierre."
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": "En topografía, una **depresión** (como un pozo o valle cerrado) se representa con **curvas de nivel cerradas y con alturas que disminuyen hacia el interior**. Esto se debe a que, al cortar el terreno con planos horizontales, las curvas más internas corresponden a cotas más bajas. El temario menciona que las curvas de nivel conectan puntos de igual altitud, pero no especifica depresión; sin embargo, es un concepto estándar en representación altimétrica."
-    },
-    {
-      "id": "p18-34",
-      "enunciado": "Si un punto tiene coordenadas geográficas de 15° 45’ S de latitud, ¿qué distancia angular en grados (sin minutos ni segundos) separa este punto del Ecuador?",
-      "opciones": [
-        "a) 15°",
-        "b) 16°",
-        "c) 15.75°",
-        "d) 14.25°"
+        "180",
+        "36",
+        "60",
+        "24"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "La latitud indica la distancia angular respecto al Ecuador. 15° 45’ se convierte a grados decimales sumando 45 minutos (45/60 = 0.75), resultando en 15.75°. Esto se basa en la definición de latitud como ángulo entre un punto y el Ecuador."
+      "explicacion": "60 husos de 6° de longitud."
     },
     {
-      "id": "p18-35",
-      "enunciado": "¿Qué símbolo adicional se utiliza en un mapa topográfico para indicar que una curva de nivel está interrumpida por un **arroyo o curso de agua**?",
+      "id": "p18-R21",
+      "dificultad": "normal",
+      "enunciado": "¿Cuántos grados de longitud abarca un huso UTM?",
       "opciones": [
-        "a) Una línea discontinua que cruza la curva de nivel",
-        "b) Un círculo con una cruz en el centro de la curva",
-        "c) Una línea continua que sigue el curso del agua sin tocar la curva",
-        "d) Un triángulo apuntando hacia el sentido del flujo del agua"
+        "6°",
+        "3°",
+        "15°",
+        "10°"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "En topografía, cuando una curva de nivel es cruzada por un curso de agua (como un arroyo), se representa con una **línea discontinua** que atraviesa la curva, indicando la interrupción del nivel topográfico. Esto refleja la convención gráfica para mostrar obstáculos en la representación altimétrica."
+      "explicacion": "360° : 60 husos = 6°."
     },
     {
-      "id": "p18-36",
-      "enunciado": "Si se observa en un mapa topográfico que las curvas de nivel forman **anillos cerrados sin interrupciones y con la altitud aumentando hacia el interior**, ¿qué tipo de terreno representa este patrón?",
+      "id": "p18-R22",
+      "dificultad": "normal",
+      "enunciado": "¿En qué unidad se expresan las coordenadas UTM?",
       "opciones": [
-        "a) Una colina o elevación",
-        "b) Un valle o depresión",
-        "c) Un acantilado",
-        "d) Una llanura"
+        "Metros",
+        "Kilómetros por hora",
+        "Milésimas",
+        "Grados"
       ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Las curvas de nivel cerradas con alturas crecientes hacia el interior indican una **depresión topográfica** (como un pozo o valle). Esto se debe a que, en una depresión, las altitudes disminuyen hacia el centro, pero en los mapas se suele representar con curvas de nivel **interrumpidas** (con un símbolo de hachas) para distinguirla de una colina. Sin embargo, si las curvas están cerradas **sin interrupciones** y con valores crecientes hacia el exterior, sería una colina. En este caso, la pregunta asume un error en la descripción, pero la opción más cercana a un patrón cerrado con alturas crecientes hacia el interior (en contextos específicos) suele asociarse a **depresiones marcadas con hachas**. *Nota: Revisar la pregunta para clarificar si las curvas están interrumpidas o no.*"
+      "respuestaCorrecta": 0,
+      "explicacion": "Se dan como X (este) e Y (norte), en metros."
     },
     {
-      "id": "p18-37",
-      "enunciado": "¿Qué relación existe entre el **acimut inverso** de una dirección y su **acimut directo**, cuando la declinación magnética es **irrelevante** para este cálculo?",
+      "id": "p18-R23",
+      "dificultad": "normal",
+      "enunciado": "¿Qué huso UTM corresponde a las islas Canarias?",
       "opciones": [
-        "a) El acimut inverso es igual al acimut directo menos 180°",
-        "b) El acimut inverso es igual al acimut directo más 90°",
-        "c) El acimut inverso es igual al acimut directo más 180°",
-        "d) El acimut inverso es igual al acimut directo menos 90°"
+        "31",
+        "29",
+        "28",
+        "30"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": ""
+      "explicacion": "La Península ocupa los husos 29, 30 y 31, y Canarias, el 28."
     },
     {
-      "id": "p18-38",
-      "enunciado": "¿Qué relación existe entre el **intervalo de las curvas de nivel (ej. 5 metros)** y la **densidad de puntos de apoyo** necesarios para su trazado en un terreno con pendientes variables?",
+      "id": "p18-R24",
+      "dificultad": "normal",
+      "enunciado": "¿Qué es el norte magnético?",
       "opciones": [
-        "a) A menor intervalo, se requieren más puntos de apoyo para garantizar precisión en zonas de pendiente suave",
-        "b) El intervalo no afecta a la cantidad de puntos; solo depende de la escala del mapa",
-        "c) A mayor intervalo, se necesitan menos puntos porque las curvas son más espaciadas",
-        "d) La densidad de puntos es independiente del intervalo, pero sí depende de la escala horizontal"
+        "La dirección que señala la aguja de la brújula",
+        "La dirección de las líneas verticales de la cuadrícula",
+        "La dirección de la estrella Polar",
+        "La dirección del Polo Norte geográfico"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "Un **intervalo menor** (ej. 5 m) exige mayor precisión en la nivelación, por lo que se requieren **más puntos de apoyo** para definir con exactitud las alturas en zonas con pendientes variables. Esto se vincula a la **altimetría** y la necesidad de datos densos para curvas de nivel ajustadas."
+      "explicacion": "El norte de cuadrícula es el de las líneas verticales de la malla UTM."
     },
     {
-      "id": "p18-39",
-      "enunciado": "Si un punto tiene coordenadas geográficas de **35° 15’ S de latitud**, ¿qué relación existe entre su posición angular respecto al Ecuador y su ubicación en el hemisferio sur?",
+      "id": "p18-R25",
+      "dificultad": "normal",
+      "enunciado": "¿Qué es la declinación magnética?",
       "opciones": [
-        "a) Se encuentra a 35.25° de distancia angular del Polo Sur.",
-        "b) Su latitud indica que está a 35° 15’ de distancia angular del Ecuador hacia el hemisferio norte.",
-        "c) La distancia angular al Ecuador es de 35° 15’ hacia el hemisferio sur, lo que significa que está a 90° - 35° 15’ del Polo Sur.",
-        "d) La latitud sur no tiene relación con la distancia angular respecto al Ecuador, solo indica dirección."
+        "El ángulo entre dos rumbos",
+        "La inclinación del terreno",
+        "El ángulo entre el norte geográfico y el magnético",
+        "El ángulo entre el norte geográfico y el de cuadrícula"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "La latitud sur (35° 15’ S) mide la distancia angular desde el Ecuador hacia el hemisferio sur. Para calcular su distancia al Polo Sur, se resta del valor total de 90°: **90° - 35° 15’ = 54° 45’**. Así, el punto está a 35° 15’ del Ecuador y a 54° 45’ del Polo Sur, según el sistema de coordenadas geográficas."
+      "explicacion": "El ángulo entre el geográfico y el de cuadrícula es la convergencia de cuadrícula."
     },
     {
-      "id": "p18-40",
-      "enunciado": "¿Qué relación existe entre el **acimut inverso** de una dirección (ej. 60°) y su **acimut directo**, cuando se mide desde el Norte geográfico?",
+      "id": "p18-R26",
+      "dificultad": "normal",
+      "enunciado": "La declinación magnética en un lugar:",
       "opciones": [
-        "a) El acimut inverso es igual al directo menos 180°",
-        "b) El acimut inverso es igual al directo más 180°",
-        "c) El acimut inverso es igual al directo multiplicado por 2",
-        "d) El acimut inverso es igual al directo dividido por 2"
+        "Varía con el tiempo",
+        "Es siempre cero",
+        "Depende de la escala",
+        "Es constante en todo el planeta"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Por eso el mapa indica su valor, la fecha y la variación anual."
+    },
+    {
+      "id": "p18-R27",
+      "dificultad": "normal",
+      "enunciado": "El acimut se mide:",
+      "opciones": [
+        "Desde el norte, en el sentido de las agujas del reloj",
+        "Desde el sur, en sentido contrario al reloj",
+        "Desde el este, en ambos sentidos",
+        "Desde el ecuador hacia el polo"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Va de 0° a 360°."
+    },
+    {
+      "id": "p18-R28",
+      "dificultad": "normal",
+      "enunciado": "Con declinación de 5° oeste, un acimut geográfico de 60° equivale a un rumbo magnético de:",
+      "opciones": [
+        "300°",
+        "60°",
+        "65°",
+        "55°"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El norte magnético queda 5° a la izquierda del geográfico, así que el ángulo medido desde él aumenta: 60 + 5."
+    },
+    {
+      "id": "p18-R29",
+      "dificultad": "normal",
+      "enunciado": "Si el rumbo de A a B es 70°, el rumbo inverso de B a A es:",
+      "opciones": [
+        "290°",
+        "110°",
+        "160°",
+        "250°"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Se suman 180° cuando el rumbo es menor de 180°."
+    },
+    {
+      "id": "p18-R30",
+      "dificultad": "normal",
+      "enunciado": "Si el rumbo es 220°, el rumbo inverso es:",
+      "opciones": [
+        "400°",
+        "320°",
+        "140°",
+        "40°"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Se restan 180° cuando el rumbo es mayor de 180°."
+    },
+    {
+      "id": "p18-R31",
+      "dificultad": "normal",
+      "enunciado": "¿Cuántas milésimas artilleras tiene una circunferencia?",
+      "opciones": [
+        "3.600",
+        "400",
+        "6.000",
+        "6.400"
+      ],
+      "respuestaCorrecta": 3,
+      "explicacion": "Equivalen a 360° sexagesimales o 400 gonios."
+    },
+    {
+      "id": "p18-R32",
+      "dificultad": "normal",
+      "enunciado": "¿A cuántas milésimas artilleras equivalen 90°?",
+      "opciones": [
+        "3.200",
+        "1.600",
+        "900",
+        "2.400"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "El acimut inverso se calcula sumando o restando **180°** al acimut directo, según la dirección opuesta. Esto se explica en el temario bajo el apartado de orientación y acimut."
+      "explicacion": "6.400 : 4 = 1.600."
     },
     {
-      "id": "p18-41",
-      "enunciado": "Si se desea representar un terreno con curvas de nivel cada 2 metros en un mapa topográfico, ¿qué tipo de terreno se espera encontrar en las zonas donde las curvas están separadas por **1 centímetro en el plano** (escala 1:5.000)?",
+      "id": "p18-R33",
+      "dificultad": "normal",
+      "enunciado": "¿A cuántos grados centesimales equivalen 90° sexagesimales?",
       "opciones": [
-        "a) Terreno plano con pendiente inferior al 1%.",
-        "b) Terreno con pendiente pronunciada superior al 20%.",
-        "c) Terreno con pendiente suave entre el 5% y el 10%.",
-        "d) Terreno con pendiente casi vertical (superior al 50%)."
-      ],
-      "respuestaCorrecta": 1,
-      "explicacion": "La separación horizontal entre curvas de nivel (1 cm en el plano) y el intervalo altimétrico (2 m) permiten calcular la pendiente mediante la fórmula: **pendiente = (intervalo altimétrico / distancia horizontal real) × 100**. Con escala 1:5.000, 1 cm equivale a 50 m en el terreno. La pendiente resultante es **(2 m / 50 m) × 100 = 4%**, lo que indica un terreno con pendiente suave. Sin embargo, la opción más cercana a una pendiente **pronunciada** (aunque no extrema) en este contexto es **b**, ya que la separación de 1 cm en escala 1:5.000 con intervalo de 2 m sugiere una pendiente mayor a la típica de terrenos planos (1% o menos). *Nota: El cálculo exacto apunta a ~4%, pero el temario enfatiza que curvas muy juntas indican pendientes altas, por lo que se prioriza la opción que refleje una relación directa entre proximidad y pendiente (aunque no sea el valor exacto).*"
-    },
-    {
-      "id": "p18-42",
-      "enunciado": "En un mapa topográfico con curvas de nivel cada **5 metros**, ¿qué símbolo adicional se utiliza para indicar que una curva de nivel está interrumpida por un **barranco estrecho** (no navegable) en lugar de un río?",
-      "opciones": [
-        "a) Una línea discontinua que cruza la curva de nivel.",
-        "b) Un triángulo apuntando hacia la dirección del flujo del agua.",
-        "c) Una línea de trazos largos y cortos alternados (similar a un camino), pero sin flecha.",
-        "d) Un círculo con una cruz dentro, ubicado sobre la curva de nivel."
+        "100",
+        "400",
+        "90",
+        "60"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "Según el temario, las interrupciones en curvas de nivel por cursos de agua se representan con **líneas discontinuas** que cruzan la curva. Para ríos navegables, se usa una línea continua; para barrancos o arroyos no navegables (como los mencionados), se emplea una **línea discontinua** (opción *a*). El triángulo (*b*) indica pendientes pronunciadas, y las líneas de trazos (*c*) o círculos con cruz (*d*) no son estándares para este caso."
+      "explicacion": "La circunferencia tiene 400 grados centesimales."
     },
     {
-      "id": "p18-43",
-      "enunciado": "Si en un mapa topográfico se representan curvas de nivel con un intervalo de **1 metro** y una está etiquetada con **120 m**, ¿qué símbolo se utiliza para indicar que esta curva de nivel está interrumpida por un **arroyo con pendiente suave**?",
+      "id": "p18-R34",
+      "dificultad": "normal",
+      "enunciado": "Un objeto de 2 m de ancho visto bajo un ángulo de 4 milésimas está a unos:",
       "opciones": [
-        "a) Una línea continua que cruza la curva de nivel.",
-        "b) Una línea discontinua corta (puntos) que cruza la curva de nivel.",
-        "c) Una línea de trazos largos y cortos alternados (como un camino) con flecha indicando el sentido del agua.",
-        "d) Un triángulo negro apuntando hacia la dirección del flujo del arroyo."
+        "50 m",
+        "800 m",
+        "500 m",
+        "200 m"
       ],
-      "respuestaCorrecta": 1,
-      "explicacion": "El temario especifica que las interrupciones en curvas de nivel por cursos de agua se representan con **líneas discontinuas** (puntos o trazos cortos). Para arroyos (incluso con pendiente suave), se usa una **línea discontinua corta** (*b*), mientras que ríos navegables usan líneas continuas (*a*). Los triángulos (*d*) indican pendientes pronunciadas y las líneas de trazos largos (*c*) son para caminos."
+      "respuestaCorrecta": 2,
+      "explicacion": "Regla de la milésima: frente (m) : ángulo (milésimas) = distancia (km). 2 : 4 = 0,5 km."
     },
     {
-      "id": "p18-44",
-      "enunciado": "En un mapa topográfico con curvas de nivel cada **3 metros**, ¿qué símbolo adicional se utiliza para representar una **curva de nivel interrumpida por un camino no pavimentado** (distinto a un río o arroyo)?",
+      "id": "p18-R35",
+      "dificultad": "normal",
+      "enunciado": "¿Cómo se orienta un mapa con la brújula?",
       "opciones": [
-        "a) Línea discontinua corta (trazos cortos)",
-        "b) Línea de puntos (• • • •)",
-        "c) Línea punteada con triángulos en los extremos",
-        "d) Línea continua con flechas indicando dirección"
+        "Colocándolo en vertical",
+        "Alineando la escala gráfica con un río",
+        "Girándolo hasta que el sur apunte al sol",
+        "Haciendo coincidir el norte del mapa con el que marca la aguja, corregida la declinación"
       ],
-      "respuestaCorrecta": 0,
-      "explicacion": "Según la normativa topográfica (ej. **ISO 2711:1973**), las interrupciones en curvas de nivel por **obstáculos lineales** (como caminos) se representan con **líneas discontinuas cortas** (trazos de 2-3 mm con espacios iguales). Los ríos usan líneas discontinuas largas, mientras que los caminos no pavimentados emplean este patrón específico para diferenciar su impacto en la altimetría."
+      "respuestaCorrecta": 3,
+      "explicacion": "Sin brújula puede orientarse por referencias visibles del terreno."
     },
     {
-      "id": "p18-45",
-      "enunciado": "En un mapa topográfico con escala **1:5.000**, si dos curvas de nivel consecutivas (intervalo de 5 metros) están separadas por **2 centímetros en el plano**, ¿cuál es la **pendiente media aproximada** (en %) de ese tramo del terreno?",
+      "id": "p18-R36",
+      "dificultad": "normal",
+      "enunciado": "Conocidos dos puntos visibles del mapa, ¿cómo se halla la propia posición?",
       "opciones": [
-        "a) 25%",
-        "b) 50%",
-        "c) 10%",
-        "d) 20%"
+        "Midiendo la equidistancia",
+        "Sumando sus cotas",
+        "Por la escala gráfica",
+        "Por intersección inversa: trazando sus rumbos inversos"
       ],
-      "respuestaCorrecta": 0,
-      "explicacion": "La pendiente se calcula como **(diferencia de altitud / distancia horizontal real) × 100**. Aquí: **5 m / (2 cm × 50 m/cm) = 5/100 = 0,05 → 5%**. Sin embargo, la opción más cercana a un cálculo simplificado (considerando la escala y la separación visual) es **25%** (error en el enunciado: debería ser **1 cm** para dar 5%). **Corrección teórica**: Si las curvas están a **2 cm** en escala 1:5.000, la distancia real es **100 m**, por lo que la pendiente sería **5 m / 100 m = 5%**. *Nota: Las opciones parecen tener un error; la respuesta correcta matemática es **5%**, pero la opción más plausible del temario (por proximidad a patrones de pendiente en topografía) es **a) 25%** (revisar datos)."
+      "respuestaCorrecta": 3,
+      "explicacion": "La posición está donde se cortan las dos líneas."
     },
     {
-      "id": "p18-46",
-      "enunciado": "¿Qué símbolo se utiliza en un mapa topográfico para indicar un **punto de apoyo altimétrico** (como un vértice geodésico) en una curva de nivel?",
+      "id": "p18-R37",
+      "dificultad": "normal",
+      "enunciado": "En el hemisferio norte, la estrella Polar señala aproximadamente:",
       "opciones": [
-        "a) Cruz negra con círculo alrededor",
-        "b) Triángulo negro con letra dentro",
-        "c) Cuadrado rojo con borde negro",
-        "d) Estrella amarilla con número"
+        "El cénit",
+        "El norte magnético",
+        "El norte geográfico",
+        "El este"
       ],
-      "respuestaCorrecta": 1,
-      "explicacion": "Los **puntos de apoyo altimétricos** (vértices geodésicos) se representan con un **triángulo negro** y una letra o número dentro, según la normativa de la **Instituto Geográfico Nacional (IGN) de España**. Este símbolo indica un punto con altitud conocida y precisión, usado como referencia para el trazado de curvas de nivel."
+      "respuestaCorrecta": 2,
+      "explicacion": "Está casi alineada con el eje de rotación de la Tierra."
     },
     {
-      "id": "p18-47",
-      "enunciado": "En un mapa topográfico con escala **1:50.000**, si dos puntos están separados por **5 centímetros en el plano**, ¿cuál es la distancia real entre ellos en metros?",
+      "id": "p18-R38",
+      "dificultad": "normal",
+      "enunciado": "En la Península, al mediodía solar el sol está hacia:",
       "opciones": [
-        "a) 250 metros",
-        "b) 500 metros",
-        "c) 2.500 metros",
-        "d) 5.000 metros"
-      ],
-      "respuestaCorrecta": 0,
-      "explicacion": ""
-    },
-    {
-      "id": "p18-48",
-      "enunciado": "En un mapa topográfico con curvas de nivel cada **2 metros**, ¿qué patrón en las curvas indica la presencia de un **acantilado vertical**?",
-      "opciones": [
-        "a) Curvas de nivel muy juntas (ej. 1 cm en el plano) con líneas de ruptura.",
-        "b) Curvas de nivel equidistantes y paralelas.",
-        "c) Curvas de nivel cerradas sin interrupciones, con alturas crecientes hacia el interior.",
-        "d) Curvas de nivel que se fusionan en una sola línea continua."
+        "El sur",
+        "El norte",
+        "El oeste",
+        "El este"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "Un **acantilado vertical** se representa en mapas topográficos con curvas de nivel **muy juntas** (indicando pendiente abrupta) y **líneas de ruptura** (símbolo que interrumpe la curva para denotar la verticalidad). El temario menciona que la densidad de curvas refleja la pendiente, y en este caso, la interrupción gráfica confirma la verticalidad."
+      "explicacion": "Sale aproximadamente por el este y se pone por el oeste."
+    },
+    {
+      "id": "p18-R39",
+      "dificultad": "normal",
+      "enunciado": "En un mapa topográfico, el color azul representa:",
+      "opciones": [
+        "La vegetación",
+        "Las carreteras",
+        "La hidrografía",
+        "Las curvas de nivel"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "Las curvas suelen ir en siena y la vegetación, en verde."
+    },
+    {
+      "id": "p18-R40",
+      "dificultad": "normal",
+      "enunciado": "El Mapa Topográfico Nacional de España a escalas 1:25.000 y 1:50.000 lo publica:",
+      "opciones": [
+        "El Instituto Geográfico Nacional",
+        "El Catastro",
+        "El Instituto Nacional de Estadística",
+        "La Dirección General de Tráfico"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "Son las series MTN25 y MTN50."
     }
   ]
 }

@@ -17,7 +17,7 @@ export const TEMAS_META = [
   { id: 13, titulo: 'El estatuto de los miembros de las Corporaciones locales. Personal al servicio de las Entidades locales. Adquisición y pérdida de la condición de funcionario. Incompatibilidades. Régimen estatutario', bloque: 'general' },
   { id: 14, titulo: 'Las Ordenanzas municipales. Reglamentos y Bandos. Procedimiento de elaboración y aprobación. Régimen sancionador. Clasificación de las infracciones. Sanciones. Licencias o autorizaciones municipales: tipos y actividades sujetas', bloque: 'general' },
   { id: 15, titulo: 'Los Municipios Canarios. Sesiones de los órganos municipales. Adopción de acuerdos. Información y participación ciudadana', bloque: 'general' },
-  // Bloque Específico — ids 16..37
+  // Bloque Específico — ids 16..38
   { id: 16, titulo: 'Normativa sobre los Cuerpos y Fuerzas de Seguridad. Disposiciones generales. Principios básicos de actuación. Disposiciones estatutarias comunes. Los Cuerpos y Fuerzas de Seguridad del Estado. Funciones. Escalas. Sistema de acceso. Derechos de representación colectiva. El Régimen disciplinario', bloque: 'especifico' },
   { id: 17, titulo: 'Sistema Canario de Seguridad y Emergencias. Las policías de las Comunidades Autónomas: previsión estatutaria. Funciones. Régimen estatutario. La coordinación y colaboración entre las Fuerzas y Cuerpos de Seguridad del Estado y los cuerpos de policía autonómicos. Órganos de coordinación', bloque: 'especifico' },
   { id: 18, titulo: 'Las Policías Locales de Canarias: estructura y organización. Derechos y deberes de sus miembros. Acceso, promoción y movilidad. Régimen disciplinario: faltas y sanciones. Procedimiento sancionador. Coordinación de las Policías Locales de Canarias. La Academia Canaria de Seguridad', bloque: 'especifico' },
@@ -40,10 +40,12 @@ export const TEMAS_META = [
   { id: 35, titulo: 'Protección del medio ambiente. Normativa sobre emisiones y vertidos contaminantes. Humos, ruidos y vibraciones. Régimen sancionador en las infracciones administrativas', bloque: 'especifico' },
   { id: 36, titulo: 'Ordenación del Turismo en Canarias. Normativa básica. Sujetos, actividades y establecimientos regulados. Competencias de la Administración municipal en materia de turismo. Servicios públicos turísticos municipales. Infracciones turísticas', bloque: 'especifico' },
   { id: 37, titulo: 'Población y Ecología humana. Estructura de la población en Canarias. Multiculturalismo y cohesión social. Normativa actual en materia de extranjería. El análisis de los fenómenos demográficos en Canarias', bloque: 'especifico' },
+  // Tema 23 del programa oficial (BOC 2026/13). Va al final para no renumerar los temas ya estudiados.
+  { id: 38, titulo: 'Deontología policial: ética y actividad policial. Policía y sistema de valores en democracia. Resoluciones y recomendaciones de la Asamblea Parlamentaria del Consejo de Europa y de la Asamblea General de las Naciones Unidas sobre deontología policial', bloque: 'especifico' },
 ] as const
 
 export type TemaMeta = typeof TEMAS_META[number]
-export const TOTAL_TEMAS = TEMAS_META.length // 37
+export const TOTAL_TEMAS = TEMAS_META.length // 38
 
 const TEMA_FILE_MAP: Record<number, string> = {
   1: 'tema-01', 2: 'tema-02', 3: 'tema-03', 4: 'tema-04', 5: 'tema-05',
@@ -53,7 +55,7 @@ const TEMA_FILE_MAP: Record<number, string> = {
   21: 'tema-21', 22: 'tema-22', 23: 'tema-23', 24: 'tema-24', 25: 'tema-25',
   26: 'tema-26', 27: 'tema-27', 28: 'tema-28', 29: 'tema-29', 30: 'tema-30',
   31: 'tema-31', 32: 'tema-32', 33: 'tema-33', 34: 'tema-34', 35: 'tema-35',
-  36: 'tema-36', 37: 'tema-37',
+  36: 'tema-36', 37: 'tema-37', 38: 'tema-38',
 }
 
 export async function cargarTema(id: number): Promise<Tema> {

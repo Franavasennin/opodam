@@ -1,5 +1,5 @@
 import type { Progreso } from '../types'
-import { calcularDebilidades } from './adaptativo'
+import { puntosDebiles } from './adaptativo'
 import { retencionMediaGlobal } from './dominio'
 import { tasaFalsosSeguros, totalConfianza } from './calibracion'
 
@@ -23,7 +23,7 @@ export function resumenAlumno(
 ): ResumenAlumno {
   const titulo = (id: number) => metas.find(m => m.id === id)?.titulo ?? `Tema ${id}`
   const rend = progreso.rendimientoPorTema ?? {}
-  const temasDebiles = calcularDebilidades(rend, 5).map(id => {
+  const temasDebiles = puntosDebiles(rend, 5).map(id => {
     const r = rend[String(id)]!
     return { id, titulo: titulo(id), ratio: Math.round((r.aciertos / r.total) * 100) }
   })

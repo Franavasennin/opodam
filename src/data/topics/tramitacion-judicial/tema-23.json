@@ -38,72 +38,562 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "Los procedimientos laborales" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "Ley 36/2011 reguladora de la Jurisdicción Social" }, "position": { "x": -320, "y": -130 } },
-      { "id": "n2", "data": { "label": "Ámbito: art. 2 LRJS (contrato, Seguridad Social...)" }, "position": { "x": -320, "y": -30 } },
-      { "id": "n3", "data": { "label": "Principios: oralidad, inmediación, concentración, celeridad" }, "position": { "x": -320, "y": 70 } },
-      { "id": "n4", "data": { "label": "Capacidad: trabajadores de 16-18 años" }, "position": { "x": -150, "y": 160 } },
-      { "id": "n5", "data": { "label": "Conciliación previa (SMAC)" }, "position": { "x": 150, "y": 160 } },
-      { "id": "n6", "data": { "label": "Reclamación previa frente a las AAPP" }, "position": { "x": 320, "y": -130 } },
-      { "id": "n7", "data": { "label": "Demanda y subsanación (4 días)" }, "position": { "x": 320, "y": -30 } },
-      { "id": "n8", "data": { "label": "Conciliación y juicio en única convocatoria" }, "position": { "x": 320, "y": 70 } },
-      { "id": "n9", "data": { "label": "Sentencia en 5 días" }, "position": { "x": 0, "y": -190 } },
-      { "id": "n10", "data": { "label": "Despido: 20 días hábiles de caducidad" }, "position": { "x": 0, "y": 240 } },
-      { "id": "n11", "data": { "label": "Procedimientos especiales por la materia" }, "position": { "x": -300, "y": 240 } },
-      { "id": "n12", "data": { "label": "Recursos: suplicación (TSJ) y casación (TS)" }, "position": { "x": 300, "y": 240 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "Los procedimientos laborales"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "Ley 36/2011 reguladora de la Jurisdicción Social"
+        },
+        "position": {
+          "x": -320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "Ámbito: art. 2 LRJS (contrato, Seguridad Social...)"
+        },
+        "position": {
+          "x": -320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Principios: oralidad, inmediación, concentración, celeridad"
+        },
+        "position": {
+          "x": -320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Capacidad: trabajadores de 16-18 años"
+        },
+        "position": {
+          "x": -150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Conciliación previa (SMAC)"
+        },
+        "position": {
+          "x": 150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Reclamación previa frente a las AAPP"
+        },
+        "position": {
+          "x": 320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Demanda y subsanación (4 días)"
+        },
+        "position": {
+          "x": 320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Conciliación y juicio en única convocatoria"
+        },
+        "position": {
+          "x": 320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Sentencia en 5 días"
+        },
+        "position": {
+          "x": 0,
+          "y": -190
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Despido: 20 días hábiles de caducidad"
+        },
+        "position": {
+          "x": 0,
+          "y": 240
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Procedimientos especiales por la materia"
+        },
+        "position": {
+          "x": -300,
+          "y": 240
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Recursos: suplicación (TSJ) y casación (TS)"
+        },
+        "position": {
+          "x": 300,
+          "y": 240
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "root", "target": "n2" },
-      { "id": "e3", "source": "root", "target": "n3" },
-      { "id": "e4", "source": "n3", "target": "n4" },
-      { "id": "e5", "source": "root", "target": "n5" },
-      { "id": "e6", "source": "n5", "target": "n6" },
-      { "id": "e7", "source": "root", "target": "n7" },
-      { "id": "e8", "source": "n7", "target": "n8" },
-      { "id": "e9", "source": "n8", "target": "n9" },
-      { "id": "e10", "source": "root", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "root", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "root",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "root",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "n3",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "root",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "n5",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "root",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "n7",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "n8",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "root",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "root",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t23-f01", "pregunta": "¿Qué norma rige el proceso laboral?", "respuesta": "La Ley 36/2011, de 10 de octubre, reguladora de la Jurisdicción Social (LRJS)." },
-    { "id": "t23-f02", "pregunta": "¿Qué texto derogó la LRJS?", "respuesta": "El Texto Refundido de la Ley de Procedimiento Laboral (RD Legislativo 2/1995)." },
-    { "id": "t23-f03", "pregunta": "¿Qué artículo delimita el ámbito del orden social?", "respuesta": "El artículo 2 de la LRJS." },
-    { "id": "t23-f04", "pregunta": "Cita cuatro principios del proceso laboral.", "respuesta": "Oralidad, inmediación, concentración y celeridad (además de gratuidad para el trabajador)." },
-    { "id": "t23-f05", "pregunta": "¿A partir de qué edad puede comparecer el trabajador por sí mismo?", "respuesta": "Los mayores de 16 y menores de 18 años respecto de los derechos del contrato y de Seguridad Social cuando no precisen autorización." },
-    { "id": "t23-f06", "pregunta": "¿Quiénes pueden ostentar la representación de las partes?", "respuesta": "Abogado, procurador, graduado social colegiado o persona en pleno ejercicio de sus derechos civiles." },
-    { "id": "t23-f07", "pregunta": "¿Cuándo es preceptiva la defensa de abogado?", "respuesta": "En los recursos de suplicación y casación (en la instancia es facultativa)." },
-    { "id": "t23-f08", "pregunta": "¿Cuál es el requisito previo general al proceso laboral?", "respuesta": "El intento de conciliación o mediación ante el servicio administrativo (SMAC)." },
-    { "id": "t23-f09", "pregunta": "¿Qué efecto tiene la solicitud de conciliación sobre los plazos?", "respuesta": "Interrumpe la prescripción y suspende la caducidad." },
-    { "id": "t23-f10", "pregunta": "Cita dos procesos exceptuados de la conciliación previa.", "respuesta": "Los de Seguridad Social y los de conflictos colectivos (también vacaciones, materia electoral, tutela de derechos fundamentales...)." },
-    { "id": "t23-f11", "pregunta": "¿Qué requisito previo se exige al demandar a una Administración pública?", "respuesta": "La reclamación administrativa previa o el agotamiento de la vía administrativa." },
-    { "id": "t23-f12", "pregunta": "¿En qué plazo se subsana una demanda defectuosa?", "respuesta": "En cuatro días, a requerimiento del Letrado de la Administración de Justicia." },
-    { "id": "t23-f13", "pregunta": "¿Cómo se celebran la conciliación y el juicio?", "respuesta": "En única convocatoria, pero en actos sucesivos: primero conciliación ante el LAJ y, sin avenencia, juicio ante el juez." },
-    { "id": "t23-f14", "pregunta": "¿En qué plazo se dicta la sentencia en el proceso ordinario?", "respuesta": "En el plazo de cinco días." },
-    { "id": "t23-f15", "pregunta": "¿Cuál es el plazo para accionar por despido?", "respuesta": "Veinte días hábiles desde el despido (plazo de caducidad)." },
-    { "id": "t23-f16", "pregunta": "¿Cómo puede calificarse un despido en sentencia?", "respuesta": "Procedente, improcedente o nulo." },
-    { "id": "t23-f17", "pregunta": "Cita tres procedimientos especiales de la LRJS.", "respuesta": "Despidos y sanciones, conflictos colectivos y tutela de derechos fundamentales (entre otros)." },
-    { "id": "t23-f18", "pregunta": "¿Ante qué órgano se interpone el recurso de suplicación?", "respuesta": "Ante la Sala de lo Social del Tribunal Superior de Justicia." },
-    { "id": "t23-f19", "pregunta": "¿Ante qué órgano se interpone la casación?", "respuesta": "Ante la Sala de lo Social del Tribunal Supremo." },
-    { "id": "t23-f20", "pregunta": "¿Qué modalidades de casación existen en el orden social?", "respuesta": "La casación ordinaria y la casación para la unificación de doctrina." }
+    {
+      "id": "t23-f01",
+      "pregunta": "¿Qué norma rige el proceso laboral?",
+      "respuesta": "La Ley 36/2011, de 10 de octubre, reguladora de la Jurisdicción Social (LRJS)."
+    },
+    {
+      "id": "t23-f02",
+      "pregunta": "¿Qué texto derogó la LRJS?",
+      "respuesta": "El Texto Refundido de la Ley de Procedimiento Laboral (RD Legislativo 2/1995)."
+    },
+    {
+      "id": "t23-f03",
+      "pregunta": "¿Qué artículo delimita el ámbito del orden social?",
+      "respuesta": "El artículo 2 de la LRJS."
+    },
+    {
+      "id": "t23-f04",
+      "pregunta": "Cita cuatro principios del proceso laboral.",
+      "respuesta": "Oralidad, inmediación, concentración y celeridad (además de gratuidad para el trabajador)."
+    },
+    {
+      "id": "t23-f05",
+      "pregunta": "¿A partir de qué edad puede comparecer el trabajador por sí mismo?",
+      "respuesta": "Los mayores de 16 y menores de 18 años respecto de los derechos del contrato y de Seguridad Social cuando no precisen autorización."
+    },
+    {
+      "id": "t23-f06",
+      "pregunta": "¿Quiénes pueden ostentar la representación de las partes?",
+      "respuesta": "Abogado, procurador, graduado social colegiado o persona en pleno ejercicio de sus derechos civiles."
+    },
+    {
+      "id": "t23-f07",
+      "pregunta": "¿Cuándo es preceptiva la defensa de abogado?",
+      "respuesta": "En los recursos de suplicación y casación (en la instancia es facultativa)."
+    },
+    {
+      "id": "t23-f08",
+      "pregunta": "¿Cuál es el requisito previo general al proceso laboral?",
+      "respuesta": "El intento de conciliación o mediación ante el servicio administrativo (SMAC)."
+    },
+    {
+      "id": "t23-f09",
+      "pregunta": "¿Qué efecto tiene la solicitud de conciliación sobre los plazos?",
+      "respuesta": "Interrumpe la prescripción y suspende la caducidad."
+    },
+    {
+      "id": "t23-f10",
+      "pregunta": "Cita dos procesos exceptuados de la conciliación previa.",
+      "respuesta": "Los de Seguridad Social y los de conflictos colectivos (también vacaciones, materia electoral, tutela de derechos fundamentales...)."
+    },
+    {
+      "id": "t23-f11",
+      "pregunta": "¿Qué requisito previo se exige al demandar a una Administración pública?",
+      "respuesta": "La reclamación administrativa previa o el agotamiento de la vía administrativa."
+    },
+    {
+      "id": "t23-f12",
+      "pregunta": "¿En qué plazo se subsana una demanda defectuosa?",
+      "respuesta": "En cuatro días, a requerimiento del Letrado de la Administración de Justicia."
+    },
+    {
+      "id": "t23-f13",
+      "pregunta": "¿Cómo se celebran la conciliación y el juicio?",
+      "respuesta": "En única convocatoria, pero en actos sucesivos: primero conciliación ante el LAJ y, sin avenencia, juicio ante el juez."
+    },
+    {
+      "id": "t23-f14",
+      "pregunta": "¿En qué plazo se dicta la sentencia en el proceso ordinario?",
+      "respuesta": "En el plazo de cinco días."
+    },
+    {
+      "id": "t23-f15",
+      "pregunta": "¿Cuál es el plazo para accionar por despido?",
+      "respuesta": "Veinte días hábiles desde el despido (plazo de caducidad)."
+    },
+    {
+      "id": "t23-f16",
+      "pregunta": "¿Cómo puede calificarse un despido en sentencia?",
+      "respuesta": "Procedente, improcedente o nulo."
+    },
+    {
+      "id": "t23-f17",
+      "pregunta": "Cita tres procedimientos especiales de la LRJS.",
+      "respuesta": "Despidos y sanciones, conflictos colectivos y tutela de derechos fundamentales (entre otros)."
+    },
+    {
+      "id": "t23-f18",
+      "pregunta": "¿Ante qué órgano se interpone el recurso de suplicación?",
+      "respuesta": "Ante la Sala de lo Social del Tribunal Superior de Justicia."
+    },
+    {
+      "id": "t23-f19",
+      "pregunta": "¿Ante qué órgano se interpone la casación?",
+      "respuesta": "Ante la Sala de lo Social del Tribunal Supremo."
+    },
+    {
+      "id": "t23-f20",
+      "pregunta": "¿Qué modalidades de casación existen en el orden social?",
+      "respuesta": "La casación ordinaria y la casación para la unificación de doctrina."
+    }
   ],
   "preguntas": [
-    { "id": "t23-q01", "enunciado": "El proceso laboral se rige por:", "opciones": ["La Ley 36/2011 reguladora de la Jurisdicción Social", "La Ley de Enjuiciamiento Civil exclusivamente", "El Estatuto de los Trabajadores"], "correcta": 0, "explicacion": "La norma procesal del orden social es la LRJS (Ley 36/2011).", "explicaciones": ["Correcto: la Ley 36/2011 reguladora de la Jurisdicción Social.", "La LEC es supletoria, no la norma rectora del proceso social.", "El Estatuto de los Trabajadores es norma sustantiva, no procesal."] },
-    { "id": "t23-q02", "enunciado": "¿Qué norma derogó la LRJS?", "opciones": ["El Estatuto de los Trabajadores", "El Texto Refundido de la Ley de Procedimiento Laboral (RD Leg. 2/1995)", "La Ley de Enjuiciamiento Civil"], "correcta": 1, "explicacion": "La LRJS derogó el TRLPL de 1995.", "explicaciones": ["El Estatuto de los Trabajadores no fue derogado por la LRJS.", "Correcto: derogó el Texto Refundido de la Ley de Procedimiento Laboral.", "La LEC sigue vigente como supletoria."] },
-    { "id": "t23-q03", "enunciado": "El ámbito del orden jurisdiccional social se delimita en:", "opciones": ["El artículo 1 de la Constitución", "El artículo 2 de la LRJS", "El artículo 24 de la Constitución"], "correcta": 1, "explicacion": "El art. 2 LRJS enumera las materias del orden social.", "explicaciones": ["El art. 1 CE define el Estado, no el orden social.", "Correcto: el artículo 2 de la LRJS.", "El art. 24 CE consagra la tutela judicial efectiva, no el ámbito social."] },
-    { "id": "t23-q04", "enunciado": "Es un principio del proceso laboral:", "opciones": ["La escritura como regla general", "La oralidad", "El doble grado obligatorio"], "correcta": 1, "explicacion": "El proceso laboral es predominantemente oral.", "explicaciones": ["La escritura no es la regla: predomina la oralidad.", "Correcto: la oralidad, junto con inmediación, concentración y celeridad.", "No existe un doble grado obligatorio en todos los casos."] },
-    { "id": "t23-q05", "enunciado": "Un trabajador de 16 años con contrato:", "opciones": ["No tiene ninguna capacidad procesal", "Puede comparecer respecto de los derechos de su contrato y de Seguridad Social", "Necesita siempre autorización judicial"], "correcta": 1, "explicacion": "Los mayores de 16 y menores de 18 pueden comparecer respecto de esos derechos cuando no precisen autorización.", "explicaciones": ["Sí tiene capacidad en el ámbito de su contrato.", "Correcto: puede comparecer respecto de los derechos derivados del contrato y de la Seguridad Social.", "No requiere autorización judicial para ello."] },
-    { "id": "t23-q06", "enunciado": "La defensa de abogado en el proceso laboral es preceptiva:", "opciones": ["Siempre, desde la demanda", "En los recursos de suplicación y casación", "Nunca"], "correcta": 1, "explicacion": "En la instancia es facultativa; es preceptiva en suplicación y casación.", "explicaciones": ["En la instancia es facultativa, no obligatoria.", "Correcto: es preceptiva en suplicación y casación.", "Sí es preceptiva en los recursos."] },
-    { "id": "t23-q07", "enunciado": "El intento de conciliación previa se realiza, con carácter general, ante:", "opciones": ["El Juzgado de lo Social", "El servicio administrativo de conciliación-mediación (SMAC)", "La Inspección de Trabajo"], "correcta": 1, "explicacion": "Es un trámite previo ante el SMAC u órgano que asuma esa función.", "explicaciones": ["El Juzgado conoce del juicio, no de la conciliación previa.", "Correcto: ante el servicio administrativo de conciliación-mediación.", "La Inspección de Trabajo no realiza la conciliación previa al proceso."] },
-    { "id": "t23-q08", "enunciado": "La solicitud de conciliación previa:", "opciones": ["No afecta a los plazos", "Interrumpe la prescripción y suspende la caducidad", "Solo interrumpe la caducidad"], "correcta": 1, "explicacion": "Interrumpe la prescripción y suspende la caducidad.", "explicaciones": ["Sí afecta a los plazos.", "Correcto: interrumpe la prescripción y suspende la caducidad.", "Afecta a ambos plazos, no solo a la caducidad."] },
-    { "id": "t23-q09", "enunciado": "Está exceptuado de la conciliación previa el proceso de:", "opciones": ["Reclamación de cantidad ordinaria", "Seguridad Social", "Despido disciplinario"], "correcta": 1, "explicacion": "Los procesos de Seguridad Social están exceptuados (requieren reclamación administrativa previa).", "explicaciones": ["La reclamación de cantidad sí requiere conciliación previa.", "Correcto: los de Seguridad Social están exceptuados de la conciliación.", "El despido requiere conciliación previa (salvo frente a AAPP)."] },
-    { "id": "t23-q10", "enunciado": "Una demanda con defectos se subsana en el plazo de:", "opciones": ["Cuatro días", "Diez días", "Veinte días"], "correcta": 0, "explicacion": "El LAJ advierte para subsanar en cuatro días.", "explicaciones": ["Correcto: cuatro días.", "Diez días no es el plazo de subsanación de la demanda social.", "Veinte días es el plazo de caducidad del despido, no de subsanación."] },
-    { "id": "t23-q11", "enunciado": "La conciliación y el juicio en el proceso ordinario:", "opciones": ["Se celebran en días distintos", "Se celebran en única convocatoria", "Se celebran solo si lo pide el demandado"], "correcta": 1, "explicacion": "Se celebran en única convocatoria, en actos sucesivos.", "explicaciones": ["No se celebran en días distintos por regla general.", "Correcto: en única convocatoria (conciliación y, sin avenencia, juicio).", "No dependen de que lo pida el demandado."] },
-    { "id": "t23-q12", "enunciado": "La sentencia en el proceso ordinario se dicta en el plazo de:", "opciones": ["Cinco días", "Veinte días", "Un mes"], "correcta": 0, "explicacion": "El plazo para dictar sentencia es de cinco días.", "explicaciones": ["Correcto: cinco días.", "Veinte días es el plazo de caducidad del despido.", "Un mes no es el plazo legal para la sentencia social ordinaria."] },
-    { "id": "t23-q13", "enunciado": "El plazo para reclamar contra un despido es de:", "opciones": ["Veinte días hábiles", "Un año", "Treinta días naturales"], "correcta": 0, "explicacion": "El plazo de caducidad de la acción de despido es de 20 días hábiles.", "explicaciones": ["Correcto: veinte días hábiles desde el despido.", "Un año es el plazo de prescripción de otras acciones, no del despido.", "No son treinta días naturales."] },
-    { "id": "t23-q14", "enunciado": "El recurso de suplicación se interpone ante:", "opciones": ["La Sala de lo Social del Tribunal Superior de Justicia", "El Tribunal Constitucional", "La Audiencia Provincial"], "correcta": 0, "explicacion": "La suplicación se resuelve por la Sala de lo Social del TSJ.", "explicaciones": ["Correcto: la Sala de lo Social del Tribunal Superior de Justicia.", "El Tribunal Constitucional no conoce de la suplicación.", "La Audiencia Provincial pertenece al orden civil/penal, no al social."] },
-    { "id": "t23-q15", "enunciado": "En el orden social existe la casación:", "opciones": ["Únicamente ordinaria", "Ordinaria y para la unificación de doctrina", "No existe casación social"], "correcta": 1, "explicacion": "Caben la casación ordinaria y la casación para la unificación de doctrina ante el TS.", "explicaciones": ["No es solo ordinaria: también existe la de unificación de doctrina.", "Correcto: casación ordinaria y para la unificación de doctrina.", "Sí existe casación en el orden social, ante la Sala de lo Social del TS."] }
+    {
+      "id": "t23-q01",
+      "enunciado": "El proceso laboral se rige por:",
+      "opciones": [
+        "La Ley 36/2011 reguladora de la Jurisdicción Social",
+        "La Ley de Enjuiciamiento Civil exclusivamente",
+        "El Estatuto de los Trabajadores",
+        "La Ley 39/2015 del Procedimiento Administrativo Común"
+      ],
+      "explicacion": "La norma procesal del orden social es la LRJS (Ley 36/2011).",
+      "explicaciones": [
+        "Correcto: la Ley 36/2011 reguladora de la Jurisdicción Social.",
+        "La LEC es supletoria, no la norma rectora del proceso social.",
+        "El Estatuto de los Trabajadores es norma sustantiva, no procesal.",
+        "No es correcto. La norma procesal del orden social es la LRJS (Ley 36/2011)."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t23-q02",
+      "enunciado": "¿Qué norma derogó la LRJS?",
+      "opciones": [
+        "El Estatuto de los Trabajadores",
+        "El Texto Refundido de la Ley de Procedimiento Laboral (RD Leg. 2/1995)",
+        "La Ley de Enjuiciamiento Civil",
+        "La Ley Orgánica de Libertad Sindical"
+      ],
+      "explicacion": "La LRJS derogó el TRLPL de 1995.",
+      "explicaciones": [
+        "El Estatuto de los Trabajadores no fue derogado por la LRJS.",
+        "Correcto: derogó el Texto Refundido de la Ley de Procedimiento Laboral.",
+        "La LEC sigue vigente como supletoria.",
+        "No es correcto. La LRJS derogó el TRLPL de 1995."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q03",
+      "enunciado": "El ámbito del orden jurisdiccional social se delimita en:",
+      "opciones": [
+        "El artículo 1 de la Constitución",
+        "El artículo 2 de la LRJS",
+        "El artículo 24 de la Constitución",
+        "El artículo 9 del Código Civil"
+      ],
+      "explicacion": "El art. 2 LRJS enumera las materias del orden social.",
+      "explicaciones": [
+        "El art. 1 CE define el Estado, no el orden social.",
+        "Correcto: el artículo 2 de la LRJS.",
+        "El art. 24 CE consagra la tutela judicial efectiva, no el ámbito social.",
+        "No es correcto. El art. 2 LRJS enumera las materias del orden social."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q04",
+      "enunciado": "Es un principio del proceso laboral:",
+      "opciones": [
+        "La escritura como regla general",
+        "La oralidad",
+        "El doble grado obligatorio",
+        "La mediación obligatoria del juez"
+      ],
+      "explicacion": "El proceso laboral es predominantemente oral.",
+      "explicaciones": [
+        "La escritura no es la regla: predomina la oralidad.",
+        "Correcto: la oralidad, junto con inmediación, concentración y celeridad.",
+        "No existe un doble grado obligatorio en todos los casos.",
+        "No es correcto. El proceso laboral es predominantemente oral."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q05",
+      "enunciado": "Un trabajador de 16 años con contrato:",
+      "opciones": [
+        "No tiene ninguna capacidad procesal",
+        "Puede comparecer respecto de los derechos de su contrato y de Seguridad Social",
+        "Necesita siempre autorización judicial",
+        "Solo puede actuar a través de su sindicato"
+      ],
+      "explicacion": "Los mayores de 16 y menores de 18 pueden comparecer respecto de esos derechos cuando no precisen autorización.",
+      "explicaciones": [
+        "Sí tiene capacidad en el ámbito de su contrato.",
+        "Correcto: puede comparecer respecto de los derechos derivados del contrato y de la Seguridad Social.",
+        "No requiere autorización judicial para ello.",
+        "No es correcto. Los mayores de 16 y menores de 18 pueden comparecer respecto de esos derechos cuando no precisen autorización."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q06",
+      "enunciado": "La defensa de abogado en el proceso laboral es preceptiva:",
+      "opciones": [
+        "Siempre, desde la demanda",
+        "En los recursos de suplicación y casación",
+        "Nunca",
+        "Solo en los procesos de despido"
+      ],
+      "explicacion": "En la instancia es facultativa; es preceptiva en suplicación y casación.",
+      "explicaciones": [
+        "En la instancia es facultativa, no obligatoria.",
+        "Correcto: es preceptiva en suplicación y casación.",
+        "Sí es preceptiva en los recursos.",
+        "No es correcto. En la instancia es facultativa; es preceptiva en suplicación y casación."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q07",
+      "enunciado": "El intento de conciliación previa se realiza, con carácter general, ante:",
+      "opciones": [
+        "El Juzgado de lo Social",
+        "El servicio administrativo de conciliación-mediación (SMAC)",
+        "La Inspección de Trabajo",
+        "El Tribunal Superior de Justicia"
+      ],
+      "explicacion": "Es un trámite previo ante el SMAC u órgano que asuma esa función.",
+      "explicaciones": [
+        "El Juzgado conoce del juicio, no de la conciliación previa.",
+        "Correcto: ante el servicio administrativo de conciliación-mediación.",
+        "La Inspección de Trabajo no realiza la conciliación previa al proceso.",
+        "No es correcto. Es un trámite previo ante el SMAC u órgano que asuma esa función."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q08",
+      "enunciado": "La solicitud de conciliación previa:",
+      "opciones": [
+        "No afecta a los plazos",
+        "Interrumpe la prescripción y suspende la caducidad",
+        "Solo interrumpe la caducidad",
+        "Suspende la prescripción por un año"
+      ],
+      "explicacion": "Interrumpe la prescripción y suspende la caducidad.",
+      "explicaciones": [
+        "Sí afecta a los plazos.",
+        "Correcto: interrumpe la prescripción y suspende la caducidad.",
+        "Afecta a ambos plazos, no solo a la caducidad.",
+        "No es correcto. Interrumpe la prescripción y suspende la caducidad."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q09",
+      "enunciado": "Está exceptuado de la conciliación previa el proceso de:",
+      "opciones": [
+        "Reclamación de cantidad ordinaria",
+        "Seguridad Social",
+        "Despido disciplinario",
+        "Vacaciones acumuladas a cantidad"
+      ],
+      "explicacion": "Los procesos de Seguridad Social están exceptuados (requieren reclamación administrativa previa).",
+      "explicaciones": [
+        "La reclamación de cantidad sí requiere conciliación previa.",
+        "Correcto: los de Seguridad Social están exceptuados de la conciliación.",
+        "El despido requiere conciliación previa (salvo frente a AAPP).",
+        "No es correcto. Los procesos de Seguridad Social están exceptuados (requieren reclamación administrativa previa)."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t23-q10",
+      "enunciado": "Una demanda con defectos se subsana en el plazo de:",
+      "opciones": [
+        "Cuatro días",
+        "Diez días",
+        "Veinte días",
+        "Quince días"
+      ],
+      "explicacion": "El LAJ advierte para subsanar en cuatro días.",
+      "explicaciones": [
+        "Correcto: cuatro días.",
+        "Diez días no es el plazo de subsanación de la demanda social.",
+        "Veinte días es el plazo de caducidad del despido, no de subsanación.",
+        "No es correcto. El LAJ advierte para subsanar en cuatro días."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t23-q11b",
+      "dificultad": "normal",
+      "enunciado": "En el proceso ordinario laboral, los actos de conciliación y de juicio se señalan:",
+      "opciones": [
+        "En la sentencia que pone fin al proceso",
+        "Siempre ante el servicio administrativo de conciliación",
+        "Separada o sucesivamente, en la resolución de admisión a trámite",
+        "Solo si lo solicita el demandado"
+      ],
+      "respuestaCorrecta": 2,
+      "explicacion": "El art. 82.1 LRJS, tras el RDL 6/2023 y la LO 1/2025, permite señalarlos separada o sucesivamente, con un mínimo de diez días entre la citación y su celebración."
+    },
+    {
+      "id": "t23-q12",
+      "enunciado": "La sentencia en el proceso ordinario se dicta en el plazo de:",
+      "opciones": [
+        "Cinco días",
+        "Veinte días",
+        "Un mes",
+        "Diez días"
+      ],
+      "explicacion": "El plazo para dictar sentencia es de cinco días.",
+      "explicaciones": [
+        "Correcto: cinco días.",
+        "Veinte días es el plazo de caducidad del despido.",
+        "Un mes no es el plazo legal para la sentencia social ordinaria.",
+        "No es correcto. El plazo para dictar sentencia es de cinco días."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t23-q13",
+      "enunciado": "El plazo para reclamar contra un despido es de:",
+      "opciones": [
+        "Veinte días hábiles",
+        "Un año",
+        "Treinta días naturales",
+        "Dos meses"
+      ],
+      "explicacion": "El plazo de caducidad de la acción de despido es de 20 días hábiles.",
+      "explicaciones": [
+        "Correcto: veinte días hábiles desde el despido.",
+        "Un año es el plazo de prescripción de otras acciones, no del despido.",
+        "No son treinta días naturales.",
+        "No es correcto. El plazo de caducidad de la acción de despido es de 20 días hábiles."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t23-q14b",
+      "dificultad": "normal",
+      "enunciado": "Conoce de los recursos de suplicación:",
+      "opciones": [
+        "La Sala de lo Social del Tribunal Superior de Justicia",
+        "El Tribunal Constitucional",
+        "La Sala de lo Social del Tribunal Supremo",
+        "La Audiencia Provincial"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "La suplicación contra las resoluciones de primera instancia la resuelve la Sala de lo Social del TSJ (art. 190 LRJS y art. 75 LOPJ)."
+    },
+    {
+      "id": "t23-q15",
+      "enunciado": "En el orden social existe la casación:",
+      "opciones": [
+        "Únicamente ordinaria",
+        "Ordinaria y para la unificación de doctrina",
+        "No existe casación social",
+        "Limitada al recurso en interés de la ley"
+      ],
+      "explicacion": "Caben la casación ordinaria y la casación para la unificación de doctrina ante el TS.",
+      "explicaciones": [
+        "No es solo ordinaria: también existe la de unificación de doctrina.",
+        "Correcto: casación ordinaria y para la unificación de doctrina.",
+        "Sí existe casación en el orden social, ante la Sala de lo Social del TS.",
+        "No es correcto. Caben la casación ordinaria y la casación para la unificación de doctrina ante el TS."
+      ],
+      "respuestaCorrecta": 1
+    }
   ]
 }

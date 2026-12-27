@@ -133,6 +133,17 @@ function coseno(a: Float32Array, b: Float32Array): number {
   return s
 }
 
+const plano = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+
+/** Ids de los temas cuyo texto contiene la consulta a principio de palabra ("iam" no casa con "diamante"). */
+export async function temasQueMencionan(slug: string, consulta: string): Promise<number[]> {
+  const q = plano(consulta).trim()
+  const idx = await cargarIndice(slug)
+  if (!q || !idx) return []
+  const re = new RegExp('(?<![a-z0-9])' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+  return [...new Set(idx.chunks.filter(c => re.test(plano(c.c))).map(c => c.t))]
+}
+
 export async function buscar(slug: string, consulta: string, k = 6): Promise<ResultadoBusqueda[]> {
   const idx = await cargarIndice(slug)
   if (!idx || !idx.N) return []

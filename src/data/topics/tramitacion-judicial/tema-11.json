@@ -38,72 +38,483 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "Letrados de la Admón. de Justicia" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "Régimen: LOPJ arts. 440-469 bis" }, "position": { "x": -300, "y": -120 } },
-      { "id": "n2", "data": { "label": "LO 7/2015: Secretarios → Letrados (1 oct 2015)" }, "position": { "x": -300, "y": -20 } },
-      { "id": "n3", "data": { "label": "Dirigen la Oficina judicial" }, "position": { "x": -300, "y": 80 } },
-      { "id": "n4", "data": { "label": "Tres categorías" }, "position": { "x": 0, "y": -160 } },
-      { "id": "n5", "data": { "label": "Ingreso por la 3ª categoría" }, "position": { "x": 0, "y": 160 } },
-      { "id": "n6", "data": { "label": "Consolidación: 5 años continuados / 7 con interrupción" }, "position": { "x": 300, "y": -120 } },
-      { "id": "n7", "data": { "label": "Oposición libre (ordinario)" }, "position": { "x": 300, "y": -20 } },
-      { "id": "n8", "data": { "label": "Concurso-oposición (excepcional)" }, "position": { "x": 300, "y": 80 } },
-      { "id": "n9", "data": { "label": "Nombramiento del Ministro de Justicia (BOE)" }, "position": { "x": -150, "y": 220 } },
-      { "id": "n10", "data": { "label": "Pérdida: art. 443 LOPJ" }, "position": { "x": 150, "y": 220 } },
-      { "id": "n11", "data": { "label": "Rehabilitación: Ministro de Justicia, 6 meses" }, "position": { "x": 0, "y": 300 } },
-      { "id": "n12", "data": { "label": "Diligencias: ordenación, constancia, comunicación, ejecución" }, "position": { "x": 300, "y": 180 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "Letrados de la Admón. de Justicia"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "Régimen: LOPJ arts. 440-469 bis"
+        },
+        "position": {
+          "x": -300,
+          "y": -120
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "LO 7/2015: Secretarios → Letrados (1 oct 2015)"
+        },
+        "position": {
+          "x": -300,
+          "y": -20
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Dirigen la Oficina judicial"
+        },
+        "position": {
+          "x": -300,
+          "y": 80
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Tres categorías"
+        },
+        "position": {
+          "x": 0,
+          "y": -160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Ingreso por la 3ª categoría"
+        },
+        "position": {
+          "x": 0,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Consolidación: 5 años continuados / 7 con interrupción"
+        },
+        "position": {
+          "x": 300,
+          "y": -120
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Oposición libre (ordinario)"
+        },
+        "position": {
+          "x": 300,
+          "y": -20
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Concurso-oposición (excepcional)"
+        },
+        "position": {
+          "x": 300,
+          "y": 80
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Nombramiento del Ministro de Justicia (BOE)"
+        },
+        "position": {
+          "x": -150,
+          "y": 220
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Pérdida: art. 443 LOPJ"
+        },
+        "position": {
+          "x": 150,
+          "y": 220
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Rehabilitación: Ministro de Justicia, 6 meses"
+        },
+        "position": {
+          "x": 0,
+          "y": 300
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Diligencias: ordenación, constancia, comunicación, ejecución"
+        },
+        "position": {
+          "x": 300,
+          "y": 180
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "root", "target": "n2" },
-      { "id": "e3", "source": "root", "target": "n3" },
-      { "id": "e4", "source": "root", "target": "n4" },
-      { "id": "e5", "source": "root", "target": "n5" },
-      { "id": "e6", "source": "n4", "target": "n6" },
-      { "id": "e7", "source": "n5", "target": "n7" },
-      { "id": "e8", "source": "n5", "target": "n8" },
-      { "id": "e9", "source": "root", "target": "n9" },
-      { "id": "e10", "source": "root", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "n3", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "root",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "root",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "root",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "root",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "n4",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "n5",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "n5",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "root",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "root",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "n3",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t11-f01", "pregunta": "¿Qué norma regula principalmente el Cuerpo de Letrados de la Administración de Justicia?", "respuesta": "El Título II del Libro V de la LOPJ (LO 6/1985), arts. 440 a 469 bis, y el RD 1608/2005 (Reglamento Orgánico)." },
-    { "id": "t11-f02", "pregunta": "¿Qué ley cambió la denominación de Secretarios Judiciales a Letrados de la Administración de Justicia?", "respuesta": "La Ley Orgánica 7/2015, de 21 de julio, con efectos desde el 1 de octubre de 2015." },
-    { "id": "t11-f03", "pregunta": "¿Qué órgano dirigen los Letrados de la Administración de Justicia?", "respuesta": "La Oficina judicial." },
-    { "id": "t11-f04", "pregunta": "Nuevas competencias añadidas por la LO 7/2015 a los Letrados.", "respuesta": "La mediación y la tramitación y, en su caso, resolución de procedimientos monitorios; el decreto como resolución propia." },
-    { "id": "t11-f05", "pregunta": "¿Cuántas categorías existen en el Cuerpo y por cuál se ingresa?", "respuesta": "Tres categorías; el ingreso tiene lugar por la tercera (la inferior)." },
-    { "id": "t11-f06", "pregunta": "¿Qué exige la consolidación de una categoría personal?", "respuesta": "Desempeñar el puesto correspondiente al menos 5 años continuados o 7 con interrupción." },
-    { "id": "t11-f07", "pregunta": "¿En cuántos grupos se clasifican los puestos de trabajo de los Letrados?", "respuesta": "En tres grupos." },
-    { "id": "t11-f08", "pregunta": "¿Cuál es el sistema ordinario de ingreso?", "respuesta": "La oposición libre (pruebas + curso teórico-práctico selectivo)." },
-    { "id": "t11-f09", "pregunta": "¿Cada cuánto se convoca la oposición libre?", "respuesta": "Al menos una vez cada dos años, conforme a la oferta de empleo público." },
-    { "id": "t11-f10", "pregunta": "¿En cuántas fases consta el concurso-oposición libre?", "respuesta": "Dos: pruebas de conocimiento y comprobación de méritos/experiencia." },
-    { "id": "t11-f11", "pregunta": "¿Qué aprobación requiere el concurso-oposición libre excepcional?", "respuesta": "La de los Ministerios de Economía y Hacienda y de Administraciones Públicas." },
-    { "id": "t11-f12", "pregunta": "Reducción máxima del temario en la oposición frente al programa de acceso libre.", "respuesta": "No puede ser superior al 35%." },
-    { "id": "t11-f13", "pregunta": "¿Quién evalúa las pruebas de ingreso por promoción interna?", "respuesta": "El mismo tribunal que juzgue la oposición libre." },
-    { "id": "t11-f14", "pregunta": "Requisitos sucesivos para adquirir la condición de Letrado.", "respuesta": "Cumplir la convocatoria, superar el proceso selectivo, nombramiento del Ministro (BOE), juramento/promesa y toma de posesión." },
-    { "id": "t11-f15", "pregunta": "¿Qué artículo regula la pérdida de la condición y nombra dos causas?", "respuesta": "El art. 443 LOPJ; p. ej., renuncia voluntaria aceptada y separación del servicio por sanción." },
-    { "id": "t11-f16", "pregunta": "¿Cuándo surte efecto la renuncia voluntaria?", "respuesta": "Cuando la aceptación por el Ministro de Justicia se comunica al interesado." },
-    { "id": "t11-f17", "pregunta": "¿A partir de qué condena privativa de libertad por delito doloso se pierde la condición?", "respuesta": "Superior a tres años." },
-    { "id": "t11-f18", "pregunta": "¿Qué órgano resuelve la rehabilitación y en qué plazo?", "respuesta": "El Ministro de Justicia; plazo máximo de 6 meses (silencio positivo si no resuelve)." },
-    { "id": "t11-f19", "pregunta": "¿Cómo se denominan las resoluciones propias del Letrado y cuántas clases hay?", "respuesta": "Diligencias; cuatro clases: de ordenación, de constancia, de comunicación y de ejecución." },
-    { "id": "t11-f20", "pregunta": "¿Qué recurso cabe contra las diligencias de ordenación?", "respuesta": "Recurso de reposición ante el propio Letrado que las dictó." }
+    {
+      "id": "t11-f01",
+      "pregunta": "¿Qué norma regula principalmente el Cuerpo de Letrados de la Administración de Justicia?",
+      "respuesta": "El Título II del Libro V de la LOPJ (LO 6/1985), arts. 440 a 469 bis, y el RD 1608/2005 (Reglamento Orgánico)."
+    },
+    {
+      "id": "t11-f02",
+      "pregunta": "¿Qué ley cambió la denominación de Secretarios Judiciales a Letrados de la Administración de Justicia?",
+      "respuesta": "La Ley Orgánica 7/2015, de 21 de julio, con efectos desde el 1 de octubre de 2015."
+    },
+    {
+      "id": "t11-f03",
+      "pregunta": "¿Qué órgano dirigen los Letrados de la Administración de Justicia?",
+      "respuesta": "La Oficina judicial."
+    },
+    {
+      "id": "t11-f04",
+      "pregunta": "Nuevas competencias añadidas por la LO 7/2015 a los Letrados.",
+      "respuesta": "La mediación y la tramitación y, en su caso, resolución de procedimientos monitorios; el decreto como resolución propia."
+    },
+    {
+      "id": "t11-f05",
+      "pregunta": "¿Cuántas categorías existen en el Cuerpo y por cuál se ingresa?",
+      "respuesta": "Tres categorías; el ingreso tiene lugar por la tercera (la inferior)."
+    },
+    {
+      "id": "t11-f06",
+      "pregunta": "¿Qué exige la consolidación de una categoría personal?",
+      "respuesta": "Desempeñar el puesto correspondiente al menos 5 años continuados o 7 con interrupción."
+    },
+    {
+      "id": "t11-f07",
+      "pregunta": "¿En cuántos grupos se clasifican los puestos de trabajo de los Letrados?",
+      "respuesta": "En tres grupos."
+    },
+    {
+      "id": "t11-f08",
+      "pregunta": "¿Cuál es el sistema ordinario de ingreso?",
+      "respuesta": "La oposición libre (pruebas + curso teórico-práctico selectivo)."
+    },
+    {
+      "id": "t11-f09",
+      "pregunta": "¿Cada cuánto se convoca la oposición libre?",
+      "respuesta": "Al menos una vez cada dos años, conforme a la oferta de empleo público."
+    },
+    {
+      "id": "t11-f10",
+      "pregunta": "¿En cuántas fases consta el concurso-oposición libre?",
+      "respuesta": "Dos: pruebas de conocimiento y comprobación de méritos/experiencia."
+    },
+    {
+      "id": "t11-f11",
+      "pregunta": "¿Qué aprobación requiere el concurso-oposición libre excepcional?",
+      "respuesta": "La de los Ministerios de Economía y Hacienda y de Administraciones Públicas."
+    },
+    {
+      "id": "t11-f12",
+      "pregunta": "Reducción máxima del temario en la oposición frente al programa de acceso libre.",
+      "respuesta": "No puede ser superior al 35%."
+    },
+    {
+      "id": "t11-f13",
+      "pregunta": "¿Quién evalúa las pruebas de ingreso por promoción interna?",
+      "respuesta": "El mismo tribunal que juzgue la oposición libre."
+    },
+    {
+      "id": "t11-f14",
+      "pregunta": "Requisitos sucesivos para adquirir la condición de Letrado.",
+      "respuesta": "Cumplir la convocatoria, superar el proceso selectivo, nombramiento del Ministro (BOE), juramento/promesa y toma de posesión."
+    },
+    {
+      "id": "t11-f15",
+      "pregunta": "¿Qué artículo regula la pérdida de la condición y nombra dos causas?",
+      "respuesta": "El art. 443 LOPJ; p. ej., renuncia voluntaria aceptada y separación del servicio por sanción."
+    },
+    {
+      "id": "t11-f16",
+      "pregunta": "¿Cuándo surte efecto la renuncia voluntaria?",
+      "respuesta": "Cuando la aceptación por el Ministro de Justicia se comunica al interesado."
+    },
+    {
+      "id": "t11-f17",
+      "pregunta": "¿A partir de qué condena privativa de libertad por delito doloso se pierde la condición?",
+      "respuesta": "Superior a tres años."
+    },
+    {
+      "id": "t11-f18",
+      "pregunta": "¿Qué órgano resuelve la rehabilitación y en qué plazo?",
+      "respuesta": "El Ministro de Justicia; plazo máximo de 6 meses (silencio positivo si no resuelve)."
+    },
+    {
+      "id": "t11-f19",
+      "pregunta": "¿Cómo se denominan las resoluciones propias del Letrado y cuántas clases hay?",
+      "respuesta": "Diligencias; cuatro clases: de ordenación, de constancia, de comunicación y de ejecución."
+    },
+    {
+      "id": "t11-f20",
+      "pregunta": "¿Qué recurso cabe contra las diligencias de ordenación?",
+      "respuesta": "Recurso de reposición ante el propio Letrado que las dictó."
+    }
   ],
   "preguntas": [
-    { "id": "t11-q01", "enunciado": "Un Letrado de la Administración de Justicia que se presenta como candidato en elecciones al Parlamento Europeo y no resulta elegido, ¿en qué plazo debe comunicar si continúa en excedencia o reingresa?", "opciones": ["10 días", "30 días", "2 meses"], "correcta": 1, "explicacion": "Dispone de un plazo de 30 días para comunicar su opción." },
-    { "id": "t11-q02", "enunciado": "¿En qué fecha el Secretario Judicial pasa a denominarse Letrado de la Administración de Justicia?", "opciones": ["El 1 de octubre de 2015", "El 21 de julio de 2015", "El 20 de enero de 2006"], "correcta": 0, "explicacion": "La LO 7/2015 fija la nueva denominación con efectos desde el 1 de octubre de 2015." },
-    { "id": "t11-q03", "enunciado": "¿Cuántas categorías existen en el Cuerpo de Letrados de la Administración de Justicia?", "opciones": ["Dos", "Tres", "Cinco"], "correcta": 1, "explicacion": "Existen tres categorías y el ingreso se produce por la tercera." },
-    { "id": "t11-q04", "enunciado": "La consolidación de una categoría personal exige desempeñar el puesto correspondiente, al menos, durante:", "opciones": ["Cinco años continuados o siete con interrupción", "Tres años continuados", "Diez años en todo caso"], "correcta": 0, "explicacion": "Cinco años continuados o siete con interrupción." },
-    { "id": "t11-q05", "enunciado": "Garantizar que el reparto de asuntos se realiza conforme a las normas de las Salas de gobierno corresponde a:", "opciones": ["El Cuerpo de Letrados de la Administración de Justicia", "El Cuerpo de Gestión Procesal", "El Presidente del Tribunal"], "correcta": 0, "explicacion": "Es función propia del Cuerpo de Letrados de la Administración de Justicia." },
-    { "id": "t11-q06", "enunciado": "En el procedimiento de rehabilitación, la resolución habrá de ser motivada cuando:", "opciones": ["Siempre, en todo caso", "Sea denegatoria o en supuestos de inhabilitación", "Nunca es necesaria motivación"], "correcta": 1, "explicacion": "Debe motivarse cuando es denegatoria y en los supuestos de inhabilitación absoluta o especial." },
-    { "id": "t11-q07", "enunciado": "La renuncia voluntaria del Letrado surte efecto:", "opciones": ["Desde que se presenta por escrito", "Cuando la aceptación del Ministro se comunica al interesado", "A los seis meses de presentarse"], "correcta": 1, "explicacion": "Surte efecto cuando la aceptación por el Ministro de Justicia se comunica al interesado." },
-    { "id": "t11-q08", "enunciado": "El procedimiento de jubilación por incapacidad permanente del Letrado se inicia:", "opciones": ["Solo a instancia del interesado", "Solo de oficio", "De oficio o a solicitud del interesado"], "correcta": 2, "explicacion": "Puede iniciarse de oficio o a solicitud del interesado." },
-    { "id": "t11-q09", "enunciado": "El tribunal que evalúa las pruebas de ingreso por promoción interna será:", "opciones": ["Un tribunal específico para promoción interna", "El mismo que juzgue la oposición libre", "El nombrado por la Comunidad Autónoma"], "correcta": 1, "explicacion": "Será el mismo tribunal que juzgue la oposición libre." },
-    { "id": "t11-q10", "enunciado": "¿En cuántos grupos se clasifican los puestos de trabajo de los Letrados de la Administración de Justicia?", "opciones": ["En dos", "En tres", "En cuatro"], "correcta": 1, "explicacion": "Los puestos se clasifican en tres grupos." },
-    { "id": "t11-q11", "enunciado": "En el ejercicio de la fe pública, los Letrados dejan constancia de los actos procesales mediante:", "opciones": ["Providencias y autos", "Las correspondientes actas y diligencias", "Decretos exclusivamente"], "correcta": 1, "explicacion": "Mediante las correspondientes actas y diligencias." },
-    { "id": "t11-q12", "enunciado": "El concurso-oposición libre excepcional requiere la aprobación de:", "opciones": ["Solo el Ministerio de Justicia", "Los Ministerios de Economía y Hacienda y de Administraciones Públicas", "El Consejo General del Poder Judicial"], "correcta": 1, "explicacion": "Requiere la aprobación de los Ministerios de Economía y Hacienda y de Administraciones Públicas." },
-    { "id": "t11-q13", "enunciado": "Según la LOPJ y su reglamento, los Letrados de la Administración de Justicia ejercen sus funciones:", "opciones": ["Con el carácter de autoridad", "Como personal laboral", "Bajo dependencia del juez en todo caso"], "correcta": 0, "explicacion": "Ejercen sus funciones con el carácter de autoridad." },
-    { "id": "t11-q14", "enunciado": "La duración máxima del procedimiento de rehabilitación es de seis meses; si no se resuelve en plazo:", "opciones": ["Se entiende desestimada la solicitud", "Se entiende estimada la solicitud", "Se reinicia el cómputo"], "correcta": 1, "explicacion": "Opera el silencio positivo: se entiende estimada la solicitud del interesado." },
-    { "id": "t11-q15", "enunciado": "Se pierde la condición de Letrado por condena a pena privativa de libertad por delito doloso cuando esta es:", "opciones": ["Superior a tres años", "Superior a un año", "De cualquier duración"], "correcta": 0, "explicacion": "La pérdida se produce por condena privativa de libertad superior a tres años por delito doloso." }
+    {
+      "id": "t11-q01",
+      "enunciado": "Un Letrado de la Administración de Justicia que se presenta como candidato en elecciones al Parlamento Europeo y no resulta elegido, ¿en qué plazo debe comunicar si continúa en excedencia o reingresa?",
+      "opciones": [
+        "10 días",
+        "30 días",
+        "2 meses",
+        "15 días"
+      ],
+      "explicacion": "Dispone de un plazo de 30 días para comunicar su opción.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q02",
+      "enunciado": "¿En qué fecha el Secretario Judicial pasa a denominarse Letrado de la Administración de Justicia?",
+      "opciones": [
+        "El 1 de octubre de 2015",
+        "El 21 de julio de 2015",
+        "El 20 de enero de 2006",
+        "El 1 de enero de 2016"
+      ],
+      "explicacion": "La LO 7/2015 fija la nueva denominación con efectos desde el 1 de octubre de 2015.",
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t11-q03",
+      "enunciado": "¿Cuántas categorías existen en el Cuerpo de Letrados de la Administración de Justicia?",
+      "opciones": [
+        "Dos",
+        "Tres",
+        "Cinco",
+        "Cuatro"
+      ],
+      "explicacion": "Existen tres categorías y el ingreso se produce por la tercera.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q04",
+      "enunciado": "La consolidación de una categoría personal exige desempeñar el puesto correspondiente, al menos, durante:",
+      "opciones": [
+        "Cinco años continuados o siete con interrupción",
+        "Tres años continuados",
+        "Diez años en todo caso",
+        "Seis años continuados o diez con interrupción"
+      ],
+      "explicacion": "Cinco años continuados o siete con interrupción.",
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t11-q05",
+      "enunciado": "Garantizar que el reparto de asuntos se realiza conforme a las normas de las Salas de gobierno corresponde a:",
+      "opciones": [
+        "El Cuerpo de Letrados de la Administración de Justicia",
+        "El Cuerpo de Gestión Procesal",
+        "El Presidente del Tribunal",
+        "El Cuerpo de Tramitación Procesal y Administrativa"
+      ],
+      "explicacion": "Es función propia del Cuerpo de Letrados de la Administración de Justicia.",
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t11-q06",
+      "enunciado": "En el procedimiento de rehabilitación, la resolución habrá de ser motivada cuando:",
+      "opciones": [
+        "Siempre, en todo caso",
+        "Sea denegatoria o en supuestos de inhabilitación",
+        "Nunca es necesaria motivación",
+        "La solicite una comunidad autónoma"
+      ],
+      "explicacion": "Debe motivarse cuando es denegatoria y en los supuestos de inhabilitación absoluta o especial.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q07",
+      "enunciado": "La renuncia voluntaria del Letrado surte efecto:",
+      "opciones": [
+        "Desde que se presenta por escrito",
+        "Cuando la aceptación del Ministro se comunica al interesado",
+        "A los seis meses de presentarse",
+        "Al mes de su publicación en el BOE"
+      ],
+      "explicacion": "Surte efecto cuando la aceptación por el Ministro de Justicia se comunica al interesado.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q08",
+      "enunciado": "El procedimiento de jubilación por incapacidad permanente del Letrado se inicia:",
+      "opciones": [
+        "Solo a instancia del interesado",
+        "Solo de oficio",
+        "De oficio o a solicitud del interesado",
+        "Por orden de la Sala de Gobierno"
+      ],
+      "explicacion": "Puede iniciarse de oficio o a solicitud del interesado.",
+      "respuestaCorrecta": 2
+    },
+    {
+      "id": "t11-q09",
+      "enunciado": "El tribunal que evalúa las pruebas de ingreso por promoción interna será:",
+      "opciones": [
+        "Un tribunal específico para promoción interna",
+        "El mismo que juzgue la oposición libre",
+        "El nombrado por la Comunidad Autónoma",
+        "El designado por el Consejo General del Poder Judicial"
+      ],
+      "explicacion": "Será el mismo tribunal que juzgue la oposición libre.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q10",
+      "enunciado": "¿En cuántos grupos se clasifican los puestos de trabajo de los Letrados de la Administración de Justicia?",
+      "opciones": [
+        "En dos",
+        "En tres",
+        "En cuatro",
+        "En cinco"
+      ],
+      "explicacion": "Los puestos se clasifican en tres grupos.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q11",
+      "enunciado": "En el ejercicio de la fe pública, los Letrados dejan constancia de los actos procesales mediante:",
+      "opciones": [
+        "Providencias y autos",
+        "Las correspondientes actas y diligencias",
+        "Decretos exclusivamente",
+        "Acuerdos gubernativos"
+      ],
+      "explicacion": "Mediante las correspondientes actas y diligencias.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q12b",
+      "dificultad": "normal",
+      "enunciado": "El sistema ordinario de ingreso en el Cuerpo de Letrados de la Administración de Justicia es:",
+      "opciones": [
+        "La oposición",
+        "La libre designación",
+        "El concurso de méritos",
+        "El concurso-oposición libre"
+      ],
+      "respuestaCorrecta": 0,
+      "explicacion": "El Reglamento Orgánico (RD 1608/2005, art. 29) fija la oposición como sistema ordinario; el concurso-oposición libre tiene carácter excepcional."
+    },
+    {
+      "id": "t11-q13",
+      "enunciado": "Según la LOPJ y su reglamento, los Letrados de la Administración de Justicia ejercen sus funciones:",
+      "opciones": [
+        "Con el carácter de autoridad",
+        "Como personal laboral",
+        "Bajo dependencia del juez en todo caso",
+        "Como colaboradores de los procuradores"
+      ],
+      "explicacion": "Ejercen sus funciones con el carácter de autoridad.",
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t11-q14",
+      "enunciado": "La duración máxima del procedimiento de rehabilitación es de seis meses; si no se resuelve en plazo:",
+      "opciones": [
+        "Se entiende desestimada la solicitud",
+        "Se entiende estimada la solicitud",
+        "Se reinicia el cómputo",
+        "Se remite el expediente al Consejo de Estado"
+      ],
+      "explicacion": "Opera el silencio positivo: se entiende estimada la solicitud del interesado.",
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t11-q15",
+      "enunciado": "Se pierde la condición de Letrado por condena a pena privativa de libertad por delito doloso cuando esta es:",
+      "opciones": [
+        "Superior a tres años",
+        "Superior a un año",
+        "De cualquier duración",
+        "Superior a seis meses"
+      ],
+      "explicacion": "La pérdida se produce por condena privativa de libertad superior a tres años por delito doloso.",
+      "respuestaCorrecta": 0
+    }
   ]
 }

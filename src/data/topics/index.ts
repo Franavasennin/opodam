@@ -1,4 +1,5 @@
 import type { Tema } from '../../types'
+import { repartirOpciones } from '../../services/opciones'
 import * as cgpc from './cgpc/index'
 import * as policiaLocal from './policia-local/index'
 import * as auxEnfermeria from './aux-enfermeria/index'
@@ -17,7 +18,7 @@ export interface ModuloTopics {
   cargarTema: (id: number) => Promise<Tema>
 }
 
-const MODULOS: Record<string, ModuloTopics> = {
+const ORIGEN: Record<string, ModuloTopics> = {
   'cgpc': cgpc,
   'policia-local': policiaLocal,
   'aux-enfermeria': auxEnfermeria,
@@ -30,6 +31,15 @@ const MODULOS: Record<string, ModuloTopics> = {
   'security-plus': securityPlus,
   'aws-security': awsSecurity,
 }
+
+// Toda la app lee los temas por aquí: así ninguna pantalla recibe la correcta siempre en la misma letra.
+const MODULOS: Record<string, ModuloTopics> = Object.fromEntries(Object.entries(ORIGEN).map(([slug, m]) => [slug, {
+  ...m,
+  cargarTema: async (id: number) => {
+    const tema = await m.cargarTema(id)
+    return { ...tema, preguntas: tema.preguntas.map(repartirOpciones) }
+  },
+}]))
 
 export function obtenerTopics(slug: string): ModuloTopics {
   const modulo = MODULOS[slug]

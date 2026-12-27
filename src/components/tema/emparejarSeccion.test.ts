@@ -24,3 +24,14 @@ describe('emparejarSeccion', () => {
     expect(emparejarSeccion('lo que sea', [])).toBe(0)
   })
 })
+
+describe('emparejarSeccion con artículos', () => {
+  it('distingue el mismo artículo de dos leyes por el nombre de la ley', () => {
+    const secs = [
+      { titulo: 'Constitución · Art. 10' }, { titulo: 'Constitución · Art. 1' },
+      { titulo: 'LOTC · Art. 1' }, { titulo: 'LOTC · Art. 10' },
+    ]
+    expect(emparejarSeccion('LOTC · Arts. 10-26 · De los Magistrados', secs)).toBe(3)
+    expect(emparejarSeccion('Constitución · Art. 1 · España se constituye', secs)).toBe(1)
+  })
+})

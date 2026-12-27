@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Icon } from '../ui/Icon'
+import { TextoTutor } from './TextoTutor'
 import type { Tema } from '../../types'
 import { preguntarTutor, type MensajeTutor, type ContextoTema } from '../../services/tutor'
 import { cargarHistorial, guardarHistorial } from '../../services/tutorHistorial'
@@ -94,7 +95,7 @@ export function TutorPanel({ oposicion, tema, abierto, onCerrar }: Props) {
             <div key={i} className={m.role === 'user'
               ? 'ml-auto max-w-[85%] rounded-2xl bg-marca-600 text-white px-4 py-2.5 text-sm whitespace-pre-wrap [overflow-wrap:anywhere]'
               : 'mr-auto max-w-[85%] rounded-2xl bg-white border border-slate-200 px-4 py-2.5 text-sm text-slate-800 whitespace-pre-wrap [overflow-wrap:anywhere]'}>
-              {m.content}
+              {m.role === 'assistant' ? <TextoTutor texto={m.content} /> : m.content}
             </div>
           ))}
           {cargando && (

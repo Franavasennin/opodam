@@ -133,6 +133,23 @@ function rangoEnc(t) {
   for (const [re, r] of RANGO_ENC) if (re.test(t)) return r
   return null
 }
+const PALABRA_ENC = /^(PARTE|LIBRO|T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|SUBSECCI[OÓ]N)\b/i
+/** Artículo → encabezados oficiales que lo contienen, de fuera adentro: ['Título I. De los…', 'Capítulo II. …']. */
+export function rutas(norma) {
+  const out = new Map()
+  let pila = []
+  for (const b of norma.bloques) {
+    if (b.num != null) { out.set(b, pila.map(p => p.nombre)); continue }
+    const r = b.tipo === 'precepto' ? null : rangoEnc(b.titulo || b.parrafos[0] || '')
+    if (!r) continue
+    const frase = s => s[0].toUpperCase() + (s === s.toUpperCase() ? s.slice(1).toLowerCase() : s.slice(1))
+    const rubrica = b.parrafos.map(p => p.replace(/^Secci[oó]n \d+\.ª\s*/i, '')).find(p => p && !PALABRA_ENC.test(p))
+    const nombre = rubrica ? frase(rubrica) : frase(b.titulo.split(' ').map(w => /^[IVXL]+$/.test(w) ? w : w.toLowerCase()).join(' '))
+    pila = [...pila.filter(p => p.r < r), { r, nombre: nombre.replace(/\.$/, '') }]
+  }
+  return out
+}
+
 export function esquema(norma, maxRango = 3) {
   const bs = norma.bloques
   const out = []

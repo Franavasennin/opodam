@@ -29,7 +29,7 @@ export interface PlanEstudio {
 const r1 = (n: number) => Math.round(n * 10) / 10
 
 /** Un tema cuenta como "estudiado" cuando tiene al menos una vuelta. */
-function esEstudiado(p: ProgresoTema): boolean {
+export function esEstudiado(p: ProgresoTema): boolean {
   return (p.vueltas ?? 0) >= 1
 }
 

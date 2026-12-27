@@ -1,5 +1,5 @@
 import { useEffect, Suspense, lazy } from 'react'
-import { Routes, Route, Link } from 'react-router-dom'
+import { Routes, Route, Link, Navigate } from 'react-router-dom'
 import { RutaConSesion, RutaOposicion } from './components/layout/RutaProtegida'
 import { sincronizar } from './services/sync'
 import { migrarProgresoLegado } from './services/storage'
@@ -124,6 +124,7 @@ export default function App() {
 
         {/* Redirecciones / 404 */}
         <Route path="/" element={<RootOrCallback />} />
+        <Route path="/oposiciones" element={<Navigate to="/" replace />} />
         <Route path="*" element={
           <div className="min-h-screen flex flex-col items-center justify-center px-6 text-center" style={{ background: 'var(--bg)' }}>
             <h1 className="display" style={{ fontSize: 32, margin: '0 0 8px', color: 'var(--ink)' }}>Página no encontrada</h1>

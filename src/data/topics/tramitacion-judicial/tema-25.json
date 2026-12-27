@@ -38,72 +38,572 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "Requisitos de los actos procesales" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "Tres requisitos: lugar, tiempo, forma" }, "position": { "x": -320, "y": -130 } },
-      { "id": "n2", "data": { "label": "Lugar: sede del órgano (arts. 268-269 LOPJ)" }, "position": { "x": -320, "y": -30 } },
-      { "id": "n3", "data": { "label": "Juicio fuera de sede solo si lo autoriza la ley" }, "position": { "x": -320, "y": 70 } },
-      { "id": "n4", "data": { "label": "Días hábiles civil: salvo finde, 24/31 dic, festivos, agosto" }, "position": { "x": -150, "y": 160 } },
-      { "id": "n5", "data": { "label": "Horas hábiles: 8 a 20 h (22 h comunicación/ejecución)" }, "position": { "x": 150, "y": 160 } },
-      { "id": "n6", "data": { "label": "Penal: todos los días y horas para instruir (art. 201 LECr)" }, "position": { "x": 320, "y": -130 } },
-      { "id": "n7", "data": { "label": "Laboral: agosto inhábil con excepciones (art. 43 LJS)" }, "position": { "x": 320, "y": -30 } },
-      { "id": "n8", "data": { "label": "Plazos improrrogables; preclusión" }, "position": { "x": 320, "y": 70 } },
-      { "id": "n9", "data": { "label": "Cómputo: art. 133 LEC; hasta 15 h día siguiente" }, "position": { "x": 0, "y": -180 } },
-      { "id": "n10", "data": { "label": "Forma: oralidad, audiencia pública, lengua oficial" }, "position": { "x": 0, "y": 240 } },
-      { "id": "n11", "data": { "label": "Nulidad de pleno derecho: art. 238 LOPJ" }, "position": { "x": -300, "y": 240 } },
-      { "id": "n12", "data": { "label": "Incidente de nulidad y anulabilidad (art. 242 LOPJ)" }, "position": { "x": 300, "y": 240 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "Requisitos de los actos procesales"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "Tres requisitos: lugar, tiempo, forma"
+        },
+        "position": {
+          "x": -320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "Lugar: sede del órgano (arts. 268-269 LOPJ)"
+        },
+        "position": {
+          "x": -320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Juicio fuera de sede solo si lo autoriza la ley"
+        },
+        "position": {
+          "x": -320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Días hábiles civil: salvo finde, 24/31 dic, festivos, agosto"
+        },
+        "position": {
+          "x": -150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Horas hábiles: 8 a 20 h (22 h comunicación/ejecución)"
+        },
+        "position": {
+          "x": 150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Penal: todos los días y horas para instruir (art. 201 LECr)"
+        },
+        "position": {
+          "x": 320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Laboral: agosto inhábil con excepciones (art. 43 LJS)"
+        },
+        "position": {
+          "x": 320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Plazos improrrogables; preclusión"
+        },
+        "position": {
+          "x": 320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Cómputo: art. 133 LEC; hasta 15 h día siguiente"
+        },
+        "position": {
+          "x": 0,
+          "y": -180
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Forma: oralidad, audiencia pública, lengua oficial"
+        },
+        "position": {
+          "x": 0,
+          "y": 240
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Nulidad de pleno derecho: art. 238 LOPJ"
+        },
+        "position": {
+          "x": -300,
+          "y": 240
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Incidente de nulidad y anulabilidad (art. 242 LOPJ)"
+        },
+        "position": {
+          "x": 300,
+          "y": 240
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "n1", "target": "n2" },
-      { "id": "e3", "source": "n2", "target": "n3" },
-      { "id": "e4", "source": "n1", "target": "n4" },
-      { "id": "e5", "source": "n4", "target": "n5" },
-      { "id": "e6", "source": "root", "target": "n6" },
-      { "id": "e7", "source": "root", "target": "n7" },
-      { "id": "e8", "source": "root", "target": "n8" },
-      { "id": "e9", "source": "n4", "target": "n9" },
-      { "id": "e10", "source": "root", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "n11", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "n1",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "n2",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "n1",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "n4",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "root",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "root",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "root",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "n4",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "root",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "n11",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t25-f01", "pregunta": "¿A qué tres aspectos se refieren los requisitos de los actos procesales?", "respuesta": "Al lugar, el tiempo y la forma." },
-    { "id": "t25-f02", "pregunta": "¿Qué consecuencias puede tener el incumplimiento de estos requisitos?", "respuesta": "La nulidad o anulabilidad de los actos procesales." },
-    { "id": "t25-f03", "pregunta": "¿Dónde deben practicarse las actuaciones judiciales según la LOPJ?", "respuesta": "En la sede del órgano jurisdiccional (arts. 268-269), salvo necesidad o conveniencia." },
-    { "id": "t25-f04", "pregunta": "¿Cuándo pueden celebrarse juicios o vistas fuera de la población donde radica la sede?", "respuesta": "Solo cuando lo autorice la ley." },
-    { "id": "t25-f05", "pregunta": "¿Qué artículo de la LEC regula el lugar de las actuaciones civiles?", "respuesta": "El artículo 129 de la LEC." },
-    { "id": "t25-f06", "pregunta": "¿Qué días son inhábiles a efectos procesales en el proceso civil?", "respuesta": "Sábados, domingos, 24 y 31 de diciembre, fiestas nacionales, festivos autonómicos o locales y los días de agosto." },
-    { "id": "t25-f07", "pregunta": "¿Cuáles son las horas hábiles en el proceso civil?", "respuesta": "De las 8:00 a las 20:00 (hasta las 22:00 para actos de comunicación y ejecución)." },
-    { "id": "t25-f08", "pregunta": "¿Qué dice el art. 201 LECr sobre los días y horas en la instrucción penal?", "respuesta": "Todos los días y horas del año son hábiles para la instrucción de las causas criminales, sin habilitación especial." },
-    { "id": "t25-f09", "pregunta": "¿Es agosto hábil en el proceso laboral?", "respuesta": "Es inhábil, salvo modalidades como despido, conflictos colectivos, tutela de derechos fundamentales o violencia de género (art. 43 LJS)." },
-    { "id": "t25-f10", "pregunta": "¿Qué diferencia hay entre término y plazo?", "respuesta": "El término es el momento concreto (día y hora); el plazo es el periodo de tiempo concedido para una actuación." },
-    { "id": "t25-f11", "pregunta": "¿Son prorrogables los plazos procesales?", "respuesta": "No, son improrrogables; transcurridos se produce la preclusión." },
-    { "id": "t25-f12", "pregunta": "¿Quién aprecia la fuerza mayor que interrumpe los plazos en el proceso civil?", "respuesta": "El Letrado de la Administración de Justicia mediante decreto." },
-    { "id": "t25-f13", "pregunta": "¿Desde cuándo empieza a computarse un plazo según el art. 133 LEC?", "respuesta": "Desde el día siguiente a aquel del que la ley haga depender su inicio." },
-    { "id": "t25-f14", "pregunta": "¿Hasta cuándo puede presentarse un escrito sujeto a plazo?", "respuesta": "Hasta las 15:00 horas del día hábil siguiente al del vencimiento." },
-    { "id": "t25-f15", "pregunta": "¿Cómo deben ser las actuaciones judiciales según el art. 229 LOPJ?", "respuesta": "Predominantemente orales, sobre todo en materia penal, y en audiencia pública." },
-    { "id": "t25-f16", "pregunta": "¿Qué lengua deben usar jueces y funcionarios en las actuaciones?", "respuesta": "El castellano, lengua oficial del Estado, pudiendo usar la lengua cooficial si ninguna parte se opone." },
-    { "id": "t25-f17", "pregunta": "¿Qué artículo de la LOPJ enumera los casos de nulidad de pleno derecho?", "respuesta": "El artículo 238 de la LOPJ." },
-    { "id": "t25-f18", "pregunta": "¿Es nula una vista celebrada sin la preceptiva intervención del LAJ?", "respuesta": "Sí, es nula de pleno derecho conforme al art. 238 LOPJ." },
-    { "id": "t25-f19", "pregunta": "¿En qué plazo puede pedirse el incidente de nulidad de actuaciones?", "respuesta": "En el plazo de 20 días desde la notificación o desde que se tuvo conocimiento del defecto." },
-    { "id": "t25-f20", "pregunta": "¿Cuándo procede la anulabilidad de actuaciones realizadas fuera de tiempo (art. 242 LOPJ)?", "respuesta": "Solo si lo impusiere la naturaleza del término o plazo." }
+    {
+      "id": "t25-f01",
+      "pregunta": "¿A qué tres aspectos se refieren los requisitos de los actos procesales?",
+      "respuesta": "Al lugar, el tiempo y la forma."
+    },
+    {
+      "id": "t25-f02",
+      "pregunta": "¿Qué consecuencias puede tener el incumplimiento de estos requisitos?",
+      "respuesta": "La nulidad o anulabilidad de los actos procesales."
+    },
+    {
+      "id": "t25-f03",
+      "pregunta": "¿Dónde deben practicarse las actuaciones judiciales según la LOPJ?",
+      "respuesta": "En la sede del órgano jurisdiccional (arts. 268-269), salvo necesidad o conveniencia."
+    },
+    {
+      "id": "t25-f04",
+      "pregunta": "¿Cuándo pueden celebrarse juicios o vistas fuera de la población donde radica la sede?",
+      "respuesta": "Solo cuando lo autorice la ley."
+    },
+    {
+      "id": "t25-f05",
+      "pregunta": "¿Qué artículo de la LEC regula el lugar de las actuaciones civiles?",
+      "respuesta": "El artículo 129 de la LEC."
+    },
+    {
+      "id": "t25-f06",
+      "pregunta": "¿Qué días son inhábiles a efectos procesales en el proceso civil?",
+      "respuesta": "Sábados, domingos, 24 y 31 de diciembre, fiestas nacionales, festivos autonómicos o locales y los días de agosto."
+    },
+    {
+      "id": "t25-f07",
+      "pregunta": "¿Cuáles son las horas hábiles en el proceso civil?",
+      "respuesta": "De las 8:00 a las 20:00 (hasta las 22:00 para actos de comunicación y ejecución)."
+    },
+    {
+      "id": "t25-f08",
+      "pregunta": "¿Qué dice el art. 201 LECr sobre los días y horas en la instrucción penal?",
+      "respuesta": "Todos los días y horas del año son hábiles para la instrucción de las causas criminales, sin habilitación especial."
+    },
+    {
+      "id": "t25-f09",
+      "pregunta": "¿Es agosto hábil en el proceso laboral?",
+      "respuesta": "Es inhábil, salvo modalidades como despido, conflictos colectivos, tutela de derechos fundamentales o violencia de género (art. 43 LJS)."
+    },
+    {
+      "id": "t25-f10",
+      "pregunta": "¿Qué diferencia hay entre término y plazo?",
+      "respuesta": "El término es el momento concreto (día y hora); el plazo es el periodo de tiempo concedido para una actuación."
+    },
+    {
+      "id": "t25-f11",
+      "pregunta": "¿Son prorrogables los plazos procesales?",
+      "respuesta": "No, son improrrogables; transcurridos se produce la preclusión."
+    },
+    {
+      "id": "t25-f12",
+      "pregunta": "¿Quién aprecia la fuerza mayor que interrumpe los plazos en el proceso civil?",
+      "respuesta": "El Letrado de la Administración de Justicia mediante decreto."
+    },
+    {
+      "id": "t25-f13",
+      "pregunta": "¿Desde cuándo empieza a computarse un plazo según el art. 133 LEC?",
+      "respuesta": "Desde el día siguiente a aquel del que la ley haga depender su inicio."
+    },
+    {
+      "id": "t25-f14",
+      "pregunta": "¿Hasta cuándo puede presentarse un escrito sujeto a plazo?",
+      "respuesta": "Hasta las 15:00 horas del día hábil siguiente al del vencimiento."
+    },
+    {
+      "id": "t25-f15",
+      "pregunta": "¿Cómo deben ser las actuaciones judiciales según el art. 229 LOPJ?",
+      "respuesta": "Predominantemente orales, sobre todo en materia penal, y en audiencia pública."
+    },
+    {
+      "id": "t25-f16",
+      "pregunta": "¿Qué lengua deben usar jueces y funcionarios en las actuaciones?",
+      "respuesta": "El castellano, lengua oficial del Estado, pudiendo usar la lengua cooficial si ninguna parte se opone."
+    },
+    {
+      "id": "t25-f17",
+      "pregunta": "¿Qué artículo de la LOPJ enumera los casos de nulidad de pleno derecho?",
+      "respuesta": "El artículo 238 de la LOPJ."
+    },
+    {
+      "id": "t25-f18",
+      "pregunta": "¿Es nula una vista celebrada sin la preceptiva intervención del LAJ?",
+      "respuesta": "Sí, es nula de pleno derecho conforme al art. 238 LOPJ."
+    },
+    {
+      "id": "t25-f19",
+      "pregunta": "¿En qué plazo puede pedirse el incidente de nulidad de actuaciones?",
+      "respuesta": "En el plazo de 20 días desde la notificación o desde que se tuvo conocimiento del defecto."
+    },
+    {
+      "id": "t25-f20",
+      "pregunta": "¿Cuándo procede la anulabilidad de actuaciones realizadas fuera de tiempo (art. 242 LOPJ)?",
+      "respuesta": "Solo si lo impusiere la naturaleza del término o plazo."
+    }
   ],
   "preguntas": [
-    { "id": "t25-q01", "enunciado": "Los requisitos de los actos procesales se refieren a:", "opciones": ["Lugar, tiempo y forma", "Solo al tiempo y la forma", "Solo a la competencia"], "correcta": 0, "explicacion": "La LOPJ y las leyes procesales exigen requisitos de lugar, tiempo y forma.", "explicaciones": ["Correcto: lugar, tiempo y forma.", "También incluye el lugar.", "La competencia es un presupuesto distinto, no el conjunto de requisitos."] },
-    { "id": "t25-q02", "enunciado": "Como regla general, las actuaciones judiciales deben practicarse en:", "opciones": ["Cualquier lugar libremente", "La sede del órgano jurisdiccional", "El domicilio de las partes"], "correcta": 1, "explicacion": "Los arts. 268-269 LOPJ fijan la sede del órgano como lugar de las actuaciones.", "explicaciones": ["No es un lugar libre; rige la sede salvo excepciones.", "Correcto: la sede del órgano jurisdiccional.", "El domicilio de las partes no es el lugar de las actuaciones."] },
-    { "id": "t25-q03", "enunciado": "Los juzgados y tribunales pueden celebrar juicios fuera de su sede:", "opciones": ["Siempre que quieran", "Solo cuando lo autorice la ley", "Nunca"], "correcta": 1, "explicacion": "Solo cuando lo autorice la ley podrán celebrarse fuera de la población de la sede.", "explicaciones": ["No es discrecional.", "Correcto: solo cuando lo autorice la ley.", "Sí es posible si la ley lo autoriza."] },
-    { "id": "t25-q04", "enunciado": "En el proceso civil son horas hábiles, con carácter general:", "opciones": ["De las 8:00 a las 20:00", "De las 9:00 a las 14:00", "Las 24 horas del día"], "correcta": 0, "explicacion": "El art. 130 LEC fija las horas hábiles de 8 a 20 h, salvo disposición legal.", "explicaciones": ["Correcto: de las 8 a las 20 horas.", "Ese horario no es el legal.", "Solo se amplía hasta las 22 h en comunicación y ejecución."] },
-    { "id": "t25-q05", "enunciado": "También se consideran inhábiles en el proceso civil:", "opciones": ["Los días del mes de agosto", "Solo los domingos", "Ningún día completo"], "correcta": 0, "explicacion": "Junto a fines de semana, 24 y 31 de diciembre y festivos, son inhábiles los días de agosto.", "explicaciones": ["Correcto: los días del mes de agosto.", "No solo los domingos.", "Sí hay días inhábiles."] },
-    { "id": "t25-q06", "enunciado": "Para la instrucción de las causas criminales, según el art. 201 LECr:", "opciones": ["Todos los días y horas son hábiles", "Solo los días laborables", "Solo en horario de audiencia pública"], "correcta": 0, "explicacion": "Todos los días y horas del año son hábiles para instruir, sin habilitación especial.", "explicaciones": ["Correcto: todos los días y horas, sin habilitación.", "No se limita a días laborables.", "No se restringe al horario de audiencia."] },
-    { "id": "t25-q07", "enunciado": "En el proceso laboral, agosto es inhábil salvo en:", "opciones": ["Procesos de despido y tutela de derechos fundamentales", "Ningún caso", "Todos los procesos"], "correcta": 0, "explicacion": "El art. 43 LJS exceptúa despido, conflictos colectivos, derechos fundamentales, etc.", "explicaciones": ["Correcto: despido, tutela de derechos fundamentales y otras modalidades.", "Sí existen excepciones.", "No en todos; la regla es la inhabilidad con excepciones."] },
-    { "id": "t25-q08", "enunciado": "El momento concreto, día y hora, en que ha de realizarse un acto es:", "opciones": ["El término", "El plazo", "La preclusión"], "correcta": 0, "explicacion": "El término es el momento concreto; el plazo es el periodo de tiempo.", "explicaciones": ["Correcto: el término.", "El plazo es un periodo, no un momento.", "La preclusión es la pérdida de la oportunidad procesal."] },
-    { "id": "t25-q09", "enunciado": "Los plazos procesales son, con carácter general:", "opciones": ["Prorrogables a voluntad de las partes", "Improrrogables", "Siempre suspendidos en agosto"], "correcta": 1, "explicacion": "Son improrrogables; transcurridos producen preclusión.", "explicaciones": ["No los prorrogan las partes.", "Correcto: son improrrogables.", "La suspensión de agosto depende de cada orden jurisdiccional."] },
-    { "id": "t25-q10", "enunciado": "El cómputo de un plazo señalado por días empieza:", "opciones": ["El mismo día de la notificación", "El día siguiente al que la ley haga depender su inicio", "El primer día del mes siguiente"], "correcta": 1, "explicacion": "El art. 133 LEC fija el inicio el día siguiente al del hecho determinante.", "explicaciones": ["No el mismo día.", "Correcto: desde el día siguiente.", "No se traslada al mes siguiente."] },
-    { "id": "t25-q11", "enunciado": "Un escrito sujeto a plazo puede presentarse hasta:", "opciones": ["Las 15:00 horas del día hábil siguiente al vencimiento", "Las 24:00 del día del vencimiento sin excepción", "Cualquier momento del mes siguiente"], "correcta": 0, "explicacion": "Se admite hasta las 15 horas del día hábil siguiente al del vencimiento.", "explicaciones": ["Correcto: hasta las 15 horas del día hábil siguiente.", "Existe la prórroga hasta las 15 h del día siguiente.", "No cabe presentarlo el mes siguiente."] },
-    { "id": "t25-q12", "enunciado": "Las actuaciones judiciales, según el art. 229 LOPJ, serán:", "opciones": ["Predominantemente orales y en audiencia pública", "Siempre escritas y secretas", "Exclusivamente por videoconferencia"], "correcta": 0, "explicacion": "Predominantemente orales, sobre todo en lo penal, y en audiencia pública.", "explicaciones": ["Correcto: orales y en audiencia pública.", "No son siempre escritas ni secretas.", "La videoconferencia es una posibilidad, no la regla exclusiva."] },
-    { "id": "t25-q13", "enunciado": "En las actuaciones judiciales, jueces y funcionarios usarán:", "opciones": ["El castellano, pudiendo usar la lengua cooficial", "Solo la lengua autonómica", "El idioma que elija cada parte"], "correcta": 0, "explicacion": "Usarán el castellano, lengua oficial del Estado, y la cooficial si nadie se opone.", "explicaciones": ["Correcto: castellano, con uso posible de la cooficial.", "No solo la autonómica.", "No depende de la elección libre de cada parte."] },
-    { "id": "t25-q14", "enunciado": "Es nula de pleno derecho (art. 238 LOPJ) la vista celebrada:", "opciones": ["Sin la preceptiva intervención del Letrado de la Administración de Justicia", "Con asistencia de todas las partes", "En la sede del órgano"], "correcta": 0, "explicacion": "La falta de la preceptiva intervención del LAJ determina nulidad de pleno derecho.", "explicaciones": ["Correcto: sin la preceptiva intervención del LAJ.", "La asistencia de las partes no causa nulidad.", "Celebrarla en sede es lo correcto, no causa nulidad."] },
-    { "id": "t25-q15", "enunciado": "El plazo para pedir el incidente de nulidad de actuaciones es de:", "opciones": ["20 días", "5 días", "2 meses"], "correcta": 0, "explicacion": "El plazo es de 20 días desde la notificación o desde el conocimiento del defecto.", "explicaciones": ["Correcto: 20 días.", "El plazo de alegaciones de las demás partes es de 5 días, no el de solicitud.", "No son dos meses."] }
+    {
+      "id": "t25-q01",
+      "enunciado": "Los requisitos de los actos procesales se refieren a:",
+      "opciones": [
+        "Lugar, tiempo y forma",
+        "Solo al tiempo y la forma",
+        "Solo a la competencia",
+        "Solo al idioma y la publicidad"
+      ],
+      "explicacion": "La LOPJ y las leyes procesales exigen requisitos de lugar, tiempo y forma.",
+      "explicaciones": [
+        "Correcto: lugar, tiempo y forma.",
+        "También incluye el lugar.",
+        "La competencia es un presupuesto distinto, no el conjunto de requisitos.",
+        "No es correcto. La LOPJ y las leyes procesales exigen requisitos de lugar, tiempo y forma."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q02",
+      "enunciado": "Como regla general, las actuaciones judiciales deben practicarse en:",
+      "opciones": [
+        "Cualquier lugar libremente",
+        "La sede del órgano jurisdiccional",
+        "El domicilio de las partes",
+        "El despacho de los procuradores"
+      ],
+      "explicacion": "Los arts. 268-269 LOPJ fijan la sede del órgano como lugar de las actuaciones.",
+      "explicaciones": [
+        "No es un lugar libre; rige la sede salvo excepciones.",
+        "Correcto: la sede del órgano jurisdiccional.",
+        "El domicilio de las partes no es el lugar de las actuaciones.",
+        "No es correcto. Los arts. 268-269 LOPJ fijan la sede del órgano como lugar de las actuaciones."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t25-q03",
+      "enunciado": "Los juzgados y tribunales pueden celebrar juicios fuera de su sede:",
+      "opciones": [
+        "Siempre que quieran",
+        "Solo cuando lo autorice la ley",
+        "Nunca",
+        "Solo en el mes de agosto"
+      ],
+      "explicacion": "Solo cuando lo autorice la ley podrán celebrarse fuera de la población de la sede.",
+      "explicaciones": [
+        "No es discrecional.",
+        "Correcto: solo cuando lo autorice la ley.",
+        "Sí es posible si la ley lo autoriza.",
+        "No es correcto. Solo cuando lo autorice la ley podrán celebrarse fuera de la población de la sede."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t25-q04",
+      "enunciado": "En el proceso civil son horas hábiles, con carácter general:",
+      "opciones": [
+        "De las 8:00 a las 20:00",
+        "De las 9:00 a las 14:00",
+        "Las 24 horas del día",
+        "De las 10:00 a las 18:00"
+      ],
+      "explicacion": "El art. 130 LEC fija las horas hábiles de 8 a 20 h, salvo disposición legal.",
+      "explicaciones": [
+        "Correcto: de las 8 a las 20 horas.",
+        "Ese horario no es el legal.",
+        "Solo se amplía hasta las 22 h en comunicación y ejecución.",
+        "No es correcto. El art. 130 LEC fija las horas hábiles de 8 a 20 h, salvo disposición legal."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q05",
+      "enunciado": "También se consideran inhábiles en el proceso civil:",
+      "opciones": [
+        "Los días del mes de agosto",
+        "Solo los domingos",
+        "Ningún día completo",
+        "Los viernes por la tarde"
+      ],
+      "explicacion": "Junto a fines de semana, 24 y 31 de diciembre y festivos, son inhábiles los días de agosto.",
+      "explicaciones": [
+        "Correcto: los días del mes de agosto.",
+        "No solo los domingos.",
+        "Sí hay días inhábiles.",
+        "No es correcto. Junto a fines de semana, 24 y 31 de diciembre y festivos, son inhábiles los días de agosto."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q06",
+      "enunciado": "Para la instrucción de las causas criminales, según el art. 201 LECr:",
+      "opciones": [
+        "Todos los días y horas son hábiles",
+        "Solo los días laborables",
+        "Solo en horario de audiencia pública",
+        "Solo los días hábiles, de 8:00 a 20:00"
+      ],
+      "explicacion": "Todos los días y horas del año son hábiles para instruir, sin habilitación especial.",
+      "explicaciones": [
+        "Correcto: todos los días y horas, sin habilitación.",
+        "No se limita a días laborables.",
+        "No se restringe al horario de audiencia.",
+        "No es correcto. Todos los días y horas del año son hábiles para instruir, sin habilitación especial."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q07",
+      "enunciado": "En el proceso laboral, agosto es inhábil salvo en:",
+      "opciones": [
+        "Procesos de despido y tutela de derechos fundamentales",
+        "Ningún caso",
+        "Todos los procesos",
+        "Procesos de Seguridad Social en todo caso"
+      ],
+      "explicacion": "El art. 43 LJS exceptúa despido, conflictos colectivos, derechos fundamentales, etc.",
+      "explicaciones": [
+        "Correcto: despido, tutela de derechos fundamentales y otras modalidades.",
+        "Sí existen excepciones.",
+        "No en todos; la regla es la inhabilidad con excepciones.",
+        "No es correcto. El art. 43 LJS exceptúa despido, conflictos colectivos, derechos fundamentales, etc."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q08",
+      "enunciado": "El momento concreto, día y hora, en que ha de realizarse un acto es:",
+      "opciones": [
+        "El término",
+        "El plazo",
+        "La preclusión",
+        "La dilación"
+      ],
+      "explicacion": "El término es el momento concreto; el plazo es el periodo de tiempo.",
+      "explicaciones": [
+        "Correcto: el término.",
+        "El plazo es un periodo, no un momento.",
+        "La preclusión es la pérdida de la oportunidad procesal.",
+        "No es correcto. El término es el momento concreto; el plazo es el periodo de tiempo."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q09",
+      "enunciado": "Los plazos procesales son, con carácter general:",
+      "opciones": [
+        "Prorrogables a voluntad de las partes",
+        "Improrrogables",
+        "Siempre suspendidos en agosto",
+        "Prorrogables una sola vez por el procurador"
+      ],
+      "explicacion": "Son improrrogables; transcurridos producen preclusión.",
+      "explicaciones": [
+        "No los prorrogan las partes.",
+        "Correcto: son improrrogables.",
+        "La suspensión de agosto depende de cada orden jurisdiccional.",
+        "No es correcto. Son improrrogables; transcurridos producen preclusión."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t25-q10",
+      "enunciado": "El cómputo de un plazo señalado por días empieza:",
+      "opciones": [
+        "El mismo día de la notificación",
+        "El día siguiente al que la ley haga depender su inicio",
+        "El primer día del mes siguiente",
+        "A las 48 horas de la notificación"
+      ],
+      "explicacion": "El art. 133 LEC fija el inicio el día siguiente al del hecho determinante.",
+      "explicaciones": [
+        "No el mismo día.",
+        "Correcto: desde el día siguiente.",
+        "No se traslada al mes siguiente.",
+        "No es correcto. El art. 133 LEC fija el inicio el día siguiente al del hecho determinante."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t25-q11",
+      "enunciado": "Un escrito sujeto a plazo puede presentarse hasta:",
+      "opciones": [
+        "Las 15:00 horas del día hábil siguiente al vencimiento",
+        "Las 24:00 del día del vencimiento sin excepción",
+        "Cualquier momento del mes siguiente",
+        "Las 9:00 horas del segundo día hábil"
+      ],
+      "explicacion": "Se admite hasta las 15 horas del día hábil siguiente al del vencimiento.",
+      "explicaciones": [
+        "Correcto: hasta las 15 horas del día hábil siguiente.",
+        "Existe la prórroga hasta las 15 h del día siguiente.",
+        "No cabe presentarlo el mes siguiente.",
+        "No es correcto. Se admite hasta las 15 horas del día hábil siguiente al del vencimiento."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q12",
+      "enunciado": "Las actuaciones judiciales, según el art. 229 LOPJ, serán:",
+      "opciones": [
+        "Predominantemente orales y en audiencia pública",
+        "Siempre escritas y secretas",
+        "Exclusivamente por videoconferencia",
+        "Escritas, salvo la sentencia"
+      ],
+      "explicacion": "Predominantemente orales, sobre todo en lo penal, y en audiencia pública.",
+      "explicaciones": [
+        "Correcto: orales y en audiencia pública.",
+        "No son siempre escritas ni secretas.",
+        "La videoconferencia es una posibilidad, no la regla exclusiva.",
+        "No es correcto. Predominantemente orales, sobre todo en lo penal, y en audiencia pública."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q13",
+      "enunciado": "En las actuaciones judiciales, jueces y funcionarios usarán:",
+      "opciones": [
+        "El castellano, pudiendo usar la lengua cooficial",
+        "Solo la lengua autonómica",
+        "El idioma que elija cada parte",
+        "El castellano y el inglés indistintamente"
+      ],
+      "explicacion": "Usarán el castellano, lengua oficial del Estado, y la cooficial si nadie se opone.",
+      "explicaciones": [
+        "Correcto: castellano, con uso posible de la cooficial.",
+        "No solo la autonómica.",
+        "No depende de la elección libre de cada parte.",
+        "No es correcto. Usarán el castellano, lengua oficial del Estado, y la cooficial si nadie se opone."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q14",
+      "enunciado": "Es nula de pleno derecho (art. 238 LOPJ) la vista celebrada:",
+      "opciones": [
+        "Sin la preceptiva intervención del Letrado de la Administración de Justicia",
+        "Con asistencia de todas las partes",
+        "En la sede del órgano",
+        "Con presencia de público"
+      ],
+      "explicacion": "La falta de la preceptiva intervención del LAJ determina nulidad de pleno derecho.",
+      "explicaciones": [
+        "Correcto: sin la preceptiva intervención del LAJ.",
+        "La asistencia de las partes no causa nulidad.",
+        "Celebrarla en sede es lo correcto, no causa nulidad.",
+        "No es correcto. La falta de la preceptiva intervención del LAJ determina nulidad de pleno derecho."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t25-q15",
+      "enunciado": "El plazo para pedir el incidente de nulidad de actuaciones es de:",
+      "opciones": [
+        "20 días",
+        "5 días",
+        "2 meses",
+        "Un mes"
+      ],
+      "explicacion": "El plazo es de 20 días desde la notificación o desde el conocimiento del defecto.",
+      "explicaciones": [
+        "Correcto: 20 días.",
+        "El plazo de alegaciones de las demás partes es de 5 días, no el de solicitud.",
+        "No son dos meses.",
+        "No es correcto. El plazo es de 20 días desde la notificación o desde el conocimiento del defecto."
+      ],
+      "respuestaCorrecta": 0
+    }
   ]
 }

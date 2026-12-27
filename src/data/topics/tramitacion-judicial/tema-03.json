@@ -38,72 +38,572 @@
   ],
   "mapaMental": {
     "nodos": [
-      { "id": "root", "data": { "label": "El Gobierno y la Administración" }, "position": { "x": 0, "y": 0 } },
-      { "id": "n1", "data": { "label": "Título IV CE (arts. 97-107)" }, "position": { "x": -320, "y": -130 } },
-      { "id": "n2", "data": { "label": "Art. 97: dirige política, ejecutiva y reglamentaria" }, "position": { "x": -320, "y": -30 } },
-      { "id": "n3", "data": { "label": "Composición: Presidente, Vicepresidente/s, Ministros" }, "position": { "x": -320, "y": 70 } },
-      { "id": "n4", "data": { "label": "Investidura art. 99: mayoría absoluta / simple" }, "position": { "x": -150, "y": 160 } },
-      { "id": "n5", "data": { "label": "Responsabilidad criminal: Sala 2ª TS (art. 102)" }, "position": { "x": 150, "y": 160 } },
-      { "id": "n6", "data": { "label": "Presidente dirige y coordina (art. 98)" }, "position": { "x": 320, "y": -130 } },
-      { "id": "n7", "data": { "label": "Consejo de Ministros: órgano superior, colegiado" }, "position": { "x": 320, "y": -30 } },
-      { "id": "n8", "data": { "label": "Comisiones Delegadas: deliberaciones secretas" }, "position": { "x": 320, "y": 70 } },
-      { "id": "n9", "data": { "label": "Principios art. 103.1: eficacia, jerarquía, coordinación..." }, "position": { "x": 0, "y": -180 } },
-      { "id": "n10", "data": { "label": "Órganos superiores y directivos (Ley 40/2015)" }, "position": { "x": 0, "y": 240 } },
-      { "id": "n11", "data": { "label": "Periférica: Delegados y Subdelegados del Gobierno" }, "position": { "x": -300, "y": 240 } },
-      { "id": "n12", "data": { "label": "Consultiva: Consejo de Estado · Fiscalizadora: Tribunal de Cuentas" }, "position": { "x": 300, "y": 240 } }
+      {
+        "id": "root",
+        "data": {
+          "label": "El Gobierno y la Administración"
+        },
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "n1",
+        "data": {
+          "label": "Título IV CE (arts. 97-107)"
+        },
+        "position": {
+          "x": -320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n2",
+        "data": {
+          "label": "Art. 97: dirige política, ejecutiva y reglamentaria"
+        },
+        "position": {
+          "x": -320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n3",
+        "data": {
+          "label": "Composición: Presidente, Vicepresidente/s, Ministros"
+        },
+        "position": {
+          "x": -320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n4",
+        "data": {
+          "label": "Investidura art. 99: mayoría absoluta / simple"
+        },
+        "position": {
+          "x": -150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n5",
+        "data": {
+          "label": "Responsabilidad criminal: Sala 2ª TS (art. 102)"
+        },
+        "position": {
+          "x": 150,
+          "y": 160
+        }
+      },
+      {
+        "id": "n6",
+        "data": {
+          "label": "Presidente dirige y coordina (art. 98)"
+        },
+        "position": {
+          "x": 320,
+          "y": -130
+        }
+      },
+      {
+        "id": "n7",
+        "data": {
+          "label": "Consejo de Ministros: órgano superior, colegiado"
+        },
+        "position": {
+          "x": 320,
+          "y": -30
+        }
+      },
+      {
+        "id": "n8",
+        "data": {
+          "label": "Comisiones Delegadas: deliberaciones secretas"
+        },
+        "position": {
+          "x": 320,
+          "y": 70
+        }
+      },
+      {
+        "id": "n9",
+        "data": {
+          "label": "Principios art. 103.1: eficacia, jerarquía, coordinación..."
+        },
+        "position": {
+          "x": 0,
+          "y": -180
+        }
+      },
+      {
+        "id": "n10",
+        "data": {
+          "label": "Órganos superiores y directivos (Ley 40/2015)"
+        },
+        "position": {
+          "x": 0,
+          "y": 240
+        }
+      },
+      {
+        "id": "n11",
+        "data": {
+          "label": "Periférica: Delegados y Subdelegados del Gobierno"
+        },
+        "position": {
+          "x": -300,
+          "y": 240
+        }
+      },
+      {
+        "id": "n12",
+        "data": {
+          "label": "Consultiva: Consejo de Estado · Fiscalizadora: Tribunal de Cuentas"
+        },
+        "position": {
+          "x": 300,
+          "y": 240
+        }
+      }
     ],
     "aristas": [
-      { "id": "e1", "source": "root", "target": "n1" },
-      { "id": "e2", "source": "root", "target": "n2" },
-      { "id": "e3", "source": "root", "target": "n3" },
-      { "id": "e4", "source": "n3", "target": "n4" },
-      { "id": "e5", "source": "n3", "target": "n5" },
-      { "id": "e6", "source": "root", "target": "n6" },
-      { "id": "e7", "source": "n6", "target": "n7" },
-      { "id": "e8", "source": "n7", "target": "n8" },
-      { "id": "e9", "source": "root", "target": "n9" },
-      { "id": "e10", "source": "n9", "target": "n10" },
-      { "id": "e11", "source": "n10", "target": "n11" },
-      { "id": "e12", "source": "n10", "target": "n12" }
+      {
+        "id": "e1",
+        "source": "root",
+        "target": "n1"
+      },
+      {
+        "id": "e2",
+        "source": "root",
+        "target": "n2"
+      },
+      {
+        "id": "e3",
+        "source": "root",
+        "target": "n3"
+      },
+      {
+        "id": "e4",
+        "source": "n3",
+        "target": "n4"
+      },
+      {
+        "id": "e5",
+        "source": "n3",
+        "target": "n5"
+      },
+      {
+        "id": "e6",
+        "source": "root",
+        "target": "n6"
+      },
+      {
+        "id": "e7",
+        "source": "n6",
+        "target": "n7"
+      },
+      {
+        "id": "e8",
+        "source": "n7",
+        "target": "n8"
+      },
+      {
+        "id": "e9",
+        "source": "root",
+        "target": "n9"
+      },
+      {
+        "id": "e10",
+        "source": "n9",
+        "target": "n10"
+      },
+      {
+        "id": "e11",
+        "source": "n10",
+        "target": "n11"
+      },
+      {
+        "id": "e12",
+        "source": "n10",
+        "target": "n12"
+      }
     ]
   },
   "flashcards": [
-    { "id": "t03-f01", "pregunta": "¿En qué artículos de la Constitución se regula el Gobierno y la Administración?", "respuesta": "En el Título IV, artículos 97 a 107." },
-    { "id": "t03-f02", "pregunta": "¿Qué establece el artículo 97 sobre el Gobierno?", "respuesta": "Dirige la política interior y exterior, la Administración civil y militar y la defensa, y ejerce la función ejecutiva y la potestad reglamentaria." },
-    { "id": "t03-f03", "pregunta": "¿Por qué normas se rige principalmente el Gobierno?", "respuesta": "Por la Ley 50/1997 del Gobierno y la Ley 40/2015 de Régimen Jurídico del Sector Público (que sustituyó a la LOFAGE)." },
-    { "id": "t03-f04", "pregunta": "¿De qué se compone el Gobierno?", "respuesta": "Del Presidente, del Vicepresidente o Vicepresidentes en su caso y de los Ministros." },
-    { "id": "t03-f05", "pregunta": "¿Sobre qué materias no pueden recaer los Decretos-Leyes?", "respuesta": "Instituciones básicas del Estado, derechos del Título I, régimen de las CCAA y derecho electoral general." },
-    { "id": "t03-f06", "pregunta": "¿Cuáles son las dos modalidades de Decreto Legislativo?", "respuesta": "Texto articulado (delegación por ley de bases) y texto refundido (delegación por ley ordinaria)." },
-    { "id": "t03-f07", "pregunta": "En la investidura, ¿qué mayoría se exige en primera votación?", "respuesta": "Mayoría absoluta; 48 horas después basta la mayoría simple." },
-    { "id": "t03-f08", "pregunta": "¿Qué ocurre si en 2 meses ningún candidato obtiene la confianza?", "respuesta": "El Rey disuelve ambas Cámaras y convoca nuevas elecciones, con refrendo del Presidente del Congreso." },
-    { "id": "t03-f09", "pregunta": "¿Ante qué órgano se exige la responsabilidad criminal del Presidente y los ministros?", "respuesta": "Ante la Sala de lo Penal del Tribunal Supremo (art. 102)." },
-    { "id": "t03-f10", "pregunta": "¿Cuándo cesa el Gobierno?", "respuesta": "Tras elecciones generales, por pérdida de confianza, o por dimisión o fallecimiento del Presidente; sigue en funciones hasta el nuevo Gobierno." },
-    { "id": "t03-f11", "pregunta": "¿Qué función atribuye el art. 98 al Presidente del Gobierno?", "respuesta": "Dirigir la acción del Gobierno y coordinar las funciones de los demás miembros." },
-    { "id": "t03-f12", "pregunta": "¿Cómo son las deliberaciones de las Comisiones Delegadas del Gobierno?", "respuesta": "Secretas." },
-    { "id": "t03-f13", "pregunta": "¿Quién sustituye al Presidente en caso de vacante, ausencia o enfermedad?", "respuesta": "Los Vicepresidentes por orden de prelación y, en su defecto, los Ministros por orden de precedencia de los Departamentos." },
-    { "id": "t03-f14", "pregunta": "¿Qué principios rigen la actuación de la Administración (art. 103.1)?", "respuesta": "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Ley y al Derecho." },
-    { "id": "t03-f15", "pregunta": "¿Cuáles son los órganos superiores de la AGE?", "respuesta": "Los Ministros y los Secretarios de Estado." },
-    { "id": "t03-f16", "pregunta": "Enumera los órganos directivos de la AGE.", "respuesta": "Subsecretarios y Secretarios generales, Secretarios generales técnicos y Directores generales, y Subdirectores generales." },
-    { "id": "t03-f17", "pregunta": "¿Qué rango tienen los Delegados del Gobierno en las CCAA?", "respuesta": "Rango de Subsecretario." },
-    { "id": "t03-f18", "pregunta": "¿Qué nivel tienen los Subdelegados del Gobierno en las provincias?", "respuesta": "Nivel de Subdirector general." },
-    { "id": "t03-f19", "pregunta": "¿Cuál es el supremo órgano consultivo del Gobierno?", "respuesta": "El Consejo de Estado (art. 107)." },
-    { "id": "t03-f20", "pregunta": "¿Qué órgano es el supremo fiscalizador de las cuentas del Estado?", "respuesta": "El Tribunal de Cuentas (art. 136), dependiente de las Cortes Generales." }
+    {
+      "id": "t03-f01",
+      "pregunta": "¿En qué artículos de la Constitución se regula el Gobierno y la Administración?",
+      "respuesta": "En el Título IV, artículos 97 a 107."
+    },
+    {
+      "id": "t03-f02",
+      "pregunta": "¿Qué establece el artículo 97 sobre el Gobierno?",
+      "respuesta": "Dirige la política interior y exterior, la Administración civil y militar y la defensa, y ejerce la función ejecutiva y la potestad reglamentaria."
+    },
+    {
+      "id": "t03-f03",
+      "pregunta": "¿Por qué normas se rige principalmente el Gobierno?",
+      "respuesta": "Por la Ley 50/1997 del Gobierno y la Ley 40/2015 de Régimen Jurídico del Sector Público (que sustituyó a la LOFAGE)."
+    },
+    {
+      "id": "t03-f04",
+      "pregunta": "¿De qué se compone el Gobierno?",
+      "respuesta": "Del Presidente, del Vicepresidente o Vicepresidentes en su caso y de los Ministros."
+    },
+    {
+      "id": "t03-f05",
+      "pregunta": "¿Sobre qué materias no pueden recaer los Decretos-Leyes?",
+      "respuesta": "Instituciones básicas del Estado, derechos del Título I, régimen de las CCAA y derecho electoral general."
+    },
+    {
+      "id": "t03-f06",
+      "pregunta": "¿Cuáles son las dos modalidades de Decreto Legislativo?",
+      "respuesta": "Texto articulado (delegación por ley de bases) y texto refundido (delegación por ley ordinaria)."
+    },
+    {
+      "id": "t03-f07",
+      "pregunta": "En la investidura, ¿qué mayoría se exige en primera votación?",
+      "respuesta": "Mayoría absoluta; 48 horas después basta la mayoría simple."
+    },
+    {
+      "id": "t03-f08",
+      "pregunta": "¿Qué ocurre si en 2 meses ningún candidato obtiene la confianza?",
+      "respuesta": "El Rey disuelve ambas Cámaras y convoca nuevas elecciones, con refrendo del Presidente del Congreso."
+    },
+    {
+      "id": "t03-f09",
+      "pregunta": "¿Ante qué órgano se exige la responsabilidad criminal del Presidente y los ministros?",
+      "respuesta": "Ante la Sala de lo Penal del Tribunal Supremo (art. 102)."
+    },
+    {
+      "id": "t03-f10",
+      "pregunta": "¿Cuándo cesa el Gobierno?",
+      "respuesta": "Tras elecciones generales, por pérdida de confianza, o por dimisión o fallecimiento del Presidente; sigue en funciones hasta el nuevo Gobierno."
+    },
+    {
+      "id": "t03-f11",
+      "pregunta": "¿Qué función atribuye el art. 98 al Presidente del Gobierno?",
+      "respuesta": "Dirigir la acción del Gobierno y coordinar las funciones de los demás miembros."
+    },
+    {
+      "id": "t03-f12",
+      "pregunta": "¿Cómo son las deliberaciones de las Comisiones Delegadas del Gobierno?",
+      "respuesta": "Secretas."
+    },
+    {
+      "id": "t03-f13",
+      "pregunta": "¿Quién sustituye al Presidente en caso de vacante, ausencia o enfermedad?",
+      "respuesta": "Los Vicepresidentes por orden de prelación y, en su defecto, los Ministros por orden de precedencia de los Departamentos."
+    },
+    {
+      "id": "t03-f14",
+      "pregunta": "¿Qué principios rigen la actuación de la Administración (art. 103.1)?",
+      "respuesta": "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Ley y al Derecho."
+    },
+    {
+      "id": "t03-f15",
+      "pregunta": "¿Cuáles son los órganos superiores de la AGE?",
+      "respuesta": "Los Ministros y los Secretarios de Estado."
+    },
+    {
+      "id": "t03-f16",
+      "pregunta": "Enumera los órganos directivos de la AGE.",
+      "respuesta": "Subsecretarios y Secretarios generales, Secretarios generales técnicos y Directores generales, y Subdirectores generales."
+    },
+    {
+      "id": "t03-f17",
+      "pregunta": "¿Qué rango tienen los Delegados del Gobierno en las CCAA?",
+      "respuesta": "Rango de Subsecretario."
+    },
+    {
+      "id": "t03-f18",
+      "pregunta": "¿Qué nivel tienen los Subdelegados del Gobierno en las provincias?",
+      "respuesta": "Nivel de Subdirector general."
+    },
+    {
+      "id": "t03-f19",
+      "pregunta": "¿Cuál es el supremo órgano consultivo del Gobierno?",
+      "respuesta": "El Consejo de Estado (art. 107)."
+    },
+    {
+      "id": "t03-f20",
+      "pregunta": "¿Qué órgano es el supremo fiscalizador de las cuentas del Estado?",
+      "respuesta": "El Tribunal de Cuentas (art. 136), dependiente de las Cortes Generales."
+    }
   ],
   "preguntas": [
-    { "id": "t03-q01", "enunciado": "El Gobierno y la Administración se regulan en la Constitución en el:", "opciones": ["Título III (arts. 66-96)", "Título IV (arts. 97-107)", "Título V (arts. 108-116)"], "correcta": 1, "explicacion": "El Título IV (arts. 97 a 107) regula el Gobierno y la Administración.", "explicaciones": ["El Título III regula las Cortes Generales, no el Gobierno.", "Correcto: el Título IV, artículos 97 a 107.", "El Título V regula las relaciones entre el Gobierno y las Cortes."] },
-    { "id": "t03-q02", "enunciado": "Según el artículo 97, el Gobierno ejerce:", "opciones": ["La potestad jurisdiccional", "La función ejecutiva y la potestad reglamentaria", "La potestad legislativa"], "correcta": 1, "explicacion": "El art. 97 atribuye al Gobierno la función ejecutiva y la potestad reglamentaria.", "explicaciones": ["La potestad jurisdiccional corresponde en exclusiva a juzgados y tribunales (art. 117).", "Correcto: función ejecutiva y potestad reglamentaria conforme a la Constitución y las leyes.", "La potestad legislativa corresponde a las Cortes Generales (art. 66)."] },
-    { "id": "t03-q03", "enunciado": "El Gobierno se compone de:", "opciones": ["Presidente, Vicepresidente/s y Ministros", "Presidente y Secretarios de Estado", "Consejo de Ministros y Delegados del Gobierno"], "correcta": 0, "explicacion": "El art. 1.2 de la Ley del Gobierno: Presidente, Vicepresidente/s en su caso y Ministros.", "explicaciones": ["Correcto: Presidente, Vicepresidente o Vicepresidentes en su caso y Ministros.", "Los Secretarios de Estado son órganos de apoyo, no miembros del Gobierno.", "Los Delegados del Gobierno son órganos de la Administración periférica, no del Gobierno."] },
-    { "id": "t03-q04", "enunciado": "Los Decretos-Leyes NO pueden recaer sobre:", "opciones": ["Materia tributaria de gestión", "Los derechos del Título I de la Constitución", "Organización de un ministerio"], "correcta": 1, "explicacion": "No pueden afectar a las instituciones básicas, los derechos del Título I, el régimen de las CCAA ni el derecho electoral general.", "explicaciones": ["La materia tributaria de gestión no está entre las expresamente vedadas al decreto-ley.", "Correcto: los derechos, deberes y libertades del Título I están excluidos.", "La organización ministerial no es una materia vedada al decreto-ley."] },
-    { "id": "t03-q05", "enunciado": "El Decreto Legislativo en forma de 'texto articulado' procede de:", "opciones": ["Una ley de bases", "Una ley ordinaria de refundición", "Un reglamento del Gobierno"], "correcta": 0, "explicacion": "El texto articulado se elabora a partir de una ley de bases; el texto refundido, de una ley ordinaria.", "explicaciones": ["Correcto: la ley de bases da lugar a un texto articulado.", "La ley ordinaria de refundición da lugar a un texto refundido, no articulado.", "Un reglamento no es una norma con rango de ley delegada."] },
-    { "id": "t03-q06", "enunciado": "En la investidura, si no se logra mayoría absoluta, 48 horas después se exige:", "opciones": ["Mayoría de tres quintos", "Mayoría simple", "Mayoría absoluta de nuevo"], "correcta": 1, "explicacion": "En la segunda votación la confianza se entiende otorgada por mayoría simple.", "explicaciones": ["La mayoría de tres quintos no se exige en la investidura del Presidente.", "Correcto: 48 horas después basta la mayoría simple.", "No se vuelve a exigir mayoría absoluta en la segunda votación."] },
-    { "id": "t03-q07", "enunciado": "Si transcurren 2 meses desde la primera votación de investidura sin confianza:", "opciones": ["Gobierna el candidato más votado", "El Rey disuelve las Cámaras y convoca elecciones", "Decide el Tribunal Constitucional"], "correcta": 1, "explicacion": "El Rey disuelve ambas Cámaras y convoca nuevas elecciones con refrendo del Presidente del Congreso.", "explicaciones": ["No existe investidura automática del más votado sin obtener la confianza.", "Correcto: disolución de las Cámaras y nuevas elecciones.", "El Tribunal Constitucional no interviene en la formación de Gobierno."] },
-    { "id": "t03-q08", "enunciado": "La responsabilidad criminal del Presidente del Gobierno se exige ante:", "opciones": ["La Audiencia Nacional", "La Sala de lo Penal del Tribunal Supremo", "El Tribunal Constitucional"], "correcta": 1, "explicacion": "El art. 102 atribuye su enjuiciamiento a la Sala de lo Penal del Tribunal Supremo.", "explicaciones": ["No es competencia de la Audiencia Nacional.", "Correcto: Sala de lo Penal del Tribunal Supremo (art. 102).", "El Tribunal Constitucional no juzga responsabilidades penales."] },
-    { "id": "t03-q09", "enunciado": "El Gobierno cesante:", "opciones": ["Cesa de inmediato sin más", "Continúa en funciones hasta la toma de posesión del nuevo Gobierno", "Es sustituido por el Congreso"], "correcta": 1, "explicacion": "El art. 101 dispone que el Gobierno cesante continúa en funciones hasta el nuevo Gobierno.", "explicaciones": ["No cesa de inmediato: hay continuidad en funciones.", "Correcto: sigue en funciones hasta la toma de posesión del nuevo Gobierno.", "El Congreso no sustituye al Gobierno cesante."] },
-    { "id": "t03-q10", "enunciado": "Las deliberaciones de las Comisiones Delegadas del Gobierno son:", "opciones": ["Públicas", "Secretas", "Grabadas y publicadas"], "correcta": 1, "explicacion": "La Ley del Gobierno establece que sus deliberaciones son secretas.", "explicaciones": ["No son públicas.", "Correcto: son secretas.", "No se publican."] },
-    { "id": "t03-q11", "enunciado": "En ausencia del Presidente y de los Vicepresidentes, le sustituyen:", "opciones": ["Los Ministros por orden de precedencia de los Departamentos", "El Presidente del Congreso", "El Secretario de Estado de mayor rango"], "correcta": 0, "explicacion": "A falta de Vicepresidentes, sustituyen los Ministros según el orden de precedencia de los Departamentos.", "explicaciones": ["Correcto: los Ministros por orden de precedencia de los Departamentos.", "El Presidente del Congreso no sustituye al del Gobierno.", "Los Secretarios de Estado no son miembros del Gobierno."] },
-    { "id": "t03-q12", "enunciado": "¿Cuál NO es un principio del artículo 103.1 de la Constitución?", "opciones": ["Eficacia", "Jerarquía", "Irretroactividad"], "correcta": 2, "explicacion": "Los principios son eficacia, jerarquía, descentralización, desconcentración y coordinación.", "explicaciones": ["La eficacia sí es un principio del art. 103.1.", "La jerarquía sí es un principio del art. 103.1.", "Correcto: la irretroactividad es un principio del art. 9.3, no del 103.1."] },
-    { "id": "t03-q13", "enunciado": "Son órganos superiores de la Administración General del Estado:", "opciones": ["Los Ministros y los Secretarios de Estado", "Los Directores generales", "Los Subdirectores generales"], "correcta": 0, "explicacion": "La Ley 40/2015 considera órganos superiores a los Ministros y a los Secretarios de Estado.", "explicaciones": ["Correcto: Ministros y Secretarios de Estado son órganos superiores.", "Los Directores generales son órganos directivos, no superiores.", "Los Subdirectores generales son órganos directivos y ni siquiera tienen condición de alto cargo."] },
-    { "id": "t03-q14", "enunciado": "Los Delegados del Gobierno en las Comunidades Autónomas tienen rango de:", "opciones": ["Ministro", "Subsecretario", "Subdirector general"], "correcta": 1, "explicacion": "Los Delegados del Gobierno tienen rango de Subsecretario; los Subdelegados, nivel de Subdirector general.", "explicaciones": ["No tienen rango de Ministro.", "Correcto: rango de Subsecretario.", "El nivel de Subdirector general corresponde a los Subdelegados del Gobierno."] },
-    { "id": "t03-q15", "enunciado": "El supremo órgano consultivo del Gobierno es:", "opciones": ["El Tribunal de Cuentas", "El Consejo de Estado", "La Intervención General del Estado"], "correcta": 1, "explicacion": "El art. 107 define al Consejo de Estado como supremo órgano consultivo del Gobierno.", "explicaciones": ["El Tribunal de Cuentas es el órgano fiscalizador, no consultivo.", "Correcto: el Consejo de Estado (art. 107).", "La Intervención General ejerce el control interno, no la función consultiva."] }
+    {
+      "id": "t03-q01",
+      "enunciado": "El Gobierno y la Administración se regulan en la Constitución en el:",
+      "opciones": [
+        "Título III (arts. 66-96)",
+        "Título IV (arts. 97-107)",
+        "Título V (arts. 108-116)",
+        "Título VI (arts. 117-127)"
+      ],
+      "explicacion": "El Título IV (arts. 97 a 107) regula el Gobierno y la Administración.",
+      "explicaciones": [
+        "El Título III regula las Cortes Generales, no el Gobierno.",
+        "Correcto: el Título IV, artículos 97 a 107.",
+        "El Título V regula las relaciones entre el Gobierno y las Cortes.",
+        "No es correcto. El Título IV (arts. 97 a 107) regula el Gobierno y la Administración."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q02",
+      "enunciado": "Según el artículo 97, el Gobierno ejerce:",
+      "opciones": [
+        "La potestad jurisdiccional",
+        "La función ejecutiva y la potestad reglamentaria",
+        "La potestad legislativa",
+        "La iniciativa popular y la función de control"
+      ],
+      "explicacion": "El art. 97 atribuye al Gobierno la función ejecutiva y la potestad reglamentaria.",
+      "explicaciones": [
+        "La potestad jurisdiccional corresponde en exclusiva a juzgados y tribunales (art. 117).",
+        "Correcto: función ejecutiva y potestad reglamentaria conforme a la Constitución y las leyes.",
+        "La potestad legislativa corresponde a las Cortes Generales (art. 66).",
+        "No es correcto. El art. 97 atribuye al Gobierno la función ejecutiva y la potestad reglamentaria."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q03",
+      "enunciado": "El Gobierno se compone de:",
+      "opciones": [
+        "Presidente, Vicepresidente/s y Ministros",
+        "Presidente y Secretarios de Estado",
+        "Consejo de Ministros y Delegados del Gobierno",
+        "Ministros y Subsecretarios"
+      ],
+      "explicacion": "El art. 1.2 de la Ley del Gobierno: Presidente, Vicepresidente/s en su caso y Ministros.",
+      "explicaciones": [
+        "Correcto: Presidente, Vicepresidente o Vicepresidentes en su caso y Ministros.",
+        "Los Secretarios de Estado son órganos de apoyo, no miembros del Gobierno.",
+        "Los Delegados del Gobierno son órganos de la Administración periférica, no del Gobierno.",
+        "No es correcto. El art. 1.2 de la Ley del Gobierno: Presidente, Vicepresidente/s en su caso y Ministros."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t03-q04",
+      "enunciado": "Los Decretos-Leyes NO pueden recaer sobre:",
+      "opciones": [
+        "Materia tributaria de gestión",
+        "Los derechos del Título I de la Constitución",
+        "Organización de un ministerio",
+        "La cuantía de una subvención estatal"
+      ],
+      "explicacion": "No pueden afectar a las instituciones básicas, los derechos del Título I, el régimen de las CCAA ni el derecho electoral general.",
+      "explicaciones": [
+        "La materia tributaria de gestión no está entre las expresamente vedadas al decreto-ley.",
+        "Correcto: los derechos, deberes y libertades del Título I están excluidos.",
+        "La organización ministerial no es una materia vedada al decreto-ley.",
+        "No es correcto. No pueden afectar a las instituciones básicas, los derechos del Título I, el régimen de las CCAA ni el derecho electoral general."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q05",
+      "enunciado": "El Decreto Legislativo en forma de 'texto articulado' procede de:",
+      "opciones": [
+        "Una ley de bases",
+        "Una ley ordinaria de refundición",
+        "Un reglamento del Gobierno",
+        "Un decreto-ley convalidado"
+      ],
+      "explicacion": "El texto articulado se elabora a partir de una ley de bases; el texto refundido, de una ley ordinaria.",
+      "explicaciones": [
+        "Correcto: la ley de bases da lugar a un texto articulado.",
+        "La ley ordinaria de refundición da lugar a un texto refundido, no articulado.",
+        "Un reglamento no es una norma con rango de ley delegada.",
+        "No es correcto. El texto articulado se elabora a partir de una ley de bases; el texto refundido, de una ley ordinaria."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t03-q06",
+      "enunciado": "En la investidura, si no se logra mayoría absoluta, 48 horas después se exige:",
+      "opciones": [
+        "Mayoría de tres quintos",
+        "Mayoría simple",
+        "Mayoría absoluta de nuevo",
+        "Mayoría de dos tercios"
+      ],
+      "explicacion": "En la segunda votación la confianza se entiende otorgada por mayoría simple.",
+      "explicaciones": [
+        "La mayoría de tres quintos no se exige en la investidura del Presidente.",
+        "Correcto: 48 horas después basta la mayoría simple.",
+        "No se vuelve a exigir mayoría absoluta en la segunda votación.",
+        "No es correcto. En la segunda votación la confianza se entiende otorgada por mayoría simple."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q07",
+      "enunciado": "Si transcurren 2 meses desde la primera votación de investidura sin confianza:",
+      "opciones": [
+        "Gobierna el candidato más votado",
+        "El Rey disuelve las Cámaras y convoca elecciones",
+        "Decide el Tribunal Constitucional",
+        "Se prorroga el mandato del Presidente saliente"
+      ],
+      "explicacion": "El Rey disuelve ambas Cámaras y convoca nuevas elecciones con refrendo del Presidente del Congreso.",
+      "explicaciones": [
+        "No existe investidura automática del más votado sin obtener la confianza.",
+        "Correcto: disolución de las Cámaras y nuevas elecciones.",
+        "El Tribunal Constitucional no interviene en la formación de Gobierno.",
+        "No es correcto. El Rey disuelve ambas Cámaras y convoca nuevas elecciones con refrendo del Presidente del Congreso."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q08",
+      "enunciado": "La responsabilidad criminal del Presidente del Gobierno se exige ante:",
+      "opciones": [
+        "La Audiencia Nacional",
+        "La Sala de lo Penal del Tribunal Supremo",
+        "El Tribunal Constitucional",
+        "El Congreso de los Diputados"
+      ],
+      "explicacion": "El art. 102 atribuye su enjuiciamiento a la Sala de lo Penal del Tribunal Supremo.",
+      "explicaciones": [
+        "No es competencia de la Audiencia Nacional.",
+        "Correcto: Sala de lo Penal del Tribunal Supremo (art. 102).",
+        "El Tribunal Constitucional no juzga responsabilidades penales.",
+        "No es correcto. El art. 102 atribuye su enjuiciamiento a la Sala de lo Penal del Tribunal Supremo."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q09",
+      "enunciado": "El Gobierno cesante:",
+      "opciones": [
+        "Cesa de inmediato sin más",
+        "Continúa en funciones hasta la toma de posesión del nuevo Gobierno",
+        "Es sustituido por el Congreso",
+        "Puede presentar proyectos de ley sin límite alguno"
+      ],
+      "explicacion": "El art. 101 dispone que el Gobierno cesante continúa en funciones hasta el nuevo Gobierno.",
+      "explicaciones": [
+        "No cesa de inmediato: hay continuidad en funciones.",
+        "Correcto: sigue en funciones hasta la toma de posesión del nuevo Gobierno.",
+        "El Congreso no sustituye al Gobierno cesante.",
+        "No es correcto. El art. 101 dispone que el Gobierno cesante continúa en funciones hasta el nuevo Gobierno."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q10",
+      "enunciado": "Las deliberaciones de las Comisiones Delegadas del Gobierno son:",
+      "opciones": [
+        "Públicas",
+        "Secretas",
+        "Grabadas y publicadas",
+        "Accesibles previa solicitud motivada"
+      ],
+      "explicacion": "La Ley del Gobierno establece que sus deliberaciones son secretas.",
+      "explicaciones": [
+        "No son públicas.",
+        "Correcto: son secretas.",
+        "No se publican.",
+        "No es correcto. La Ley del Gobierno establece que sus deliberaciones son secretas."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q11",
+      "enunciado": "En ausencia del Presidente y de los Vicepresidentes, le sustituyen:",
+      "opciones": [
+        "Los Ministros por orden de precedencia de los Departamentos",
+        "El Presidente del Congreso",
+        "El Secretario de Estado de mayor rango",
+        "Los Subsecretarios por orden de antigüedad"
+      ],
+      "explicacion": "A falta de Vicepresidentes, sustituyen los Ministros según el orden de precedencia de los Departamentos.",
+      "explicaciones": [
+        "Correcto: los Ministros por orden de precedencia de los Departamentos.",
+        "El Presidente del Congreso no sustituye al del Gobierno.",
+        "Los Secretarios de Estado no son miembros del Gobierno.",
+        "No es correcto. A falta de Vicepresidentes, sustituyen los Ministros según el orden de precedencia de los Departamentos."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t03-q12",
+      "enunciado": "¿Cuál NO es un principio del artículo 103.1 de la Constitución?",
+      "opciones": [
+        "Eficacia",
+        "Jerarquía",
+        "Irretroactividad",
+        "Coordinación"
+      ],
+      "explicacion": "Los principios son eficacia, jerarquía, descentralización, desconcentración y coordinación.",
+      "explicaciones": [
+        "La eficacia sí es un principio del art. 103.1.",
+        "La jerarquía sí es un principio del art. 103.1.",
+        "Correcto: la irretroactividad es un principio del art. 9.3, no del 103.1.",
+        "No es correcto. Los principios son eficacia, jerarquía, descentralización, desconcentración y coordinación."
+      ],
+      "respuestaCorrecta": 2
+    },
+    {
+      "id": "t03-q13",
+      "enunciado": "Son órganos superiores de la Administración General del Estado:",
+      "opciones": [
+        "Los Ministros y los Secretarios de Estado",
+        "Los Directores generales",
+        "Los Subdirectores generales",
+        "Los Subsecretarios y los Secretarios generales técnicos"
+      ],
+      "explicacion": "La Ley 40/2015 considera órganos superiores a los Ministros y a los Secretarios de Estado.",
+      "explicaciones": [
+        "Correcto: Ministros y Secretarios de Estado son órganos superiores.",
+        "Los Directores generales son órganos directivos, no superiores.",
+        "Los Subdirectores generales son órganos directivos y ni siquiera tienen condición de alto cargo.",
+        "No es correcto. La Ley 40/2015 considera órganos superiores a los Ministros y a los Secretarios de Estado."
+      ],
+      "respuestaCorrecta": 0
+    },
+    {
+      "id": "t03-q14",
+      "enunciado": "Los Delegados del Gobierno en las Comunidades Autónomas tienen rango de:",
+      "opciones": [
+        "Ministro",
+        "Subsecretario",
+        "Subdirector general",
+        "Director general"
+      ],
+      "explicacion": "Los Delegados del Gobierno tienen rango de Subsecretario; los Subdelegados, nivel de Subdirector general.",
+      "explicaciones": [
+        "No tienen rango de Ministro.",
+        "Correcto: rango de Subsecretario.",
+        "El nivel de Subdirector general corresponde a los Subdelegados del Gobierno.",
+        "No es correcto. Los Delegados del Gobierno tienen rango de Subsecretario; los Subdelegados, nivel de Subdirector general."
+      ],
+      "respuestaCorrecta": 1
+    },
+    {
+      "id": "t03-q15",
+      "enunciado": "El supremo órgano consultivo del Gobierno es:",
+      "opciones": [
+        "El Tribunal de Cuentas",
+        "El Consejo de Estado",
+        "La Intervención General del Estado",
+        "El Consejo Económico y Social"
+      ],
+      "explicacion": "El art. 107 define al Consejo de Estado como supremo órgano consultivo del Gobierno.",
+      "explicaciones": [
+        "El Tribunal de Cuentas es el órgano fiscalizador, no consultivo.",
+        "Correcto: el Consejo de Estado (art. 107).",
+        "La Intervención General ejerce el control interno, no la función consultiva.",
+        "No es correcto. El art. 107 define al Consejo de Estado como supremo órgano consultivo del Gobierno."
+      ],
+      "respuestaCorrecta": 1
+    }
   ]
 }

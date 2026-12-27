@@ -25,6 +25,15 @@ export function emparejarSeccion(label: string, secciones: SeccionMin[]): number
   if (!labTokens.length) return 0
   const labNorm = normalizar(label)
 
+  // «Constitución · Arts. 10-55 · …» → la sección de esa ley que empieza en el artículo 10.
+  const art = label.match(/\barts?\. (\d+)/i)?.[1]
+  if (art) {
+    const re = new RegExp(`\\bart\\. ${art}\\b`, 'i')
+    const comunes = (t = '') => tokens(t).filter(w => labTokens.includes(w)).length
+    const candidatas = secciones.map((s, i) => ({ i, t: s.titulo })).filter(s => re.test(s.t ?? ''))
+    if (candidatas.length) return candidatas.reduce((a, b) => (comunes(b.t) > comunes(a.t) ? b : a)).i
+  }
+
   let mejor = -1
   let mejorScore = 0
   secciones.forEach((sec, i) => {

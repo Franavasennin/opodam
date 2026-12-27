@@ -11,7 +11,7 @@ const SLUGS = ['cgpc', 'policia-local', 'aux-enfermeria', 'guardia-civil', 'aux-
 const TOPICS = 'src/data/topics'
 const OUT = 'public/search'
 // Oposiciones sin temario propio: indexan el de otra (ver su src/data/topics/<slug>/index.ts).
-const REUTILIZA = { 'aux-judicial': { de: 'tramitacion-judicial', hasta: 29 } }
+const REUTILIZA = { 'aux-judicial': { de: 'tramitacion-judicial', mapa: JSON.parse(fs.readFileSync('src/data/topics/aux-judicial/mapa.json', 'utf8')) } }
 const CHUNK = 600
 const MAX_CHUNKS_TEMA = 45
 const MODELO = 'Xenova/multilingual-e5-small'
@@ -78,13 +78,20 @@ function estaAlDia(slug, dir, files) {
   return salidaMasAntigua >= fuenteMasReciente
 }
 
+/** Número de tema en la oposición que reutiliza el fichero, o undefined si no lo usa. */
+function idPropio(origen, f) {
+  const n = Number(f.match(/\d+/)[0])
+  const par = Object.entries(origen.mapa).find(([, temas]) => temas.includes(n))
+  return par && Number(par[0])
+}
+
 let total = 0
 for (const slug of SLUGS) {
   const origen = REUTILIZA[slug]
   const dir = path.join(TOPICS, origen?.de ?? slug)
   if (!fs.existsSync(dir)) { console.log('SKIP (sin dir):', slug); continue }
   const files = fs.readdirSync(dir)
-    .filter(f => /^tema-\d+\.json$/.test(f) && (!origen || Number(f.match(/\d+/)[0]) <= origen.hasta)).sort()
+    .filter(f => /^tema-\d+\.json$/.test(f) && (!origen || idPropio(origen, f))).sort()
   if (files.length && estaAlDia(slug, dir, files)) {
     const cacheados = JSON.parse(fs.readFileSync(path.join(OUT, `${slug}.json`), 'utf8')).chunks.length
     console.log(`AL DÍA ${slug}: ${cacheados} fragmentos (usa --force para regenerar)`)
@@ -96,7 +103,7 @@ for (const slug of SLUGS) {
     const tema = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))
     const texto = (tema.secciones || []).map(s => s.contenido || '').join('\n')
     const trozos = trocear(texto).slice(0, MAX_CHUNKS_TEMA)
-    for (const c of trozos) chunks.push({ t: tema.id, ti: tema.titulo, c })
+    for (const c of trozos) chunks.push({ t: origen ? idPropio(origen, f) : tema.id, ti: tema.titulo, c })
   }
   // Un índice vacío deja al tutor sin contexto sin que nadie lo note: mejor romper el build.
   if (!chunks.length) throw new Error(`Índice vacío para ${slug}`)

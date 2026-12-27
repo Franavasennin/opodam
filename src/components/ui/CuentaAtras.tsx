@@ -50,6 +50,10 @@ export function CuentaAtras({ slug }: Props) {
     </a>
   )
 
+  const Aviso = conv.aviso && (
+    <p style={{ flexBasis: '100%', margin: 0, fontSize: 13, lineHeight: 1.45, color: 'var(--warn)' }}>{conv.aviso}</p>
+  )
+
   function guardarFecha() {
     setFechaExamen(slug, fechaInput)
     setEditandoFecha(false)
@@ -88,6 +92,7 @@ export function CuentaAtras({ slug }: Props) {
           )}
         </div>
         {Enlace}
+        {Aviso}
       </div>
     )
   }
@@ -123,6 +128,7 @@ export function CuentaAtras({ slug }: Props) {
           )}
         </div>
         {Enlace}
+        {Aviso}
       </div>
     )
   }

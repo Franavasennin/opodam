@@ -228,7 +228,7 @@
     {
       "tipo": "mermaid",
       "titulo": "Estructura del tema",
-      "codigo": "graph LR\n  R[\"La Constitución Española de 1978\"]\n  R --> G0[\"Constitución\"]\n  G0 --> G0_0[\"Art. 1\"]\n  G0 --> G0_1[\"Art. 2\"]\n  G0 --> G0_2[\"Art. 3\"]\n  G0 --> G0_3[\"Art. 4\"]\n  G0 --> G0_4[\"Art. 5\"]\n  G0 --> G0_5[\"Art. 6\"]\n  G0 --> G0_6[\"Art. 7\"]\n  G0 --> G0_7[\"Art. 8\"]"
+      "codigo": "graph LR\n  R[\"La Constitución Española de 1978\"]\n  R --> G0[\"Constitución\"]\n  G0 --> G0_0[\"Arts. 1-9 · Título preliminar\"]\n  G0 --> G0_1[\"Art. 10 · De los derechos y deberes fundamentales\"]\n  G0 --> G0_2[\"Arts. 11-13 · De los españoles y los extranjeros\"]\n  G0 --> G0_3[\"Art. 14 · Derechos y libertades\"]\n  G0 --> G0_4[\"Arts. 15-29 · De los derechos fundamentales y de las libertades públicas\"]\n  G0 --> G0_5[\"Arts. 30-38 · De los derechos y deberes de los ciudadanos\"]\n  G0 --> G0_6[\"Arts. 39-52 · De los principios rectores de la política social y económica\"]\n  G0 --> G0_7[\"Arts. 53-54 · De las garantías de las libertades y derechos fundamentales\"]\n  G0 --> G0_8[\"Art. 55 · De la suspensión de los derechos y libertades\"]"
     }
   ],
   "mapaMental": {
@@ -249,56 +249,63 @@
       },
       {
         "id": "g0_0",
-        "texto": "Art. 1",
+        "texto": "Arts. 1-9 · Título preliminar",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_1",
-        "texto": "Art. 2",
+        "texto": "Art. 10 · De los derechos y deberes fundamentales",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_2",
-        "texto": "Art. 3",
+        "texto": "Arts. 11-13 · De los españoles y los extranjeros",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_3",
-        "texto": "Art. 4",
+        "texto": "Art. 14 · Derechos y libertades",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_4",
-        "texto": "Art. 5",
+        "texto": "Arts. 15-29 · De los derechos fundamentales y de las libertades públicas",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_5",
-        "texto": "Art. 6",
+        "texto": "Arts. 30-38 · De los derechos y deberes de los ciudadanos",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_6",
-        "texto": "Art. 7",
+        "texto": "Arts. 39-52 · De los principios rectores de la política social y económica",
         "nivel": 2,
         "x": 0,
         "y": 0
       },
       {
         "id": "g0_7",
-        "texto": "Art. 8",
+        "texto": "Arts. 53-54 · De las garantías de las libertades y derechos fundamentales",
+        "nivel": 2,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "id": "g0_8",
+        "texto": "Art. 55 · De la suspensión de los derechos y libertades",
         "nivel": 2,
         "x": 0,
         "y": 0
@@ -340,6 +347,10 @@
       {
         "desde": "g0",
         "hasta": "g0_7"
+      },
+      {
+        "desde": "g0",
+        "hasta": "g0_8"
       }
     ]
   },

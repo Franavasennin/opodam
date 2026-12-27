@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Icon } from '../components/ui/Icon'
+import { TextoTutor } from '../components/tutor/TextoTutor'
 import { useNavigate, useParams } from 'react-router-dom'
 import { OPOSICIONES } from '../data/oposiciones'
 import { obtenerTopics } from '../data/topics'
@@ -265,7 +266,7 @@ export default function TutorGlobal() {
               <div style={m.role === 'user'
                 ? { maxWidth: '85%', borderRadius: 16, background: 'var(--accent)', color: 'var(--accent-ink)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }
                 : { maxWidth: '85%', borderRadius: 16, background: 'var(--surface)', border: '1px solid var(--border)', color: 'var(--ink-soft)', padding: '10px 14px', fontSize: 13.5, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', lineHeight: 1.45 }}>
-                {m.content}
+                {m.role === 'assistant' ? <TextoTutor texto={m.content} /> : m.content}
               </div>
               {m.fuentes && m.fuentes.length > 0 && (
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 6, maxWidth: '85%' }}>
