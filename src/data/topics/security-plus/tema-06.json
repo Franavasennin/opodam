@@ -125,7 +125,7 @@
       "enunciado": "¿Qué vulnerabilidad específica aprovechan los archivos SVG para distribuir malware?",
       "opciones": [
         "a) La capacidad de ejecutar macros maliciosas en documentos de Office",
-        "b) La posibilidad de incrustar código HTML o JavaScript dentro del XML del archivo",
+        "b) Poder incrustar código HTML o JavaScript dentro del archivo XML",
         "c) La ejecución automática de archivos .exe al abrirse",
         "d) La vulnerabilidad en el lector de PDF para ejecutar scripts"
       ],
@@ -332,7 +332,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado con un archivo adjunto llamado 'informe_trimestral.pdf'. Al abrirlo, el archivo aprovecha una vulnerabilidad en el lector de PDF para ejecutar un script que roba credenciales. ¿Qué combinación de técnicas describe mejor este ataque?",
       "opciones": [
-        "a) Phishing y exploit en lector de PDF",
+        "a) Phishing y exploit en el PDF",
         "b) Smishing y macro maliciosa",
         "c) Vishing y pretexting",
         "d) Baiting y BadUSB"
@@ -360,7 +360,7 @@
       "opciones": [
         "a) Utiliza llamadas telefónicas para engañar a la víctima",
         "b) Se basa en mensajes de texto con enlaces maliciosos",
-        "c) Emplea mensajes de correo que simulan ser de entidades legítimas para engañar a la víctima",
+        "c) Emplea correos que simulan ser de entidades legítimas",
         "d) Requiere la conexión física de un dispositivo USB infectado"
       ],
       "respuestaCorrecta": 2,
@@ -463,7 +463,7 @@
       "enunciado": "En un escenario donde un atacante simula ser un técnico de soporte para convencer a un empleado de que instale un programa malicioso en su equipo, ¿qué técnica de ingeniería social está utilizando según el temario?",
       "opciones": [
         "a) Phishing mediante correo electrónico",
-        "b) Ingeniería social mediante suplantación de identidad (pretexting)",
+        "b) Suplantación de identidad (pretexting)",
         "c) Smishing (phishing mediante SMS)",
         "d) Ataque mediante USB infectado"
       ],
@@ -489,7 +489,7 @@
       "enunciado": "En comparación con el phishing mediante correo electrónico y el smishing, ¿qué característica distingue principalmente al vishing?",
       "opciones": [
         "a) Uso de mensajes de texto con enlaces maliciosos",
-        "b) Suplantación de identidad mediante llamadas telefónicas",
+        "b) La suplantación mediante llamadas telefónicas",
         "c) Envío de archivos adjuntos infectados",
         "d) Explotación de vulnerabilidades en archivos SVG"
       ],
@@ -515,7 +515,7 @@
       "enunciado": "¿Qué técnica de ingeniería social se basa en el uso de un dispositivo físico que emula un teclado para ejecutar comandos automáticamente al conectarse a un sistema?",
       "opciones": [
         "a) Skimming",
-        "b) USB drop attack con emulación de teclado",
+        "b) USB drop attack",
         "c) Shoulder surfing",
         "d) Dumpster diving"
       ],
@@ -568,7 +568,7 @@
       "opciones": [
         "a) Vishing",
         "b) Pharming",
-        "c) Ataque basado en SVG y código incrustado",
+        "c) Código incrustado en un SVG",
         "d) Ataque de fuerza bruta"
       ],
       "respuestaCorrecta": 2,
@@ -592,7 +592,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado fingiendo ser el equipo de soporte técnico de la empresa, solicitando que instale un programa llamado 'Actualizador_Seguridad.exe' en su equipo. ¿Qué combinación de técnicas describe mejor este ataque?",
       "opciones": [
-        "a) Phishing mediante correo electrónico y ejecución de archivo malicioso",
+        "a) Phishing por correo y ejecución de un archivo malicioso",
         "b) Smishing y vishing",
         "c) Ataque con dispositivo USB y vishing",
         "d) Explotación de vulnerabilidades en archivos SVG"
@@ -618,7 +618,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado con un archivo adjunto llamado 'informe.pdf' que, al abrirse, aprovecha una vulnerabilidad en el lector de PDF para ejecutar código malicioso. ¿Qué técnica de ingeniería social está utilizando principalmente?",
       "opciones": [
-        "a) Phishing mediante correo electrónico",
+        "a) Phishing por correo",
         "b) Smishing",
         "c) Vishing",
         "d) Ataque de fuerza bruta"
@@ -709,7 +709,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado de una empresa con un archivo adjunto llamado 'portada_informe.svg' que, al abrirse en un navegador, ejecuta un script malicioso que redirige a la víctima a un sitio falso de inicio de sesión corporativo. El atacante ha aprovechado la propiedad 'xlink:href' del elemento SVG para cargar un enlace externo malicioso. ¿Qué técnica de ingeniería social está explotando este ataque, combinada con otra técnica para maximizar su efectividad?",
       "opciones": [
-        "a) Ataque mediante archivo SVG con incrustación de código HTML/JavaScript y técnica de phishing por correo electrónico.",
+        "a) Archivo SVG con código HTML/JavaScript incrustado, enviado mediante phishing por correo.",
         "b) Ataque mediante unidad USB infectada con técnica de baiting y robo de credenciales.",
         "c) Ataque mediante extensión de navegador maliciosa y técnica de pharming.",
         "d) Ataque mediante vishing y técnica de manipulación emocional para presionar a la víctima."
@@ -735,7 +735,7 @@
     {
       "enunciado": "¿Qué técnica de ingeniería social implica el uso de un dispositivo físico que emula un teclado para ejecutar comandos automáticamente al conectarse a un sistema, según el temario?",
       "opciones": [
-        "Ataque mediante USB con emulación de teclado",
+        "USB con emulación de teclado",
         "Phishing por correo electrónico",
         "Smishing mediante SMS",
         "Vishing mediante llamada telefónica"
@@ -852,7 +852,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado de una empresa con un archivo adjunto llamado 'presentacion.pptx' que, al abrirse, solicita habilitar macros para 'mostrar la animación correctamente'. El empleado, creyendo que se trata de una presentación legítima de su jefe, activa las macros y ejecuta un script malicioso que instala un ransomware en el sistema. ¿Qué técnica de ingeniería social está utilizando el atacante en este escenario, combinada con otra técnica para aumentar su efectividad según el temario?",
       "opciones": [
-        "a) Phishing mediante correo electrónico con archivo adjunto malicioso que aprovecha macros en documentos de Office, combinado con autenticación por confianza en el remitente.",
+        "a) Phishing por correo con un adjunto que aprovecha macros de Office, apoyado en la confianza en el remitente.",
         "b) Smishing mediante mensaje de texto con enlace malicioso que redirige a un sitio falso de inicio de sesión corporativo.",
         "c) Ataque de vishing donde el atacante se hace pasar por un técnico de soporte para convencer al empleado de instalar un programa malicioso.",
         "d) Ataque físico mediante dispositivo USB infectado dejado en zonas de alto tránsito de la empresa."
@@ -879,7 +879,7 @@
       "enunciado": "En comparación con el phishing tradicional y el smishing, ¿qué característica principal distingue al vishing según el temario?",
       "opciones": [
         "El uso de archivos adjuntos maliciosos",
-        "La suplantación de identidad mediante llamadas telefónicas",
+        "La suplantación mediante llamadas telefónicas",
         "La distribución de malware a través de USB",
         "El envío de mensajes de texto con enlaces falsos"
       ],
@@ -905,7 +905,7 @@
       "enunciado": "Según el temario, ¿qué técnica de ingeniería social implica el uso de un dispositivo físico que emula un teclado para ejecutar comandos automáticamente al conectarse a un sistema?",
       "opciones": [
         "a) USB drop attack (ataque por caída de USB)",
-        "b) Keystroke injection attack (ataque por inyección de teclas)",
+        "b) Ataque por inyección de teclas",
         "c) Man-in-the-middle (ataque de intermediario)",
         "d) Watering hole attack (ataque de abrevadero)"
       ],
@@ -969,7 +969,7 @@
     {
       "enunciado": "Un atacante envía un correo electrónico a un empleado con un archivo adjunto llamado 'presentacion.pptx' que, al abrirse, solicita habilitar macros para 'mostrar la animación correctamente'. El empleado activa las macros y ejecuta un script malicioso. ¿Qué técnica de ingeniería social está utilizando el atacante en este escenario?",
       "opciones": [
-        "Uso de macros maliciosas en documentos de Office",
+        "Macros maliciosas en Office",
         "Inyección de código en SVG",
         "Ataque con USB infectado",
         "Vishing"
@@ -1022,7 +1022,7 @@
       "enunciado": "Un atacante envía un correo electrónico a un empleado de una empresa con un archivo adjunto llamado 'informe_final.xlsx'. Al abrirlo, el archivo solicita habilitar macros para 'mostrar datos correctamente'. ¿Qué técnica de ingeniería social está explotando este ataque?",
       "opciones": [
         "a) Ataque con archivo SVG",
-        "b) Ataque con macros en documentos de Office",
+        "b) Ataque con macros de Office",
         "c) Vishing",
         "d) Ataque con unidad USB infectada"
       ],
@@ -1035,7 +1035,7 @@
       "enunciado": "En comparación con el phishing mediante correo electrónico y el smishing, ¿qué característica principal distingue al vishing según el temario?",
       "opciones": [
         "a) Utiliza mensajes de texto para engañar a la víctima",
-        "b) Se realiza mediante llamadas telefónicas para suplantar identidad",
+        "b) Suplanta la identidad mediante llamadas telefónicas",
         "c) Emplea archivos adjuntos maliciosos",
         "d) Explotar vulnerabilidades en el navegador"
       ],
@@ -1088,7 +1088,7 @@
       "opciones": [
         "a) Uso de macros en documentos de Office",
         "b) Explotación de vulnerabilidades en archivos SVG",
-        "c) Explotación de vulnerabilidades en archivos PDF sin interacción del usuario",
+        "c) Explotación de vulnerabilidades en archivos PDF",
         "d) Uso de unidades USB infectadas que emulan un teclado"
       ],
       "respuestaCorrecta": 2,
@@ -1139,7 +1139,7 @@
       "enunciado": "Un empleado recibe un correo electrónico con un archivo adjunto llamado 'factura.pdf'. Al abrirlo, el lector de PDF ejecuta automáticamente un script que instala un troyano en el sistema sin requerir interacción del usuario. ¿Qué técnica de ingeniería social está explotando este ataque según el temario?",
       "opciones": [
         "a) Uso de macros maliciosas en documentos de Office",
-        "b) Explotación de vulnerabilidades en el lector de PDF mediante un exploit sin necesidad de macros",
+        "b) Explotación de vulnerabilidades en el lector de PDF",
         "c) Inyección de código JavaScript en archivos SVG",
         "d) Uso de unidades USB infectadas con emulación de teclado"
       ],
@@ -1153,7 +1153,7 @@
       "opciones": [
         "a) Inyección de código en macros de documentos de Office",
         "b) Explotación de vulnerabilidades en archivos SVG mediante código HTML/JS incrustado",
-        "c) Distribución de malware a través de archivos comprimidos con extensiones engañosas o nombres llamativos",
+        "c) Distribución de malware en archivos comprimidos con nombres engañosos o llamativos",
         "d) Uso de unidades USB que emulan un teclado para ejecutar comandos automáticos"
       ],
       "respuestaCorrecta": 2,
@@ -1179,7 +1179,7 @@
       "opciones": [
         "a) Phishing",
         "b) Ataque mediante archivos SVG",
-        "c) Uso de extensiones de navegador maliciosas",
+        "c) Extensión de navegador maliciosa",
         "d) Smishing"
       ],
       "respuestaCorrecta": 2,
@@ -1205,7 +1205,7 @@
       "opciones": [
         "a) Phishing con archivos SVG maliciosos",
         "b) Uso de macros en documentos de Office",
-        "c) Inclusión de malware en archivos comprimidos (ZIP/RAR)",
+        "c) Malware en archivos comprimidos (ZIP/RAR)",
         "d) Extensiones de navegador maliciosas"
       ],
       "respuestaCorrecta": 2,
@@ -1243,7 +1243,7 @@
       "enunciado": "Un atacante envía un correo electrónico a un empleado de una empresa con un archivo adjunto llamado 'plantilla_contrato.docx'. Al abrir el documento, no se activa ninguna macro ni se solicita habilitar contenido, pero el sistema del empleado comienza a enviar datos confidenciales a un servidor externo sin su conocimiento. Tras investigar, se descubre que el archivo explotó una vulnerabilidad conocida en la función de 'inserción de objetos' de Microsoft Word, permitiendo la ejecución de código arbitrario sin interacción del usuario. ¿Qué técnica de ingeniería social está explotando este ataque, combinada con un vector de amenaza específico según el temario?",
       "opciones": [
         "a) Uso de un archivo SVG malicioso que contiene código HTML/JavaScript incrustado, aprovechando que el formato SVG es XML y se ejecuta al visualizarse en un navegador.",
-        "b) Explotación de una vulnerabilidad en un documento de Office (como .docx) que permite la ejecución de código sin activar macros ni requerir interacción del usuario, combinada con un archivo adjunto como vector de amenaza.",
+        "b) Explotación de una vulnerabilidad en un documento de Office que ejecuta código sin macros, con un archivo adjunto como vector.",
         "c) Uso de un archivo PDF malicioso que contiene un exploit para aprovechar una vulnerabilidad en el lector de PDF de la víctima, sin necesidad de habilitar macros.",
         "d) Técnica de phishing mediante un correo electrónico con un enlace malicioso que redirige a un sitio web falso para robar credenciales."
       ],
@@ -1269,7 +1269,7 @@
       "enunciado": "Según el temario, ¿qué técnica de ingeniería social implica el uso de una unidad USB infectada que, al ser conectada a un sistema, emula un teclado y ejecuta comandos automáticamente para instalar malware o abrir una puerta trasera en el sistema de la víctima?",
       "opciones": [
         "a) Phishing mediante correo electrónico",
-        "b) Ataque mediante dispositivo físico (USB teclado)",
+        "b) Dispositivo USB que emula un teclado",
         "c) Smishing mediante SMS",
         "d) Vishing mediante llamada telefónica"
       ],
@@ -1295,7 +1295,7 @@
       "enunciado": "En comparación con el phishing por correo electrónico y el smishing, ¿qué característica principal distingue al vishing según el temario?",
       "opciones": [
         "a) Utiliza archivos adjuntos maliciosos",
-        "b) Se realiza mediante llamadas telefónicas para suplantar identidad",
+        "b) Suplanta la identidad mediante llamadas telefónicas",
         "c) Exploita vulnerabilidades en navegadores",
         "d) Utiliza dispositivos físicos como USB infectados"
       ],
@@ -1373,7 +1373,7 @@
       "enunciado": "Un atacante envía un correo electrónico a un empleado de una empresa con un archivo adjunto llamado 'plantilla_contrato.docx'. Al abrir el documento, no se activa ninguna macro ni se solicita habilitar contenido, pero el sistema del empleado comienza a enviar datos confidenciales a un servidor externo sin su conocimiento. Tras investigar, se descubre que el archivo explotó una vulnerabilidad conocida en la función de 'inserción de objetos' de Microsoft Word. ¿Qué técnica de ingeniería social está explotando este ataque, combinada con un vector de amenaza específico?",
       "opciones": [
         "a) Uso de macros en documentos de Office",
-        "b) Explotación de vulnerabilidades en documentos de Office sin macros",
+        "b) Vulnerabilidades de Office sin usar macros",
         "c) Ingeniería social basada en archivos SVG",
         "d) Uso de extensiones de navegador maliciosas"
       ],

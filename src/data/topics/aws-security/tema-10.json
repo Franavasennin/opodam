@@ -139,7 +139,7 @@
       "enunciado": "¿Qué servicio de AWS centraliza la lógica de autorización compleja (a nivel de registros individuales) en un lenguaje de políticas propio, desacoplado de la aplicación?",
       "opciones": [
         "a) IAM Roles Anywhere",
-        "b) Amazon Verified Permissions",
+        "b) Verified Permissions",
         "c) IAM Access Analyzer",
         "d) AWS Organizations SCPs"
       ],
@@ -151,7 +151,7 @@
       "enunciado": "Al diseñar políticas de IAM para cumplir el principio de mínimo privilegio, ¿qué herramienta ayuda a validar que las políticas nuevas no violan las mejores prácticas antes de aplicarlas?",
       "opciones": [
         "a) IAM Policy Simulator",
-        "b) IAM Access Analyzer (modo de validación)",
+        "b) IAM Access Analyzer",
         "c) Permission Boundaries",
         "d) IAM Roles Anywhere"
       ],
@@ -163,7 +163,7 @@
       "enunciado": "En una organización que utiliza ABAC, ¿qué característica permite que una única política de IAM autorice a un usuario a administrar recursos de múltiples proyectos sin necesidad de crear roles específicos por proyecto?",
       "opciones": [
         "a) Asignar al usuario múltiples roles con permisos predefinidos por proyecto.",
-        "b) Utilizar etiquetas (*tags*) en los recursos y en el rol del usuario para evaluar dinámicamente los permisos según la coincidencia de etiquetas como 'proyecto'.",
+        "b) Evaluar los permisos según coincidan las etiquetas (*tags*) del recurso y del rol, como 'proyecto'.",
         "c) Configurar políticas de recurso (*resource-based policies*) que restrinjan el acceso a un solo proyecto por defecto.",
         "d) Delegar la autorización a un servicio externo de gestión de identidades que valide el acceso por proyecto."
       ],
@@ -210,7 +210,7 @@
       "id": "p10-13",
       "enunciado": "En una organización que usa **IAM paths**, ¿qué ventaja principal ofrece este mecanismo para la gestión de *permission boundaries* y políticas de acceso?",
       "opciones": [
-        "a) Permite organizar usuarios y roles en una jerarquía tipo directorio dentro de una cuenta, facilitando la aplicación de *permission boundaries* por prefijo (ej.: `/equipos/proyectoX/`).",
+        "a) Organiza usuarios y roles en una jerarquía y permite aplicar *permission boundaries* por prefijo.",
         "b) Reduce la latencia al autenticar usuarios al centralizar la gestión de credenciales en un único servicio.",
         "c) Automatiza la rotación de credenciales para todos los usuarios bajo un mismo *path*.",
         "d) Elimina la necesidad de usar políticas basadas en recurso (*resource-based policies*) para acceder a servicios como S3."
@@ -247,7 +247,7 @@
       "enunciado": "En una organización que utiliza **IAM paths**, ¿qué ventaja clave ofrece este mecanismo para la gestión de *permission boundaries* en comparación con no usarlos?",
       "opciones": [
         "a) Permite asignar permisos a usuarios individuales sin roles, ignorando la jerarquía de paths",
-        "b) Facilita la aplicación de *permission boundaries* a grupos de usuarios/roles mediante prefijos en los paths, simplificando políticas heredadas",
+        "b) Facilita aplicar *permission boundaries* a grupos de identidades mediante prefijos",
         "c) Elimina la necesidad de usar políticas basadas en recursos (resource-based policies)",
         "d) Reduce automáticamente los permisos de todos los roles en una cuenta a nivel global"
       ],
@@ -258,7 +258,7 @@
       "id": "p10-17",
       "enunciado": "¿Qué diferencia fundamental existe entre un *permission boundary* y una *Service Control Policy (SCP)* en AWS, según el temario?",
       "opciones": [
-        "a) Las SCP actúan sobre cuentas u OUs enteras, mientras que los *permission boundaries* se aplican solo a identidades individuales (usuarios/roles) dentro de una cuenta",
+        "a) Las SCP actúan sobre cuentas u OUs; los *permission boundaries*, solo sobre identidades individuales",
         "b) Los *permission boundaries* son más restrictivos que las SCP y no permiten excepciones",
         "c) Las SCP permiten asignar roles cross-account, mientras que los *permission boundaries* no",
         "d) Ambos mecanismos funcionan igual, pero las SCP son gestionadas por AWS y los *permission boundaries* por el cliente"
@@ -307,7 +307,7 @@
       "enunciado": "¿Qué ventaja clave ofrece el uso de **IAM paths** al definir *permission boundaries* en una cuenta de AWS, según el temario?",
       "opciones": [
         "a) Permite aplicar límites de permisos a nivel de organización (OUs) en lugar de a identidades individuales.",
-        "b) Facilita la organización jerárquica de usuarios y roles en una estructura tipo directorio, lo que simplifica la aplicación de *permission boundaries* por prefijo.",
+        "b) Organiza usuarios y roles en jerarquía y simplifica aplicar *permission boundaries* por prefijo.",
         "c) Elimina la necesidad de usar políticas basadas en recurso (resource-based policies) para roles compartidos entre cuentas.",
         "d) Reduce automáticamente los permisos de un rol si este se asume desde una cuenta externa."
       ],
@@ -331,7 +331,7 @@
       "enunciado": "En una organización con 30 equipos independientes que gestionan proyectos aislados, cada uno con necesidades de acceso similares pero distintas (ej: cada equipo solo debe administrar recursos etiquetados con su propio código de proyecto), ¿qué modelo de control de acceso es el más adecuado según el temario para evitar crear roles por proyecto y mantener permisos dinámicos?",
       "opciones": [
         "a) RBAC (Role-Based Access Control) con roles específicos por equipo y proyecto.",
-        "b) ABAC (Attribute-Based Access Control) que evalúa etiquetas como `proyecto` en el usuario y el recurso.",
+        "b) ABAC, que evalúa etiquetas como `proyecto` en el usuario y en el recurso.",
         "c) Permissions boundaries aplicados a cada rol de equipo para limitar su alcance.",
         "d) Session policies temporales que se asignan manualmente durante cada sesión de acceso."
       ],
@@ -344,7 +344,7 @@
       "opciones": [
         "a) IAM Policy Simulator, para simular permisos antes de ejecutar acciones.",
         "b) IAM Access Analyzer, para validar políticas contra mejores prácticas.",
-        "c) Amazon Verified Permissions, que centraliza la lógica de autorización en Cedar y se integra con la aplicación.",
+        "c) Amazon Verified Permissions, con la lógica de autorización en Cedar.",
         "d) Service Control Policies (SCPs), para limitar permisos a nivel de organización."
       ],
       "respuestaCorrecta": 2,

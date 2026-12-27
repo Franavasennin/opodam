@@ -99,7 +99,7 @@
       "enunciado": "¿Qué documento del NIST es considerado una referencia clave para el ciclo de vida completo de la respuesta a incidentes?",
       "opciones": [
         "a) NIST SP 800-53",
-        "b) NIST SP 800-61 Rev. 2",
+        "b) NIST SP 800-61",
         "c) NIST SP 800-171",
         "d) NIST SP 800-12"
       ],
@@ -190,7 +190,7 @@
       "enunciado": "Durante una investigación forense, un analista recopila datos de la memoria RAM de un sistema en ejecución. ¿Qué principio forense está aplicando al hacerlo?",
       "opciones": [
         "a) Preservación de la integridad de los datos",
-        "b) Adquisición de datos en caliente (live acquisition)",
+        "b) Adquisición en caliente (live acquisition)",
         "c) Documentación de la cadena de custodia",
         "d) Análisis de causa raíz"
       ],
@@ -205,7 +205,7 @@
         "a) Parchear la vulnerabilidad explotada",
         "b) Deshabilitar cuentas de usuario creadas por el atacante",
         "c) Restaurar el servidor desde una imagen conocida como buena",
-        "d) Eliminar todos los logs del servidor para ocultar el rastro del ataque"
+        "d) Eliminar los logs para ocultar el rastro del ataque"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario indica que la erradicación implica eliminar la causa raíz (como parchear vulnerabilidades o deshabilitar cuentas), pero eliminar logs no solo no resuelve el problema, sino que dificulta la investigación forense y el análisis de causa raíz.",
@@ -293,7 +293,7 @@
     {
       "enunciado": "Durante una reunión post-incidente, el equipo discute si se implementaron controles de seguridad adecuados para prevenir el incidente. ¿Qué proceso están realizando al abordar esta pregunta?",
       "opciones": [
-        "Análisis de causa raíz (Root Cause Analysis)",
+        "Análisis de causa raíz",
         "Evaluación de legal hold",
         "Prueba de mesa (tabletop exercise)",
         "Caza de amenazas (Threat Hunting)"
@@ -321,7 +321,7 @@
       "opciones": [
         "Legal hold",
         "Cadena de custodia",
-        "Adquisición de datos en estado volátil",
+        "Adquisición de dato volátil",
         "Análisis de causa raíz"
       ],
       "respuestaCorrecta": 2,
@@ -410,7 +410,7 @@
     {
       "enunciado": "¿Qué documento del NIST es considerado una referencia clave para el ciclo de vida completo de la respuesta a incidentes según el temario?",
       "opciones": [
-        "a) NIST SP 800-61 Rev. 2",
+        "a) NIST SP 800-61",
         "b) NIST SP 800-53",
         "c) NIST SP 800-86",
         "d) RFC 3227"
@@ -423,7 +423,7 @@
     {
       "enunciado": "Durante una investigación forense, un analista recopila datos de la memoria RAM de un sistema en ejecución. ¿Qué principio forense está aplicando al hacerlo según el temario?",
       "opciones": [
-        "a) Preservación de la evidencia",
+        "a) Preservar la evidencia",
         "b) Integridad de los datos",
         "c) Análisis de causa raíz",
         "d) Legal hold"
@@ -436,7 +436,7 @@
     {
       "enunciado": "Un administrador de seguridad observa que un servidor web está enviando grandes cantidades de datos a una IP externa desconocida. ¿Qué tipo de incidente podría estar ocurriendo según el temario?",
       "opciones": [
-        "a) Exfiltración de datos (data exfiltration)",
+        "a) Exfiltración de datos",
         "b) Denegación de servicio (DoS)",
         "c) Inyección SQL",
         "d) Cross-site scripting (XSS)"
@@ -502,7 +502,7 @@
       "enunciado": "Según el temario, ¿qué acción NO es parte del proceso de 'legal hold' en la respuesta a incidentes?",
       "opciones": [
         "a) Identificar los datos relevantes para la preservación legal.",
-        "b) Eliminar copias de seguridad antiguas para reducir el espacio de almacenamiento.",
+        "b) Eliminar copias de seguridad antiguas para ganar espacio.",
         "c) Asegurar que los datos no sean modificados o eliminados.",
         "d) Almacenar los datos en un repositorio seguro y accesible."
       ],
@@ -514,7 +514,7 @@
     {
       "enunciado": "Durante una reunión post-incidente, el equipo discute si los controles de seguridad existentes podrían haber evitado el incidente. ¿Qué proceso están realizando al abordar esta pregunta?",
       "opciones": [
-        "Análisis de causa raíz (Root Cause Analysis).",
+        "Análisis de causa raíz.",
         "Legal hold.",
         "E-discovery.",
         "Caza de amenazas (Threat Hunting)."
@@ -540,7 +540,7 @@
     {
       "enunciado": "Un administrador de seguridad observa un aumento inusual en el tráfico de red hacia un servidor externo desconocido. Según el temario, ¿qué tipo de incidente podría estar ocurriendo?",
       "opciones": [
-        "Exfiltración de datos (Data Exfiltration).",
+        "Exfiltración de datos.",
         "Denegación de servicio (DoS).",
         "Ataque de fuerza bruta.",
         "Phishing."
@@ -826,7 +826,7 @@
     {
       "enunciado": "Durante una reunión post-incidente, el equipo discute si los controles de seguridad existentes podrían haber evitado el incidente. ¿Qué proceso están realizando al abordar esta pregunta según el temario?",
       "opciones": [
-        "Análisis de causa raíz (Root Cause Analysis)",
+        "Análisis de causa raíz",
         "Legal hold",
         "Caza de amenazas (Threat Hunting)",
         "E-discovery"
@@ -906,7 +906,7 @@
       "opciones": [
         "Principio de integridad de los datos.",
         "Principio de autenticidad de las pruebas.",
-        "Principio de cadena de custodia (chain of custody).",
+        "Cadena de custodia.",
         "Principio de minimización del impacto."
       ],
       "respuestaCorrecta": 2,
@@ -933,7 +933,7 @@
         "a) Identificar y marcar los datos relevantes para preservación",
         "b) Asegurar que los datos no sean modificados ni eliminados",
         "c) Almacenar los datos en un repositorio seguro y accesible",
-        "d) Analizar y correlacionar los datos para determinar la causa raíz del incidente"
+        "d) Analizar los datos para determinar la causa raíz"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La fase de 'legal hold' se enfoca en la preservación de pruebas, no en su análisis. El análisis de causa raíz corresponde a otra fase posterior del proceso de respuesta a incidentes.",
@@ -997,7 +997,7 @@
       "opciones": [
         "a) Identificar los datos relevantes para el proceso legal y su ubicación.",
         "b) Asegurar que los datos no sean modificados ni eliminados.",
-        "c) Analizar el contenido de los datos para determinar su relevancia en el incidente.",
+        "c) Analizar el contenido de los datos para ver si son relevantes.",
         "d) Almacenar los datos en un repositorio seguro y accesible."
       ],
       "respuestaCorrecta": 2,
@@ -1113,7 +1113,7 @@
       "enunciado": "Un equipo de respuesta a incidentes detecta que un atacante ha explotado una vulnerabilidad en un servidor de bases de datos MySQL mediante un ataque de inyección SQL, logrando acceder a información confidencial y exfiltrar datos. Tras contener el incidente aislando el servidor en un entorno controlado, el análisis forense inicial revela que el atacante ha modificado permisos de acceso, creado cuentas de usuario no autorizadas con privilegios elevados y dejado archivos temporales con metadatos que sugieren exfiltración de datos. Según el temario, ¿cuál de las siguientes acciones sería la MENOS efectiva para avanzar en la fase de erradicación y garantizar la integridad de las pruebas digitales?",
       "opciones": [
         "Realizar una copia forense de la memoria RAM del servidor afectado antes de apagar el sistema para preservar el estado volátil de los procesos en ejecución.",
-        "Restaurar el servidor desde una imagen limpia y conocida como buena, pero sin analizar previamente los archivos temporales y metadatos identificados para entender el alcance del compromiso.",
+        "Restaurar el servidor desde una imagen limpia, pero sin analizar antes los archivos temporales y metadatos identificados.",
         "Deshabilitar todas las cuentas de usuario no autorizadas creadas por el atacante y cambiar las credenciales de todas las cuentas con privilegios elevados.",
         "Implementar reglas de firewall adicionales para bloquear el tráfico hacia IP externa desconocida asociada con la exfiltración de datos."
       ],
@@ -1232,7 +1232,7 @@
         "Restaurar datos desde copias de seguridad confiables.",
         "Verificar la integridad de los sistemas restaurados.",
         "Implementar medidas adicionales para prevenir futuros incidentes.",
-        "Eliminar malware o reinstalar sistemas operativos desde imágenes conocidas como buenas."
+        "Eliminar malware o reinstalar sistemas desde imágenes limpias."
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La eliminación de malware o reinstalación de sistemas operativos es una acción típica de la fase de erradicación, no de recuperación.",
@@ -1308,7 +1308,7 @@
       "enunciado": "Según el temario, ¿qué acción NO es parte típica de la fase de 'erradicación' en un proceso de respuesta a incidentes?",
       "opciones": [
         "a) Eliminar malware o reinstalar sistemas operativos desde imágenes conocidas como buenas.",
-        "b) Restaurar datos desde copias de seguridad confiables para devolver los sistemas a su estado operativo normal.",
+        "b) Restaurar datos desde copias de seguridad para volver al estado operativo normal.",
         "c) Deshabilitar cuentas de usuario comprometidas o creadas por el atacante.",
         "d) Parchear vulnerabilidades que permitieron el acceso inicial al sistema."
       ],

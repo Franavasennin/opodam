@@ -87,7 +87,7 @@
         "Alta disponibilidad (High Availability, HA)",
         "Balanceo de carga (Load Balancing)",
         "Clustering de servidores",
-        "Planificación de continuidad de operaciones (COOP)"
+        "Continuidad de operaciones (COOP)"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La COOP se activa cuando no hay tecnologías alternativas disponibles y se implementan procesos manuales, sin redundancia activa de sistemas.",
@@ -202,7 +202,7 @@
       "enunciado": "Un sistema de punto de venta (POS) falla y los empleados deben registrar transacciones manualmente en papel. ¿Qué estrategia de resiliencia se está aplicando en este escenario?",
       "opciones": [
         "Balanceo de carga",
-        "Planificación de continuidad de operaciones (COOP)",
+        "Continuidad (COOP)",
         "Clustering de servidores",
         "Replicación de datos"
       ],
@@ -214,7 +214,7 @@
     {
       "enunciado": "¿Qué estrategia de resiliencia se caracteriza por mantener múltiples sistemas activos simultáneamente para asumir la carga de un componente fallido sin interrupción perceptible para los usuarios?",
       "opciones": [
-        "Alta disponibilidad (High Availability, HA)",
+        "Alta disponibilidad (HA)",
         "Balanceo de carga (Load Balancing)",
         "Clustering de servidores",
         "Diversidad de plataformas"
@@ -292,7 +292,7 @@
     {
       "enunciado": "Comparando un SAI (UPS) en línea con uno en espera, ¿qué característica los diferencia principalmente?",
       "opciones": [
-        "El SAI en línea siempre opera con batería, mientras que el en espera solo usa batería al fallar la energía principal",
+        "El SAI en línea siempre alimenta desde la batería; el otro, solo ante un fallo",
         "El SAI en espera proporciona energía a largo plazo, mientras que el en línea no",
         "El SAI en línea no protege contra fluctuaciones de voltaje",
         "El SAI en espera requiere combustible para funcionar"
@@ -306,7 +306,7 @@
       "enunciado": "Una organización implementa un plan de continuidad de operaciones (COOP) donde, ante un fallo del sistema de punto de venta (POS), los empleados registran transacciones manualmente en papel. ¿Qué tipo de prueba de recuperación NO se está simulando en este escenario?",
       "opciones": [
         "Ejercicio en mesa (tabletop exercise)",
-        "Prueba de restauración de copias de seguridad",
+        "Restauración de copias de seguridad",
         "Procesamiento manual de transacciones",
         "Planificación de capacidad"
       ],
@@ -357,7 +357,7 @@
     {
       "enunciado": "Comparando un SAI en línea (online UPS) con un SAI en espera (standby UPS), ¿qué característica los diferencia principalmente?",
       "opciones": [
-        "El SAI en línea siempre opera con batería, mientras que el SAI en espera solo usa batería ante un fallo de energía.",
+        "El SAI en línea siempre alimenta desde la batería; el otro, solo ante un fallo.",
         "El SAI en espera proporciona energía más estable que el SAI en línea.",
         "El SAI en línea requiere más mantenimiento que el SAI en espera.",
         "El SAI en espera es más económico pero menos eficiente en cortes prolongados."
@@ -396,7 +396,7 @@
     {
       "enunciado": "¿Cuál de los siguientes NO es un tipo de sitio de recuperación en la resiliencia de sitios físicos?",
       "opciones": [
-        "Site de replicación",
+        "De replicación",
         "Hot site",
         "Warm site",
         "Cold site"
@@ -423,7 +423,7 @@
       "enunciado": "¿Qué técnica de resiliencia en clustering de servidores garantiza que todos los nodos accedan a los mismos datos actualizados de manera consistente?",
       "opciones": [
         "a) Balanceo de carga automático",
-        "b) Almacenamiento compartido con sincronización en tiempo real",
+        "b) Almacenamiento compartido y sincronizado",
         "c) Replicación de datos asíncrona entre nodos",
         "d) Copias de seguridad diferenciales programadas"
       ],
@@ -474,7 +474,7 @@
     {
       "enunciado": "¿Qué característica principal diferencia a un Sistema de Alimentación Ininterrumpida (SAI) en línea (online UPS) de un SAI interactivo en línea (line-interactive UPS) según el temario?",
       "opciones": [
-        "a) El SAI en línea siempre opera con batería, proporcionando energía estable y protección contra fluctuaciones, mientras que el interactivo en línea ajusta gradualmente el voltaje sin usar batería de forma continua",
+        "a) El SAI en línea siempre alimenta desde la batería, con energía estable; el interactivo ajusta el voltaje sin usar la batería de forma continua",
         "b) El SAI interactivo en línea cambia a batería solo cuando falla la energía principal, mientras que el SAI en línea opera con batería de forma intermitente",
         "c) El SAI en línea requiere más mantenimiento que el interactivo en línea y su tiempo de respuesta es más lento",
         "d) El SAI interactivo en línea protege contra sobretensiones pero no contra bajones de voltaje, mientras que el SAI en línea no ofrece protección contra fluctuaciones"
@@ -487,13 +487,13 @@
     {
       "enunciado": "¿Cuál de las siguientes afirmaciones sobre la diversidad de plataformas es CORRECTA?",
       "opciones": [
-        "a) Reduce la superficie de ataque al distribuir servicios entre diferentes sistemas operativos",
+        "a) Reduce la superficie de ataque al usar distintos sistemas",
         "b) Aumenta la complejidad de gestión pero reduce costos",
         "c) Solo es aplicable a servidores, no a dispositivos cliente",
         "d) Requiere hardware idéntico en todos los sistemas"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La diversidad de plataformas minimiza el riesgo de que una vulnerabilidad afecte a todos los sistemas (temario: Diversidad de plataformas).",
+      "explicacion": "La diversidad de plataformas minimiza el riesgo de que una vulnerabilidad afecte a todos los sistemas (temario: Diversidad de plataformas). Respuesta completa: Reduce la superficie de ataque al distribuir servicios entre diferentes sistemas operativos.",
       "id": "p15-26",
       "dificultad": "normal"
     },
@@ -514,7 +514,7 @@
       "enunciado": "¿Qué técnica de resiliencia en clustering de servidores garantiza que los nodos accedan a los mismos datos actualizados de manera consistente, incluso en un escenario de fallo parcial de uno de los servidores?",
       "opciones": [
         "a) Replicación de datos asíncrona",
-        "b) Almacenamiento compartido con sincronización en tiempo real",
+        "b) Almacenamiento compartido y sincronizado",
         "c) Balanceo de carga con distribución de tráfico",
         "d) Copias de seguridad incrementales programadas"
       ],
@@ -540,7 +540,7 @@
       "enunciado": "Una organización implementa un sistema de balanceo de carga con tres servidores web. Durante una prueba, se simula el fallo de uno de los servidores. Sin embargo, los usuarios reportan lentitud y errores intermitentes. ¿Qué técnica de resiliencia, específica para entornos de balanceo de carga, podría haber mitigado este problema?",
       "opciones": [
         "a) Replicación síncrona",
-        "b) Sesiones persistentes (sticky sessions)",
+        "b) Sesiones persistentes",
         "c) Copias de seguridad incrementales",
         "d) Journaling en la base de datos"
       ],
@@ -643,7 +643,7 @@
     {
       "enunciado": "En un entorno de balanceo de carga, si un servidor falla y el balanceador no detecta el fallo durante 10 minutos, ¿qué técnica de resiliencia específica podría haber mitigado este retraso en la detección?",
       "opciones": [
-        "Implementación de un mecanismo de *keepalive* con intervalos de verificación más cortos.",
+        "Un mecanismo de *keepalive* con intervalos de verificación más cortos.",
         "Uso de un SAI en línea para garantizar energía estable al balanceador.",
         "Configuración de replicación de datos en tiempo real entre servidores.",
         "Aplicación de journaling en las bases de datos de los servidores."
@@ -735,7 +735,7 @@
       "enunciado": "¿Qué técnica de resiliencia en clustering de servidores garantiza que los nodos accedan a los mismos datos actualizados de manera consistente, incluso cuando uno de los servidores experimenta un fallo parcial que afecta únicamente a su capacidad de procesamiento?",
       "opciones": [
         "Balanceo de carga (load balancing)",
-        "Sincronización de datos en tiempo real (real-time data synchronization)",
+        "Sincronización de datos en tiempo real",
         "Replicación de datos asíncrona",
         "Registro de actividades (journaling)"
       ],
@@ -774,7 +774,7 @@
       "enunciado": "Una organización implementa un sistema donde los cambios en la base de datos se registran primero en un journal antes de aplicarse a la base de datos principal. Si ocurre un fallo de energía, el sistema usa el journal para restaurar los datos perdidos. ¿Qué técnica de resiliencia está aplicando?",
       "opciones": [
         "Replicación de datos",
-        "Registro de actividades (journaling)",
+        "Journaling",
         "Balanceo de carga",
         "Clustering de servidores"
       ],
@@ -802,7 +802,7 @@
         "a) Replicación síncrona de datos",
         "b) Balanceo de carga distribuido",
         "c) Journaling en almacenamiento compartido",
-        "d) Sincronización de estado mediante algoritmos de consenso como Raft o Paxos"
+        "d) Algoritmos de consenso como Raft o Paxos"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Los algoritmos de consenso como Raft o Paxos garantizan que todos los nodos en un clúster mantengan un estado consistente incluso ante fallos parciales, asegurando que la capacidad de procesamiento no afecte la integridad de los datos.",
@@ -942,7 +942,7 @@
     {
       "enunciado": "En un entorno de clustering de servidores, ¿qué técnica garantiza que todos los nodos accedan a los mismos datos actualizados de manera consistente?",
       "opciones": [
-        "Almacenamiento compartido con sincronización",
+        "Almacenamiento sincronizado",
         "Balanceo de carga",
         "Diversidad de plataformas",
         "Journaling en la base de datos"
@@ -996,7 +996,7 @@
       "opciones": [
         "a) Balanceo de carga",
         "b) Replicación de datos",
-        "c) Sincronización de almacenamiento compartido",
+        "c) Almacenamiento compartido",
         "d) Journaling"
       ],
       "respuestaCorrecta": 2,
@@ -1073,7 +1073,7 @@
       "enunciado": "Una empresa implementa un plan de continuidad de operaciones (COOP) donde, ante un fallo del sistema principal, los empleados registran transacciones manualmente en papel. ¿Qué tipo de estrategia de resiliencia está aplicando en este escenario?",
       "opciones": [
         "a) Alta disponibilidad (HA)",
-        "b) Planificación manual de contingencia",
+        "b) Contingencia manual",
         "c) Replicación de datos",
         "d) Balanceo de carga"
       ],
@@ -1088,7 +1088,7 @@
         "a) Balanceo de carga automático",
         "b) Procesamiento paralelo distribuido",
         "c) Registro de actividades (journaling)",
-        "d) Sincronización de estado distribuido con quorum"
+        "d) Sincronización de estado con quorum"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El quorum en clustering garantiza consistencia de datos al requerir aprobación de la mayoría de nodos antes de aplicar cambios, incluso si alguno falla parcialmente sin afectar el almacenamiento ni la sincronización.",
@@ -1112,7 +1112,7 @@
       "enunciado": "¿Qué técnica de resiliencia en clustering de servidores garantiza que los nodos mantengan la consistencia de datos incluso cuando uno de ellos experimenta un fallo parcial que afecta únicamente a su conexión con el almacenamiento compartido, pero no a su capacidad de procesamiento?",
       "opciones": [
         "a) Replicación de datos",
-        "b) Sincronización de almacenamiento compartido",
+        "b) Almacenamiento compartido",
         "c) Journaling",
         "d) Failover automático"
       ],
@@ -1138,7 +1138,7 @@
       "enunciado": "Comparando un SAI en espera (standby UPS) con un SAI en línea (online UPS), ¿qué característica los diferencia principalmente según el temario?",
       "opciones": [
         "a) El SAI en espera opera siempre con batería, mientras que el SAI en línea usa la red eléctrica hasta un fallo",
-        "b) El SAI en espera cambia a batería solo al fallar la energía principal, mientras que el SAI en línea siempre opera con batería",
+        "b) El SAI en espera usa la batería solo al fallar la energía; el SAI en línea la usa siempre",
         "c) El SAI en línea no protege contra fluctuaciones de voltaje, solo contra cortes totales",
         "d) El SAI en espera proporciona energía a largo plazo, mientras que el SAI en línea es temporal"
       ],
@@ -1176,7 +1176,7 @@
     {
       "enunciado": "En un entorno de balanceo de carga con servidores web distribuidos geográficamente, ¿qué técnica específica garantiza que las sesiones de los usuarios no se reinicien al fallar un servidor, evitando que deban volver a autenticarse?",
       "opciones": [
-        "a) Balanceo de carga con sesiones persistentes almacenadas en una base de datos compartida",
+        "a) Sesiones persistentes en una base de datos compartida",
         "b) Clustering de servidores con almacenamiento compartido",
         "c) Replicación de datos en tiempo real",
         "d) Journaling para evitar corrupción de datos"
@@ -1228,7 +1228,7 @@
     {
       "enunciado": "Una organización implementa un sistema de balanceo de carga con servidores web distribuidos en tres ubicaciones geográficas (A, B y C). Cada servidor mantiene sesiones activas con clientes mediante cookies persistentes almacenadas en una base de datos compartida. Durante un fallo de red en la ubicación B, el balanceador redirige el tráfico a A y C, pero múltiples usuarios reportan que sus sesiones se reinician y deben volver a autenticarse, a pesar de que los datos de las cookies siguen disponibles en la base de datos compartida. ¿Qué técnica de resiliencia específica para entornos de balanceo de carga, combinada con el clúster de servidores, habría mitigado este problema al garantizar que las sesiones se gestionen correctamente incluso ante fallos de red?",
       "opciones": [
-        "a) Implementar un algoritmo de balanceo de carga basado en el estado de las sesiones (session affinity o 'sticky sessions') en el balanceador, que garantice que las solicitudes de un mismo cliente siempre se dirijan al mismo servidor activo, evitando la necesidad de autenticación repetida.",
+        "a) Un algoritmo de balanceo basado en el estado de las sesiones ('sticky sessions'), que dirija siempre las solicitudes de un cliente al mismo servidor activo.",
         "b) Configurar una replicación síncrona de las cookies de sesión entre los servidores A y C, para que los datos de autenticación estén disponibles en ambos servidores y no dependan de la base de datos compartida.",
         "c) Utilizar un sistema de balanceo de carga con capacidad de failover automático a un hot site ubicado en una cuarta ubicación geográfica, para garantizar que el tráfico se redirija a un sitio completamente funcional sin interrupciones.",
         "d) Implementar un mecanismo de journaling en la base de datos compartida para registrar todas las modificaciones en las cookies de sesión, permitiendo la restauración de los datos de sesión en caso de fallo de red."
@@ -1241,7 +1241,7 @@
     {
       "enunciado": "Una organización implementa un sistema de balanceo de carga con tres servidores web (A, B y C) en un clúster geográficamente distribuido. Cada servidor mantiene sesiones activas con clientes mediante cookies persistentes almacenadas en una base de datos compartida. Durante un fallo de red en la ubicación del servidor A, el balanceador redirige el tráfico a B y C, pero múltiples usuarios reportan que sus sesiones se reinician y deben volver a autenticarse. ¿Qué técnica de resiliencia específica para entornos de balanceo de carga habría mitigado este problema?",
       "opciones": [
-        "a) Balanceo de carga con sesiones persistentes almacenadas en caché local",
+        "a) Sesiones persistentes en la caché local",
         "b) Clustering de servidores con almacenamiento compartido",
         "c) Replicación de datos en tiempo real",
         "d) Journaling para evitar corrupción de datos"
@@ -1332,7 +1332,7 @@
     {
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué técnica de resiliencia en balanceo de carga garantiza que las sesiones de los usuarios no se reinicien al fallar un servidor, evitando que deban volver a autenticarse?",
       "opciones": [
-        "a) Replicación de sesiones (Session Replication)",
+        "a) Replicación de sesiones",
         "b) Instantáneas (Snapshots)",
         "c) Copias incrementales",
         "d) Journaling"

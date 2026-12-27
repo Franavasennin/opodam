@@ -12,20 +12,26 @@ interface Props { tema: Tema; onSeleccion?: (label: string) => void }
 // Con posiciones propias (Tramitación) se respetan; el resto —{ texto, desde, hasta } o { label, source,
 // target }— se coloca en árbol.
 function buildLayout(rawNodos: NodoMapa[], rawAristas: AristaMapa[]): { nodes: Node[]; edges: Edge[]; raiz?: Node } {
+  const nodos = rawNodos.map(n => ({ id: n.id, label: n.texto ?? n.label ?? n.data?.label ?? n.id }))
+  const textos = new Map(nodos.map(n => [n.id, n.label]))
   const edges: Edge[] = rawAristas
     .map((a, i) => ({
       id: a.id ?? `e${i}`,
       source: (a.desde ?? a.source ?? a.origen)!,
       target: (a.hasta ?? a.target ?? a.destino)!,
-      style: { stroke: 'var(--accent)', strokeWidth: 1.5 },
     }))
     .filter(e => e.source && e.target)
+    .map(e => ({
+      ...e,
+      // Sin esto, el lector de pantalla lee los identificadores («Edge from root to 0-n1»).
+      ariaLabel: `De «${textos.get(e.source) ?? e.source}» a «${textos.get(e.target) ?? e.target}»`,
+      style: { stroke: 'var(--accent)', strokeWidth: 1.5 },
+    }))
 
   if (rawNodos[0].data && rawNodos[0].position) {
     return { nodes: rawNodos.map(n => ({ ...n, style: nodeStyle(n.id === '0' || n.id === 'root') }) as Node), edges }
   }
 
-  const nodos = rawNodos.map(n => ({ id: n.id, label: n.texto ?? n.label ?? n.data?.label ?? n.id }))
   const { posiciones, raices } = disponerArbol(nodos, edges)
   const nodes: Node[] = nodos.map(n => ({
     id: n.id,
@@ -85,12 +91,12 @@ export function MapaMentalTab({ tema, onSeleccion }: Props) {
           fitView={!raiz}
           fitViewOptions={{ padding: 0.1, minZoom: 0.75, maxZoom: 1 }}
           onInit={rf => {
-            // Un árbol grande no cabe entero y legible: arranca con la raíz a la izquierda, centrada.
+            // Un árbol grande no cabe entero y legible: arranca por el principio, con la raíz arriba a la izquierda.
             const caja = cajaRef.current
             if (!raiz || !caja) return
             const ancho = Math.max(...nodes.map(n => n.position.x)) + ANCHO_NODO + 32
             const zoom = Math.min(1, Math.max(0.75, caja.clientWidth / ancho))
-            rf.setViewport({ x: 16 * zoom, y: caja.clientHeight / 2 - (raiz.position.y + 20) * zoom, zoom })
+            rf.setViewport({ x: 16 * zoom, y: (16 - raiz.position.y) * zoom, zoom })
           }}
           minZoom={0.15}
           attributionPosition="bottom-left"

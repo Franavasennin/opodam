@@ -150,7 +150,7 @@
     {
       "enunciado": "Un atacante intenta explotar una vulnerabilidad en un servidor web mediante inyección SQL. ¿Qué sistema detectaría y bloquearía esta amenaza?",
       "opciones": [
-        "Un IPS con firmas para inyecciones en bases de datos",
+        "Un IPS con firmas para inyecciones",
         "Un firewall que bloquea todo el tráfico SQL",
         "Un proxy que filtra URLs maliciosas",
         "Un DLP que monitoriza tráfico de red"
@@ -176,7 +176,7 @@
     {
       "enunciado": "En un entorno corporativo, un empleado intenta acceder a un sitio web de phishing desde su laptop fuera de la red. ¿Qué solución de filtrado web podría bloquear este acceso aunque el empleado no esté en la red interna?",
       "opciones": [
-        "Un agente basado en cliente (agent-based) instalado en la laptop",
+        "Un agente de cliente instalado en la laptop",
         "Un proxy transparente en la red interna",
         "Un firewall que filtra por IP de origen",
         "Un sistema DLP que monitoriza el tráfico de red"
@@ -307,7 +307,7 @@
       "enunciado": "Comparando SPF y DKIM en la seguridad del correo electrónico, ¿cuál de las siguientes afirmaciones es CORRECTA?",
       "opciones": [
         "SPF verifica la autenticidad del contenido del correo, mientras que DKIM valida los servidores autorizados.",
-        "DKIM añade firmas digitales para verificar la autenticidad del correo, mientras que SPF define qué servidores pueden enviar correos en nombre de un dominio.",
+        "DKIM añade firmas digitales al correo; SPF define qué servidores pueden enviarlo en nombre de un dominio.",
         "SPF y DKIM son lo mismo y se usan indistintamente en todos los servidores de correo.",
         "DMARC es un reemplazo de SPF y DKIM, por lo que no se usan juntos."
       ],
@@ -332,7 +332,7 @@
     {
       "enunciado": "Un dispositivo endpoint no cumple con las políticas de seguridad corporativas porque tiene un antivirus desactualizado. ¿Qué mecanismo activaría automáticamente la red para protegerse en este escenario?",
       "opciones": [
-        "Evaluación de postura (posture assessment) que lo pone en cuarentena en una VLAN aislada.",
+        "La evaluación de postura, que lo aísla en una VLAN.",
         "Un firewall tradicional que bloquea todo su tráfico.",
         "Un IPS que escanea el dispositivo en busca de malware.",
         "Un proxy web que filtra su tráfico HTTP."
@@ -359,7 +359,7 @@
       "enunciado": "En un firewall de nueva generación (NGFW), ¿qué característica lo diferencia claramente de un firewall tradicional basado en puertos?",
       "opciones": [
         "a) Bloquea todo el tráfico por defecto",
-        "b) Analiza el tráfico en función de la aplicación específica, no solo del puerto",
+        "b) Analiza el tráfico por aplicación, no por puerto",
         "c) Solo permite tráfico HTTP/HTTPS",
         "d) No requiere configuración manual de reglas"
       ],
@@ -410,7 +410,7 @@
     {
       "enunciado": "¿Qué característica clave diferencia a un firewall de nueva generación (NGFW) de un firewall tradicional basado en puertos?",
       "opciones": [
-        "a) Analiza el tráfico en función de la aplicación específica que lo genera, no solo del puerto",
+        "a) Analiza el tráfico según la aplicación que lo genera, no solo el puerto",
         "b) Solo permite tráfico basado en direcciones IP de origen y destino",
         "c) Bloquea automáticamente todo el tráfico ICMP sin excepciones",
         "d) Actúa exclusivamente como endpoint de VPN sin funciones de filtrado"
@@ -425,7 +425,7 @@
       "opciones": [
         "a) Filtrado basado en reputación de dominios",
         "b) Filtrado basado en firmas de malware conocidas",
-        "c) Filtrado basado en el comportamiento de la aplicación (Application Awareness)",
+        "c) El basado en el comportamiento de la aplicación",
         "d) Filtrado basado en listas blancas/negras de IPs"
       ],
       "respuestaCorrecta": 2,
@@ -449,7 +449,7 @@
     {
       "enunciado": "Un administrador de red configura un firewall de nueva generación (NGFW) para permitir el tráfico de una aplicación específica, como Zoom, pero observa que en algunas ocasiones el tráfico de la aplicación se bloquea sin razón aparente. Tras revisar las reglas, descubre que el NGFW está aplicando una regla genérica que deniega todo el tráfico UDP antes que la regla específica que permite Zoom. ¿Qué característica del NGFW está siendo afectada negativamente por este orden de reglas?",
       "opciones": [
-        "a) La capacidad de identificar aplicaciones por su comportamiento, no solo por puertos tradicionales",
+        "a) Identificar aplicaciones por su comportamiento, no solo por puertos",
         "b) La función de actuar como endpoint de VPN para conexiones remotas",
         "c) La capacidad de realizar NAT (Network Address Translation) en la red interna",
         "d) La función de filtrado web basada en reputación de dominios"
@@ -462,7 +462,7 @@
     {
       "enunciado": "Un administrador de red configura un firewall de nueva generación (NGFW) para proteger un servidor web interno que aloja una aplicación crítica. El NGFW está configurado con reglas basadas en aplicaciones, permitiendo tráfico HTTP/HTTPS solo para la aplicación específica. Sin embargo, tras implementar una actualización en la aplicación, los usuarios reportan errores de conexión. Al revisar los logs del NGFW, se observa que el tráfico de la aplicación se está bloqueando, aunque las reglas de aplicación están correctamente configuradas. ¿Cuál es la causa más probable de este comportamiento?",
       "opciones": [
-        "a) El NGFW está aplicando una regla genérica que deniega todo el tráfico UDP antes que las reglas específicas de la aplicación, afectando la comunicación de la aplicación actualizada que utiliza un puerto no estándar.",
+        "a) El NGFW aplica una regla genérica que deniega el tráfico UDP antes que la regla específica de la aplicación, que usa un puerto no estándar.",
         "b) La aplicación actualizada utiliza un protocolo no estándar que el NGFW no puede identificar, por lo que lo bloquea por defecto.",
         "c) El servidor web interno no tiene configurado correctamente el certificado SSL, lo que hace que el NGFW lo marque como tráfico no seguro y lo bloquee.",
         "d) El firewall está configurado para bloquear todo el tráfico ICMP, lo que interfiere con la comunicación de la aplicación debido a dependencias en el protocolo ICMP."
@@ -528,7 +528,7 @@
       "enunciado": "¿Qué protocolo seguro se utiliza para reemplazar al tradicional DNS en comunicaciones cifradas, especialmente en entornos donde se requiere autenticación y cifrado de las consultas?",
       "opciones": [
         "a) DNSSEC",
-        "b) DoH (DNS over HTTPS)",
+        "b) DoH",
         "c) LDAPS",
         "d) SNMPv3"
       ],
@@ -542,7 +542,7 @@
       "opciones": [
         "a) Filtrado basado en reputación de dominios",
         "b) Filtrado DNS",
-        "c) Filtrado basado en comportamiento de aplicaciones (sandboxing)",
+        "c) El basado en comportamiento (sandboxing)",
         "d) Filtrado por categorías de contenido"
       ],
       "respuestaCorrecta": 2,
@@ -619,7 +619,7 @@
       "enunciado": "¿Qué protocolo seguro se utiliza para reemplazar al tradicional DNS en entornos donde se requiere autenticación y cifrado de las consultas?",
       "opciones": [
         "a) DNSSEC",
-        "b) DoH (DNS over HTTPS)",
+        "b) DoH",
         "c) SNMPv3",
         "d) LDAPS"
       ],
@@ -685,7 +685,7 @@
       "opciones": [
         "a) Filtrado basado en reputación de dominios",
         "b) Filtrado basado en firmas de malware conocidas",
-        "c) Filtrado basado en comportamiento de aplicaciones (Deep Packet Inspection)",
+        "c) El basado en comportamiento de aplicaciones",
         "d) Filtrado basado en listas negras de IPs"
       ],
       "respuestaCorrecta": 2,
@@ -775,7 +775,7 @@
       "enunciado": "¿Qué protocolo seguro se utiliza para reemplazar al tradicional DNS en consultas cifradas, especialmente en entornos donde se requiere autenticación y cifrado de las consultas?",
       "opciones": [
         "a) DNSSEC",
-        "b) DoH (DNS over HTTPS)",
+        "b) DoH",
         "c) SNMPv3",
         "d) LDAPS"
       ],
@@ -878,7 +878,7 @@
     {
       "enunciado": "En un firewall de nueva generación (NGFW), ¿qué característica clave lo diferencia de un firewall tradicional basado en puertos?",
       "opciones": [
-        "a) Analiza el tráfico en profundidad para identificar aplicaciones específicas, no solo puertos",
+        "a) Identifica aplicaciones específicas, no solo puertos",
         "b) Bloquea todo el tráfico UDP por defecto",
         "c) Opera exclusivamente en la capa de enlace (capa 2)",
         "d) No permite configurar reglas basadas en direcciones IP"
@@ -932,7 +932,7 @@
       "opciones": [
         "a) SSH",
         "b) SFTP",
-        "c) HTTPS con autenticación mutua",
+        "c) HTTPS mutuo",
         "d) DNSSEC"
       ],
       "respuestaCorrecta": 2,
@@ -1035,7 +1035,7 @@
       "enunciado": "Un administrador configura un firewall de nueva generación (NGFW) para permitir tráfico de una aplicación crítica que utiliza puertos dinámicos no estándar (50000-51000 TCP). Tras implementar una actualización, los usuarios reportan fallos intermitentes. Al revisar los logs, se observa que el tráfico se bloquea en momentos aleatorios. ¿Cuál es la causa más probable?",
       "opciones": [
         "a) El firewall no soporta puertos dinámicos y bloquea todo el tráfico no estándar",
-        "b) El orden de las reglas del NGFW está afectando el tráfico, ya que una regla genérica de denegación se aplica antes que la regla específica de la aplicación",
+        "b) Una regla genérica de denegación se aplica antes que la específica de la aplicación",
         "c) La aplicación ahora utiliza UDP en lugar de TCP",
         "d) El firewall no puede analizar tráfico cifrado con SSL/TLS"
       ],
@@ -1075,7 +1075,7 @@
       "opciones": [
         "a) El NGFW identifica el tráfico por el número de puerto TCP/UDP, mientras que el firewall tradicional lo hace por la aplicación específica.",
         "b) El firewall tradicional identifica el tráfico por la aplicación específica, mientras que el NGFW lo hace por el número de puerto TCP/UDP.",
-        "c) El NGFW identifica el tráfico por la aplicación específica (como SSH o RDP), incluso cuando no usa los puertos tradicionales, mientras que el firewall tradicional solo lo hace por puertos.",
+        "c) El NGFW identifica la aplicación (como SSH o RDP) aunque no use su puerto tradicional; el firewall tradicional solo mira el puerto.",
         "d) Ambos firewalls identifican el tráfico exclusivamente por direcciones IP de origen y destino, sin considerar puertos ni aplicaciones."
       ],
       "respuestaCorrecta": 2,
@@ -1113,7 +1113,7 @@
       "enunciado": "Un administrador de red configura un firewall de nueva generación (NGFW) para proteger un servidor web interno que aloja una aplicación crítica. La aplicación utiliza un protocolo propietario basado en UDP para comunicarse con servicios internos en puertos dinámicos (50000-51000). El NGFW está configurado con reglas basadas en aplicaciones para permitir tráfico HTTP/HTTPS únicamente. Tras implementar una actualización, los usuarios reportan fallos intermitentes en la conexión. Al revisar los logs del NGFW, se observa que el tráfico UDP de la aplicación se bloquea en momentos aleatorios, aunque las reglas de aplicación están correctamente definidas. ¿Cuál es la causa más probable de este comportamiento y qué característica del NGFW está siendo afectada?",
       "opciones": [
         "a) El NGFW no puede inspeccionar tráfico UDP, ya que solo filtra aplicaciones en tráfico TCP por defecto.",
-        "b) Las reglas basadas en aplicaciones del NGFW solo aplican a protocolos estándar como HTTP/HTTPS, ignorando protocolos propietarios como el usado por la aplicación.",
+        "b) Sus reglas por aplicación solo cubren protocolos estándar como HTTP/HTTPS e ignoran los propietarios, como el de esta aplicación.",
         "c) El tráfico UDP no puede ser bloqueado por un NGFW, ya que este tipo de firewall solo maneja tráfico TCP.",
         "d) La regla de denegación implícita del NGFW está bloqueando el tráfico UDP antes de que las reglas basadas en aplicaciones puedan aplicarse."
       ],
@@ -1190,7 +1190,7 @@
     {
       "enunciado": "¿Qué característica adicional, además del filtrado basado en URLs, ofrece un firewall de nueva generación (NGFW) en comparación con un firewall tradicional para mejorar la seguridad del tráfico web?",
       "opciones": [
-        "a) Inspección profunda de paquetes (DPI) para identificar aplicaciones específicas como Zoom o Netflix, incluso si usan puertos no estándar",
+        "a) La inspección profunda (DPI), que identifica aplicaciones aunque usen puertos no estándar",
         "b) Cifrado automático de todo el tráfico web saliente sin necesidad de configuración",
         "c) Bloqueo automático de todos los dominios con mala reputación sin necesidad de reglas manuales",
         "d) Autenticación obligatoria de usuarios para todo el tráfico web mediante credenciales corporativas"
@@ -1255,7 +1255,7 @@
     {
       "enunciado": "¿Qué característica adicional, específica de los firewalls de nueva generación (NGFW), permite identificar aplicaciones como SSH o RDP incluso cuando estas no utilizan sus puertos tradicionales?",
       "opciones": [
-        "a) Inspección profunda de paquetes (DPI - Deep Packet Inspection)",
+        "a) Inspección profunda de paquetes (DPI)",
         "b) Filtrado basado en direcciones IP de origen",
         "c) Traducción de direcciones de red (NAT)",
         "d) Enrutamiento dinámico por capas"
@@ -1321,7 +1321,7 @@
       "enunciado": "¿Qué protocolo seguro se utiliza para reemplazar al tradicional HTTP en comunicaciones web, proporcionando autenticación y cifrado tanto del servidor como del cliente?",
       "opciones": [
         "a) SSH",
-        "b) HTTPS con autenticación mutua",
+        "b) HTTPS mutuo",
         "c) SFTP",
         "d) IMAPS"
       ],

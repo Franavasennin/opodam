@@ -229,7 +229,7 @@
       "enunciado": "Un empleado recibe un correo electrónico con un enlace que muestra 'https://empresa.com/login' pero, al pasar el cursor, se revela que el destino real es 'https://empresa-secure.login.fake.com'. ¿Qué técnica de engaño está utilizando este correo según el temario?",
       "opciones": [
         "Homógrafo (homograph attack)",
-        "Redirección de dominio (domain redirection)",
+        "Redirección de dominio",
         "Spoofing de IP (IP spoofing)",
         "Inyección de código (code injection)"
       ],
@@ -241,7 +241,7 @@
     {
       "enunciado": "¿Qué diferencia existe entre un riesgo intencional y uno no intencional según el temario?",
       "opciones": [
-        "El riesgo intencional implica acciones deliberadas para comprometer la seguridad, mientras que el no intencional ocurre sin intención de causar daño",
+        "El intencional implica acciones deliberadas; el no intencional ocurre sin voluntad de causar daño",
         "El riesgo intencional siempre es más grave que el no intencional",
         "El riesgo no intencional solo afecta a dispositivos móviles, mientras que el intencional afecta a servidores",
         "Ambos tipos de riesgo requieren el mismo enfoque de mitigación según el temario"
@@ -306,7 +306,7 @@
     {
       "enunciado": "¿Qué métrica NO está mencionada en el temario como clave para evaluar la eficacia de un programa de concienciación en seguridad?",
       "opciones": [
-        "Número de empleados que usan contraseñas reutilizadas",
+        "Empleados que reutilizan contraseñas",
         "Tasa de clics en correos de phishing simulado",
         "Adopción de autenticación multifactor (MFA)",
         "Número de incidentes de seguridad reportados"
@@ -332,7 +332,7 @@
     {
       "enunciado": "Una organización implementa un sistema que genera alertas en tiempo real cuando un empleado accede a archivos críticos desde una ubicación geográfica inusual. ¿Qué aspecto de la concienciación en seguridad está reforzando este sistema según el temario?",
       "opciones": [
-        "Reconocimiento de comportamientos anómalos (anomalous behavior recognition)",
+        "Reconocimiento de comportamientos anómalos",
         "Gestión de contraseñas (password management)",
         "Concienciación situacional (situational awareness)",
         "Políticas de seguridad (security policies)"
@@ -449,7 +449,7 @@
     {
       "enunciado": "Un empleado de una empresa recibe un correo electrónico aparentemente legítimo de su departamento de TI solicitando que actualice su contraseña mediante un enlace incluido en el mensaje. Sin embargo, al revisar el correo, nota que el dominio del enlace (ejemplo: 'https://empresa-secure.login.fake.com') difiere del dominio real de la empresa (ejemplo: 'https://empresa.com/login'). Además, el correo contiene múltiples errores ortográficos y solicita la contraseña directamente, sin pasar por un portal de autenticación seguro. ¿Qué combinación de señales de alerta está presente en este correo según el temario?",
       "opciones": [
-        "a) Dominio inconsistente, errores ortográficos y solicitud directa de credenciales sin autenticación segura.",
+        "a) Dominio inconsistente, errores ortográficos y solicitud directa de credenciales.",
         "b) Dominio inconsistente, archivo adjunto sospechoso y solicitud de información personal.",
         "c) Errores ortográficos, enlace que redirige a un dominio legítimo y solicitud de contraseña.",
         "d) Archivo adjunto inusual, dominio consistente y solicitud de autenticación multifactor."
@@ -489,7 +489,7 @@
       "enunciado": "Comparando el riesgo intencional y no intencional, ¿cuál de las siguientes situaciones se clasifica como riesgo no intencional según el temario?",
       "opciones": [
         "Un empleado modifica archivos críticos del sistema operativo para mejorar el rendimiento.",
-        "Un empleado configura incorrectamente los ajustes de seguridad de un dispositivo al intentar personalizarlo.",
+        "Un empleado configura mal la seguridad de un dispositivo al personalizarlo.",
         "Un empleado sube archivos sensibles a servicios externos para facilitar un proyecto.",
         "Un empleado accede a ubicaciones geográficas inusuales sin justificación."
       ],
@@ -515,7 +515,7 @@
       "enunciado": "Un empleado recibe un correo electrónico con un archivo adjunto llamado 'Nomina_Diciembre.pdf.exe'. ¿Qué técnica de engaño está utilizando este correo según el temario?",
       "opciones": [
         "Suplantación de identidad (phishing).",
-        "Ocultar la extensión real del archivo para simular un documento inofensivo.",
+        "Ocultar la extensión real para simular un documento.",
         "Uso de dominios falsos en los enlaces.",
         "Solicitud de información personal mediante un formulario falso."
       ],
@@ -581,7 +581,7 @@
       "opciones": [
         "Tasa de clics en correos de phishing simulado.",
         "Número de incidentes de seguridad reportados.",
-        "Cantidad de dispositivos móviles perdidos en la organización.",
+        "Dispositivos móviles perdidos en la organización.",
         "Adopción de autenticación multifactor (MFA)."
       ],
       "respuestaCorrecta": 2,
@@ -606,7 +606,7 @@
       "enunciado": "Según el temario, ¿qué acción NO se considera una práctica recomendada para prevenir riesgos no intencionales relacionados con la gestión de contraseñas?",
       "opciones": [
         "a) Utilizar gestores de contraseñas para almacenar credenciales de forma segura.",
-        "b) Compartir credenciales de acceso con compañeros de trabajo para facilitar tareas colaborativas.",
+        "b) Compartir credenciales con compañeros para facilitar tareas colaborativas.",
         "c) Implementar políticas que requieran contraseñas con longitud mínima y complejidad.",
         "d) Configurar recordatorios automáticos para cambiar contraseñas periódicamente."
       ],
@@ -789,7 +789,7 @@
       "opciones": [
         "a) Utilizar una VPN para cifrar el tráfico de red al conectarse a redes públicas.",
         "b) Evitar conectarse a redes Wi-Fi abiertas o no seguras, incluso si son de confianza.",
-        "c) Compartir credenciales de acceso a la red Wi-Fi pública con compañeros de trabajo para facilitar el acceso.",
+        "c) Compartir con compañeros las credenciales de la red Wi-Fi pública para facilitar el acceso.",
         "d) Verificar que el sitio web al que se accede utilice HTTPS y no HTTP para garantizar cifrado."
       ],
       "respuestaCorrecta": 2,
@@ -802,7 +802,7 @@
       "opciones": [
         "a) Implementar múltiples aprobaciones para cambios críticos en los sistemas.",
         "b) Realizar monitoreo activo de archivos y alertar sobre modificaciones no autorizadas.",
-        "c) Permitir que los empleados accedan a sistemas críticos sin restricciones de ubicación geográfica.",
+        "c) Permitir el acceso a sistemas críticos sin restricciones geográficas.",
         "d) Dificultar los procesos para eludir los controles de seguridad."
       ],
       "respuestaCorrecta": 2,
@@ -815,7 +815,7 @@
       "opciones": [
         "a) Implementar múltiples aprobaciones para cambios críticos en los sistemas",
         "b) Realizar un monitoreo activo de los archivos y alertar sobre modificaciones no autorizadas",
-        "c) Permitir que los empleados compartan sus credenciales de acceso temporalmente con compañeros para agilizar tareas",
+        "c) Permitir que los empleados compartan temporalmente sus credenciales para agilizar tareas",
         "d) Dificultar los procesos para eludir los controles de seguridad"
       ],
       "respuestaCorrecta": 2,
@@ -828,7 +828,7 @@
       "opciones": [
         "a) Implementar políticas de acceso con múltiples aprobaciones para cambios críticos en los sistemas.",
         "b) Utilizar autenticación multifactor (MFA) en todas las conexiones remotas.",
-        "c) Permitir que los empleados compartan sus credenciales de acceso con familiares o compañeros de trabajo para facilitar el trabajo colaborativo.",
+        "c) Permitir que los empleados compartan sus credenciales con familiares o compañeros.",
         "d) Realizar un monitoreo activo de los archivos y alertar sobre modificaciones no autorizadas."
       ],
       "respuestaCorrecta": 2,
@@ -878,7 +878,7 @@
     {
       "enunciado": "¿Qué diferencia principal existe entre un riesgo intencional y uno no intencional según el temario?",
       "opciones": [
-        "a) El riesgo intencional implica acciones deliberadas para causar daño, mientras que el no intencional ocurre por error humano sin intención de perjudicar.",
+        "a) El intencional implica acciones deliberadas para causar daño; el no intencional ocurre por error humano.",
         "b) El riesgo intencional siempre proviene de fuentes externas, mientras que el no intencional surge de empleados internos.",
         "c) El riesgo intencional solo afecta a dispositivos móviles, mientras que el no intencional impacta a servidores.",
         "d) El riesgo intencional es más fácil de detectar que el no intencional, ya que siempre deja evidencia clara."
@@ -905,7 +905,7 @@
       "enunciado": "En una organización, un empleado recibe un correo electrónico con un archivo adjunto llamado 'Factura_2024.pdf.exe'. ¿Qué técnica de engaño está utilizando este correo según el temario?",
       "opciones": [
         "a) Spoofing de dominio.",
-        "b) Obfuscación de extensión de archivo.",
+        "b) Ocultar la extensión real.",
         "c) Smishing.",
         "d) Ataque de fuerza bruta."
       ],
@@ -918,7 +918,7 @@
       "enunciado": "Según el temario sobre concienciación en seguridad, ¿qué acción NO se considera una práctica recomendada para prevenir riesgos no intencionales relacionados con la gestión de contraseñas?",
       "opciones": [
         "a) Usar gestores de contraseñas para almacenar credenciales de forma segura.",
-        "b) Compartir contraseñas con compañeros de trabajo para facilitar el acceso a sistemas compartidos.",
+        "b) Compartir contraseñas con compañeros para facilitar el acceso.",
         "c) Cambiar contraseñas periódicamente según las políticas de la organización.",
         "d) Evitar reutilizar contraseñas en múltiples servicios o cuentas."
       ],
@@ -970,7 +970,7 @@
       "enunciado": "En una organización con políticas de seguridad estrictas, el equipo de TI implementa un programa de *Security Awareness* que incluye campañas de phishing simulado trimestrales. Tras analizar los resultados de una de estas campañas, se observa que un 30% de los empleados del departamento de ventas hizo clic en un enlace malicioso que simulaba ser un formulario de actualización de datos de clientes. Como parte de las acciones correctivas, el equipo de concienciación en seguridad decide implementar una formación específica. ¿Cuál de las siguientes acciones sería la MÁS efectiva para reducir el riesgo en futuras campañas, según el temario?",
       "opciones": [
         "a) Implementar un bloqueo automático de todos los correos externos que contengan enlaces, independientemente de su origen.",
-        "b) Realizar una sesión de formación enfocada en los errores comunes cometidos por el departamento de ventas, como la confianza excesiva en correos que mencionan 'clientes' o 'urgencia'.",
+        "b) Una formación sobre los errores comunes de ventas, como confiar en correos que mencionan 'clientes' o 'urgencia'.",
         "c) Sancionar disciplinariamente a los empleados que hicieron clic en el enlace, para disuadir futuros incidentes.",
         "d) Prohibir el uso de correos electrónicos personales para asuntos laborales en el departamento de ventas."
       ],
@@ -1023,7 +1023,7 @@
       "opciones": [
         "Configurar correctamente los ajustes de seguridad del dispositivo.",
         "Evitar el uso de cables o cargadores desconocidos.",
-        "Permitir que familiares o amigos utilicen dispositivos de trabajo para acceder a sistemas corporativos.",
+        "Permitir que familiares o amigos utilicen los dispositivos de trabajo.",
         "Implementar medidas adicionales de seguridad en puntos de acceso remoto."
       ],
       "respuestaCorrecta": 2,
@@ -1061,7 +1061,7 @@
       "enunciado": "Según el temario, ¿qué acción NO se considera una práctica recomendada para prevenir riesgos intencionales relacionados con amenazas internas en el contexto de la gestión de contraseñas?",
       "opciones": [
         "a) Implementar políticas que obliguen a cambiar contraseñas cada 90 días sin excepciones",
-        "b) Restringir el uso de gestores de contraseñas para evitar que los empleados almacenen credenciales en herramientas no aprobadas por la organización",
+        "b) Restringir los gestores de contraseñas para que no se almacenen credenciales en herramientas no aprobadas",
         "c) Configurar alertas automáticas para detectar intentos de adivinación de contraseñas desde ubicaciones inusuales",
         "d) Requerir autenticación multifactor (MFA) para acceder a sistemas críticos"
       ],
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "Un empleado de una organización recibe un correo electrónico con el asunto 'Actualización urgente de seguridad necesaria' y un archivo adjunto llamado 'Instrucciones_Seguridad.pdf.exe'. Al inspeccionar el certificado SSL del enlace en el correo, se observa que fue emitido para un dominio diferente al legítimo. ¿Qué combinación de señales de alerta presentes en este correo indica MÁS claramente que se trata de un intento de phishing según el temario?",
       "opciones": [
-        "Archivo adjunto con extensión '.exe' y certificado SSL emitido para un dominio diferente.",
+        "Adjunto con extensión '.exe' y certificado SSL de otro dominio.",
         "Asunto urgente y solicitud de actualización de seguridad.",
         "Errores ortográficos en el mensaje y dominio legítimo.",
         "Solicitud de información personal y uso de autenticación multifactor."
@@ -1138,7 +1138,7 @@
     {
       "enunciado": "¿Qué diferencia principal existe entre una campaña de phishing simulado y un ataque de phishing real según el temario?",
       "opciones": [
-        "La campaña de phishing simulado evalúa la preparación de los empleados, mientras que el ataque real busca comprometer la seguridad.",
+        "La simulada evalúa la preparación de los empleados; el ataque real busca comprometer la seguridad.",
         "La campaña simulada siempre incluye archivos adjuntos maliciosos, mientras que el ataque real nunca los usa.",
         "El ataque real se envía solo a empleados específicos, mientras que la campaña simulada es masiva.",
         "La campaña simulada requiere aprobación de la alta dirección, mientras que el ataque real no."
@@ -1281,7 +1281,7 @@
     {
       "enunciado": "En el temario se menciona que un empleado recibe un correo electrónico con un archivo adjunto llamado 'Informe_Trimestral.xlsx.exe'. ¿Qué técnica de engaño está utilizando este correo?",
       "opciones": [
-        "Extensión de archivo oculta (double extension).",
+        "Extensión de archivo oculta.",
         "Dominio de enlace inconsistente.",
         "Errores ortográficos en el mensaje.",
         "Solicitud de información personal."
@@ -1309,7 +1309,7 @@
       "opciones": [
         "a) Inspeccionar siempre los archivos adjuntos antes de abrirlos, incluso si provienen de contactos conocidos.",
         "b) Configurar el cliente de correo para bloquear automáticamente archivos con extensiones ejecutables (.exe, .bat, .vbs).",
-        "c) Permitir que los empleados compartan archivos confidenciales con terceros mediante servicios de almacenamiento en la nube no autorizados.",
+        "c) Permitir que los empleados compartan archivos confidenciales en nubes no autorizadas.",
         "d) Reportar al equipo de TI cualquier archivo adjunto sospechoso o inesperado."
       ],
       "respuestaCorrecta": 2,
@@ -1321,7 +1321,7 @@
       "enunciado": "Según el temario sobre concienciación en seguridad, ¿qué práctica NO se considera una medida recomendada para prevenir riesgos no intencionales relacionados con el uso de redes Wi-Fi públicas en entornos de trabajo remoto?",
       "opciones": [
         "a) Evitar el uso de redes Wi-Fi públicas sin una VPN activa.",
-        "b) Conectarse directamente a redes abiertas sin verificar su autenticidad, siempre que el sitio web accedido use HTTPS.",
+        "b) Conectarse a redes abiertas sin verificarlas, siempre que el sitio web use HTTPS.",
         "c) Utilizar servicios de autenticación multifactor en accesos remotos.",
         "d) Configurar el firewall del dispositivo para bloquear conexiones no autorizadas."
       ],
@@ -1336,7 +1336,7 @@
         "a) Evitar conectar dispositivos USB no solicitados o desconocidos a los equipos de la organización.",
         "b) Utilizar siempre cables y cargadores propios en lugar de los proporcionados por terceros.",
         "c) Configurar los dispositivos para que bloqueen automáticamente la pantalla al ausentarse temporalmente.",
-        "d) Permitir que visitas o personal ajeno a la organización utilicen equipos corporativos para acceder a sus propios dispositivos móviles."
+        "d) Permitir que visitas o personal ajeno utilicen equipos corporativos con sus móviles."
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Según el temario, permitir que terceros utilicen equipos corporativos para acceder a sus dispositivos móviles no es una práctica recomendada, ya que aumenta el riesgo de exposición de datos sensibles y posibles infecciones por malware.",
@@ -1372,7 +1372,7 @@
     {
       "enunciado": "Un empleado recibe un correo electrónico supuestamente de su departamento de TI con un archivo adjunto llamado 'Guía_Seguridad_2024.pdf'. Al revisar el correo, nota que el dominio del remitente es 'ti@empresa-secure.online', mientras que el dominio corporativo real es 'empresa.com'. Sin embargo, el archivo adjunto tiene una extensión doble (.pdf.exe) y el mensaje incluye un enlace a un portal de autenticación que redirige a 'https://login.empresa-secure.online' con un certificado SSL válido pero emitido para 'empresa-secure.online'. ¿Qué combinación de señales de alerta indica MÁS claramente que se trata de un intento de phishing, según el temario?",
       "opciones": [
-        "Dominio del remitente inconsistente, extensión doble del archivo adjunto y certificado SSL válido pero para un dominio diferente.",
+        "Dominio del remitente inconsistente, doble extensión del adjunto y certificado SSL de otro dominio.",
         "Solo el dominio del remitente inconsistente y la extensión doble del archivo adjunto.",
         "Solo el certificado SSL válido pero para un dominio diferente y el enlace a un portal de autenticación.",
         "Solo la extensión doble del archivo adjunto y el enlace a un portal de autenticación."

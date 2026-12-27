@@ -176,7 +176,7 @@
     {
       "enunciado": "¿Qué vulnerabilidad explotó el ransomware WannaCry para ejecutar código arbitrario en sistemas Windows?",
       "opciones": [
-        "Una vulnerabilidad en el protocolo SMBv1 (Server Message Block).",
+        "Una vulnerabilidad en el protocolo SMBv1.",
         "Una vulnerabilidad en el protocolo ARP.",
         "Una vulnerabilidad en el protocolo HTTPS.",
         "Una vulnerabilidad en el protocolo DNS."
@@ -217,7 +217,7 @@
       "opciones": [
         "Fuerza bruta sobre claves de cifrado débiles",
         "Colisiones en funciones hash para generar certificados falsos",
-        "Manipulación de protocolos para forzar el uso de cifrado débil o sin cifrado",
+        "Forzar en la negociación el uso de cifrado débil o nulo",
         "Inyección de código en aplicaciones que procesan datos cifrados"
       ],
       "respuestaCorrecta": 2,
@@ -267,7 +267,7 @@
     {
       "enunciado": "¿Qué técnica criptográfica explota un ataque de cumpleaños (birthday attack) para comprometer la seguridad de un sistema?",
       "opciones": [
-        "a) La probabilidad de colisiones en funciones hash para encontrar dos textos planos diferentes con el mismo valor hash",
+        "a) La probabilidad de colisiones: dos textos distintos con el mismo hash",
         "b) La fuerza bruta para adivinar contraseñas mediante combinaciones de caracteres",
         "c) La degradación de protocolos de cifrado a versiones más débiles como SSL 3.0",
         "d) El envenenamiento ARP para redirigir tráfico entre dispositivos en una red local"
@@ -307,7 +307,7 @@
       "enunciado": "¿Qué tipo de ataque inalámbrico interfiere con las señales de radiofrecuencia para impedir que los dispositivos reciban datos legítimos?",
       "opciones": [
         "Ataque de desautenticación",
-        "Ataque de bloqueo por radiofrecuencia (RF jamming)",
+        "Bloqueo de señal (RF jamming)",
         "Ataque de envenenamiento ARP",
         "Ataque de degradación de cifrado"
       ],
@@ -332,7 +332,7 @@
     {
       "enunciado": "Un administrador de red detecta que los usuarios de una sucursal remota experimentan intermitencias en la conectividad inalámbrica, especialmente durante las horas pico. Al analizar el tráfico con Wireshark, observa tramas de desautenticación dirigidas a múltiples dispositivos, pero no identifica patrones claros de interferencia por RF jamming. ¿Qué técnica adicional, no mencionada en los logs de tráfico, es PROBABLE que esté utilizando el atacante para mantener el ataque de desautenticación de manera persistente y selectiva?",
       "opciones": [
-        "a) Envío de tramas de desautenticación con direcciones MAC falsificadas pero válidas de puntos de acceso legítimos, aprovechando la falta de autenticación en marcos de gestión 802.11.",
+        "a) Envío de tramas de desautenticación con direcciones MAC falsificadas de puntos de acceso legítimos, que 802.11 no autentica.",
         "b) Inyección de paquetes maliciosos en el tráfico de broadcast para saturar el ancho de banda y forzar desconexiones.",
         "c) Explotación de vulnerabilidades en el protocolo WPA3 mediante ataques de diccionario para forzar la reautenticación constante de los dispositivos.",
         "d) Uso de un ataque de envenenamiento ARP para redirigir el tráfico de gestión de red a través de un nodo controlado por el atacante."
@@ -372,7 +372,7 @@
       "enunciado": "En un escenario donde un atacante intercepta el tráfico entre un cliente y un servidor, redirigiéndolo a través de su propio dispositivo para capturar credenciales, ¿qué tipo de ataque está realizando?",
       "opciones": [
         "Ataque de repetición (Replay Attack)",
-        "Ataque en ruta (On-Path Attack o Man-in-the-Middle)",
+        "Ataque en ruta (Man-in-the-Middle)",
         "Ataque de fuerza bruta (Brute Force Attack)",
         "Ataque de degradación (Downgrade Attack)"
       ],
@@ -425,7 +425,7 @@
       "opciones": [
         "Bloqueo por radiofrecuencia (RF jamming) para interferir con la señal",
         "Envenenamiento ARP para redirigir el tráfico a través de su dispositivo",
-        "Uso de herramientas como Aireplay-ng para enviar tramas de desautenticación de forma automatizada y continua",
+        "Herramientas como Aireplay-ng para enviar tramas de desautenticación",
         "Ataque de fuerza bruta sobre la contraseña del punto de acceso"
       ],
       "respuestaCorrecta": 2,
@@ -437,7 +437,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un atacante en un ataque de degradación (downgrade attack) para forzar el uso de un protocolo de cifrado obsoleto o sin cifrado durante una negociación de conexión segura?",
       "opciones": [
         "a) Fuerza bruta para descifrar el tráfico",
-        "b) Manipulación de la negociación de protocolos para priorizar versiones antiguas o inseguras",
+        "b) Manipulación de la negociación para priorizar versiones antiguas",
         "c) Captura de hashes de contraseñas para suplantar usuarios",
         "d) Generación de colisiones en funciones hash para falsificar certificados"
       ],
@@ -462,7 +462,7 @@
     {
       "enunciado": "Una empresa implementa un portal de autenticación web que utiliza TLS 1.2 con cifrado AES-256 para proteger las comunicaciones. Sin embargo, tras analizar los logs de tráfico, se observa que el 30% de las conexiones iniciales al servidor se degradan a TLS 1.0 con cifrado RC4, a pesar de que la infraestructura soporta versiones más seguras. ¿Qué técnica criptográfica específica está explotando el atacante para forzar esta degradación en la negociación del protocolo de conexión?",
       "opciones": [
-        "a) El atacante está utilizando un ataque de degradación (downgrade attack) mediante la manipulación de las respuestas del servidor en la negociación TLS, aprovechando que RC4 es un algoritmo obsoleto soportado por defecto en algunas configuraciones.",
+        "a) Un ataque de degradación que manipula las respuestas del servidor en la negociación TLS y aprovecha que RC4 sigue soportado.",
         "b) El atacante está explotando una vulnerabilidad en el protocolo ARP para redirigir el tráfico y forzar la conexión a TLS 1.0, ya que RC4 es más fácil de descifrar en ataques en ruta.",
         "c) El atacante está utilizando un ataque de repetición para capturar y reenviar paquetes TLS 1.0, obligando al servidor a mantener esta versión debido a la falta de integridad en los mensajes.",
         "d) El atacante está aprovechando un ataque de inyección SQL para modificar las reglas de autenticación del servidor, forzando la degradación a TLS 1.0 con RC4 para facilitar el robo de credenciales."
@@ -490,7 +490,7 @@
       "opciones": [
         "Ataque de fuerza bruta contra el punto de acceso para adivinar la contraseña.",
         "Envenenamiento ARP para redirigir el tráfico a través de un intermediario.",
-        "Uso de herramientas como Aireplay-ng para enviar tramas de desautenticación dirigidas a direcciones MAC específicas.",
+        "Herramientas como Aireplay-ng con tramas dirigidas a direcciones MAC específicas.",
         "Inyección de código malicioso en los dispositivos de los usuarios para capturar credenciales."
       ],
       "respuestaCorrecta": 2,
@@ -566,7 +566,7 @@
     {
       "enunciado": "¿Qué técnica criptográfica específica explota un atacante en un ataque de degradación (downgrade attack) para forzar el uso de un protocolo de cifrado obsoleto como SSLv2 o TLS 1.0 en una conexión segura?",
       "opciones": [
-        "a) Interceptar y modificar las negociaciones de protocolo mediante ataques de intermediario (MITM) para eliminar opciones de cifrado moderno.",
+        "a) Interceptar y modificar la negociación (MITM) para eliminar las opciones de cifrado moderno.",
         "b) Enviar tramas de desautenticación masivas a dispositivos inalámbricos para interrumpir la conexión.",
         "c) Capturar hashes de contraseñas y reenviarlos para suplantar usuarios legítimos.",
         "d) Generar colisiones en funciones hash para falsificar certificados digitales."
@@ -632,7 +632,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un ataque de degradación (downgrade attack) para forzar el uso de un algoritmo de cifrado más débil durante la negociación de un protocolo seguro, según el temario?",
       "opciones": [
         "a) Fuerza bruta sobre el hash de la contraseña",
-        "b) Manipulación de la negociación de protocolos (como TLS) para priorizar versiones antiguas o sin cifrado",
+        "b) Manipulación de la negociación para priorizar versiones antiguas o sin cifrado",
         "c) Intercepción de marcos de gestión inalámbricos para capturar credenciales",
         "d) Envenenamiento ARP para redirigir el tráfico"
       ],
@@ -658,7 +658,7 @@
       "enunciado": "Dificultad alta: Una empresa implementa un portal web con TLS 1.3, pero tras analizar los logs, se observa que el 15% de las conexiones iniciales se degradan a TLS 1.0 con cifrado RC4. ¿Qué técnica criptográfica específica está explotando el atacante para forzar esta degradación?",
       "opciones": [
         "Ataque de cumpleaños (birthday attack)",
-        "Ataque de degradación (downgrade attack) mediante manipulación de la negociación del protocolo",
+        "Ataque de degradación mediante manipulación de la negociación",
         "Ataque de fuerza bruta sobre el handshake TLS",
         "Ataque de repetición (replay attack) sobre paquetes de negociación"
       ],
@@ -723,7 +723,7 @@
       "enunciado": "En un entorno empresarial con red 802.11ac, un administrador detecta desconexiones intermitentes en dispositivos de un departamento específico. Los logs muestran tramas de desautenticación dirigidas solo a esos dispositivos, pero no hay evidencia de RF jamming. ¿Qué técnica adicional es PROBABLE que esté utilizando el atacante para mantener el ataque de manera selectiva?",
       "opciones": [
         "Envenenamiento ARP para redirigir tráfico",
-        "Ataque de desautenticación selectiva mediante herramientas como Aireplay-ng con direcciones MAC específicas",
+        "Desautenticación con herramientas como Aireplay-ng",
         "Ataque de fuerza bruta sobre el protocolo WPA3",
         "Ataque de degradación TLS en el tráfico inalámbrico"
       ],
@@ -749,7 +749,7 @@
       "enunciado": "En un ataque inalámbrico, ¿qué tipo de tramas son explotadas en un ataque de desautenticación debido a que no se cifran en versiones antiguas del estándar 802.11?",
       "opciones": [
         "Tramas de datos",
-        "Tramas de gestión (management frames)",
+        "Tramas de gestión",
         "Tramas de control",
         "Tramas de autenticación"
       ],
@@ -801,7 +801,7 @@
       "enunciado": "Dificultad alta: Un atacante intercepta una conexión HTTPS entre un cliente y un servidor, degradándola a HTTP para capturar credenciales de inicio de sesión. ¿Qué técnica criptográfica está explotando?",
       "opciones": [
         "Ataque de fuerza bruta (brute force)",
-        "Ataque de degradación (downgrade attack) combinado con MITM",
+        "Ataque de degradación combinado con MITM",
         "Ataque de cumpleaños (birthday attack)",
         "Ataque de repetición (replay attack)"
       ],
@@ -814,7 +814,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un atacante en un ataque de degradación (downgrade attack) para forzar el uso de un protocolo de cifrado inseguro como SSLv3?",
       "opciones": [
         "a) Explotación de la falta de autenticación en el protocolo ARP",
-        "b) Manipulación de la negociación de protocolos de cifrado durante el handshake TLS",
+        "b) Manipulación de la negociación durante el handshake TLS",
         "c) Generación de colisiones en funciones hash como MD5",
         "d) Inyección de código malicioso en tramas de gestión 802.11"
       ],
@@ -878,7 +878,7 @@
     {
       "enunciado": "En comparación con un ataque de desautenticación, ¿qué característica diferencia principalmente a un ataque de RF jamming?",
       "opciones": [
-        "Interfiere con las señales inalámbricas para reducir la relación señal-ruido, afectando a todos los dispositivos cercanos.",
+        "Reduce la relación señal-ruido y afecta a cualquier dispositivo cercano.",
         "Requiere conocer la dirección MAC del dispositivo víctima y del punto de acceso.",
         "Utiliza herramientas como Aireplay-ng para enviar tramas de desautenticación.",
         "Solo afecta a dispositivos específicos dentro de la red inalámbrica."
@@ -891,7 +891,7 @@
     {
       "enunciado": "¿Qué técnica criptográfica explota un atacante en un ataque de degradación (downgrade attack) para forzar el uso de un algoritmo de cifrado como RC4 durante la negociación de una conexión TLS?",
       "opciones": [
-        "a) Manipulación de los mensajes de negociación del protocolo TLS para eliminar opciones de cifrado moderno",
+        "a) Manipulación de la negociación TLS para eliminar las opciones de cifrado moderno",
         "b) Inyección de paquetes ARP falsos para redirigir el tráfico a un servidor malicioso",
         "c) Envío de tramas de desautenticación inalámbrica para interrumpir la conexión legítima",
         "d) Explotación de vulnerabilidades en el protocolo SMB para ejecutar código arbitrario"
@@ -944,7 +944,7 @@
       "enunciado": "¿Qué técnica criptográfica se utiliza en un ataque de degradación (downgrade attack) para forzar que un cliente y un servidor utilicen un protocolo de cifrado inseguro como SSLv2 en lugar de TLS?",
       "opciones": [
         "a) Envenenamiento ARP para interceptar la negociación del protocolo",
-        "b) Manipulación de los mensajes de negociación del protocolo (como en TLS) para eliminar opciones seguras de la lista de algoritmos ofrecidos",
+        "b) Manipulación de la negociación para eliminar las opciones seguras ofrecidas",
         "c) Inyección de tramas de desautenticación en la red para interrumpir la conexión segura",
         "d) Captura de hashes de contraseñas para reutilizarlos en la autenticación"
       ],
@@ -957,7 +957,7 @@
       "enunciado": "¿Qué técnica criptográfica específica explota un ataque de degradación (downgrade attack) para forzar el uso de un protocolo de cifrado obsoleto como SSLv2 durante la negociación de una conexión segura?",
       "opciones": [
         "a) Inyección de paquetes falsos de negociación de protocolo",
-        "b) Manipulación de los parámetros de negociación del cliente (ClientHello) para excluir algoritmos modernos",
+        "b) Manipulación del ClientHello para excluir los algoritmos modernos",
         "c) Explotación de vulnerabilidades en el protocolo de autenticación mutua",
         "d) Uso de fuerza bruta para descifrar claves de sesión"
       ],
@@ -1010,7 +1010,7 @@
       "opciones": [
         "a) Fuerza bruta",
         "b) Inyección de código malicioso en el handshake",
-        "c) Manipulación de la negociación del protocolo durante el intercambio inicial",
+        "c) Manipulación de la negociación inicial",
         "d) Colisión de hashes"
       ],
       "respuestaCorrecta": 2,
@@ -1022,7 +1022,7 @@
       "enunciado": "Dificultad alta: Un atacante intercepta una conexión HTTPS entre un cliente y un servidor, forzando que la negociación del protocolo degrade a HTTP para capturar credenciales de inicio de sesión. ¿Qué técnica criptográfica está explotando?",
       "opciones": [
         "Ataque de cumpleaños",
-        "Ataque de degradación (downgrade attack)",
+        "Ataque de degradación",
         "Ataque de colisión de hash",
         "Ataque de fuerza bruta"
       ],
@@ -1101,7 +1101,7 @@
       "opciones": [
         "Ataque de cumpleaños",
         "Ataque de colisión de hash",
-        "Manipulación de la negociación del protocolo de cifrado",
+        "Manipulación de la negociación",
         "Envenenamiento ARP"
       ],
       "respuestaCorrecta": 2,
@@ -1126,7 +1126,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un ataque de degradación (downgrade attack) para forzar el uso de un protocolo de cifrado inseguro como SSLv3 en lugar de TLS durante la negociación de una conexión segura?",
       "opciones": [
         "a) Fuerza bruta sobre el algoritmo de cifrado",
-        "b) Manipulación de la negociación del protocolo para priorizar versiones antiguas",
+        "b) Manipulación de la negociación para usar versiones antiguas",
         "c) Inyección de paquetes maliciosos en la pila TCP/IP",
         "d) Explotación de vulnerabilidades en el estándar 802.11"
       ],
@@ -1139,7 +1139,7 @@
       "enunciado": "En comparación con un ataque de desautenticación inalámbrica, ¿qué característica principal diferencia a un ataque de RF jamming?",
       "opciones": [
         "a) El ataque de RF jamming requiere conocer la dirección MAC del dispositivo víctima",
-        "b) El ataque de RF jamming afecta a todos los dispositivos cercanos a la red, no solo a uno específico",
+        "b) El jamming afecta a cualquier dispositivo cercano, no solo a uno específico",
         "c) El ataque de RF jamming se basa en la explotación de marcos de gestión no cifrados",
         "d) El ataque de RF jamming solo puede realizarse con herramientas como Aireplay-ng"
       ],
@@ -1191,7 +1191,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un atacante para forzar el uso de un algoritmo de cifrado más débil durante una negociación de protocolo seguro?",
       "opciones": [
         "a) Ataque de cumpleaños",
-        "b) Ataque de degradación (downgrade attack)",
+        "b) Ataque de degradación",
         "c) Ataque de fuerza bruta",
         "d) Ataque de inyección de código"
       ],
@@ -1204,7 +1204,7 @@
       "enunciado": "¿Qué tipo de ataque inalámbrico aprovecha la vulnerabilidad de los marcos de gestión no cifrados en el estándar 802.11 para enviar tramas falsas que desconecten dispositivos de la red sin necesidad de descifrar el tráfico?",
       "opciones": [
         "a) Ataque de RF jamming",
-        "b) Ataque de desautenticación (deauthentication attack)",
+        "b) Ataque de desautenticación",
         "c) Ataque de envenenamiento ARP (ARP poisoning)",
         "d) Ataque de degradación (downgrade attack)"
       ],
@@ -1230,7 +1230,7 @@
       "enunciado": "¿Qué técnica criptográfica explota un ataque de degradación (downgrade attack) para forzar el uso de un algoritmo de cifrado como RC4 durante la negociación de una conexión TLS?",
       "opciones": [
         "a) Fuerza bruta sobre el algoritmo de cifrado",
-        "b) Manipulación de la negociación del protocolo para priorizar algoritmos débiles",
+        "b) Manipulación de la negociación para usar algoritmos débiles",
         "c) Inyección de paquetes maliciosos en la pila TCP/IP",
         "d) Explotación de vulnerabilidades en el estándar 802.11"
       ],
@@ -1244,7 +1244,7 @@
       "opciones": [
         "a) Ataque de degradación (downgrade attack) para forzar el uso de protocolos inseguros como SSLv3 en lugar de TLS.",
         "b) Ataque de repetición (replay attack) para reutilizar identificadores de sesión capturados y mantener el acceso.",
-        "c) Inyección de código malicioso mediante vulnerabilidades en el controlador de red para ejecutar procesos en segundo plano y facilitar el ataque.",
+        "c) Inyección de código en el controlador de red para ejecutar procesos en segundo plano.",
         "d) Envenenamiento ARP para redirigir el tráfico de los dispositivos afectados al atacante y capturar credenciales."
       ],
       "respuestaCorrecta": 2,
@@ -1348,7 +1348,7 @@
       "opciones": [
         "a) Envenenamiento ARP",
         "b) Fuerza bruta",
-        "c) Negociación de protocolos obsoleta",
+        "c) Negociación obsoleta",
         "d) Ataque de colisión"
       ],
       "respuestaCorrecta": 2,

@@ -127,7 +127,7 @@
       "enunciado": "Un cliente desea cifrar datos en reposo en S3 **sin que AWS acceda nunca al texto plano ni a la clave de cifrado**. ¿Qué tipo de cifrado debe configurar?",
       "opciones": [
         "a) Cifrado del lado del servidor (server-side) con AWS KMS",
-        "b) Cifrado del lado del cliente (client-side) usando claves gestionadas por la aplicación",
+        "b) Cifrado del lado del cliente con claves propias",
         "c) Cifrado con AWS CloudHSM integrado en S3",
         "d) Cifrado mediante S3 Object Lock"
       ],
@@ -139,7 +139,7 @@
       "enunciado": "¿Qué servicio de AWS automatiza la creación y eliminación programada de *snapshots* de volúmenes EBS según una política definida por el usuario?",
       "opciones": [
         "a) AWS Backup",
-        "b) Amazon Data Lifecycle Manager",
+        "b) Lifecycle Manager",
         "c) S3 Lifecycle",
         "d) AWS DataSync"
       ],
@@ -163,7 +163,7 @@
       "enunciado": "Un cliente necesita garantizar que los datos almacenados en un bucket de S3 no puedan ser sobrescritos ni eliminados durante un plazo mínimo de 5 años, incluso si el administrador de la cuenta intenta hacerlo. ¿Qué servicio de AWS debe configurar para cumplir este requisito?",
       "opciones": [
         "a) S3 Versioning",
-        "b) S3 Object Lock con configuración de retención legal",
+        "b) S3 Object Lock con retención legal",
         "c) S3 Glacier Vault Lock",
         "d) AWS Backup con políticas de retención"
       ],
@@ -188,7 +188,7 @@
       "opciones": [
         "a) S3 Versioning + AWS Signer para firmar los artefactos",
         "b) S3 Object Lock + AWS CodeSigning",
-        "c) S3 Versioning + firma digital de los artefactos (code signing) antes de subirlos",
+        "c) S3 Versioning + firma digital de los artefactos (code signing)",
         "d) AWS Backup con políticas de retención para los artefactos"
       ],
       "respuestaCorrecta": 2,

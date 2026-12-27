@@ -125,7 +125,7 @@
       "enunciado": "En los logs de un escáner de vulnerabilidades, ¿qué hallazgo representaría una vulnerabilidad crítica según el temario?",
       "opciones": [
         "a) Un sistema operativo desactualizado",
-        "b) Un recurso compartido NFS accesible sin autenticación",
+        "b) Un recurso NFS accesible sin autenticación",
         "c) Un puerto abierto en un servidor web",
         "d) Un firewall con reglas por defecto"
       ],
@@ -190,7 +190,7 @@
       "enunciado": "¿Qué práctica es CRÍTICA para garantizar que los logs de diferentes dispositivos puedan correlacionarse correctamente?",
       "opciones": [
         "a) Configurar firewalls para bloquear tráfico irrelevante",
-        "b) Sincronizar el tiempo en todos los dispositivos (time synchronization)",
+        "b) Sincronizar el tiempo en cada dispositivo",
         "c) Eliminar logs antiguos para ahorrar espacio",
         "d) Usar un solo tipo de dispositivo generador de logs"
       ],
@@ -205,7 +205,7 @@
         "a) Metadatos del archivo (ej. GPS, dispositivo)",
         "b) Logs de firewall (tráfico saliente del correo)",
         "c) Logs de autenticación del servidor de correo (SMTP)",
-        "d) Logs de escáner de vulnerabilidades (puertos abiertos en el servidor)"
+        "d) Logs de escáner de vulnerabilidades"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Los logs de escáner de vulnerabilidades (vulnerability scan logs) no aportan información sobre el origen de un archivo malicioso en un correo electrónico. Los metadatos del archivo, logs de firewall y logs de autenticación del servidor de correo son relevantes para rastrear el origen, según el temario.",
@@ -216,7 +216,7 @@
       "enunciado": "¿Qué tipo de log proporcionaría información sobre un intento de fuerza bruta contra una cuenta de administrador en un servidor Linux?",
       "opciones": [
         "a) Log de firewall (permitir/bloquear tráfico)",
-        "b) Log de autenticación del sistema operativo (Event Viewer en Windows o /var/log/auth.log en Linux)",
+        "b) Log de autenticación del sistema (/var/log/auth.log en Linux)",
         "c) Log de escáner de vulnerabilidades (vulnerability scan logs)",
         "d) Log de metadatos en documentos (metadata en archivos)"
       ],
@@ -229,7 +229,7 @@
       "enunciado": "Un analista observa en los logs de un router un aumento anómalo en consultas DNS dirigidas a servidores no autorizados. ¿Qué tipo de amenaza está probablemente detectando?",
       "opciones": [
         "a) Ataque de denegación de servicio (DoS)",
-        "b) Tráfico DNS sospechoso (posible actividad de malware)",
+        "b) Tráfico DNS sospechoso",
         "c) Fuerza bruta contra servicios de red",
         "d) Exploit de vulnerabilidad en el router"
       ],
@@ -333,12 +333,12 @@
       "enunciado": "En un entorno empresarial, ¿qué herramienta es esencial para correlacionar logs de múltiples dispositivos y generar alertas en tiempo real sobre amenazas?",
       "opciones": [
         "a) Un escáner de vulnerabilidades",
-        "b) Un sistema SIEM (Security Information and Event Management)",
+        "b) Un sistema SIEM",
         "c) Un analizador de paquetes como Wireshark",
         "d) Un firewall de nueva generación (NGFW)"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "El temario destaca que un SIEM es esencial para centralizar, correlacionar y analizar logs de múltiples fuentes en tiempo real.",
+      "explicacion": "El temario destaca que un SIEM es esencial para centralizar, correlacionar y analizar logs de múltiples fuentes en tiempo real. Respuesta completa: Un sistema SIEM (Security Information and Event Management).",
       "id": "p24-D04",
       "dificultad": "dificil"
     },
@@ -399,7 +399,7 @@
       "opciones": [
         "a) Sistema operativo del servidor web",
         "b) Firewall de nueva generación (NGFW)",
-        "c) Dispositivo de infraestructura de red como un router",
+        "c) Un equipo de red, como un router",
         "d) Escáner de vulnerabilidades"
       ],
       "respuestaCorrecta": 2,
@@ -424,7 +424,7 @@
       "enunciado": "¿Qué tipo de información específica sobre tráfico de red registraría típicamente un sistema de detección y prevención de intrusiones (IDS/IPS) según el temario?",
       "opciones": [
         "a) Cambios en la configuración de un router",
-        "b) Direcciones IP y puertos de origen y destino involucrados en un ataque detectado",
+        "b) IP y puertos de origen y destino de un ataque detectado",
         "c) Modificaciones en archivos críticos del sistema en un servidor Linux",
         "d) Registros de autenticación fallidos en un servicio de directorio"
       ],
@@ -438,7 +438,7 @@
       "opciones": [
         "a) Log de firewall",
         "b) Log de sistema operativo",
-        "c) Log de dispositivo de infraestructura de red",
+        "c) Log del dispositivo de red",
         "d) Log de escáner de vulnerabilidades"
       ],
       "respuestaCorrecta": 2,
@@ -489,7 +489,7 @@
       "enunciado": "Un analista revisa los logs de un IDS/IPS y observa múltiples alertas con prioridad 'alta' sobre intentos de explotación de una vulnerabilidad crítica en un servicio web. ¿Qué acción debería tomar PRIMERO según el temario?",
       "opciones": [
         "a) Bloquear inmediatamente el tráfico desde las IPs origen",
-        "b) Correlacionar los eventos con logs de autenticación del sistema operativo",
+        "b) Correlacionarlos con los logs de autenticación",
         "c) Generar un informe automatizado para el equipo de TI",
         "d) Desconectar el servicio web afectado"
       ],
@@ -620,7 +620,7 @@
       "opciones": [
         "Direcciones IP de origen y destino",
         "Números de puerto utilizados",
-        "Información sobre el dispositivo de origen de un archivo adjunto en un correo electrónico",
+        "El dispositivo de origen de un adjunto de correo electrónico",
         "Decisiones tomadas por el firewall (permitir o bloquear tráfico)"
       ],
       "respuestaCorrecta": 2,
@@ -658,7 +658,7 @@
       "enunciado": "En un entorno donde se detecta un aumento anómalo en consultas DNS dirigidas a servidores no autorizados, ¿qué tipo de amenaza está probablemente siendo detectada?",
       "opciones": [
         "Ataque de fuerza bruta contra cuentas de usuario",
-        "Actividad de malware que utiliza DNS para comunicarse con servidores de comando y control",
+        "Malware que utiliza DNS para comunicarse",
         "Escaneo de puertos no autorizado en la red",
         "Inyección de código SQL en una aplicación web"
       ],
@@ -671,7 +671,7 @@
       "enunciado": "Según el temario, ¿qué tipo de información específica sobre el tráfico de red registraría típicamente un escáner de vulnerabilidades en sus logs para identificar sistemas desactualizados?",
       "opciones": [
         "a) Patrones de tráfico anómalo en puertos específicos, como puertos abiertos sin servicios asignados",
-        "b) Dispositivos sin parches de seguridad aplicados o con configuraciones incorrectas, como sistemas operativos desactualizados",
+        "b) Dispositivos sin parches o con configuraciones incorrectas, como sistemas desactualizados",
         "c) Intentos de fuerza bruta contra cuentas de administrador en servicios web",
         "d) Cambios no autorizados en tablas de enrutamiento de routers"
       ],
@@ -683,7 +683,7 @@
     {
       "enunciado": "Según el temario, ¿qué tipo de información específica sobre tráfico de red registraría típicamente un sistema operativo en sus logs de seguridad para detectar cambios no autorizados en archivos críticos del sistema?",
       "opciones": [
-        "a) Registros de modificaciones o eliminaciones de archivos del sistema con timestamps y usuarios responsables",
+        "a) Modificaciones o eliminaciones de archivos, con fecha, hora y usuario",
         "b) Flujos de tráfico bloqueados por firewall con direcciones IP de origen y destino",
         "c) Consultas DNS sospechosas sin respuesta hacia servidores no autorizados",
         "d) Intentos de fuerza bruta contra cuentas de administrador con patrones de repetición"
@@ -711,7 +711,7 @@
       "opciones": [
         "a) Logs de autenticación del sistema operativo (Eventos 4624, 4625, 4776 en Windows).",
         "b) Logs de cambios en archivos del sistema operativo (Eventos 4663 en Windows).",
-        "c) Logs de aplicaciones del escáner de vulnerabilidades (ej. Nessus, OpenVAS) que registran acciones realizadas durante el escaneo.",
+        "c) Logs del propio escáner (ej. Nessus, OpenVAS), que registran sus acciones durante el escaneo.",
         "d) Logs de tráfico de red del firewall que podrían mostrar conexiones no autorizadas al servidor."
       ],
       "respuestaCorrecta": 2,
@@ -723,7 +723,7 @@
       "enunciado": "Un analista de seguridad revisa los logs de un SIEM tras recibir una alerta sobre múltiples intentos de conexión SSH fallidos desde una IP externa a un servidor crítico. Los logs muestran que los intentos coinciden con patrones de fuerza bruta conocidos, pero el firewall de nueva generación (NGFW) no ha registrado tráfico bloqueado hacia ese puerto. ¿Qué tipo de log adicional debería revisar el analista PRIMERO para determinar si los eventos representan un ataque real o un falso positivo?",
       "opciones": [
         "Logs de metadatos en archivos del servidor",
-        "Logs de autenticación del sistema operativo del servidor",
+        "Logs de autenticación del servidor",
         "Logs de tráfico DNS del servidor",
         "Logs de escáner de vulnerabilidades del servidor"
       ],
@@ -788,7 +788,7 @@
       "enunciado": "¿Qué tipo de log proporcionaría información sobre un aumento anómalo en consultas DNS dirigidas a servidores no autorizados, que podría indicar actividad de malware?",
       "opciones": [
         "a) Logs de firewall (permitir/bloquear tráfico DNS)",
-        "b) Logs de tráfico DNS sospechoso (consultas sin respuesta o patrones inusuales)",
+        "b) Logs de DNS (consultas sin respuesta o patrones inusuales)",
         "c) Logs del sistema operativo (eventos de autenticación)",
         "d) Logs de escáner de vulnerabilidades (sistemas desactualizados)"
       ],
@@ -801,7 +801,7 @@
       "enunciado": "Un atacante realiza un ataque de denegación de servicio (DoS) utilizando un flood de SYN contra un servidor web. ¿Qué tipo de dispositivo generaría un log que registre este evento y su mitigación automática?",
       "opciones": [
         "a) Sistema IDS/IPS",
-        "b) Firewall de nueva generación (NGFW)",
+        "b) Firewall (NGFW)",
         "c) Router de la red",
         "d) Escáner de vulnerabilidades"
       ],
@@ -879,7 +879,7 @@
       "enunciado": "Comparando los logs de un firewall de nueva generación (NGFW) y un sistema IDS/IPS, ¿qué información es exclusiva de los logs del NGFW según el temario?",
       "opciones": [
         "a) Direcciones IP de origen y destino",
-        "b) Categorías de URLs bloqueadas (ej. redes sociales, streaming)",
+        "b) Categorías de URLs bloqueadas (ej. streaming)",
         "c) Intentos de explotación de vulnerabilidades conocidas",
         "d) Prioridad de alertas (alta, media, baja)"
       ],
@@ -931,7 +931,7 @@
       "enunciado": "Según el temario sobre gestión de logs, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar cambios no autorizados en la configuración de red, como la modificación de rutas estáticas?",
       "opciones": [
         "a) Registros de autenticación de usuarios que accedieron al sistema mediante SSH.",
-        "b) Eventos de cambio en tablas de enrutamiento, IPs asignadas o modificaciones en reglas de firewall locales.",
+        "b) Cambios en tablas de enrutamiento, IPs asignadas o reglas de firewall locales.",
         "c) Alertas de detección de tráfico anómalo en puertos no estándar mediante un IDS/IPS.",
         "d) Entradas en los logs de metadatos de archivos modificados en el sistema."
       ],
@@ -970,7 +970,7 @@
       "enunciado": "Según el temario, ¿qué tipo de información específica sobre tráfico de red registraría típicamente un escáner de vulnerabilidades en sus logs para identificar sistemas desactualizados?",
       "opciones": [
         "a) Intentos de fuerza bruta contra cuentas de administrador",
-        "b) Sistemas operativos o aplicaciones con vulnerabilidades conocidas que requieren parches",
+        "b) Sistemas o aplicaciones con vulnerabilidades conocidas",
         "c) Cambios no autorizados en archivos críticos del sistema",
         "d) Tráfico DNS sospechoso o patrones inusuales"
       ],
@@ -1009,7 +1009,7 @@
       "enunciado": "Comparando los logs generados por un firewall de nueva generación (NGFW) y un sistema IDS/IPS, ¿qué información es exclusiva de los logs del NGFW según el temario?",
       "opciones": [
         "a) Registros de direcciones IP de origen y destino involucradas en un ataque.",
-        "b) Categorías de URLs accedidas (ej. redes sociales, streaming) y aplicaciones detectadas.",
+        "b) Categorías de URLs accedidas y aplicaciones detectadas.",
         "c) Alertas sobre intentos de explotación de vulnerabilidades conocidas.",
         "d) Marca de tiempo y prioridad de los eventos de seguridad."
       ],
@@ -1048,7 +1048,7 @@
       "enunciado": "¿Qué tipo de información específica sobre tráfico de red registraría típicamente un escáner de vulnerabilidades en sus logs para identificar sistemas con configuraciones incorrectas?",
       "opciones": [
         "a) Direcciones IP de origen y destino de los paquetes analizados.",
-        "b) Recursos compartidos de red (NFS) accesibles sin restricciones o cuentas de invitado habilitadas.",
+        "b) Recursos NFS sin restricciones o cuentas de invitado habilitadas.",
         "c) Alertas sobre intentos de explotación de vulnerabilidades conocidas.",
         "d) Cambios en tablas de enrutamiento en dispositivos de red."
       ],
@@ -1113,7 +1113,7 @@
       "enunciado": "Según el temario sobre gestión de logs, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar cambios en la configuración de autenticación, como la modificación de políticas de contraseñas?",
       "opciones": [
         "a) Eventos de autenticación con el evento ID 4624 (inicio de sesión exitoso) del usuario que realizó el cambio.",
-        "b) Eventos en el log de seguridad con el evento ID 4739 (cambio en la política de auditoría) o 4738 (cambio en la membresía de un grupo).",
+        "b) Eventos del log de seguridad con ID 4739 (cambio en la política) o 4738 (cambio en una cuenta).",
         "c) Registros en el log de firewall que muestren tráfico hacia el controlador de dominio.",
         "d) Alertas en el log de IDS/IPS sobre intentos de fuerza bruta contra cuentas de usuario."
       ],
@@ -1164,7 +1164,7 @@
     {
       "enunciado": "Según el temario de gestión de logs, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar la modificación no autorizada de un archivo del sistema?",
       "opciones": [
-        "a) El hash (SHA-256) del archivo antes y después de la modificación, junto con el usuario y hora del cambio",
+        "a) El hash del archivo antes y después del cambio, con el usuario y la hora",
         "b) La ubicación GPS del dispositivo donde se realizó el cambio en el archivo",
         "c) El número de puerto utilizado para acceder al archivo a través de la red",
         "d) La dirección MAC del dispositivo que intentó acceder al archivo"
@@ -1218,7 +1218,7 @@
       "opciones": [
         "a) Eventos de autenticación con credenciales de administrador",
         "b) Cambios en la configuración de red detectados por el sistema",
-        "c) Registros de eventos de auditoría sobre modificaciones en el reloj del sistema",
+        "c) Eventos de auditoría sobre cambios en el reloj",
         "d) Alertas de IDS/IPS sobre intentos de manipulación de tiempo NTP"
       ],
       "respuestaCorrecta": 2,
@@ -1257,7 +1257,7 @@
       "opciones": [
         "a) Registros de intentos de fuerza bruta en servicios de red",
         "b) Eventos de autenticación en el servicio de red local",
-        "c) Cambios en archivos de configuración del sistema (ej. /etc/network/interfaces en Linux)",
+        "c) Cambios en archivos de configuración (ej. /etc/network/interfaces)",
         "d) Alertas de IDS/IPS sobre tráfico sospechoso en la interfaz de red"
       ],
       "respuestaCorrecta": 2,
@@ -1270,7 +1270,7 @@
       "opciones": [
         "Direcciones IP de origen y destino con puertos utilizados.",
         "Categorías de URLs bloqueadas en estaciones de trabajo.",
-        "Información sobre el tipo de aplicación detectada (ej. redes sociales, streaming).",
+        "El tipo de aplicación detectada (ej. streaming).",
         "Dispositivos sin firewall configurado o sin protección antivirus."
       ],
       "respuestaCorrecta": 2,
@@ -1282,7 +1282,7 @@
       "enunciado": "Según el temario de gestión de logs, ¿qué tipo de información específica registraría típicamente un escáner de vulnerabilidades en sus logs para identificar sistemas con cuentas de usuario habilitadas por defecto?",
       "opciones": [
         "a) Direcciones IP de los sistemas analizados con puertos abiertos.",
-        "b) Listado de recursos compartidos accesibles sin autenticación, incluyendo permisos de usuarios.",
+        "b) Recursos compartidos accesibles sin autenticación, con sus permisos.",
         "c) Cambios en la configuración de firewall de los sistemas escaneados.",
         "d) Metadatos de archivos críticos modificados en los sistemas analizados."
       ],
@@ -1307,7 +1307,7 @@
     {
       "enunciado": "Según el temario de gestión de logs, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar la modificación no autorizada de la configuración de autenticación, como la deshabilitación de políticas de contraseñas?",
       "opciones": [
-        "a) Registros de cambios en archivos de configuración del sistema (ej. /etc/passwd en Linux o SAM en Windows)",
+        "a) Cambios en archivos de configuración del sistema (ej. /etc/passwd o SAM)",
         "b) Eventos de intentos de autenticación fallidos con credenciales incorrectas",
         "c) Alertas de integridad de archivos del sistema (ej. Tripwire o File Integrity Monitoring)",
         "d) Registros de desconexiones de usuarios por inactividad prolongada"
@@ -1321,7 +1321,7 @@
       "enunciado": "¿Qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar la modificación no autorizada de la hora del sistema?",
       "opciones": [
         "Cambios en la configuración de autenticación.",
-        "Eventos de autenticación con timestamps inconsistentes o modificaciones en la hora del sistema.",
+        "Eventos con horas inconsistentes o cambios en el reloj.",
         "Deshabilitación no autorizada de servicios críticos.",
         "Modificación de archivos de configuración del sistema."
       ],
@@ -1334,7 +1334,7 @@
       "enunciado": "Según el temario, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar la modificación no autorizada de la configuración de seguridad del sistema, como la deshabilitación de un servicio de protección antivirus?",
       "opciones": [
         "a) Registros de cambios en el archivo de configuración del firewall local",
-        "b) Entradas que indiquen la desactivación de un servicio crítico del sistema mediante eventos de servicio (Service Control Manager)",
+        "b) La desactivación de un servicio crítico en los eventos de servicio",
         "c) Alertas de IDS/IPS sobre intentos de exploit contra el servicio antivirus",
         "d) Datos de metadatos en archivos del sistema que muestren modificaciones recientes"
       ],
@@ -1347,7 +1347,7 @@
       "enunciado": "Según el temario sobre gestión de logs, ¿qué tipo de información específica registraría típicamente un sistema operativo en sus logs de seguridad para detectar la modificación no autorizada de la configuración de red, como cambios en reglas de firewall locales?",
       "opciones": [
         "a) Registros de intentos de autenticación fallidos en el firewall local.",
-        "b) Eventos de creación, modificación o eliminación de reglas en el firewall local del sistema operativo.",
+        "b) Creación, modificación o eliminación de reglas en el firewall local.",
         "c) Alertas sobre tráfico bloqueado por el firewall local del sistema operativo.",
         "d) Registros de consultas DNS realizadas por el sistema operativo."
       ],
@@ -1361,7 +1361,7 @@
       "opciones": [
         "a) Registros de cuentas de usuario habilitadas por defecto en el servidor.",
         "b) Eventos de autenticación que indiquen intentos de acceso al servicio.",
-        "c) Acciones realizadas por el escáner, como modificaciones en archivos de configuración o reinicio de servicios.",
+        "c) Las acciones del escáner, como modificar archivos de configuración o reiniciar servicios.",
         "d) Alertas sobre sistemas desactualizados o configuraciones incorrectas en el servicio."
       ],
       "respuestaCorrecta": 2,

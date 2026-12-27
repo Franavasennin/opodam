@@ -67,7 +67,7 @@
       "enunciado": "¿Qué servicio de AWS permite enmascarar automáticamente datos sensibles en mensajes de notificación antes de su envío, sin necesidad de modificar la aplicación que los genera?",
       "opciones": [
         "a) AWS CloudTrail",
-        "b) Amazon SNS con protección de datos",
+        "b) Amazon SNS",
         "c) AWS Config",
         "d) AWS Secrets Manager"
       ],
@@ -91,7 +91,7 @@
       "enunciado": "¿Qué servicio de AWS permite replicar una clave de cifrado gestionada por el cliente a múltiples regiones sin transferir el material criptográfico fuera de KMS?",
       "opciones": [
         "a) AWS Secrets Manager",
-        "b) Claves KMS multi-región (customer managed keys)",
+        "b) Claves KMS multi-región",
         "c) AWS Certificate Manager (ACM)",
         "d) AWS Systems Manager Parameter Store"
       ],
@@ -103,7 +103,7 @@
       "enunciado": "¿Cuál es la principal diferencia entre AWS Secrets Manager y AWS Systems Manager Parameter Store en el contexto de la rotación de credenciales?",
       "opciones": [
         "a) Parameter Store soporta rotación automática de credenciales, mientras que Secrets Manager no",
-        "b) Secrets Manager rota automáticamente credenciales sensibles (ej. bases de datos) mediante Lambda, mientras que Parameter Store no lo hace",
+        "b) Secrets Manager rota credenciales automáticamente con Lambda; Parameter Store no lo hace",
         "c) Ambos servicios usan el mismo mecanismo de cifrado con KMS",
         "d) Parameter Store es más seguro para almacenar credenciales que Secrets Manager"
       ],
@@ -115,7 +115,7 @@
       "enunciado": "Si una aplicación necesita cifrar datos con una clave gestionada por AWS Private Certificate Authority (PCA), ¿qué tipo de certificados emite PCA y para qué propósito?",
       "opciones": [
         "a) Certificados públicos de confianza global (ej. para dominios web)",
-        "b) Certificados privados para autenticación interna entre servicios y dispositivos de la organización",
+        "b) Certificados privados para autenticar servicios y dispositivos internos",
         "c) Certificados para firmar código de aplicaciones en AWS",
         "d) Certificados de identidad para usuarios finales (ej. clientes)"
       ],
@@ -127,7 +127,7 @@
       "enunciado": "¿Qué servicio de AWS permite detectar y enmascarar automáticamente patrones de datos sensibles (como números de tarjeta o credenciales) en logs antes de que sean visualizados por operadores?",
       "opciones": [
         "a) AWS CloudTrail",
-        "b) AWS CloudWatch Logs con protección de datos",
+        "b) CloudWatch Logs",
         "c) AWS X-Ray",
         "d) AWS Config Rules"
       ],
@@ -139,7 +139,7 @@
       "enunciado": "Al importar material de clave a AWS KMS (BYOK), ¿qué responsabilidad adicional asume la organización frente a usar material generado por AWS?",
       "opciones": [
         "a) AWS se encarga de la rotación automática de la clave",
-        "b) La organización debe gestionar manualmente la rotación y disponibilidad del material, perdiendo la rotación automática nativa de KMS",
+        "b) Gestionar la rotación y la disponibilidad del material de clave",
         "c) KMS asume el control total de la clave, invalidando cualquier gestión externa",
         "d) El material importado no puede ser eliminado, solo rotado"
       ],
@@ -188,7 +188,7 @@
       "opciones": [
         "AWS GuardDuty con reglas de detección de patrones",
         "AWS CloudTrail con filtros de eventos sensibles",
-        "Protección de datos de CloudWatch Logs con patrones regulados",
+        "Protección de datos de CloudWatch Logs",
         "AWS Config con reglas de cumplimiento de PCI-DSS"
       ],
       "respuestaCorrecta": 2,
@@ -210,7 +210,7 @@
       "id": "p13-13",
       "enunciado": "¿Qué ventaja ofrece usar **claves multi-región en KMS** frente a replicar manualmente una clave en cada región?",
       "opciones": [
-        "Permite cifrar datos con el mismo material criptográfico en todas las regiones sin configuración adicional",
+        "Permite usar el mismo material criptográfico en todas las regiones",
         "Reduce el costo de almacenamiento al centralizar el material en una sola región",
         "Elimina la necesidad de sincronizar manualmente la rotación de claves entre regiones",
         "Acelera las operaciones de cifrado/descifrado al evitar la latencia de réplicas asincrónicas"
@@ -283,7 +283,7 @@
       "enunciado": "¿Qué diferencia clave existe entre usar una clave de KMS de tipo *Asymmetric* con material importado y una clave *Asymmetric* generada por AWS, en términos de control sobre el material criptográfico?",
       "opciones": [
         "Las claves asimétricas generadas por AWS permiten rotar automáticamente la clave privada, mientras que las importadas no",
-        "Las claves importadas permiten eliminar el material criptográfico externo para invalidar la clave, algo imposible con claves generadas por AWS",
+        "Las claves importadas permiten eliminar su material criptográfico e invalidar la clave",
         "Las claves generadas por AWS incluyen renovación automática de certificados asociados, mientras que las importadas no",
         "Las claves importadas requieren configurar manualmente políticas de IAM, a diferencia de las generadas por AWS"
       ],

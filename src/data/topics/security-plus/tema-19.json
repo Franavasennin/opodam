@@ -189,7 +189,7 @@
     {
       "enunciado": "Dificultad alta: Una organización detecta que un servidor interno ha sido utilizado para exfiltrar datos sensibles a un servidor externo. ¿Qué herramientas serían MÁS efectivas para investigar este incidente y prevenir futuros ataques?",
       "opciones": [
-        "SIEM para analizar logs de autenticación y tráfico de red + DLP para identificar y bloquear transferencias de datos sensibles + benchmarks del CIS para configurar el servidor.",
+        "SIEM para analizar la autenticación y el tráfico, DLP para bloquear transferencias sensibles y benchmarks del CIS para configurar el servidor.",
         "Escaneo de vulnerabilidades para identificar sistemas no parcheados + SNMP para monitorear tráfico de red + IPS para bloquear el tráfico malicioso.",
         "Agente de monitorización permanente en el servidor + NetFlow para analizar patrones de tráfico + SIEM para generar informes forenses.",
         "DLP para bloquear transferencias de datos + SIEM para correlacionar eventos + aplicar parches de seguridad en el servidor afectado."
@@ -204,7 +204,7 @@
       "opciones": [
         "La constante evolución de las amenazas.",
         "La movilidad de los dispositivos.",
-        "La dificultad para consolidar datos debido a formatos heterogéneos.",
+        "Consolidar datos con formatos heterogéneos.",
         "La generación de falsos positivos en las alertas."
       ],
       "respuestaCorrecta": 2,
@@ -501,7 +501,7 @@
     {
       "enunciado": "¿Cuál de los siguientes conceptos describe mejor la diferencia entre un SIEM y un escáner de vulnerabilidades?",
       "opciones": [
-        "El SIEM correlaciona eventos de seguridad en tiempo real, mientras que el escáner de vulnerabilidades identifica sistemas potencialmente vulnerables mediante análisis estático.",
+        "El SIEM correlaciona eventos en tiempo real; el escáner identifica sistemas potencialmente vulnerables.",
         "El SIEM solo monitorea tráfico de red, mientras que el escáner de vulnerabilidades solo analiza logs de autenticación.",
         "El SIEM genera alertas proactivas, mientras que el escáner de vulnerabilidades solo reporta hallazgos manualmente.",
         "El SIEM requiere agentes permanentes, mientras que el escáner de vulnerabilidades no necesita instalación en los dispositivos."
@@ -579,7 +579,7 @@
     {
       "enunciado": "Dificultad alta: Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se observa que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y determinar si se trata de una actividad maliciosa o un error de configuración?",
       "opciones": [
-        "Analizar NetFlow para verificar transferencias de datos entre los servidores, revisar logs del IPS para detectar patrones de ataque y correlacionar eventos en el SIEM para identificar anomalías.",
+        "Analizar NetFlow, revisar los logs del IPS para detectar patrones de ataque y correlacionar los eventos en el SIEM.",
         "Usar SCAP para parchear vulnerabilidades en los servidores y aplicar benchmarks de seguridad en los dispositivos afectados.",
         "Implementar DLP para bloquear la exfiltración de datos y SNMP para monitorear métricas de red.",
         "Realizar un escaneo de vulnerabilidades externo y configurar alertas en el firewall para bloquear el tráfico sospechoso."
@@ -672,7 +672,7 @@
       "opciones": [
         "a) SIEM",
         "b) NetFlow",
-        "c) DLP (Data Loss Prevention)",
+        "c) DLP",
         "d) SNMP"
       ],
       "respuestaCorrecta": 2,
@@ -709,7 +709,7 @@
     {
       "enunciado": "Dificultad alta: Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se observa que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente?",
       "opciones": [
-        "a) Revisar registros de NetFlow para verificar transferencias de datos entre los servidores y comparar con el perfil de acceso del usuario",
+        "a) Revisar en NetFlow las transferencias entre los servidores y compararlas con el perfil del usuario",
         "b) Ejecutar un escaneo de vulnerabilidades en los servidores accesados y aplicar parches urgentes",
         "c) Desconectar el concentrador VPN y analizar logs de SNMP para detectar fallos en la red",
         "d) Implementar DLP para bloquear futuras transferencias de datos sensibles desde el usuario"
@@ -722,7 +722,7 @@
     {
       "enunciado": "Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se observa que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso. Sin embargo, al revisar los registros de NetFlow para ese período, se detecta que el tráfico entre estos servidores es significativamente alto (más de 500 MB) en comparación con su actividad habitual. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y determinar si se trata de una exfiltración de datos o una actividad legítima?",
       "opciones": [
-        "a) Analizar los logs de autenticación en el SIEM para verificar si el usuario utilizó credenciales compartidas o MFA, y revisar los registros de DLP para detectar patrones de transferencia de datos sensibles como números de tarjetas de crédito.",
+        "a) Analizar en el SIEM si el usuario utilizó credenciales compartidas o MFA y revisar en el DLP si hay transferencias de datos sensibles, como tarjetas de crédito.",
         "b) Consultar los benchmarks de seguridad del CIS para verificar si los servidores involucrados cumplen con las configuraciones recomendadas, y aplicar un parche de vulnerabilidad en caso de que no lo hagan.",
         "c) Utilizar SNMP para recopilar métricas de tráfico en tiempo real en los switches de red y compararlas con los umbrales de actividad normal definidos en la herramienta de monitorización.",
         "d) Ejecutar un escaneo de vulnerabilidades en los servidores afectados para identificar posibles fallos de seguridad que permitieran la exfiltración, y luego aplicar las correcciones necesarias."
@@ -788,7 +788,7 @@
       "enunciado": "¿Qué herramienta de monitorización permite detectar cambios no autorizados en la configuración de dispositivos de red, como routers o switches, mediante el registro de modificaciones en tiempo real y sin necesidad de agentes instalados en los dispositivos?",
       "opciones": [
         "a) SIEM (Security Information and Event Manager)",
-        "b) SNMP (Simple Network Management Protocol) con SNMP traps",
+        "b) SNMP con SNMP traps",
         "c) DLP (Data Loss Prevention)",
         "d) SCAP (Security Content Automation Protocol)"
       ],
@@ -852,7 +852,7 @@
     {
       "enunciado": "Dificultad alta: Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se observa que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso. Sin embargo, al revisar los registros de NetFlow para ese período, no se observa una transferencia significativa de datos entre estos servidores. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y descartar que se trate de una actividad maliciosa?",
       "opciones": [
-        "a) Analizar los logs de autenticación del SIEM y revisar los benchmarks de seguridad aplicados a los servidores",
+        "a) Analizar la autenticación en el SIEM y revisar los benchmarks de los servidores",
         "b) Utilizar SNMP para monitorear el tráfico de red y DLP para bloquear transferencias de datos",
         "c) Implementar SCAP para automatizar parches y NetFlow para analizar patrones de tráfico",
         "d) Verificar los agentes de monitorización en los servidores y aplicar benchmarks de seguridad"
@@ -969,7 +969,7 @@
     {
       "enunciado": "Una organización utiliza un sistema SIEM para monitorizar accesos a servidores críticos mediante autenticación multifactor (MFA). Durante una auditoría, se detecta que un usuario legítimo accedió a tres servidores sensibles en un intervalo de 5 minutos, utilizando credenciales válidas y MFA. Sin embargo, al revisar los registros de DLP (Prevención de Pérdida de Datos) para ese período, no se observan transferencias de datos sensibles hacia el exterior, pero sí un aumento anómalo en el tráfico de red entre los servidores (1.8 GB). ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y determinar si se trata de una exfiltración de datos, un movimiento lateral o una actividad legítima?",
       "opciones": [
-        "a) Revisar los logs de NetFlow para identificar los endpoints de destino del tráfico entre servidores y compararlos con registros de autenticación en el SIEM, además de analizar los flujos de datos con una herramienta de análisis de tráfico como Zeek (antes Bro) para detectar patrones de exfiltración.",
+        "a) Identificar con NetFlow los endpoints de destino, compararlos con la autenticación en el SIEM y analizar los flujos con una herramienta como Zeek para detectar patrones de exfiltración.",
         "b) Implementar un escaneo de vulnerabilidades en los servidores afectados para identificar posibles brechas de seguridad que permitan la exfiltración, seguido de un análisis forense en los dispositivos involucrados.",
         "c) Configurar alertas en el SIEM para detectar futuros accesos consecutivos a múltiples servidores en intervalos cortos y aumentar la frecuencia de escaneos de vulnerabilidades en esos servidores.",
         "d) Utilizar una herramienta de monitorización de endpoints (EDR) para analizar los procesos en ejecución en los servidores durante el período sospechoso y buscar patrones de actividad maliciosa como herramientas de movimiento lateral."
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "Dificultad alta: Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se detecta que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso habitual. Sin embargo, al revisar los registros de NetFlow para ese período, no se observa una transferencia significativa de datos entre estos servidores. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y descartar que se trate de una actividad maliciosa?",
       "opciones": [
-        "a) Analizar logs de autenticación en SIEM, revisar registros de DLP y aplicar benchmarks de seguridad en los servidores afectados",
+        "a) Analizar la autenticación en el SIEM, los registros de DLP y los benchmarks de los servidores",
         "b) Realizar un escaneo de vulnerabilidades interno y configurar alertas en SNMP para tráfico anómalo",
         "c) Usar NetFlow para analizar patrones de tráfico y aplicar DLP en endpoints para bloquear transferencias",
         "d) Implementar agentes de monitorización en los servidores y generar un informe forense con SIEM"
@@ -1177,7 +1177,7 @@
     {
       "enunciado": "Según el temario de CompTIA Security+, ¿qué herramienta de monitorización permite consolidar registros de logs de múltiples dispositivos de red (firewalls, switches, servidores) y generar alertas proactivas cuando detecta patrones anómalos en los eventos de seguridad, pero NO está diseñada para analizar el tráfico de red en busca de patrones específicos como números de tarjetas de crédito?",
       "opciones": [
-        "a) SIEM (Security Information and Event Management)",
+        "a) SIEM",
         "b) DLP (Prevención de Pérdida de Datos)",
         "c) SNMP (Simple Network Management Protocol)",
         "d) NetFlow"
@@ -1294,7 +1294,7 @@
     {
       "enunciado": "Una organización implementa un sistema de monitorización basado en SIEM que correlaciona eventos de autenticación en un concentrador VPN con accesos posteriores a servidores internos. Durante una revisión de logs, se observa que un usuario autenticado correctamente en la VPN accede a tres servidores sensibles en menos de 2 minutos, algo inusual para su perfil de acceso. ¿Qué combinación de herramientas y técnicas de monitorización sería MÁS efectiva para investigar este incidente y determinar si se trata de una actividad maliciosa?",
       "opciones": [
-        "Analizar los registros de NetFlow para identificar el patrón de tráfico entre los servidores y compararlo con benchmarks de actividad normal.",
+        "Identificar con NetFlow el patrón de tráfico y compararlo con el de actividad normal.",
         "Revisar los registros de SNMP para verificar el estado de los dispositivos de red durante el incidente.",
         "Consultar los benchmarks de seguridad del CIS para aplicar parches en los servidores afectados.",
         "Ejecutar un escaneo de vulnerabilidades en los servidores accesados para identificar posibles exploits."

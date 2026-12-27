@@ -103,7 +103,7 @@
       "enunciado": "Un administrador delegado de una organización AWS quiere activar **Amazon GuardDuty** para analizar eventos de seguridad a nivel completo de la organización. ¿Qué requisito previo debe cumplir?",
       "opciones": [
         "a) Configurar manualmente cada cuenta de la organización",
-        "b) Activar GuardDuty en la cuenta de administración y delegar su gestión",
+        "b) Designar la cuenta de administración delegada de GuardDuty",
         "c) Usar AWS Config para habilitarlo en todas las cuentas",
         "d) Instalar agentes en cada recurso monitorizado"
       ],
@@ -115,7 +115,7 @@
       "enunciado": "¿Qué servicio de AWS permite mantener configuraciones deseadas en instancias EC2 (como la instalación de un agente de seguridad) y corregir automáticamente la deriva configuracional sin intervención manual?",
       "opciones": [
         "a) AWS Config",
-        "b) AWS Systems Manager State Manager",
+        "b) AWS Systems Manager",
         "c) AWS Security Hub",
         "d) Amazon GuardDuty"
       ],
@@ -126,7 +126,7 @@
       "id": "p1-06",
       "enunciado": "Un equipo de DevOps necesita visualizar métricas de salud de sus recursos (CPU, latencia de APIs, etc.) en tiempo real. ¿Qué combinación de servicios de AWS sería la más adecuada para lograrlo?",
       "opciones": [
-        "a) CloudWatch + Dashboards de CloudWatch",
+        "a) Métricas y paneles de CloudWatch",
         "b) GuardDuty + Security Hub",
         "c) Macie + Security Lake",
         "d) AWS Config + Systems Manager"
@@ -139,7 +139,7 @@
       "enunciado": "¿Qué diferencia clave existe entre **Security Hub** y **Security Lake** en cuanto a su enfoque de datos de seguridad?",
       "opciones": [
         "a) Security Hub almacena logs crudos; Security Lake los procesa en tiempo real",
-        "b) Security Hub centraliza hallazgos para actuar en AWS; Security Lake almacena datos crudos en formato abierto para análisis externo",
+        "b) Security Hub centraliza hallazgos; Security Lake almacena datos crudos en formato abierto",
         "c) Security Lake genera alertas automáticas; Security Hub requiere configuración manual",
         "d) Security Hub usa machine learning; Security Lake depende de reglas estáticas"
       ],
@@ -174,7 +174,7 @@
       "id": "p1-10",
       "enunciado": "¿Qué servicio de AWS permite detectar automáticamente si una instancia EC2 ha sido configurada incorrectamente (ej.: sin parches de seguridad aplicados) y corregirla automáticamente sin intervención manual, incluso si la configuración deriva con el tiempo?",
       "opciones": [
-        "a) AWS Systems Manager State Manager",
+        "a) AWS Systems Manager",
         "b) AWS Config Conformance Packs",
         "c) Amazon GuardDuty",
         "d) Amazon Inspector"
@@ -186,7 +186,7 @@
       "id": "p1-11",
       "enunciado": "Un equipo de DevOps necesita alertas en tiempo real cuando un **Auto Scaling Group** deje de cumplir con los umbrales de salud definidos (ej.: instancias no respondiendo al health check). ¿Qué servicio de AWS debe configurar para recibir estas alertas?",
       "opciones": [
-        "a) Amazon CloudWatch Alarms",
+        "a) CloudWatch Alarms",
         "b) AWS Security Hub",
         "c) Amazon GuardDuty",
         "d) AWS Config Rules"
@@ -246,7 +246,7 @@
       "id": "p1-16",
       "enunciado": "¿Qué servicio de AWS permite a un equipo de DevOps **corregir automáticamente** la deriva configuracional en instancias EC2 (ej.: reinstalar un agente de seguridad si se elimina) sin necesidad de intervención manual, incluso si la configuración cambia tras un reinicio?",
       "opciones": [
-        "a) AWS Systems Manager State Manager",
+        "a) AWS Systems Manager",
         "b) AWS Config Rules",
         "c) Amazon GuardDuty",
         "d) AWS Lambda"
@@ -270,7 +270,7 @@
       "id": "p1-18",
       "enunciado": "¿Cuál es la diferencia clave entre **Security Hub** y **Security Lake** en cuanto a su capacidad para **evaluar el cumplimiento** de estándares como *AWS Foundational Security Best Practices*?",
       "opciones": [
-        "a) Security Hub evalúa el cumplimiento con puntuación; Security Lake solo almacena datos sin análisis",
+        "a) Security Hub puntúa el cumplimiento; Security Lake solo almacena datos",
         "b) Security Lake evalúa el cumplimiento con puntuación; Security Hub no lo hace",
         "c) Ambos evalúan el cumplimiento de la misma manera, pero Security Lake es más rápido",
         "d) Ninguno de los dos evalúa cumplimiento; requiere herramientas externas"
@@ -295,7 +295,7 @@
       "enunciado": "Un administrador de seguridad quiere implementar un sistema que **evalúe periódicamente** si todas las cuentas de una organización AWS cumplen con el estándar *CIS AWS Foundations Benchmark*. ¿Qué servicio debe configurar para obtener una puntuación de cumplimiento automática y centralizada?",
       "opciones": [
         "a) Amazon Security Lake",
-        "b) AWS Config + Security Hub",
+        "b) Security Hub con Config",
         "c) Amazon GuardDuty",
         "d) AWS Trusted Advisor"
       ],
@@ -320,7 +320,7 @@
       "opciones": [
         "AWS Config con *Config Rules* personalizadas para reinstalar el agente cada vez que se detecte su ausencia.",
         "Amazon GuardDuty, ya que analiza automáticamente la configuración de las instancias y corrige anomalías.",
-        "AWS Systems Manager State Manager, que mantiene las configuraciones deseadas y corrige la deriva reinstalando el agente si se elimina o detiene.",
+        "AWS Systems Manager State Manager, que corrige la deriva y reinstala el agente",
         "Security Hub, porque evalúa el cumplimiento y dispara alarmas en CloudWatch para notificar al equipo de DevOps."
       ],
       "respuestaCorrecta": 2,

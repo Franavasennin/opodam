@@ -99,12 +99,12 @@
       "enunciado": "Comparando WPA2 y WPA3, ¿qué mejora introduce WPA3 en el proceso de autenticación inicial?",
       "opciones": [
         "a) Elimina por completo el uso de claves precompartidas (PSK)",
-        "b) Implementa el método SAE (Simultaneous Authentication of Equals) para generar claves de sesión únicas por usuario",
+        "b) El método SAE, que genera claves de sesión únicas por usuario",
         "c) Usa exclusivamente el protocolo RADIUS para autenticación",
         "d) Permite que los puntos de acceso generen claves sin intervención del cliente"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "WPA3 introduce el método SAE para autenticación mutua y generación de claves de sesión únicas, mejorando la seguridad frente a WPA2.",
+      "explicacion": "WPA3 introduce el método SAE para autenticación mutua y generación de claves de sesión únicas, mejorando la seguridad frente a WPA2. Respuesta completa: Implementa el método SAE (Simultaneous Authentication of Equals) para generar claves de sesión únicas por usuario.",
       "id": "p16-02",
       "dificultad": "normal"
     },
@@ -112,7 +112,7 @@
       "enunciado": "En el contexto de líneas base de seguridad, ¿qué herramienta proporciona Microsoft para ayudar a implementar configuraciones de seguridad en Windows?",
       "opciones": [
         "a) Windows Defender Firewall",
-        "b) Security Compliance Toolkit (SCT)",
+        "b) Security Compliance Toolkit",
         "c) Windows Update",
         "d) Group Policy Editor"
       ],
@@ -164,7 +164,7 @@
       "enunciado": "En un entorno BYOD, ¿qué política de gestión de dispositivos móviles (MDM) es esencial para mitigar riesgos de seguridad?",
       "opciones": [
         "a) Permitir que los usuarios instalen cualquier aplicación de su elección",
-        "b) Forzar la instalación de aplicaciones específicas y aplicar segmentación de datos",
+        "b) Forzar aplicaciones específicas y segmentar los datos",
         "c) Desactivar la funcionalidad Bluetooth en todos los dispositivos",
         "d) Eliminar la opción de usar redes Wi-Fi públicas"
       ],
@@ -189,7 +189,7 @@
     {
       "enunciado": "¿Qué técnica de seguridad aplicaría un administrador para proteger un servidor que solo necesita comunicarse con un número limitado de dispositivos?",
       "opciones": [
-        "a) Configurar políticas en el servidor o firewall para limitar el acceso a esos dispositivos específicos",
+        "a) Limitar en el servidor o el firewall el acceso a esos dispositivos",
         "b) Desactivar todos los servicios no esenciales y reiniciar el servidor semanalmente",
         "c) Instalar un antivirus y desactivar el firewall para evitar conflictos",
         "d) Segmentar la red en VLANs pero permitir acceso total entre ellas"
@@ -203,7 +203,7 @@
       "enunciado": "Un equipo de TI está evaluando el despliegue de una línea base de seguridad para una nueva aplicación. ¿Qué paso inicial es crítico para evitar configuraciones abrumadoras como las mencionadas en el temario (ej. 3,000 políticas en Windows)?",
       "opciones": [
         "a) Aplicar todas las políticas de seguridad disponibles sin filtrar",
-        "b) Utilizar herramientas como el Security Compliance Toolkit (SCT) para seleccionar solo las políticas relevantes",
+        "b) Usar el Security Compliance Toolkit para seleccionar las políticas relevantes",
         "c) Esperar a que los usuarios reporten problemas para ajustar la configuración",
         "d) Delegar la configuración a cada usuario final para personalizarla"
       ],
@@ -293,7 +293,7 @@
     {
       "enunciado": "Comparando WPA2 y WPA3, ¿qué característica introduce WPA3 que mejora significativamente la seguridad en redes inalámbricas según el temario?",
       "opciones": [
-        "Uso de claves de sesión únicas por usuario mediante SAE (Simultaneous Authentication of Equals)",
+        "Claves de sesión únicas por usuario mediante SAE",
         "Eliminación total del proceso de handshake de 4 vías",
         "Soporte exclusivo para autenticación mediante certificados digitales",
         "Reducción del ancho de banda necesario para la transmisión de datos"
@@ -451,7 +451,7 @@
       "opciones": [
         "Habilitar acceso remoto mediante VPN sin autenticación.",
         "Configurar firewalls para permitir todo el tráfico interno.",
-        "Aislar el sistema en una red segmentada y aplicar guías de fortalecimiento del fabricante.",
+        "Segmentar la red y aplicar las guías de fortalecimiento del fabricante.",
         "Usar protocolos de cifrado débiles para compatibilidad con equipos antiguos."
       ],
       "respuestaCorrecta": 2,
@@ -488,7 +488,7 @@
     {
       "enunciado": "En el contexto de líneas base de seguridad para sistemas operativos embebidos, ¿qué acción prioritaria debe realizarse con los dispositivos que ejecutan sistemas operativos embebidos según las mejores prácticas del temario?",
       "opciones": [
-        "a) Aplicar parches de seguridad inmediatamente tras su lanzamiento, incluso si son poco frecuentes.",
+        "a) Aplicar los parches en cuanto se publiquen, aunque sean poco frecuentes.",
         "b) Configurar credenciales predeterminadas para facilitar la gestión remota.",
         "c) Permitir acceso a redes inalámbricas para facilitar actualizaciones.",
         "d) Desactivar firewalls para evitar conflictos con el rendimiento del dispositivo."
@@ -529,7 +529,7 @@
       "opciones": [
         "a) Aplicar parches de seguridad inmediatamente al estar disponibles",
         "b) Configurar firewalls para limitar el acceso a redes externas",
-        "c) Segmentar los dispositivos en redes dedicadas para limitar el impacto de posibles exploits",
+        "c) Segmentarlos en redes dedicadas para limitar el impacto de un exploit",
         "d) Utilizar protocolos de autenticación avanzados como WPA3 de forma obligatoria"
       ],
       "respuestaCorrecta": 2,
@@ -645,7 +645,7 @@
       "enunciado": "Un administrador de TI ha desplegado una línea base de seguridad en un entorno empresarial usando el Security Compliance Toolkit (SCT) para Windows Server 2022. Tras aplicar la línea base 'DC Security Compliance baseline' del CIS, se detecta que un grupo de servidores críticos con roles de Active Directory no cumplen con el 10% de las configuraciones debido a dependencias con aplicaciones legacy. ¿Qué acción prioritaria debe implementarse según el temario para garantizar la seguridad sin afectar la operatividad?",
       "opciones": [
         "a) Desactivar la línea base en esos servidores para evitar conflictos",
-        "b) Evaluar y ajustar la línea base para equilibrar seguridad y compatibilidad, priorizando las aplicaciones críticas",
+        "b) Ajustar la línea base para equilibrar seguridad y compatibilidad en aplicaciones críticas",
         "c) Reemplazar los servidores críticos por nuevos equipos con sistemas operativos actualizados",
         "d) Implementar firewalls adicionales en esos servidores para compensar las configuraciones faltantes"
       ],
@@ -697,7 +697,7 @@
       "enunciado": "Según el temario sobre bastionado y líneas base seguras, ¿qué acción específica se recomienda realizar PRIMERO al aplicar líneas base de seguridad en un nuevo sistema operativo Windows Server 2022 antes de ajustar configuraciones individuales?",
       "opciones": [
         "a) Eliminar todas las cuentas de usuario predeterminadas no esenciales",
-        "b) Desplegar la línea base de seguridad predefinida 'CIS Microsoft Windows Server 2022 Benchmark' usando el Security Compliance Toolkit (SCT) de Microsoft",
+        "b) La línea base 'CIS Microsoft Windows Server 2022 Benchmark', con el Security Compliance Toolkit",
         "c) Configurar manualmente cada política de grupo relevante para evitar conflictos con aplicaciones legacy",
         "d) Instalar parches críticos y actualizaciones acumulativas antes de cualquier otro ajuste"
       ],
@@ -839,7 +839,7 @@
     {
       "enunciado": "En el contexto de seguridad en dispositivos inalámbricos, ¿qué característica introduce WPA3 que mejora significativamente la seguridad en redes inalámbricas según el temario?",
       "opciones": [
-        "El uso de claves de sesión únicas por usuario mediante el método SAE (Simultaneous Authentication of Equals).",
+        "Las claves de sesión únicas por usuario mediante el método SAE.",
         "La eliminación de la necesidad de autenticación centralizada mediante 802.1X.",
         "La reducción del número de canales de frecuencia disponibles para evitar interferencias.",
         "El reemplazo del cifrado AES por protocolos más simples para mejorar el rendimiento."
@@ -893,18 +893,18 @@
       "opciones": [
         "Cambiar las credenciales predeterminadas por defecto del dispositivo.",
         "Configurar autenticación local o vinculada a un servidor central.",
-        "Aplicar parches de seguridad con la mayor frecuencia posible, incluso si el fabricante no los proporciona oficialmente.",
+        "Aplicar parches muy frecuentes, aunque no sean oficiales del fabricante.",
         "Segmentar el dispositivo en una red dedicada y protegerlo con firewalls."
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "El temario enfatiza que los sistemas embebidos dependen de parches oficiales del fabricante, ya que las actualizaciones no oficiales pueden comprometer la estabilidad y seguridad del dispositivo.",
+      "explicacion": "El temario enfatiza que los sistemas embebidos dependen de parches oficiales del fabricante, ya que las actualizaciones no oficiales pueden comprometer la estabilidad y seguridad del dispositivo. Respuesta completa: Aplicar parches de seguridad con la mayor frecuencia posible, incluso si el fabricante no los proporciona oficialmente.",
       "id": "p16-51",
       "dificultad": "normal"
     },
     {
       "enunciado": "Un administrador de TI ha desplegado una línea base de seguridad en 300 estaciones de trabajo Windows 11 usando el Security Compliance Toolkit (SCT) basado en la línea base 'Windows 11 Security baseline' del CIS. Durante una auditoría, se detecta que el 20% de los equipos no cumplen con el 15% de las configuraciones críticas porque los usuarios finales han modificado manualmente políticas de grupo locales para instalar software no autorizado. ¿Qué acción prioritaria debe implementarse según el temario para garantizar el cumplimiento de la línea base?",
       "opciones": [
-        "Desplegar las líneas base mediante políticas de grupo de Active Directory (AD) en lugar de configuraciones locales.",
+        "Desplegarlas con políticas de grupo de Active Directory, no con configuraciones locales.",
         "Eliminar los permisos de usuario local para modificar políticas de grupo.",
         "Aplicar un bloqueo de escritura en el registro de Windows para evitar cambios manuales.",
         "Reinstalar Windows en todos los equipos afectados para eliminar configuraciones heredadas."
@@ -1009,7 +1009,7 @@
       "enunciado": "Según el temario sobre bastionado y líneas base seguras, ¿qué acción específica se recomienda PRIMERO para mitigar riesgos en servidores Linux que ejecutan servicios críticos de red (como DNS o DHCP) y requieren ajustes personalizados en políticas de red?",
       "opciones": [
         "a) Aplicar parches de seguridad inmediatamente para cerrar vulnerabilidades conocidas.",
-        "b) Utilizar herramientas como Security Compliance Toolkit (SCT) para implementar líneas base predefinidas y luego ajustar manualmente las políticas críticas según las necesidades de los servicios.",
+        "b) Implementar líneas base predefinidas con una herramienta como SCT y ajustar a mano las políticas críticas.",
         "c) Eliminar todos los servicios no esenciales para reducir la superficie de ataque, incluso si afecta la operatividad.",
         "d) Segmentar la red completamente del resto de la infraestructura para aislar los servidores."
       ],
@@ -1086,7 +1086,7 @@
     {
       "enunciado": "Un equipo de TI está evaluando el despliegue de una línea base de seguridad para una nueva aplicación en un entorno con 1,000 estaciones de trabajo. ¿Qué paso inicial es crítico para evitar configuraciones abrumadoras como las mencionadas en el temario (ej. 3,000 políticas en Windows)?",
       "opciones": [
-        "Identificar y seleccionar solo las configuraciones de seguridad relevantes para la aplicación y el entorno específico.",
+        "Seleccionar solo las configuraciones relevantes para la aplicación y el entorno.",
         "Aplicar todas las 3,000 políticas disponibles en Windows para garantizar un nivel máximo de seguridad.",
         "Desplegar la línea base sin realizar pruebas previas para ahorrar tiempo en el proceso.",
         "Eliminar todas las políticas de grupo locales para evitar conflictos con las nuevas configuraciones."
@@ -1359,7 +1359,7 @@
     {
       "enunciado": "Según el temario, ¿qué técnica específica se recomienda aplicar PRIMERO en dispositivos de red con sistemas operativos embebidos que ejecutan firmware antiguo y tienen capacidad limitada de actualización, pero que NO están aislados en una red air-gapped?",
       "opciones": [
-        "Cambiar las credenciales predeterminadas por credenciales únicas y complejas.",
+        "Cambiar las credenciales predeterminadas por otras complejas.",
         "Configurar firewalls separados para controlar su comunicación.",
         "Aplicar parches de seguridad tan pronto como estén disponibles.",
         "Desconectar físicamente los dispositivos de la red."
@@ -1372,7 +1372,7 @@
     {
       "enunciado": "Una organización ha desplegado una línea base de seguridad en sus servidores Linux que ejecutan servicios críticos de red (como DNS y DHCP) mediante el Security Compliance Toolkit (SCT). Durante una auditoría, se detecta que el 15% de los servidores no cumplen con el 18% de las configuraciones críticas debido a que las aplicaciones legacy requieren permisos de red más permisivos. ¿Qué acción prioritaria debe implementarse según el temario para garantizar la seguridad sin comprometer la operatividad de los servicios críticos?",
       "opciones": [
-        "Ajustar la línea base para permitir permisos específicos requeridos por las aplicaciones legacy, pero mantener el resto de las configuraciones críticas.",
+        "Permitir los permisos que requieren las aplicaciones legacy y mantener el resto de la línea base.",
         "Desactivar las aplicaciones legacy para cumplir con la línea base de seguridad.",
         "Ignorar las configuraciones no cumplidas y enfocarse en las aplicaciones críticas.",
         "Reemplazar los servidores Linux con sistemas operativos más modernos que cumplan con la línea base."

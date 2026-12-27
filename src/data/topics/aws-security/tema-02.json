@@ -80,7 +80,7 @@
       "opciones": [
         "VPC Flow Logs",
         "AWS CloudTrail",
-        "Amazon Route 53 Resolver Logs (con DNS Firewall activado)",
+        "Route 53 Resolver Logs",
         "Amazon Security Lake"
       ],
       "respuestaCorrecta": 2,
@@ -91,7 +91,7 @@
       "enunciado": "¿Cuál es el patrón recomendado para centralizar los logs de CloudTrail en una organización AWS, evitando que una cuenta comprometida los modifique o elimine?",
       "opciones": [
         "Configurar un trail de CloudTrail en cada cuenta miembro y enviar los logs a S3 compartido.",
-        "Crear un **organization trail** en una cuenta dedicada de logging (log archive account) dentro de AWS Organizations, con destino centralizado.",
+        "Crear un **organization trail** en una cuenta dedicada de logging, con destino centralizado",
         "Usar Amazon Security Lake para normalizar los logs y luego distribuirlos a las cuentas afectadas.",
         "Depender de CloudWatch Logs Insights para consultar los eventos en tiempo real."
       ],
@@ -104,7 +104,7 @@
       "opciones": [
         "AWS CloudTrail",
         "Amazon Kinesis Data Firehose",
-        "El **agente de CloudWatch Logs** configurado en la instancia EC2",
+        "El **agente de CloudWatch Logs**",
         "Amazon OpenSearch Service"
       ],
       "respuestaCorrecta": 2,
@@ -152,7 +152,7 @@
       "opciones": [
         "CloudWatch Logs + CloudWatch Logs Insights",
         "Amazon Kinesis Data Streams + AWS Lambda",
-        "**Amazon OpenSearch Service + AWS Lambda + Amazon Managed Grafana**",
+        "**OpenSearch Service + Lambda + Managed Grafana**",
         "Amazon Security Lake + Athena"
       ],
       "respuestaCorrecta": 2,
@@ -174,7 +174,7 @@
       "id": "p2-10",
       "enunciado": "¿Qué servicio de AWS permite detectar consultas DNS internas a dominios maliciosos dentro de una VPC, incluso si el tráfico DNS está encriptado con DNS-over-TLS?",
       "opciones": [
-        "a) Amazon Route 53 Resolver Logs",
+        "a) Route 53 Resolver",
         "b) AWS GuardDuty",
         "c) AWS Config Rules",
         "d) VPC Flow Logs"
@@ -187,7 +187,7 @@
       "enunciado": "En un entorno con múltiples cuentas de AWS bajo una organización, ¿qué cuenta debe configurarse como destino centralizado para los logs de CloudTrail de organización, según el patrón recomendado para evitar manipulación por parte de cuentas comprometidas?",
       "opciones": [
         "a) Cualquier cuenta miembro con permisos administrativos",
-        "b) Una cuenta de **log archive account** dentro de AWS Organizations",
+        "b) Una cuenta de **log archive** de AWS Organizations",
         "c) La cuenta de facturación de la organización",
         "d) Una cuenta dedicada en una región diferente"
       ],
@@ -270,7 +270,7 @@
       "id": "p2-18",
       "enunciado": "Si desea monitorear consultas DNS **internas** (no salientes) dentro de una VPC para detectar acceso a dominios maliciosos, ¿qué servicio de AWS debe configurar para capturar estos registros?",
       "opciones": [
-        "a) Amazon Route 53 Resolver Logs",
+        "a) Route 53 Resolver Logs",
         "b) AWS Network Firewall",
         "c) AWS GuardDuty",
         "d) Amazon VPC Flow Logs"
@@ -284,7 +284,7 @@
       "opciones": [
         "a) Una cuenta de producción cualquiera",
         "b) La cuenta de la raíz de la organización",
-        "c) Una cuenta dedicada de *log archive account* fuera de las cuentas de trabajo",
+        "c) Una cuenta dedicada de *log archive*",
         "d) La cuenta que ejecuta el servicio de AWS Config"
       ],
       "respuestaCorrecta": 2,

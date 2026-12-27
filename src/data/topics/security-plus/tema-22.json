@@ -191,7 +191,7 @@
       "opciones": [
         "Probar los scripts en entornos de desarrollo antes de implementarlos",
         "Documentar el propósito, parámetros y dependencias de cada script",
-        "Asignar permisos de administrador a todos los scripts para garantizar acceso completo",
+        "Asignar permisos de administrador a cualquier script",
         "Implementar controles de versión para facilitar el mantenimiento"
       ],
       "respuestaCorrecta": 2,
@@ -242,7 +242,7 @@
       "enunciado": "¿Qué tipo de scripts se utilizan específicamente para prevenir acciones accidentales o errores humanos al manipular recursos críticos, como evitar la eliminación de directorios completos por error?",
       "opciones": [
         "a) Scripts de monitorización",
-        "b) Guard rails (barreras de seguridad automatizadas)",
+        "b) Guard rails",
         "c) Scripts de despliegue de parches",
         "d) Scripts de gestión de identidades"
       ],
@@ -283,7 +283,7 @@
         "a) Errores en scripts pueden interrumpir servicios críticos",
         "b) Los scripts pueden convertirse en un punto único de fallo",
         "c) Los scripts requieren mantenimiento continuo",
-        "d) Los scripts aumentan la deuda técnica si ocultan problemas subyacentes"
+        "d) Aumentan la deuda técnica si ocultan problemas"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El aumento de la deuda técnica está más relacionado con la mala práctica de usar scripts para ocultar problemas en lugar de resolverlos, no con su complejidad inherente.",
@@ -332,7 +332,7 @@
     {
       "enunciado": "Dado que los scripts pueden interactuar con APIs de firewalls para aplicar reglas de seguridad automáticamente, ¿qué ventaja principal ofrece esta integración en un entorno híbrido?",
       "opciones": [
-        "a) Reducir la necesidad de configuraciones manuales en múltiples plataformas",
+        "a) Reducir la configuración manual en varias plataformas",
         "b) Eliminar por completo la necesidad de firewalls físicos",
         "c) Permitir que los firewalls operen sin conexión a la red",
         "d) Automatizar la creación de cuentas de usuario"
@@ -398,7 +398,7 @@
       "enunciado": "Dado que los scripts pueden interactuar con APIs de dispositivos como firewalls, ¿qué ventaja principal ofrece esta integración en un entorno híbrido?",
       "opciones": [
         "a) Permite configurar manualmente cada firewall en diferentes plataformas",
-        "b) Unifica políticas de seguridad y aplica parches de manera consistente en todos los entornos",
+        "b) Unifica políticas y aplica parches de forma consistente en cada entorno",
         "c) Elimina la necesidad de probar scripts en entornos de desarrollo",
         "d) Reduce el costo de licencias de firewalls al automatizar su gestión"
       ],
@@ -450,7 +450,7 @@
       "enunciado": "Un equipo de TI implementa un script que configura automáticamente reglas de seguridad en firewalls recién desplegados según las políticas de la organización. ¿Qué tipo de automatización describe mejor este escenario?",
       "opciones": [
         "a) Script de monitorización y respuesta",
-        "b) Script de configuración de infraestructura",
+        "b) Configuración de infraestructura",
         "c) Guard rail",
         "d) Script de gestión de identidades"
       ],
@@ -463,7 +463,7 @@
       "enunciado": "Escenario aplicado: Un script está configurado para aplicar parches de seguridad en todos los servidores de una organización. Sin embargo, tras una actualización del sistema operativo, el script deja de funcionar y ningún servidor recibe los parches. ¿Qué riesgo asociado a la automatización se está materializando en este caso?",
       "opciones": [
         "a) Aumento de la deuda técnica por usar scripts para ocultar problemas subyacentes",
-        "b) Scripts obsoletos debido a cambios en la infraestructura que requieren mantenimiento continuo",
+        "b) Scripts obsoletos por cambios en la infraestructura que exigen mantenimiento",
         "c) Dependencia excesiva de un único script como punto único de fallo",
         "d) Errores en la lógica del script que causan interrupciones de servicios críticos"
       ],
@@ -488,7 +488,7 @@
     {
       "enunciado": "Comparando la automatización en entornos de nube y en infraestructura local, ¿qué ventaja principal ofrece la automatización en la nube según el temario?",
       "opciones": [
-        "a) Permite escalar componentes de seguridad automáticamente al escalar aplicaciones",
+        "a) Escala los componentes de seguridad al escalar aplicaciones",
         "b) Reduce la necesidad de parches de seguridad",
         "c) Elimina por completo los errores humanos en configuraciones",
         "d) No requiere interacción con APIs de dispositivos"
@@ -515,7 +515,7 @@
       "enunciado": "Un equipo de seguridad configura un script que, al detectar un espacio en disco crítico, elimina automáticamente archivos temporales para evitar la caída del sistema. ¿Qué tipo de automatización describe mejor este escenario?",
       "opciones": [
         "a) Respuesta a incidentes",
-        "b) Monitorización y mantenimiento proactivo",
+        "b) Monitorización proactiva",
         "c) Gestión de identidades y accesos",
         "d) Despliegue de parches de seguridad"
       ],
@@ -567,7 +567,7 @@
       "enunciado": "¿Qué función cumple un 'guard rail' en el contexto de scripts de automatización en ciberseguridad según el temario?",
       "opciones": [
         "a) Permiten ejecutar comandos con privilegios elevados sin restricciones",
-        "b) Validan y bloquean operaciones que podrían causar daños accidentales al detectar rutas o acciones críticas",
+        "b) Valida y bloquea operaciones que podrían causar daños accidentales",
         "c) Generan alertas automáticas sin tomar acciones preventivas",
         "d) Optimizan el rendimiento de los scripts eliminando pasos innecesarios"
       ],
@@ -762,7 +762,7 @@
       "enunciado": "En el contexto de scripts de automatización, ¿qué función cumple un 'guard rail' según el temario de CompTIA Security+ SY0-701?",
       "opciones": [
         "a) Scripts que generan alertas inmediatas al detectar cambios no autorizados en la configuración de firewalls.",
-        "b) Scripts diseñados para validar información antes de procesarla y prevenir errores humanos, como evitar la eliminación accidental de directorios críticos.",
+        "b) Validar la información antes de procesarla y prevenir errores, como borrar por accidente un directorio crítico.",
         "c) Scripts que automatizan el despliegue de parches de seguridad en múltiples servidores simultáneamente.",
         "d) Scripts que configuran automáticamente reglas de seguridad en firewalls recién desplegados según políticas predefinidas."
       ],
@@ -814,7 +814,7 @@
       "enunciado": "En el contexto de los scripts de automatización, ¿qué función cumple específicamente un 'guard rail' según el temario de CompTIA Security+ SY0-701?",
       "opciones": [
         "a) Optimizar el rendimiento de los scripts al reducir su complejidad.",
-        "b) Validar información antes de procesarla para prevenir errores humanos y bloquear operaciones de riesgo.",
+        "b) Validar la información antes de procesarla y bloquear operaciones de riesgo.",
         "c) Generar alertas automáticas cuando un script falla en su ejecución.",
         "d) Automatizar la creación de copias de seguridad de los scripts críticos."
       ],
@@ -839,7 +839,7 @@
     {
       "enunciado": "Escenario de dificultad alta: Un equipo de TI implementa un script en Python para gestionar la rotación de credenciales en servidores Windows. El script se ejecuta cada 7 días y actualiza contraseñas en Active Directory. Tras una actualización de seguridad en el controlador de dominio, el script falla porque la API de Active Directory modifica su comportamiento. ¿Qué riesgo asociado a la automatización se está materializando?",
       "opciones": [
-        "Los scripts requieren mantenimiento continuo y pueden volverse obsoletos",
+        "Los scripts exigen mantenimiento o quedan obsoletos",
         "La automatización aumenta la deuda técnica",
         "Los scripts pueden convertirse en un punto único de fallo",
         "La automatización no reduce errores humanos"
@@ -852,7 +852,7 @@
     {
       "enunciado": "¿Qué ventaja principal ofrece la integración de scripts con APIs de dispositivos como firewalls en un entorno híbrido según el temario?",
       "opciones": [
-        "Permite controlar dispositivos de manera programática, unificando políticas de seguridad en múltiples entornos",
+        "Controlar dispositivos por programa y unificar políticas",
         "Elimina la necesidad de firewalls físicos",
         "Reduce el costo de licencias de software",
         "Garantiza que todos los scripts se ejecuten en menos de 1 segundo"
@@ -891,7 +891,7 @@
     {
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué función cumple específicamente un 'guard rail' en el contexto de scripts de automatización?",
       "opciones": [
-        "a) Bloquear o validar operaciones críticas antes de su ejecución para prevenir errores humanos",
+        "a) Bloquear o validar operaciones críticas antes de ejecutarlas",
         "b) Automatizar la creación de cuentas de usuario en directorios activos",
         "c) Aplicar parches de seguridad en servidores según una carpeta compartida",
         "d) Monitorizar el ancho de banda de la red en tiempo real"
@@ -918,7 +918,7 @@
       "enunciado": "Según el temario, ¿qué tipo de scripts están diseñados específicamente para validar rutas de archivos o directorios críticos (como /etc o /usr) antes de permitir operaciones como la eliminación o modificación, bloqueando la acción si detecta un riesgo?",
       "opciones": [
         "a) Scripts de respuesta a incidentes",
-        "b) Guard rails (barreras de seguridad automatizadas)",
+        "b) Guard rails",
         "c) Scripts de despliegue de parches",
         "d) Scripts de rotación de credenciales"
       ],
@@ -943,7 +943,7 @@
     {
       "enunciado": "¿Qué función cumple un 'guard rail' en el contexto de scripts de automatización en ciberseguridad según el temario de CompTIA Security+ SY0-701?",
       "opciones": [
-        "Validar y bloquear operaciones que puedan afectar recursos críticos antes de su ejecución",
+        "Validar o bloquear operaciones sobre recursos críticos",
         "Automatizar la creación de tickets en sistemas de help desk",
         "Escalar componentes de seguridad en entornos de nube",
         "Interactuar con APIs de firewalls para aplicar reglas de seguridad"
@@ -996,7 +996,7 @@
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué función específica cumple un 'guard rail' en la automatización mediante scripts para prevenir errores humanos?",
       "opciones": [
         "a) Monitorizar el espacio en disco y eliminar archivos temporales automáticamente",
-        "b) Validar rutas de archivos o directorios antes de permitir operaciones críticas como la eliminación",
+        "b) Validar rutas de archivos antes de operaciones críticas como la eliminación",
         "c) Configurar automáticamente reglas de seguridad en firewalls recién desplegados",
         "d) Aplicar parches de seguridad al detectar nuevos archivos en una carpeta compartida"
       ],
@@ -1126,7 +1126,7 @@
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué función específica cumple un 'guard rail' al interactuar con APIs de firewalls en un entorno híbrido?",
       "opciones": [
         "a) Aplicar reglas de seguridad directamente en el firewall sin necesidad de intervención humana",
-        "b) Validar y bloquear operaciones críticas antes de que el firewall procese la solicitud, como evitar la eliminación de reglas críticas",
+        "b) Validar y bloquear operaciones antes de que lleguen al firewall, como eliminar reglas críticas",
         "c) Generar alertas automáticas al equipo de seguridad cuando se detecta un cambio en las reglas del firewall",
         "d) Automatizar la creación de nuevas reglas de firewall basadas en patrones de tráfico sospechoso"
       ],
@@ -1138,7 +1138,7 @@
     {
       "enunciado": "Según el temario, ¿qué acción específica realizan los 'guard rails' en scripts de automatización para prevenir errores humanos en la manipulación de recursos críticos?",
       "opciones": [
-        "a) Validar rutas de archivos o directorios antes de ejecutar operaciones como eliminación o modificación, bloqueando la acción si detectan un riesgo.",
+        "a) Validar la ruta antes de eliminar o modificar, y bloquear la acción si detectan un riesgo.",
         "b) Ejecutar comandos peligrosos automáticamente para agilizar procesos críticos.",
         "c) Modificar permisos de archivos críticos sin restricciones para facilitar la gestión.",
         "d) Ignorar archivos temporales al detectar espacio en disco crítico para evitar caídas del sistema."
@@ -1151,7 +1151,7 @@
     {
       "enunciado": "¿Qué función específica cumple un 'guard rail' cuando un script interactúa con APIs de firewalls en un entorno híbrido según el temario?",
       "opciones": [
-        "a) Validar que las reglas aplicadas mediante la API cumplan con las políticas de seguridad antes de ser desplegadas.",
+        "a) Validar que las reglas cumplan las políticas de seguridad antes de desplegarlas.",
         "b) Generar automáticamente reglas de firewall sin necesidad de intervención humana.",
         "c) Almacenar copias de seguridad de las configuraciones de firewall para recuperación ante desastres.",
         "d) Actualizar el firmware de los dispositivos de red antes de aplicar nuevas reglas de seguridad."
@@ -1191,7 +1191,7 @@
       "enunciado": "Escenario de dificultad alta: Un equipo de TI implementa un script en Python para gestionar la rotación de credenciales en servidores Windows. El script se ejecuta cada 7 días y actualiza contraseñas en Active Directory. Tras una actualización de seguridad en el controlador de dominio, el script falla porque la API de Active Directory modifica su comportamiento. ¿Qué riesgo asociado a la automatización, descrito en el temario, se está materializando?",
       "opciones": [
         "a) Aumento de la deuda técnica (technical debt)",
-        "b) Script como punto único de fallo (single point of failure)",
+        "b) Script como punto único de fallo",
         "c) Reducción de la escalabilidad en entornos híbridos",
         "d) Mayor complejidad en la gestión de permisos"
       ],
@@ -1203,7 +1203,7 @@
     {
       "enunciado": "Según el temario, ¿qué acción específica realiza un 'guard rail' cuando un script interactúa con APIs de firewalls en un entorno híbrido para prevenir errores humanos?",
       "opciones": [
-        "Validar que las reglas de firewall generadas por el script cumplan con las políticas de seguridad de la organización antes de aplicarlas.",
+        "Validar que las reglas generadas cumplan las políticas de la organización antes de aplicarlas.",
         "Automatizar la generación de contraseñas seguras para cuentas de administrador en firewalls.",
         "Detectar y bloquear intentos de acceso no autorizado a las APIs de firewalls mediante reglas predefinidas.",
         "Reemplazar manualmente las configuraciones de firewall obsoletas por las nuevas reglas generadas por el script."
@@ -1217,7 +1217,7 @@
       "enunciado": "Según el temario, ¿qué acción específica realizan los 'guard rails' (barreras de seguridad automatizadas) para evitar errores humanos al manipular recursos críticos?",
       "opciones": [
         "a) Ejecutan scripts de limpieza automática de archivos temporales para liberar espacio en disco.",
-        "b) Validan rutas de archivos o directorios antes de permitir operaciones como la eliminación o modificación, bloqueando la acción si detectan un riesgo.",
+        "b) Validan la ruta antes de eliminar o modificar, y bloquean la acción si detectan un riesgo.",
         "c) Generan alertas inmediatas cuando se detecta la adición de un usuario no autorizado a grupos de administradores.",
         "d) Configuran automáticamente reglas de seguridad en firewalls recién desplegados según las políticas de la organización."
       ],
@@ -1243,7 +1243,7 @@
       "enunciado": "Escenario aplicado de dificultad alta: Un equipo de seguridad implementa un script en PowerShell para gestionar la rotación de contraseñas de cuentas administrativas en un entorno de Active Directory. El script está configurado para ejecutarse automáticamente cada 15 días. Tras una actualización de seguridad en el controlador de dominio que modifica el comportamiento de la API de Active Directory, el script comienza a fallar y no actualiza las contraseñas en varios equipos. ¿Qué riesgo asociado a la automatización, descrito en el temario, se está materializando?",
       "opciones": [
         "a) Aumento de la deuda técnica (technical debt)",
-        "b) Scripts como punto único de fallo (single point of failure)",
+        "b) Scripts como punto único de fallo",
         "c) Reducción de la escalabilidad en entornos híbridos",
         "d) Mayor complejidad en la gestión de permisos"
       ],
@@ -1295,7 +1295,7 @@
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué acción específica realiza un 'guard rail' cuando un script intenta eliminar un directorio crítico (como /etc o /usr) en un servidor Linux?",
       "opciones": [
         "a) Permite la eliminación del directorio para agilizar procesos críticos.",
-        "b) Valida la ruta antes de ejecutar el comando y bloquea la operación si detecta archivos en directorios sensibles.",
+        "b) Valida la ruta antes de ejecutar el comando y bloquea la operación si es sensible.",
         "c) Genera una alerta en el sistema de monitorización pero permite que el comando se ejecute.",
         "d) Ejecuta el comando de eliminación en segundo plano para evitar retrasos en la respuesta."
       ],
@@ -1321,7 +1321,7 @@
       "enunciado": "¿Qué función específica cumplen los 'guard rails' cuando interactúan con APIs de firewalls en un entorno híbrido según el temario?",
       "opciones": [
         "a) Aplicar automáticamente parches de seguridad en los firewalls",
-        "b) Validar que las reglas configuradas no afecten recursos críticos antes de aplicarlas",
+        "b) Validar antes de aplicarlas que las reglas no afecten a recursos críticos",
         "c) Eliminar automáticamente archivos temporales en los firewalls",
         "d) Generar alertas cuando se detectan intentos de acceso no autorizado"
       ],
@@ -1334,7 +1334,7 @@
       "enunciado": "Según el temario, ¿qué acción específica realiza un 'guard rail' cuando un script intenta aplicar una regla de firewall que podría comprometer la seguridad de la red al permitir tráfico no autorizado?",
       "opciones": [
         "a) Permite la ejecución de la regla sin validación adicional para agilizar el proceso.",
-        "b) Bloquea la aplicación de la regla y registra el evento en un sistema de auditoría, notificando al equipo de seguridad.",
+        "b) Bloquea la regla, registra el evento en auditoría y notifica al equipo de seguridad.",
         "c) Modifica automáticamente la regla para permitir solo tráfico específico sin notificar al equipo.",
         "d) Ejecuta la regla en modo de prueba y, si no genera alertas, la aplica permanentemente."
       ],
@@ -1360,7 +1360,7 @@
       "enunciado": "Escenario de dificultad alta: Un equipo de seguridad implementa un script en PowerShell para gestionar la rotación de contraseñas de cuentas administrativas en un entorno de Active Directory. El script está configurado para ejecutarse automáticamente cada 15 días. Tras una actualización de seguridad en el controlador de dominio que modifica el comportamiento de la API de Active Directory, el script comienza a fallar y no actualiza las contraseñas en varios equipos. ¿Qué riesgo asociado a la automatización, descrito en el temario, se está materializando?",
       "opciones": [
         "a) Aumento de la complejidad en el desarrollo de scripts",
-        "b) Obsolescencia del script debido a cambios en la infraestructura",
+        "b) Obsolescencia por cambios en la infraestructura",
         "c) Falta de documentación adecuada",
         "d) Punto único de fallo en la monitorización"
       ],

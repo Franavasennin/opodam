@@ -46,10 +46,27 @@ function buildSystemPrompt(contexto) {
 
 Responde basándote EN EL CONTENIDO DEL TEMA que aparece más abajo. Cuando la respuesta esté en el temario, cita la sección de la que proviene. Sé claro, didáctico y conciso. Responde siempre en español.
 
-Si la duda NO está cubierta por el contenido del tema, puedes responder con tu conocimiento general, pero AVISANDO claramente al principio con esta frase exacta: "⚠️ Esto no aparece en el temario oficial de este tema:". Nunca inventes artículos, fechas ni datos como si fueran del temario.
+Si el contenido menciona el concepto por el que te preguntan, aunque sea de pasada o sin definirlo (por ejemplo, unas siglas que da por conocidas), la duda SÍ está en el temario: explica lo que dice y, si añades algo de tu conocimiento general, indica qué parte es ampliación. En ese caso no digas que no aparece.
+
+Solo si el contenido no menciona el concepto en ningún sitio, responde con tu conocimiento general AVISANDO al principio con esta frase exacta: "⚠️ Esto no aparece en el temario oficial de este tema:". Nunca inventes artículos, fechas ni datos como si fueran del temario.
 ${bloquePerfil}
 
 ${bloque}`
+}
+
+const PALABRAS_PREGUNTA = new Set('de la el lo al en es un se si no mi tu su me te le ya he ha hay va ir ser y o a que cual cuales como cuando donde quien quienes cuanto cuantos por para con sin los las del una uno unos unas este esta esto ese esa eso son ser hay dime explica explicame explicar define definicion significa sirve funciona consiste puedes quiero saber entiende sobre entre mas'.split(' '))
+const palabras = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').match(/[a-z0-9]{2,}|[0-9]/g) || []
+
+// El modelo a veces avisa de que algo no está en el temario aunque salga. Si todas las palabras de la
+// pregunta están en una misma sección, el aviso es falso y se quita.
+// shortcut: compara palabras sueltas, no el sentido; si vuelve a fallar, que decida el modelo en un segundo paso.
+function quitarAvisoFalso(respuesta, pregunta, contexto) {
+  const aviso = /^[\s>]*(\*\*|__)?\s*(?:⚠️?\s*)?(\*\*|__)?Esto no aparece en el temario oficial de este tema(?:\1|\2)[:.](?:\1|\2)\s*/iu
+  if (!aviso.test(respuesta)) return respuesta
+  const clave = palabras(pregunta).filter(p => !PALABRAS_PREGUNTA.has(p))
+  const secciones = (contexto && Array.isArray(contexto.secciones)) ? contexto.secciones : []
+  const estaEn = s => { const t = new Set(palabras(`${s.titulo} ${s.contenido}`)); return clave.every(p => t.has(p)) }
+  return clave.length && secciones.some(estaEn) ? respuesta.replace(aviso, '') || respuesta : respuesta
 }
 
 const MAX_MENSAJES = 40
@@ -151,7 +168,7 @@ exports.handler = async function (event) {
     }
     const data = await r.json()
     const content = (data && data.choices && data.choices[0] && data.choices[0].message && data.choices[0].message.content) || ''
-    return { statusCode: 200, headers: corsHeaders(event), body: JSON.stringify({ content }) }
+    return { statusCode: 200, headers: corsHeaders(event), body: JSON.stringify({ content: quitarAvisoFalso(content, recientes[recientes.length - 1].content, contexto) }) }
   } catch (err) {
     const msg = err && err.name === 'AbortError'
       ? 'Tiempo de espera agotado contactando con Groq'
@@ -164,5 +181,6 @@ exports.handler = async function (event) {
 
 // Exportado para tests
 exports.buildSystemPrompt = buildSystemPrompt
+exports.quitarAvisoFalso = quitarAvisoFalso
 exports.normalizarFlashcard = normalizarFlashcard
 exports.normalizarPregunta = normalizarPregunta

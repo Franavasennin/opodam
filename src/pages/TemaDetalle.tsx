@@ -131,7 +131,7 @@ export function TemaDetalle() {
         </div>
       </div>
 
-      <div className="flex-1 overflow-y-auto p-4 max-w-2xl mx-auto w-full">
+      <div className={`flex-1 overflow-y-auto p-4 mx-auto w-full ${tab === "Mapa Mental" ? "max-w-6xl" : "max-w-2xl"}`}>
         {tab === "Teoria"      && <TeoriaTab tema={tema} onTeoriaLeida={handleTeoriaLeida} irASeccion={seccionObjetivo} />}
         {tab === "Esquemas"    && <EsquemasTab tema={tema} />}
         {tab === "Mapa Mental" && (

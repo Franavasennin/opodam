@@ -16,6 +16,7 @@ describe('disponerArbol', () => {
     expect(posiciones.get('a1')!.x).toBeGreaterThan(posiciones.get('a')!.x)
     expect(y('a2') - y('a1')).toBeGreaterThanOrEqual(78) // tres líneas de texto
     expect(y('b1')).toBeGreaterThan(y('a2'))
+    expect([y('r'), y('a')]).toEqual([y('a1'), y('a1')]) // el mapa se abre por arriba: la raíz, junto a su primera rama
   })
 
   it('no se cuelga con ciclos ni con nodos de dos padres', () => {

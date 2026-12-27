@@ -228,7 +228,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia entre controles preventivos y controles disuasorios?",
       "opciones": [
-        "Los controles preventivos evitan incidentes antes de que ocurran, mientras que los controles disuasorios reducen la probabilidad de que un atacante intente explotar una vulnerabilidad al aumentar el riesgo percibido.",
+        "Los preventivos evitan el incidente; los disuasorios desaniman al atacante aumentando el riesgo percibido.",
         "Los controles preventivos actúan después de un incidente, mientras que los disuasorios evitan que ocurra.",
         "Los controles preventivos son físicos, y los disuasorios son técnicos.",
         "Los controles preventivos se aplican solo en el ámbito digital, y los disuasorios en el físico."
@@ -371,7 +371,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia entre controles directivos y controles operativos?",
       "opciones": [
-        "Los controles directivos se basan en instrucciones, mientras que los operativos dependen de la intervención humana para su gestión.",
+        "Los directivos se basan en instrucciones; los operativos dependen de la intervención humana.",
         "Los controles directivos son técnicos, mientras que los operativos son físicos.",
         "Los controles directivos son preventivos, mientras que los operativos son correctivos.",
         "Los controles directivos se aplican a sistemas, mientras que los operativos se aplican a personas."
@@ -631,7 +631,7 @@
     {
       "enunciado": "Una organización implementa un sistema de autenticación que requiere que los usuarios proporcionen no solo una contraseña, sino también un código de verificación generado por un dispositivo hardware externo (como un token RSA SecurID). ¿Qué tipo de control técnico se está utilizando según su función principal?",
       "opciones": [
-        "a) Control de autenticación multifactor (MFA) por hardware",
+        "a) Autenticación multifactor (MFA) por hardware",
         "b) Control de cifrado de datos en tránsito",
         "c) Control de detección de intrusos (IDS)",
         "d) Control de prevención de pérdida de datos (DLP)"
@@ -839,7 +839,7 @@
     {
       "enunciado": "Una organización implementa un sistema de autenticación que combina contraseñas con un código de verificación generado por un token físico (como un dispositivo RSA SecurID) para acceder a los sistemas críticos. Además, el sistema registra cada intento de autenticación exitoso y fallido en un log centralizado y envía una alerta al administrador de seguridad si se detectan más de 3 intentos fallidos en menos de 5 minutos. ¿Qué combinación de tipos de controles técnicos según su función principal y categorías principales se está aplicando en este escenario?",
       "opciones": [
-        "a) Control técnico preventivo (autenticación multifactor) + Control técnico detectivo (logs y alertas)",
+        "a) Control técnico preventivo (autenticación multifactor) y detectivo (logs y alertas)",
         "b) Control técnico disuasorio (token físico) + Control operativo (formación en seguridad)",
         "c) Control gerencial (política de contraseñas) + Control físico (token biométrico)",
         "d) Control compensatorio (token físico) + Control correctivo (envío de alertas)"
@@ -866,7 +866,7 @@
       "enunciado": "¿Cuál de los siguientes ejemplos corresponde a un control gerencial según su categoría principal?",
       "opciones": [
         "a) Implementación de un firewall para bloquear tráfico malicioso en la red.",
-        "b) Creación de una política de contraseñas que exige a los empleados usar credenciales complejas y cambiarlas cada 90 días.",
+        "b) Una política de contraseñas con credenciales complejas y cambio cada 90 días.",
         "c) Instalación de cámaras de vigilancia en las entradas de las oficinas.",
         "d) Configuración de autenticación multifactor (MFA) en los sistemas corporativos."
       ],
@@ -930,7 +930,7 @@
     {
       "enunciado": "Una organización implementa un sistema de autenticación que requiere que los usuarios proporcionen no solo una contraseña, sino también un código de verificación generado por un token físico (como un dispositivo RSA SecurID) para acceder a los sistemas corporativos. ¿Qué tipo de control técnico se está utilizando según su categoría principal?",
       "opciones": [
-        "Autenticación multifactor (MFA) basada en hardware",
+        "Autenticación multifactor basada en hardware",
         "Control de acceso basado en roles (RBAC)",
         "Sistema de detección de intrusos (IDS)",
         "Política de contraseñas complejas"
@@ -1099,7 +1099,7 @@
     {
       "enunciado": "En una organización con alta rotación de personal, se implementa un sistema de control de acceso que requiere que los empleados utilicen un token biométrico (huella dactilar) para ingresar a las salas de servidores. Además, el sistema registra automáticamente cada intento de acceso exitoso y fallido en un log centralizado, pero no bloquea ni alerta sobre actividades sospechosas. Sin embargo, la política de seguridad de la empresa establece que, en caso de detectarse un patrón de intentos fallidos (más de 5 en 1 hora), el equipo de seguridad debe revisar manualmente el acceso y tomar medidas correctivas. ¿Qué combinación de tipos de controles técnicos según su función principal y categorías principales se está aplicando en este escenario?",
       "opciones": [
-        "a) Control técnico preventivo (biometría) + control operativo correctivo (revisión manual de logs) + control gerencial (política de seguridad).",
+        "a) Control técnico preventivo (biometría), operativo correctivo (revisión de logs) y gerencial (política).",
         "b) Control técnico detectivo (logs) + control físico preventivo (biometría) + control compensatorio (política manual).",
         "c) Control técnico disuasorio (biometría) + control operativo detectivo (logs) + control gerencial (política de revisión).",
         "d) Control técnico correctivo (biometría) + control físico preventivo (logs) + control operativo (política manual)."
@@ -1281,7 +1281,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia entre controles preventivos y controles correctivos?",
       "opciones": [
-        "a) Los controles preventivos evitan incidentes, mientras que los correctivos mitigan su impacto después de ocurrir.",
+        "a) Los preventivos evitan incidentes; los correctivos mitigan su impacto después de ocurrir.",
         "b) Los controles preventivos se implementan por humanos, y los correctivos son automatizados.",
         "c) Los controles preventivos son físicos, y los correctivos son técnicos.",
         "d) Los controles preventivos y correctivos son lo mismo, pero aplicados en diferentes etapas."
@@ -1372,7 +1372,7 @@
     {
       "enunciado": "En un escenario aplicado, una organización detecta que un empleado intenta acceder a un sistema crítico fuera de su horario laboral habitual. El sistema bloquea automáticamente el acceso, registra el incidente en los logs y envía una alerta al administrador de seguridad. ¿Qué combinación de tipos de controles según su función y categorías principales se está aplicando en este escenario?",
       "opciones": [
-        "a) Control técnico preventivo (bloqueo de acceso) + control técnico detectivo (logs y alertas).",
+        "a) Control técnico preventivo (bloqueo de acceso) y detectivo (logs y alertas).",
         "b) Control físico (cámaras) + control operativo (formación de empleados).",
         "c) Control gerencial (política de horario) + control compensatorio (firewall).",
         "d) Control disuasorio (carteles) + control correctivo (restauración de sistemas)."

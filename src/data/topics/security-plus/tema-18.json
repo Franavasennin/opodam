@@ -111,7 +111,7 @@
     {
       "enunciado": "En el contexto de la gestión de vulnerabilidades, ¿qué término describe la probabilidad de que una vulnerabilidad sea explotada por un atacante?",
       "opciones": [
-        "Factor de exposición (Exposure Factor)",
+        "Factor de exposición",
         "Severidad crítica",
         "Puntuación CVSS",
         "Nivel de riesgo residual"
@@ -124,13 +124,13 @@
     {
       "enunciado": "Una organización detecta que uno de sus servidores web públicos tiene una vulnerabilidad crítica sin parchear. ¿Qué acción de mitigación sería la MÁS adecuada en este escenario?",
       "opciones": [
-        "Aplicar el parche de seguridad de inmediato, incluso si requiere reiniciar el servidor fuera del horario laboral.",
+        "Aplicar el parche de inmediato, aunque haya que reiniciar el servidor.",
         "Desactivar el servicio web temporalmente hasta que se aplique el parche.",
         "Transferir el riesgo a un ciberseguro sin aplicar el parche.",
         "Implementar un control de compensación como segmentar la red para aislar el servidor."
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La aplicación inmediata del parche es la medida más efectiva para mitigar una vulnerabilidad crítica en un servidor expuesto públicamente.",
+      "explicacion": "La aplicación inmediata del parche es la medida más efectiva para mitigar una vulnerabilidad crítica en un servidor expuesto públicamente. Respuesta completa: Aplicar el parche de seguridad de inmediato, incluso si requiere reiniciar el servidor fuera del horario laboral.",
       "id": "p18-04",
       "dificultad": "normal"
     },
@@ -150,7 +150,7 @@
     {
       "enunciado": "¿Cuál de los siguientes NO es un objetivo típico de un escaneo de vulnerabilidades?",
       "opciones": [
-        "Explotar activamente una vulnerabilidad para confirmar su existencia.",
+        "Explotar una vulnerabilidad para confirmarla.",
         "Identificar puertos abiertos en un sistema.",
         "Detectar sistemas operativos sin soporte.",
         "Generar informes con clasificaciones de severidad."
@@ -163,7 +163,7 @@
     {
       "enunciado": "Una empresa realiza un escaneo interno de vulnerabilidades y detecta que un sistema crítico tiene una vulnerabilidad media sin parchear. El equipo de TI decide no aplicar el parche porque el sistema está aislado en una red aireada (air-gapped). ¿Qué estrategia de mitigación están aplicando?",
       "opciones": [
-        "Control de compensación (compensating control)",
+        "Control de compensación",
         "Transferencia de riesgo (ciberseguro)",
         "Aceptación de riesgo (risk acceptance)",
         "Eliminación del activo vulnerable"
@@ -189,7 +189,7 @@
     {
       "enunciado": "Un equipo de seguridad detecta que un escáner de vulnerabilidades reportó una vulnerabilidad que no existe en el sistema (falso positivo). ¿Qué impacto directo puede tener esto en la organización?",
       "opciones": [
-        "Generar una falsa sensación de seguridad al creer que el sistema está protegido cuando no lo está.",
+        "Dar una falsa sensación de seguridad al creer protegido el sistema.",
         "Aumentar el riesgo de explotación al no detectar vulnerabilidades reales.",
         "Provocar un aumento en el costo de las primas del ciberseguro.",
         "Inutilizar el sistema afectado por la aplicación incorrecta de parches."
@@ -242,7 +242,7 @@
       "enunciado": "¿Cuál de las siguientes afirmaciones describe MEJOR el papel de los controles de compensación en la gestión de vulnerabilidades?",
       "opciones": [
         "a) Son actualizaciones de software proporcionadas por los fabricantes para corregir vulnerabilidades conocidas.",
-        "b) Se implementan cuando no es posible aplicar un parche de seguridad de inmediato, reduciendo el riesgo mediante alternativas como segmentación de red o desactivación de servicios.",
+        "b) Se aplican cuando no se puede parchear de inmediato y reducen el riesgo con alternativas como segmentar la red.",
         "c) Consisten en herramientas automatizadas que evalúan el riesgo de las vulnerabilidades asignando puntuaciones según el CVSS.",
         "d) Son procesos manuales que verifican la efectividad de los parches aplicados en los sistemas críticos."
       ],
@@ -268,7 +268,7 @@
       "enunciado": "¿Qué tipo de escaneo de vulnerabilidades se enfoca en evaluar los sistemas desde la perspectiva de un usuario interno con privilegios elevados, simulando accesos no autorizados dentro de la red?",
       "opciones": [
         "a) Escaneo externo",
-        "b) Escaneo interno con credenciales de administrador",
+        "b) Escaneo interno con credenciales",
         "c) Escaneo de red aireada (air-gapped)",
         "d) Escaneo de aplicaciones web"
       ],
@@ -385,7 +385,7 @@
       "enunciado": "¿Qué tipo de inteligencia de amenazas se obtiene de fuentes como foros de hackers o la dark web?",
       "opciones": [
         "a) Información sobre vulnerabilidades conocidas (CVE)",
-        "b) Tácticas, técnicas y procedimientos (TTPs) de actores maliciosos",
+        "b) Tácticas y procedimientos (TTPs) de los atacantes",
         "c) Datos de configuraciones inseguras en sistemas internos",
         "d) Métricas de riesgo basadas en el factor de exposición"
       ],
@@ -424,7 +424,7 @@
       "enunciado": "¿Qué tipo de vulnerabilidades se busca identificar PRIMARIAMENTE mediante un análisis estático de código fuente (SAST) en un entorno de desarrollo de software?",
       "opciones": [
         "a) Vulnerabilidades relacionadas con la configuración de firewalls en la red",
-        "b) Vulnerabilidades en el código fuente que podrían permitir inyecciones de SQL o desbordamientos de búfer",
+        "b) Fallos del código que permitan inyecciones de SQL o desbordamientos de búfer",
         "c) Vulnerabilidades en servicios en ejecución que no han sido parcheados",
         "d) Vulnerabilidades en protocolos de red como TLS o SSH"
       ],
@@ -462,7 +462,7 @@
     {
       "enunciado": "Una organización implementa un sistema de control de acceso basado en roles (RBAC) para mitigar el riesgo de una vulnerabilidad crítica en un servicio de autenticación interno que no puede ser parcheado de inmediato debido a dependencias críticas en producción. El RBAC restringe el acceso a este servicio a solo dos administradores con perfiles específicos, y se implementa un registro detallado de todas las actividades realizadas en el sistema. ¿Qué principio de gestión de vulnerabilidades está aplicando esta organización con esta estrategia?",
       "opciones": [
-        "a) Control de compensación mediante reducción de privilegios y monitoreo",
+        "a) Compensación mediante menos privilegios y monitoreo",
         "b) Segmentación de red para aislar el sistema vulnerable",
         "c) Transferencia del riesgo mediante un ciberseguro",
         "d) Aplicación de parches no programados en el sistema crítico"
@@ -516,7 +516,7 @@
       "opciones": [
         "a) Escaneo dinámico (DAST)",
         "b) Fuzzing",
-        "c) Análisis estático de código (SAST)",
+        "c) Análisis estático (SAST)",
         "d) Escaneo de red externo"
       ],
       "respuestaCorrecta": 2,
@@ -605,7 +605,7 @@
     {
       "enunciado": "En el contexto de la gestión de vulnerabilidades, ¿qué término describe la probabilidad de que una vulnerabilidad sea explotada por un atacante, considerando factores como la accesibilidad del sistema y la facilidad de explotación?",
       "opciones": [
-        "Factor de exposición (Exposure Factor)",
+        "Factor de exposición",
         "Puntuación CVSS",
         "Severidad de la vulnerabilidad",
         "Impacto en la confidencialidad"
@@ -749,7 +749,7 @@
       "enunciado": "¿Qué tipo de escaneo de vulnerabilidades se realiza para evaluar la seguridad de una aplicación web mediante el análisis de su código fuente SIN ejecutar la aplicación, con el objetivo de detectar vulnerabilidades como inyecciones de SQL o desbordamientos de búfer?",
       "opciones": [
         "a) Escaneo dinámico (DAST)",
-        "b) Análisis estático de código (SAST)",
+        "b) Análisis estático (SAST)",
         "c) Escaneo de puertos",
         "d) Test de penetración"
       ],
@@ -815,7 +815,7 @@
       "opciones": [
         "a) Análisis dinámico de aplicaciones (DAST)",
         "b) Escaneo de vulnerabilidades pasivo",
-        "c) Escaneo de vulnerabilidades activo con pruebas de explotación simulada",
+        "c) Escaneo activo con explotación simulada",
         "d) Análisis estático de código fuente (SAST)"
       ],
       "respuestaCorrecta": 2,
@@ -878,7 +878,7 @@
     {
       "enunciado": "En la gestión de vulnerabilidades, ¿qué término describe la probabilidad de que una vulnerabilidad sea explotada por un atacante, considerando factores como la accesibilidad del sistema y la facilidad de explotación?",
       "opciones": [
-        "a) Factor de exposición (Exposure Factor)",
+        "a) Factor de exposición",
         "b) Puntuación CVSS",
         "c) Inteligencia de amenazas",
         "d) Control de compensación"
@@ -920,7 +920,7 @@
         "a) Análisis estático de aplicaciones (SAST)",
         "b) Fuzzing",
         "c) Escaneo de vulnerabilidades pasivo",
-        "d) Escaneo de vulnerabilidades activo con simulación de exploits"
+        "d) Escaneo activo con simulación de exploits"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Esta técnica se conoce como escaneo activo con simulación de exploits, donde se envían paquetes diseñados para probar la resistencia de los servicios sin explotar activamente las vulnerabilidades, pero evaluando su comportamiento ante posibles ataques.",
@@ -944,7 +944,7 @@
       "enunciado": "Una organización realiza un escaneo de vulnerabilidades y detecta una vulnerabilidad crítica en un servicio de autenticación interno que no puede ser parcheado de inmediato debido a dependencias de legado. El equipo implementa un firewall de aplicación web (WAF) para bloquear el tráfico dirigido al puerto afectado. ¿Qué principio fundamental de gestión de vulnerabilidades está aplicando?",
       "opciones": [
         "a) Transferencia del riesgo",
-        "b) Mitigación mediante controles de compensación",
+        "b) Controles de compensación",
         "c) Eliminación de la vulnerabilidad",
         "d) Aceptación del riesgo"
       ],
@@ -957,7 +957,7 @@
       "enunciado": "Según el temario, ¿qué tipo de escaneo de vulnerabilidades evalúa la seguridad de un sistema mediante el análisis de su configuración, puertos abiertos y servicios expuestos, SIN explotar activamente las vulnerabilidades encontradas?",
       "opciones": [
         "a) Escaneo de configuración",
-        "b) Escaneo de puertos y servicios (Network Scanning)",
+        "b) Escaneo de puertos y servicios",
         "c) Fuzzing (análisis dinámico)",
         "d) Análisis estático de código (SAST)"
       ],
@@ -1008,7 +1008,7 @@
     {
       "enunciado": "Una organización detecta mediante un escaneo de vulnerabilidades que un servidor de bases de datos, aislado en una red aireada (air-gapped), presenta una vulnerabilidad crítica de autenticación débil. El equipo decide no aplicar el parche de inmediato, pero implementa un monitoreo adicional de logs y restringe el acceso físico a la sala del servidor. ¿Qué estrategia de mitigación está aplicando la organización en este escenario?",
       "opciones": [
-        "Control de compensación mediante segmentación de red y monitoreo.",
+        "Compensación mediante segmentación de red y monitoreo.",
         "Aplicación de parches de emergencia sin pruebas previas.",
         "Transferencia del riesgo a un ciberseguro.",
         "Desactivación temporal del servicio afectado."
@@ -1087,7 +1087,7 @@
       "enunciado": "Según el temario de gestión de vulnerabilidades, ¿qué técnica consiste en introducir datos aleatorios o maliciosos en una aplicación en ejecución para detectar respuestas inesperadas que puedan indicar fallos de seguridad, como caídas del sistema o excepciones, SIN analizar el código fuente ni ejecutar pruebas de penetración?",
       "opciones": [
         "a) Análisis estático de aplicaciones (SAST)",
-        "b) Análisis dinámico de aplicaciones (DAST o fuzzing)",
+        "b) Análisis dinámico (DAST o fuzzing)",
         "c) Escaneo de vulnerabilidades basado en CVSS",
         "d) Monitoreo de logs en tiempo real"
       ],
@@ -1099,7 +1099,7 @@
     {
       "enunciado": "Una organización del sector salud implementa un sistema de monitoreo continuo de vulnerabilidades en su infraestructura crítica. Durante un escaneo automatizado, se detecta una vulnerabilidad crítica (CVE-2024-12345) en un servidor de historiales médicos que aloja datos de pacientes sensibles. El servidor utiliza un sistema operativo heredado sin soporte oficial desde hace más de 2 años, por lo que no existe un parche disponible. El equipo de seguridad evalúa las siguientes opciones para mitigar el riesgo: 1) Implementar un firewall de aplicación web (WAF) para bloquear todo el tráfico HTTP/HTTPS dirigido a este servidor específico, 2) Migrar los datos históricos a un nuevo servidor moderno y parcheado, 3) Configurar un sistema de autenticación multifactor (MFA) adicional para acceder al servidor, 4) Aislar el servidor en una red aireada (air-gapped) y deshabilitar todos los servicios no esenciales. ¿Qué combinación de estrategias de mitigación alineada con los principios de compensación de vulnerabilidades describe MEJOR este escenario según el temario?",
       "opciones": [
-        "a) Opciones 1, 3 y 4: Implementar un WAF, MFA adicional y aislar el servidor en una red aireada, ya que estas medidas reducen el riesgo mediante controles compensatorios sin depender de un parche inexistente",
+        "a) Opciones 1, 3 y 4: un WAF, MFA adicional y aislar el servidor, que reducen el riesgo con controles compensatorios sin esperar un parche",
         "b) Opción 2: Migrar los datos históricos a un nuevo servidor moderno y parcheado, ya que esta es la única solución permanente y no temporal",
         "c) Opciones 1 y 2: Implementar un WAF y migrar los datos, ya que combinan una medida temporal con una solución definitiva",
         "d) Opciones 2 y 4: Migrar datos y aislar el servidor, ya que ambas acciones eliminan la exposición del sistema vulnerable"
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "Una organización realiza un escaneo de vulnerabilidades y detecta una vulnerabilidad crítica (CVE-2023-45678) en un servicio de autenticación interno que no puede ser parcheado de inmediato debido a dependencias de legado. El equipo implementa un firewall de aplicación web (WAF) para bloquear el tráfico dirigido al puerto afectado. ¿Qué principio fundamental de gestión de vulnerabilidades está aplicando?",
       "opciones": [
-        "Mitigación mediante control de compensación (segmentación con WAF).",
+        "Control de compensación (segmentación con WAF).",
         "Transferencia del riesgo a un ciberseguro.",
         "Aplicación de parches de emergencia sin pruebas previas.",
         "Desactivación temporal del servicio afectado."
@@ -1179,7 +1179,7 @@
       "opciones": [
         "a) Aplicación de parches de seguridad (patching)",
         "b) Controles de compensación (compensating controls)",
-        "c) Eliminación de la vulnerabilidad (vulnerability elimination)",
+        "c) Eliminación de la vulnerabilidad",
         "d) Transferencia de riesgo (risk transference)"
       ],
       "respuestaCorrecta": 2,
@@ -1193,7 +1193,7 @@
         "a) Análisis estático de código (SAST)",
         "b) Fuzzing (análisis dinámico)",
         "c) Escaneo de puertos con Nmap",
-        "d) Escaneo de vulnerabilidades con simulación de ataques (simulated attack scanning)"
+        "d) Escaneo con simulación de ataques"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El escaneo de vulnerabilidades con simulación de ataques (simulated attack scanning) evalúa la resistencia de los servicios mediante paquetes diseñados para detectar respuestas anómalas, sin explotar activamente las vulnerabilidades, pero incluyendo pruebas controladas contra servicios específicos.",
@@ -1217,7 +1217,7 @@
       "enunciado": "Según el temario, ¿qué tipo de escaneo de vulnerabilidades se realiza para evaluar la seguridad de un sistema mediante el análisis de su configuración, puertos abiertos y servicios expuestos, SIN explotar activamente las vulnerabilidades encontradas ni simular ataques?",
       "opciones": [
         "a) Escaneo de vulnerabilidades basado en CVSS",
-        "b) Escaneo de configuración y servicios (configuración segura)",
+        "b) Escaneo de configuración y servicios",
         "c) Prueba de penetración (pentesting)",
         "d) Inteligencia de amenazas (Threat Intelligence)"
       ],
@@ -1230,7 +1230,7 @@
       "enunciado": "En el proceso de gestión de vulnerabilidades, ¿qué término describe la probabilidad de que una vulnerabilidad sea explotada por un atacante, considerando factores como la accesibilidad del sistema y la facilidad de explotación?",
       "opciones": [
         "a) Severidad",
-        "b) Factor de exposición (exposure factor)",
+        "b) Factor de exposición",
         "c) Impacto",
         "d) Complejidad de explotación"
       ],
@@ -1245,7 +1245,7 @@
         "a) 1 y 4 (WAF + air-gapped)",
         "b) 2 y 3 (migración + MFA)",
         "c) 1, 3 y 4 (WAF + MFA + air-gapped)",
-        "d) 2, 3 y 4 (migración + MFA + air-gapped)"
+        "d) 2, 3 y 4 (migración, MFA, aislar)"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La combinación de migración a un servidor moderno y parcheado, MFA adicional y aislamiento en red aireada (air-gapped) alinea las estrategias con los principios de compensación y mitigación del temario.",

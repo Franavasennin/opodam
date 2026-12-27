@@ -202,7 +202,7 @@
     {
       "enunciado": "Una organización implementa un sistema donde un equipo simula ataques (equipo rojo) y otro equipo defiende en tiempo real (equipo azul). ¿Qué enfoque de mejora de seguridad están utilizando?",
       "opciones": [
-        "Integración de equipos rojo y azul para retroalimentación constante",
+        "Integración de los equipos rojo y azul",
         "Auditoría externa con attestation",
         "Reconocimiento activo sin explotación",
         "Autoevaluación interna de cumplimiento"
@@ -280,7 +280,7 @@
     {
       "enunciado": "¿Qué enfoque de mejora de seguridad integra equipos ofensivos y defensivos trabajando en tiempo real para simular y responder a ataques?",
       "opciones": [
-        "Equipo rojo y equipo azul (Red Team vs Blue Team)",
+        "Equipo rojo y equipo azul",
         "Auditoría interna y externa combinadas",
         "Reconocimiento pasivo y activo simultáneos",
         "Entorno de prueba conocido y desconocido"
@@ -411,7 +411,7 @@
       "enunciado": "En el contexto de auditorías, ¿qué diferencia clave existe entre una *autoevaluación* y una *auditoría interna*?",
       "opciones": [
         "a) La autoevaluación es realizada por un tercero, mientras que la auditoría interna es interna",
-        "b) La autoevaluación es un proceso inicial de revisión interna, y la auditoría interna es gestionada por un comité de auditoría",
+        "b) La autoevaluación es una revisión inicial; la auditoría interna la gestiona un comité de auditoría",
         "c) La autoevaluación evalúa vulnerabilidades, mientras que la auditoría interna evalúa cumplimiento normativo",
         "d) La autoevaluación es obligatoria por normativa, mientras que la auditoría interna es opcional"
       ],
@@ -463,7 +463,7 @@
       "enunciado": "Durante una auditoría externa de ciberseguridad, un equipo de consultores independientes detecta que la organización auditada ha implementado controles de acceso basados en roles (RBAC) sin documentar formalmente las asignaciones de permisos ni los procesos de revisión periódica. Sin embargo, al revisar los registros de acceso, confirman que los empleados solo pueden acceder a los recursos necesarios para su función. ¿Qué aspecto clave está evaluando el equipo auditor en este escenario?",
       "opciones": [
         "a) La efectividad operativa de los controles de acceso, pero no su cumplimiento normativo.",
-        "b) El cumplimiento de los controles de acceso con los requisitos de documentación de la normativa aplicable, independientemente de su efectividad operativa.",
+        "b) Que los controles de acceso cumplan los requisitos de documentación, al margen de su efectividad operativa.",
         "c) La capacidad de los empleados para eludir los controles de acceso mediante técnicas de ingeniería social.",
         "d) La robustez de los mecanismos técnicos de autenticación multifactor implementados en el entorno."
       ],
@@ -553,7 +553,7 @@
     {
       "enunciado": "Según el temario, ¿qué término se utiliza para describir la opinión de veracidad emitida sobre los resultados de una auditoría de ciberseguridad?",
       "opciones": [
-        "Attestation (Atestación)",
+        "Attestation",
         "Certificación",
         "Acreditación",
         "Evaluación"
@@ -566,7 +566,7 @@
     {
       "enunciado": "En el contexto de auditorías, ¿qué diferencia clave existe entre una auditoría interna y una auditoría externa?",
       "opciones": [
-        "La auditoría interna siempre es realizada por un comité de auditoría interno, mientras que la externa siempre es realizada por un tercero independiente",
+        "La interna la realiza un comité de auditoría interno; la externa, un tercero independiente",
         "La auditoría interna evalúa el cumplimiento normativo, mientras que la externa solo evalúa vulnerabilidades",
         "La auditoría interna no requiere documentación, mientras que la externa sí",
         "La auditoría interna siempre es obligatoria por ley, mientras que la externa es opcional"
@@ -671,7 +671,7 @@
       "enunciado": "¿Qué diferencia clave existe entre una auditoría interna y una auditoría externa según el temario?",
       "opciones": [
         "Las auditorías internas son realizadas por consultores externos, mientras que las externas son realizadas por el comité de auditoría",
-        "Las auditorías internas evalúan el cumplimiento normativo interno, mientras que las externas son obligatorias por regulaciones y realizadas por terceros",
+        "La interna evalúa el cumplimiento normativo interno; la externa la exige la regulación y la realiza un tercero",
         "Las auditorías internas solo revisan políticas, mientras que las externas solo revisan infraestructura técnica",
         "Las auditorías internas emiten una attestation, mientras que las externas no lo hacen"
       ],
@@ -724,7 +724,7 @@
       "opciones": [
         "Autoevaluación",
         "Auditoría interna",
-        "Red Team vs. Blue Team (equipos ofensivo y defensivo)",
+        "Red Team y Blue Team",
         "Attestation"
       ],
       "respuestaCorrecta": 2,
@@ -853,7 +853,7 @@
       "enunciado": "Un pentester recibe acceso físico a un centro de datos y modifica el proceso de arranque de un servidor para instalar un rootkit. ¿Qué tipo de prueba de penetración está simulando según el temario?",
       "opciones": [
         "Prueba de penetración lógica (network-based)",
-        "Prueba de penetración física (physical penetration testing)",
+        "Prueba de penetración física",
         "Auditoría interna de controles físicos",
         "Reconocimiento pasivo en redes sociales"
       ],
@@ -868,7 +868,7 @@
         "a) Entorno Totalmente Conocido",
         "b) Entorno Parcialmente Conocido",
         "c) Entorno Desconocido (Blind Test)",
-        "d) Entorno Simulado (Simulated Environment)"
+        "d) Entorno simulado"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario menciona solo tres tipos de entornos en pruebas de penetración: Totalmente Conocido, Parcialmente Conocido y Desconocido (Blind Test).",
@@ -970,7 +970,7 @@
       "enunciado": "Una organización contrata un equipo de pentesting para evaluar la resistencia de sus controles físicos y lógicos frente a un atacante con conocimiento interno limitado. El equipo recibe información parcial: solo conoce las direcciones IP de los servidores críticos y sus ubicaciones físicas en el centro de datos. Durante la prueba, el equipo rojo accede físicamente a una sala de servidores, pero al intentar modificar el arranque de un servidor, activa un sistema de alerta temprana que notifica al equipo azul. Este último identifica la intrusión en menos de 3 minutos y activa los protocolos de respuesta, evitando que el ataque tenga éxito. Sin embargo, el equipo rojo logra obtener credenciales de un empleado mediante ingeniería social (sin acceso a la red corporativa) y accede a un sistema de monitoreo interno, exponiendo una vulnerabilidad en la autenticación multifactor. ¿Qué tipo de entorno de prueba de penetración se está simulando en este escenario según el temario?",
       "opciones": [
         "a) Entorno totalmente conocido, porque el equipo rojo conoce las direcciones IP de los servidores críticos.",
-        "b) Entorno parcialmente conocido, ya que el equipo rojo recibe información limitada pero suficiente para enfocarse en sistemas críticos, y la organización no oculta pistas accesibles mediante reconocimiento pasivo.",
+        "b) Parcialmente conocido: el equipo rojo recibe información limitada y puede hallar más pistas mediante reconocimiento pasivo.",
         "c) Entorno desconocido (blind test), porque el equipo rojo no recibió información previa y debe descubrir todo por sí mismo.",
         "d) Entorno de caja negra avanzada, donde el equipo rojo tiene acceso físico pero no información técnica sobre la infraestructura."
       ],
@@ -983,7 +983,7 @@
       "enunciado": "Una organización contrata un equipo de pentesting para evaluar la resistencia de sus controles de acceso frente a un atacante con conocimiento interno limitado. El equipo rojo recibe información parcial: solo conoce las direcciones IP de los servidores críticos y sus ubicaciones físicas en el centro de datos. Durante la simulación, el pentester accede físicamente a una sala de servidores y descubre que un empleado ha dejado un USB con credenciales de administrador en una mesa. Utilizando estas credenciales, logra acceder a un sistema de monitoreo interno y descubre que el equipo azul no ha aplicado parches en un servidor de bases de datos desde hace 6 meses. Sin embargo, al intentar explotar esta vulnerabilidad, el equipo azul detecta la actividad inusual y bloquea el acceso en menos de 2 minutos. ¿Qué tipo de entorno de prueba de penetración se está simulando en este escenario?",
       "opciones": [
         "a) Entorno totalmente conocido, porque el pentester recibió información parcial sobre los sistemas críticos.",
-        "b) Entorno parcialmente conocido, ya que el pentester recibió información limitada pero pudo descubrir pistas adicionales mediante técnicas de reconocimiento pasivo.",
+        "b) Parcialmente conocido: el pentester recibió información limitada, pero descubrió más con reconocimiento pasivo.",
         "c) Entorno desconocido (blind test), porque el pentester no recibió información previa y solo descubrió detalles durante la prueba.",
         "d) Entorno de pentesting físico, porque el ataque incluyó acceso físico a la sala de servidores."
       ],
@@ -1113,7 +1113,7 @@
       "enunciado": "Una organización contrata un equipo de pentesting para evaluar la resistencia de sus controles de acceso frente a un atacante con conocimiento interno limitado. El equipo rojo recibe información parcial: solo conoce las direcciones IP de los servidores críticos y sus ubicaciones físicas en el centro de datos. Durante la simulación, el pentester accede físicamente a una sala de servidores y observa que un empleado ha dejado un documento impreso con credenciales de administrador en una mesa. Utilizando estas credenciales, logra acceder a un sistema de monitoreo interno y descubre que el equipo azul no ha aplicado parches en un servidor de bases de datos desde hace 6 meses. Sin embargo, al intentar explotar esta vulnerabilidad mediante un ataque de fuerza bruta, el sistema de autenticación bloquea su acceso tras 3 intentos fallidos, activando una alerta en el equipo azul. ¿Qué tipo de entorno de prueba de penetración se está simulando en este escenario según el temario?",
       "opciones": [
         "a. Entorno desconocido (blind test), donde el pentester no recibe información previa y debe descubrir todo por sí mismo, incluyendo credenciales.",
-        "b. Entorno parcialmente conocido, donde el pentester recibe información limitada (direcciones IP y ubicaciones físicas) pero puede descubrir pistas adicionales mediante técnicas como reconocimiento pasivo o ingeniería social.",
+        "b. Entorno parcialmente conocido: recibe información limitada (direcciones IP y ubicaciones) y puede descubrir más con reconocimiento pasivo o ingeniería social.",
         "c. Entorno totalmente conocido, donde el pentester recibe toda la información necesaria para realizar la prueba, incluyendo credenciales y configuraciones de seguridad.",
         "d. Entorno de reconocimiento activo, donde el pentester interactúa directamente con la red para descubrir vulnerabilidades sin recibir información previa."
       ],
@@ -1138,7 +1138,7 @@
     {
       "enunciado": "Comparación: ¿Cuál es la diferencia clave entre una auditoría interna y una auditoría externa según el temario?",
       "opciones": [
-        "La auditoría interna la realiza un equipo interno sin emitir opinión formal, mientras que la externa la realiza un tercero y suele incluir una attestation.",
+        "La interna la hace un equipo propio sin opinión formal; la externa, un tercero, y suele incluir una attestation.",
         "La auditoría interna evalúa solo la infraestructura física, mientras que la externa se enfoca en políticas lógicas.",
         "La auditoría interna es obligatoria por normativas, mientras que la externa es opcional.",
         "La auditoría interna siempre incluye pruebas de penetración, mientras que la externa no."
@@ -1204,7 +1204,7 @@
       "enunciado": "Dificultad alta: Una organización desea evaluar la resistencia de sus controles de acceso frente a un atacante con conocimiento interno limitado. El equipo rojo recibe información parcial: solo conoce las direcciones IP de los servidores críticos y sus ubicaciones físicas. Durante la simulación, el pentester accede físicamente a una sala de servidores y observa que un empleado ha dejado un documento impreso con credenciales de administrador en una mesa. Utilizando estas credenciales, logra acceder a un sistema de monitoreo interno y descubre que el equipo azul no ha aplicado parches en un servidor de bases de datos desde hace 6 meses. Sin embargo, al intentar explotar esta vulnerabilidad mediante un ataque de fuerza bruta, el sistema de autenticación bloquea su acceso tras 3 intentos fallidos, activando una alerta en el equipo azul. ¿Qué enfoque de mejora de seguridad están utilizando los equipos rojo y azul en este escenario?",
       "opciones": [
         "Auditoría interna sin attestation.",
-        "Prueba de penetración con entorno parcialmente conocido y enfoque de equipo rojo/azul.",
+        "Entorno parcialmente conocido con equipo rojo/azul.",
         "Auditoría externa con attestation.",
         "Simulación de phishing con entorno desconocido."
       ],
@@ -1230,7 +1230,7 @@
       "enunciado": "Escenario aplicado (dificultad alta): Una organización contrata un equipo de pentesting para evaluar la resistencia de sus controles físicos y lógicos frente a un atacante con conocimiento interno limitado. El equipo recibe información parcial: solo conoce las direcciones IP de los servidores críticos y sus ubicaciones físicas en el centro de datos. Durante la prueba, el equipo rojo accede físicamente a una sala de servidores y descubre que un empleado ha dejado un USB con credenciales de administrador en una mesa. Utilizando estas credenciales, logra acceder a un sistema de monitoreo interno y descubre que el equipo azul no ha aplicado parches en un servidor de bases de datos desde hace 6 meses. Sin embargo, al intentar explotar esta vulnerabilidad, el equipo azul detecta la actividad inusual y bloquea el acceso en menos de 2 minutos. ¿Qué tipo de entorno de prueba de penetración se está simulando?",
       "opciones": [
         "Entorno totalmente conocido.",
-        "Entorno parcialmente conocido con enfoque de equipo rojo/azul.",
+        "Entorno parcialmente conocido.",
         "Entorno desconocido (blind test).",
         "Auditoría externa con attestation."
       ],
@@ -1269,7 +1269,7 @@
       "enunciado": "Comparación: ¿Cuál es la diferencia clave entre reconocimiento pasivo y reconocimiento activo en pruebas de penetración según el temario?",
       "opciones": [
         "a) El reconocimiento pasivo interactúa con la red del cliente, mientras que el activo no",
-        "b) El reconocimiento pasivo recopila información sin conectarse a la red, mientras que el activo sí interactúa directamente con ella",
+        "b) El pasivo recopila información sin conectarse a la red; el activo interactúa directamente con ella",
         "c) El reconocimiento pasivo solo usa técnicas de ingeniería social, mientras que el activo usa escaneos de puertos",
         "d) El reconocimiento pasivo es ilegal, mientras que el activo es legal"
       ],

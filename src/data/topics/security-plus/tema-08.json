@@ -99,7 +99,7 @@
       "enunciado": "En el contexto de vulnerabilidades de hardware, ¿qué diferencia existe entre EOL y EOSL?",
       "opciones": [
         "a) EOL indica que el dispositivo deja de fabricarse, mientras que EOSL significa que el fabricante deja de venderlo pero sigue dando soporte.",
-        "b) EOL significa que el dispositivo deja de venderse, pero el soporte para parches de seguridad puede continuar temporalmente; EOSL es cuando el fabricante deja de proporcionar parches.",
+        "b) En EOL el dispositivo deja de venderse, pero puede seguir recibiendo parches; en EOSL el fabricante deja de proporcionarlos.",
         "c) EOL y EOSL son lo mismo, pero se usan en distintos países.",
         "d) EOSL es un estándar de seguridad para dispositivos IoT, mientras que EOL aplica solo a servidores."
       ],
@@ -138,7 +138,7 @@
       "enunciado": "Un administrador de red descubre que un dispositivo IoT en la empresa tiene credenciales predeterminadas que nunca se han cambiado. ¿Qué riesgo principal representa esto según el temario?",
       "opciones": [
         "a) Exposición de datos sensibles en repositorios en la nube.",
-        "b) Posible formación de una red de bots para ataques DDoS, como ocurrió con Mirai.",
+        "b) Que forme parte de una red de bots para ataques DDoS, como Mirai.",
         "c) Vulnerabilidades en el hipervisor por reutilización de recursos.",
         "d) Configuraciones incorrectas en la consola de gestión de la nube."
       ],
@@ -152,7 +152,7 @@
       "opciones": [
         "a) Implementar reglas de firewall adicionales para limitar su exposición.",
         "b) Reemplazar el dispositivo por uno más moderno con soporte actualizado.",
-        "c) Configurar el servidor para que use un protocolo inseguro como FTP para transferir datos.",
+        "c) Configurar el servidor para transferir datos con FTP, sin cifrado.",
         "d) Aislar el dispositivo en una red segmentada con acceso restringido."
       ],
       "respuestaCorrecta": 2,
@@ -178,7 +178,7 @@
       "opciones": [
         "a) Configuraciones incorrectas que exponen datos sensibles.",
         "b) Ataques de denegación de servicio (DoS/DDoS).",
-        "c) Acceso no autorizado a sistemas críticos por credenciales comprometidas.",
+        "c) Acceso no autorizado por credenciales comprometidas.",
         "d) Vulnerabilidades zero-day en el firmware de los dispositivos."
       ],
       "respuestaCorrecta": 2,
@@ -190,7 +190,7 @@
       "enunciado": "Un atacante intercepta tráfico de red que viaja en texto claro usando una herramienta como Wireshark. ¿Qué tipo de vulnerabilidad está explotando?",
       "opciones": [
         "a) Reutilización de recursos en un hipervisor.",
-        "b) Protocolos inseguros como HTTP, FTP o SMTP que envían datos sin cifrado.",
+        "b) Protocolos inseguros, como HTTP o FTP, que no cifran.",
         "c) Credenciales predeterminadas en dispositivos IoT.",
         "d) Vulnerabilidades en la cadena de suministro de hardware."
       ],
@@ -216,7 +216,7 @@
       "enunciado": "¿Qué diferencia existe entre una vulnerabilidad de hardware por firmware desactualizado y una por dispositivo en EOSL según el temario?",
       "opciones": [
         "El firmware desactualizado afecta solo a dispositivos IoT, mientras que EOSL aplica a cualquier hardware sin soporte.",
-        "El firmware desactualizado implica falta de parches en el software interno del dispositivo, mientras que EOSL significa que el fabricante ya no proporciona parches de seguridad.",
+        "En el primero faltan parches en el software interno; en EOSL el fabricante ya no los proporciona.",
         "EOSL es un estado temporal que precede al fin de soporte, mientras que el firmware desactualizado siempre implica riesgo de explotación.",
         "Ambas vulnerabilidades son equivalentes, ya que en ambos casos el dispositivo no recibe parches de seguridad."
       ],
@@ -346,7 +346,7 @@
       "enunciado": "¿Cuál de los siguientes dispositivos IoT es MÁS susceptible a vulnerabilidades por firmware desactualizado según el temario?",
       "opciones": [
         "a) Un termostato inteligente con firmware actualizado hace 3 meses.",
-        "b) Un sistema de climatización con firmware desactualizado hace 18 meses y sin soporte del fabricante.",
+        "b) Un sistema de climatización sin actualizar hace 18 meses y sin soporte.",
         "c) Un router doméstico con firmware actualizado hace 6 meses.",
         "d) Un sistema de seguridad con firmware actualizado hace 1 mes."
       ],
@@ -358,7 +358,7 @@
     {
       "enunciado": "¿Qué diferencia existe entre una vulnerabilidad por firmware desactualizado y una por dispositivo en EOSL según el temario?",
       "opciones": [
-        "a) El firmware desactualizado puede parchearse si el fabricante aún lo soporta, mientras que los dispositivos en EOSL no reciben parches en absoluto.",
+        "a) El firmware desactualizado puede parchearse si aún hay soporte; en EOSL ya no hay parches.",
         "b) Ambos conceptos son lo mismo y se refieren a dispositivos sin soporte.",
         "c) Solo los dispositivos en EOSL pueden tener vulnerabilidades en el firmware.",
         "d) El firmware desactualizado afecta solo a hardware nuevo, mientras que EOSL afecta a hardware antiguo."
@@ -410,7 +410,7 @@
     {
       "enunciado": "En un entorno de nube, un atacante explota una vulnerabilidad en una API mal configurada para acceder a datos sensibles de otros clientes. ¿Qué tipo de vulnerabilidad se está explotando?",
       "opciones": [
-        "a) Configuración incorrecta en la nube.",
+        "a) Mala configuración en la nube.",
         "b) Inyección de código.",
         "c) VM Escape.",
         "d) Reutilización de recursos."
@@ -424,7 +424,7 @@
       "enunciado": "Una empresa contrata un servicio de limpieza que requiere acceso a su red para operar. Durante una auditoría, se descubre que el proveedor de servicios tiene credenciales débiles y no aplica MFA. ¿Qué riesgo principal está asumiendo la empresa según el temario?",
       "opciones": [
         "a) Exposición de datos en texto claro.",
-        "b) Acceso no autorizado a la red a través del proveedor comprometido.",
+        "b) Acceso a la red a través del proveedor.",
         "c) Escape de VM a otros sistemas.",
         "d) Infección por malware en dispositivos IoT."
       ],
@@ -540,7 +540,7 @@
     {
       "enunciado": "Una empresa implementa autenticación multifactor (MFA) en todas sus consolas de gestión en la nube. ¿Qué riesgo principal está mitigando según el temario?",
       "opciones": [
-        "Acceso no autorizado a la consola de gestión en la nube.",
+        "Acceso no autorizado a la consola en la nube.",
         "Inyección de código en aplicaciones alojadas.",
         "VM Escape en entornos de virtualización.",
         "Reutilización de recursos en hipervisores."
@@ -685,7 +685,7 @@
       "enunciado": "Una organización contrata un servicio de limpieza que requiere acceso remoto a su red mediante credenciales compartidas. Durante una auditoría, se descubre que el proveedor no aplica MFA y usa contraseñas predeterminadas. ¿Qué riesgo principal está asumiendo la organización según el temario?",
       "opciones": [
         "a) Exposición de datos sensibles por falta de cifrado en el tráfico",
-        "b) Compromiso de la red a través de un proveedor de servicios con credenciales débiles",
+        "b) Compromiso de la red por un proveedor con credenciales débiles",
         "c) Vulnerabilidades zero-day en los dispositivos IoT del proveedor",
         "d) Escape de máquina virtual en los servidores del proveedor"
       ],
@@ -893,7 +893,7 @@
       "enunciado": "Según el temario, ¿qué vulnerabilidad específica de hardware está asociada al uso de protocolos como SNMPv1 en dispositivos legacy sin cifrado?",
       "opciones": [
         "a) Ejecución remota de código (RCE) debido a desbordamiento de búfer",
-        "b) Exposición de credenciales y datos sensibles por transmisión en texto claro",
+        "b) Exposición de credenciales por transmisión en texto claro",
         "c) Compromiso del hipervisor por reutilización de recursos",
         "d) VM Escape por vulnerabilidades en el sistema operativo"
       ],
@@ -907,7 +907,7 @@
       "opciones": [
         "a) Inyección SQL",
         "b) Ejecución remota de código (RCE)",
-        "c) Intercepción de credenciales en texto claro",
+        "c) Credenciales en texto claro",
         "d) Secuestro de sesión"
       ],
       "respuestaCorrecta": 2,
@@ -933,7 +933,7 @@
       "opciones": [
         "a) Vulnerabilidad por firmware desactualizado",
         "b) Vulnerabilidad por reutilización de recursos",
-        "c) Vulnerabilidad por configuración incorrecta de protocolos inseguros",
+        "c) Configuración incorrecta de protocolos inseguros",
         "d) Vulnerabilidad por dispositivo en EOSL"
       ],
       "respuestaCorrecta": 2,
@@ -1178,7 +1178,7 @@
     {
       "enunciado": "Una empresa adquiere switches de red de un proveedor externo. Tras implementarlos, se descubre que contienen backdoors que permiten acceso remoto no autorizado. ¿Qué tipo de vulnerabilidad en la cadena de suministro está presente según el temario?",
       "opciones": [
-        "Hardware de terceros con componentes maliciosos integrados durante la fabricación.",
+        "Hardware de terceros con componentes maliciosos de fábrica.",
         "Firmware desactualizado en los switches adquiridos.",
         "Dispositivos en EOSL que ya no reciben soporte.",
         "Inyección de código en las actualizaciones de software del proveedor."
@@ -1191,7 +1191,7 @@
     {
       "enunciado": "¿Qué tipo de vulnerabilidad específica de hardware está asociada al uso de protocolos como SNMPv1 sin cifrado en dispositivos legacy según el temario?",
       "opciones": [
-        "Exposición de credenciales y datos sensibles debido a la transmisión en texto claro.",
+        "Exposición de credenciales por transmisión en texto claro.",
         "Vulnerabilidades por firmware desactualizado en el dispositivo.",
         "Riesgo de VM Escape en entornos de virtualización.",
         "Ataques de denegación de servicio (DoS) por saturación de puertos."
@@ -1217,7 +1217,7 @@
     {
       "enunciado": "En un escenario aplicado, una empresa de manufactura utiliza un sistema SCADA basado en hardware legado con EOSL inminente. El protocolo DNP3 se usa para la comunicación, pero el fabricante ya no proporciona parches. Además, se descubre un backdoor no documentado en el firmware que permite acceso remoto sin autenticación. ¿Qué combinación de riesgos está presente según el temario?",
       "opciones": [
-        "Exposición de datos por uso de protocolos sin cifrado (DNP3), riesgo de acceso no autorizado por backdoor en firmware, y falta de parches por EOSL.",
+        "Datos sin cifrar (DNP3), acceso no autorizado por backdoor en el firmware y falta de parches por EOSL.",
         "Vulnerabilidad por firmware desactualizado en dispositivos IoT y riesgo de VM Escape en el hipervisor.",
         "Inyección de código en la aplicación alojada en la nube y configuraciones incorrectas en la consola de gestión.",
         "Ataques de denegación de servicio (DoS) por puertos abiertos y credenciales predeterminadas en switches."
@@ -1243,7 +1243,7 @@
     {
       "enunciado": "Una empresa de logística utiliza routers industriales de un fabricante que anunció su EOL hace 6 meses, pero aún no ha alcanzado el EOSL. El equipo de TI descubre que el fabricante ha publicado parches críticos para una vulnerabilidad de RCE en SNMP, pero requieren actualización manual del firmware, un proceso complejo. ¿Qué combinación de medidas sería la MÁS efectiva para reducir el riesgo inmediato según el temario?",
       "opciones": [
-        "Implementar reglas de firewall estrictas para bloquear el tráfico SNMP no esencial y segmentar la red para aislar los routers, mientras se prioriza la actualización manual del firmware.",
+        "Bloquear con el firewall el tráfico SNMP no esencial y aislar los routers, mientras se actualiza el firmware.",
         "Reemplazar inmediatamente todos los routers por dispositivos nuevos para evitar riesgos futuros.",
         "Deshabilitar completamente el protocolo SNMP en los routers y migrar a un protocolo más seguro como SNMPv3 con autenticación.",
         "Aislar los routers en una VLAN separada y aplicar firmas IPS específicas para bloquear intentos de explotación conocidos."
@@ -1270,7 +1270,7 @@
       "enunciado": "Un administrador de red detecta que un sistema SCADA heredado, que utiliza el protocolo DNP3 sin cifrado, está expuesto a ataques de interceptación de tráfico. ¿Qué tipo de vulnerabilidad está explotando el atacante?",
       "opciones": [
         "a) Vulnerabilidad de VM Escape en el hipervisor.",
-        "b) Vulnerabilidad por protocolo inseguro (texto claro) en la comunicación SCADA.",
+        "b) Protocolo inseguro (texto claro) en la comunicación SCADA.",
         "c) Vulnerabilidad de cadena de suministro por hardware falsificado.",
         "d) Vulnerabilidad zero-day en el firmware del sistema SCADA."
       ],
@@ -1296,7 +1296,7 @@
       "enunciado": "Según el temario, ¿qué vulnerabilidad específica de hardware está asociada a la explotación de backdoors integrados en componentes de terceros durante el proceso de fabricación?",
       "opciones": [
         "a) Vulnerabilidad por firmware desactualizado en dispositivos IoT",
-        "b) Vulnerabilidad por hardware falsificado con componentes maliciosos en la cadena de suministro",
+        "b) Hardware falsificado con componentes maliciosos en la cadena de suministro",
         "c) Vulnerabilidad por reutilización de recursos en entornos de virtualización",
         "d) Vulnerabilidad por configuración incorrecta de protocolos inseguros como SNMPv1"
       ],
@@ -1336,7 +1336,7 @@
       "opciones": [
         "a) Reutilización de recursos en entornos de virtualización",
         "b) Credenciales predeterminadas en dispositivos IoT",
-        "c) Backdoors integrados en componentes de terceros durante el proceso de fabricación",
+        "c) Backdoors integrados en componentes de terceros al fabricarlos",
         "d) Configuraciones incorrectas en protocolos como MQTT sin autenticación"
       ],
       "respuestaCorrecta": 2,

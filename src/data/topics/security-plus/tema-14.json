@@ -217,7 +217,7 @@
       "opciones": [
         "Cifrado",
         "Hashing",
-        "Enmascaramiento de datos",
+        "Enmascaramiento",
         "Tokenización"
       ],
       "respuestaCorrecta": 2,
@@ -228,7 +228,7 @@
     {
       "enunciado": "Comparación: ¿Qué diferencia principal existe entre el cifrado y la tokenización como técnicas de protección de datos?",
       "opciones": [
-        "El cifrado convierte datos legibles en ilegibles, mientras que la tokenización reemplaza datos sensibles con tokens temporales sin relación matemática con el original.",
+        "El cifrado hace ilegibles los datos; la tokenización los reemplaza por tokens sin relación matemática.",
         "El cifrado solo se aplica a datos en tránsito, mientras que la tokenización solo se usa en datos en reposo.",
         "La tokenización requiere algoritmos de hashing, mientras que el cifrado no.",
         "El cifrado es reversible, pero la tokenización no permite recuperar el dato original en ningún caso."
@@ -243,7 +243,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Obfuscación",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Tokenización"
       ],
       "respuestaCorrecta": 2,
@@ -295,7 +295,7 @@
       "opciones": [
         "Cifrado de datos en reposo y geofencing",
         "Tokenización y geolocalización",
-        "Restricciones de permisos con MFA y geo-fencing",
+        "Permisos con MFA y geo-fencing",
         "Hashing y segmentación"
       ],
       "respuestaCorrecta": 2,
@@ -322,7 +322,7 @@
         "Datos públicos",
         "Datos sensibles",
         "Datos críticos",
-        "Datos privados, clasificados o restringidos"
+        "Datos restringidos"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Los 'datos privados, clasificados o restringidos' requieren permisos adicionales para su acceso, según la clasificación de datos mencionada en el temario.",
@@ -346,7 +346,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando se reemplaza el número completo de una tarjeta de crédito por asteriscos en un recibo de pago, mostrando solo los últimos cuatro dígitos?",
       "opciones": [
         "Tokenización",
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Obfuscación",
         "Segmentación"
       ],
@@ -359,7 +359,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una empresa reemplaza el nombre completo de un cliente en una base de datos interna por el valor genérico 'CLIENTE_XXX' para ocultar información sensible sin eliminarla?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Segmentación"
       ],
@@ -437,7 +437,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos financieros internos de un empleado, como su salario anual, por un valor genérico como 'CONFIDENCIAL' en informes de gestión accesibles a directivos sin permisos especiales?",
       "opciones": [
         "a) Cifrado",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Tokenización",
         "d) Obfuscación"
       ],
@@ -476,7 +476,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una empresa reemplaza el número completo de una tarjeta de crédito por asteriscos en un recibo de pago, mostrando solo los últimos cuatro dígitos?",
       "opciones": [
         "Tokenización",
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Obfuscación",
         "Hashing"
       ],
@@ -488,7 +488,7 @@
     {
       "enunciado": "¿Qué diferencia principal existe entre el cifrado y la tokenización como técnicas de protección de datos?",
       "opciones": [
-        "El cifrado convierte los datos en un formato ilegible, mientras que la tokenización reemplaza los datos sensibles con tokens temporales sin relación matemática con el original.",
+        "El cifrado hace ilegibles los datos; la tokenización los reemplaza por tokens sin relación matemática.",
         "Ambas técnicas requieren algoritmos de hashing para generar los tokens o el texto cifrado.",
         "El cifrado es reversible, pero la tokenización no puede ser revertida bajo ninguna circunstancia.",
         "La tokenización se usa exclusivamente para datos en tránsito, mientras que el cifrado protege datos en reposo."
@@ -515,7 +515,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización reemplaza el nombre completo de un cliente en una base de datos interna por un valor genérico como 'CLIENTE_001' para ocultar información sensible sin eliminarla?",
       "opciones": [
         "a) Obfuscación",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Tokenización",
         "d) Segmentación"
       ],
@@ -542,7 +542,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (Data Masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -579,7 +579,7 @@
     {
       "enunciado": "Una empresa de investigación médica almacena historiales clínicos digitalizados en una base de datos cifrada con AES-256. Para cumplir con regulaciones de privacidad, los médicos solo pueden acceder a los registros si su dispositivo móvil está registrado dentro del campus hospitalario (geo-fencing) y se autentican con MFA. Además, los datos en tránsito entre el servidor y las terminales médicas se cifran con TLS 1.3. Durante una auditoría, se detecta que un atacante interrumpe la comunicación cifrada entre el servidor y una terminal ubicada en la sala de urgencias, pero no logra extraer información útil de los historiales clínicos interceptados. ¿Qué principio de seguridad, relacionado con el estado de los datos, garantiza que el atacante no pueda obtener información útil del tráfico interceptado?",
       "opciones": [
-        "a) El cifrado de los datos en tránsito (TLS 1.3) garantiza que el texto cifrado sea irreconocible y no proporcione información útil al atacante, incluso si conoce el algoritmo de cifrado utilizado.",
+        "a) El cifrado en tránsito (TLS 1.3): el texto cifrado no aporta información útil, aunque se conozca el algoritmo utilizado.",
         "b) El enmascaramiento de datos aplicado a los historiales clínicos oculta información sensible, como nombres de pacientes, antes de su transmisión.",
         "c) La tokenización de los números de identificación médica (MPI) reemplaza los datos originales por tokens temporales que no pueden ser reutilizados.",
         "d) La obfuscación del código fuente de la aplicación médica dificulta la interpretación del tráfico cifrado interceptado."
@@ -593,7 +593,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una empresa reemplaza los datos financieros internos de un empleado, como su salario anual, por un valor genérico como 'CONFIDENCIAL' en informes de gestión accesibles a directivos sin permisos especiales?",
       "opciones": [
         "Tokenización",
-        "Enmascaramiento de datos",
+        "Enmascaramiento",
         "Obfuscación",
         "Segmentación"
       ],
@@ -632,7 +632,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una empresa reemplaza el nombre completo de un cliente en una base de datos interna por un valor genérico como 'CLIENTE_XXX' para ocultar información sensible sin eliminarla?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Hashing"
       ],
@@ -658,7 +658,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización oculta parte de la información sensible en un documento público, como un informe anual, para proteger datos como PII o detalles financieros sin eliminarlos por completo?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Hashing"
       ],
@@ -671,7 +671,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII) en registros internos por un valor genérico como 'USUARIO_XXX' para ocultar información sensible sin eliminarla?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Cifrado"
       ],
@@ -685,7 +685,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -698,7 +698,7 @@
       "opciones": [
         "a) Tokenización",
         "b) Obfuscación",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Hashing"
       ],
       "respuestaCorrecta": 2,
@@ -724,7 +724,7 @@
       "opciones": [
         "Cifrado",
         "Tokenización",
-        "Enmascaramiento de datos",
+        "Enmascaramiento",
         "Hashing"
       ],
       "respuestaCorrecta": 2,
@@ -735,7 +735,7 @@
     {
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza el nombre completo de un cliente en una base de datos interna por un valor genérico como 'CLIENTE_XXX' para ocultar información sensible sin eliminarla?",
       "opciones": [
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Tokenización",
         "Obfuscación",
         "Cifrado"
@@ -749,7 +749,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII), como el número de seguridad social de un cliente, por un valor genérico como 'XXX-XX-1234' en un informe interno accesible por empleados sin permisos especiales?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Hashing"
       ],
@@ -763,7 +763,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -774,7 +774,7 @@
     {
       "enunciado": "Una empresa de logística almacena datos de seguimiento de envíos que incluyen coordenadas GPS en tiempo real de sus vehículos de reparto. Para cumplir con regulaciones de soberanía de datos, implementa un sistema donde los datos de ubicación solo puedan ser accedidos si el dispositivo móvil del conductor está registrado dentro de un área geográfica específica (geo-fencing) y el usuario se autentica con MFA. ¿Qué principio de seguridad garantiza que los datos de ubicación no puedan ser accedidos fuera de las instalaciones corporativas?",
       "opciones": [
-        "Geofencing combinado con autenticación multifactor (MFA)",
+        "Geofencing con autenticación multifactor",
         "Cifrado de datos en tránsito con TLS 1.3",
         "Tokenización de las coordenadas GPS",
         "Hashing de los datos de ubicación"
@@ -802,7 +802,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Obfuscación",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Tokenización"
       ],
       "respuestaCorrecta": 2,
@@ -815,7 +815,7 @@
       "opciones": [
         "a) Tokenización",
         "b) Obfuscación",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Cifrado"
       ],
       "respuestaCorrecta": 2,
@@ -827,7 +827,7 @@
       "enunciado": "Según el temario de protección de datos, ¿qué técnica se utiliza cuando una organización reemplaza el número de identificación fiscal (NIF) de un cliente en un documento interno por un valor genérico como 'NIF_XXX' para ocultar información sensible sin eliminarla por completo?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Segmentación"
       ],
@@ -852,7 +852,7 @@
     {
       "enunciado": "Dificultad alta: Una organización implementa un sistema donde los datos financieros críticos solo pueden ser accedidos si el usuario está autenticado con MFA y su dispositivo se encuentra dentro de un rango de 500 metros de las oficinas corporativas. Además, los datos en tránsito se cifran con TLS 1.3 y los datos en reposo se almacenan en discos cifrados con AES-256. ¿Qué principio de seguridad garantiza que, incluso si un atacante intercepta los datos financieros en tránsito, no pueda obtener información útil?",
       "opciones": [
-        "Confusión en el cifrado (AES-256) y protección en tránsito (TLS 1.3)",
+        "Cifrado AES-256 y tránsito con TLS 1.3",
         "Tokenización de los datos financieros",
         "Geofencing combinado con hashing",
         "Obfuscación de los datos en reposo"
@@ -867,7 +867,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -879,7 +879,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una empresa reemplaza los datos de identificación personal (PII), como el número de licencia de conducir de un cliente, por un valor genérico como 'LICENCIA_XXX' en un informe interno accesible por empleados sin permisos especiales?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos",
+        "b) Enmascaramiento",
         "c) Cifrado",
         "d) Obfuscación"
       ],
@@ -892,7 +892,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII), como el número de teléfono de un cliente, por un formato estandarizado como '(XXX) XXX-XXXX' en un informe interno accesible por empleados sin permisos especiales?",
       "opciones": [
         "a) Obfuscación",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Tokenización",
         "d) Hashing"
       ],
@@ -906,7 +906,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -918,7 +918,7 @@
       "enunciado": "Según el temario de protección de datos, ¿qué técnica se utiliza cuando una organización reemplaza el número de matrícula de un vehículo en un documento público por un valor genérico como 'MATRÍCULA_XXX' para ocultar información sensible sin eliminarla por completo?",
       "opciones": [
         "a) Cifrado",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Hashing",
         "d) Obfuscación"
       ],
@@ -932,7 +932,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -944,7 +944,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza el número completo de un documento de identidad (como DNI o pasaporte) en un informe público por un formato estandarizado como 'DNI_XXX' para ocultar información sensible sin eliminarla por completo?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Hashing"
       ],
@@ -995,7 +995,7 @@
     {
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza el número completo de una tarjeta de crédito en un documento interno por asteriscos, mostrando solo los últimos cuatro dígitos?",
       "opciones": [
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Tokenización",
         "Obfuscación",
         "Hashing"
@@ -1010,7 +1010,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1023,7 +1023,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Hashing"
       ],
       "respuestaCorrecta": 2,
@@ -1047,7 +1047,7 @@
     {
       "enunciado": "Identifica el concepto: Una organización reemplaza el nombre completo de un cliente en una base de datos interna por un valor genérico como 'CLIENTE_XXX' para ocultar información sensible sin eliminarla.",
       "opciones": [
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Tokenización",
         "Obfuscación",
         "Cifrado"
@@ -1062,7 +1062,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1074,7 +1074,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII) en un informe público, como un comunicado oficial, por un formato que oculta parte de la información sensible sin eliminarla por completo, como mostrar solo las iniciales del nombre y los últimos tres dígitos del número de teléfono?",
       "opciones": [
         "a) Obfuscación",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Tokenización",
         "d) Cifrado"
       ],
@@ -1088,7 +1088,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1099,7 +1099,7 @@
     {
       "enunciado": "Dificultad alta: Una empresa de salud implementa un sistema de gestión de historiales médicos donde los datos de los pacientes se almacenan en una base de datos cifrada con AES-256. Los médicos solo pueden acceder a los registros si su dispositivo está registrado dentro del hospital (geo-fencing) y se autentican con MFA. ¿Qué principio de seguridad garantiza que un atacante que interrumpe la comunicación cifrada entre el servidor y una terminal no pueda extraer información útil de los historiales médicos interceptados?",
       "opciones": [
-        "Principio de confusión del cifrado (AES-256)",
+        "Principio de confusión (AES-256)",
         "Principio de soberanía de datos",
         "Principio de geolocalización",
         "Principio de segmentación de datos"
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización reemplaza el número de teléfono de un cliente en un informe interno por un formato como '(XXX) XXX-XXXX' para ocultar parte de la información sensible?",
       "opciones": [
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Tokenización",
         "Cifrado",
         "Hashing"
@@ -1125,7 +1125,7 @@
     {
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización reemplaza el nombre completo de un cliente en un informe público por un formato que oculta parte de la información sensible sin eliminarla por completo, como mostrar solo las iniciales del nombre y los últimos tres dígitos del número de teléfono?",
       "opciones": [
-        "a) Enmascaramiento de datos (data masking)",
+        "a) Enmascaramiento",
         "b) Tokenización",
         "c) Obfuscación",
         "d) Hashing"
@@ -1139,7 +1139,7 @@
       "enunciado": "¿Qué diferencia principal existe entre los datos en tránsito y los datos en uso según el temario?",
       "opciones": [
         "Los datos en tránsito están cifrados y los datos en uso no pueden ser cifrados",
-        "Los datos en tránsito se transfieren por una red, mientras que los datos en uso están procesándose en la memoria RAM o CPU",
+        "Los primeros se transfieren por una red; los segundos se procesan en la memoria o la CPU",
         "Los datos en tránsito requieren permisos especiales, mientras que los datos en uso son públicos",
         "Los datos en tránsito son datos regulados y los datos en uso no"
       ],
@@ -1165,7 +1165,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII) en un informe público, como un comunicado oficial, por un formato que oculta parte de la información sensible sin eliminarla por completo, como mostrar solo las iniciales del nombre y los últimos dígitos del número de teléfono?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos (data masking)",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Cifrado"
       ],
@@ -1192,7 +1192,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1205,7 +1205,7 @@
       "opciones": [
         "a) Tokenización",
         "b) Obfuscación",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Segmentación"
       ],
       "respuestaCorrecta": 2,
@@ -1218,7 +1218,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1243,7 +1243,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII), como el número de seguridad social de un cliente, por un valor genérico como 'XXX-XX-1234' en un informe interno accesible por empleados sin permisos especiales?",
       "opciones": [
         "Tokenización",
-        "Enmascaramiento de datos",
+        "Enmascaramiento",
         "Hashing",
         "Segmentación"
       ],
@@ -1256,7 +1256,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una empresa reemplaza el número completo de una tarjeta de crédito en un documento interno por asteriscos, mostrando solo los últimos cuatro dígitos?",
       "opciones": [
         "Tokenización",
-        "Enmascaramiento de datos (data masking)",
+        "Enmascaramiento",
         "Cifrado",
         "Obfuscación"
       ],
@@ -1269,7 +1269,7 @@
       "enunciado": "Según el temario de protección de datos, ¿qué técnica de protección se utiliza cuando una organización reemplaza los datos financieros internos de un empleado, como su número de cuenta bancaria, por un valor genérico como 'CUENTA_XXX' en informes de gestión accesibles solo a directivos autorizados?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos",
+        "b) Enmascaramiento",
         "c) Obfuscación",
         "d) Hashing"
       ],
@@ -1283,7 +1283,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1296,7 +1296,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Tokenización",
-        "c) Enmascaramiento de datos (data masking)",
+        "c) Enmascaramiento",
         "d) Obfuscación"
       ],
       "respuestaCorrecta": 2,
@@ -1308,7 +1308,7 @@
       "enunciado": "¿Qué técnica de protección de datos se utiliza cuando una organización reemplaza un número de identificación fiscal (NIF) completo en un documento público por un formato que oculta parte de la información sensible sin eliminarla por completo, como mostrar solo las iniciales de la provincia y los últimos cuatro dígitos del NIF?",
       "opciones": [
         "a) Cifrado",
-        "b) Enmascaramiento de datos",
+        "b) Enmascaramiento",
         "c) Tokenización",
         "d) Hashing"
       ],
@@ -1335,7 +1335,7 @@
       "opciones": [
         "a) Cifrado",
         "b) Hashing",
-        "c) Enmascaramiento de datos",
+        "c) Enmascaramiento",
         "d) Tokenización"
       ],
       "respuestaCorrecta": 2,
@@ -1347,7 +1347,7 @@
       "enunciado": "Según el temario, ¿qué técnica de protección de datos se utiliza cuando una organización reemplaza los datos de identificación personal (PII) en un informe público, como un comunicado oficial, por iniciales y un número de identificación aleatorio para ocultar información sensible sin eliminarla por completo?",
       "opciones": [
         "a) Tokenización",
-        "b) Enmascaramiento de datos",
+        "b) Enmascaramiento",
         "c) Ofuscación",
         "d) Hashing"
       ],

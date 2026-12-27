@@ -139,7 +139,7 @@
       "opciones": [
         "Principio de menor privilegio.",
         "Principio de cambio mínimo (scope creep control).",
-        "Principio de autorización implícita para cambios sencillos.",
+        "Autorización implícita para cambios sencillos.",
         "Principio de reversión automática."
       ],
       "respuestaCorrecta": 2,
@@ -151,7 +151,7 @@
       "enunciado": "Una empresa con operaciones 24/7 necesita actualizar su sistema de gestión de inventario. Para evitar interrupciones, decide implementar el cambio en un sistema secundario mientras el primario sigue operativo. ¿Qué estrategia está utilizando la empresa según el temario?",
       "opciones": [
         "Ventana de mantenimiento programada.",
-        "Sistema de alta disponibilidad con redundancia.",
+        "Alta disponibilidad con redundancia.",
         "Procedimiento de reversión automatizada.",
         "Control de versiones integrado."
       ],
@@ -189,7 +189,7 @@
     {
       "enunciado": "Durante la implementación de un cambio aprobado, el equipo de TI descubre que la actualización no resuelve el problema para el que fue diseñada y, además, introduce un nuevo error en el sistema. Según el temario, ¿qué acción debería haberse tomado PRIMERO para mitigar este riesgo?",
       "opciones": [
-        "Realizar pruebas en un entorno de pruebas (sandbox) antes de implementar en producción.",
+        "Realizar pruebas en un sandbox antes de pasar a producción.",
         "Documentar el cambio en el sistema de control de versiones.",
         "Comunicar el fallo a todos los interesados inmediatamente.",
         "Ejecutar el procedimiento de reversión sin notificar al comité."
@@ -228,7 +228,7 @@
     {
       "enunciado": "¿Cuál es la principal diferencia entre un entorno de pruebas (sandbox) y un entorno de producción en el contexto de gestión del cambio?",
       "opciones": [
-        "El entorno de pruebas permite realizar cambios sin afectar sistemas críticos, mientras que el de producción es donde se implementan los cambios aprobados.",
+        "En el sandbox se prueba sin afectar a sistemas críticos; en producción se implementan los cambios aprobados.",
         "El entorno de pruebas es más rápido que el de producción, pero menos seguro.",
         "El entorno de producción siempre requiere aprobación del CEO, mientras que el de pruebas no.",
         "El entorno de pruebas es exclusivo para cambios de hardware, mientras que el de producción es para software."
@@ -294,7 +294,7 @@
       "enunciado": "Según el temario, ¿qué elemento es OBLIGATORIO incluir en un formulario formal de solicitud de cambio para garantizar que el Comité de Control de Cambios pueda evaluar adecuadamente el riesgo asociado?",
       "opciones": [
         "a) La firma del director de TI",
-        "b) Una evaluación del impacto en los usuarios y servicios",
+        "b) La evaluación del impacto en los usuarios",
         "c) El nombre del técnico que realizará el cambio",
         "d) El presupuesto asignado para el cambio"
       ],
@@ -306,7 +306,7 @@
     {
       "enunciado": "Según el temario, ¿qué acción es esencial realizar ANTES de implementar un cambio en producción para evaluar su impacto y riesgos?",
       "opciones": [
-        "a) Realizar pruebas en un entorno de pruebas (sandbox) para duplicar la configuración de producción y aplicar el cambio.",
+        "a) Probar el cambio en un sandbox que duplique la configuración de producción.",
         "b) Documentar el cambio en el control de versiones sin necesidad de pruebas previas.",
         "c) Solicitar aprobación solo al propietario de la aplicación afectada.",
         "d) Modificar directamente el entorno de producción para agilizar el proceso."
@@ -319,7 +319,7 @@
     {
       "enunciado": "Una empresa está implementando un nuevo sistema de autenticación multifactor (MFA) para todos sus empleados. Durante las pruebas en el entorno de sandbox, se descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, que a su vez dependen de una actualización previa del sistema operativo de dichos servidores. Según el temario, ¿qué principio de gestión del cambio justifica que el equipo técnico pueda realizar estas actualizaciones previas sin necesidad de aprobación adicional del Comité de Control de Cambios?",
       "opciones": [
-        "a) El principio de 'alcance mínimo controlado', que permite ajustar el alcance inicial de un cambio si se identifican dependencias críticas durante su ejecución, siempre que no se modifique el objetivo principal del cambio aprobado.",
+        "a) El de 'alcance mínimo controlado', que permite ajustar el alcance si surgen dependencias críticas sin cambiar el objetivo aprobado.",
         "b) La regla de 'ventana de mantenimiento extendida', que autoriza a realizar cambios adicionales durante una ventana ya programada sin nueva aprobación, siempre que no supere las 24 horas.",
         "c) El concepto de 'autoridad delegada', que permite al equipo técnico tomar decisiones técnicas menores sin aprobación si no afectan el riesgo general del cambio.",
         "d) La excepción de 'actualizaciones de seguridad críticas', que exime de aprobación adicional las actualizaciones necesarias para resolver vulnerabilidades conocidas."
@@ -398,7 +398,7 @@
       "enunciado": "Según el temario, ¿qué elemento es OBLIGATORIO incluir en un formulario formal de solicitud de cambio para garantizar que el Comité de Control de Cambios (CCC) pueda evaluar adecuadamente el impacto potencial del cambio?",
       "opciones": [
         "a) El nombre del técnico que realizará la implementación",
-        "b) Una lista detallada de todos los sistemas afectados y el alcance exacto del cambio",
+        "b) La lista de sistemas afectados y el alcance exacto del cambio",
         "c) La fecha de nacimiento del solicitante",
         "d) El color del logotipo de la empresa que solicita el cambio"
       ],
@@ -410,7 +410,7 @@
     {
       "enunciado": "Según el temario, ¿qué principio justifica que un técnico pueda realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo, sin necesidad de aprobación adicional del Comité de Control de Cambios?",
       "opciones": [
-        "a) El principio de *ampliación justificada* (Justified Expansion), que permite ajustes menores y directamente relacionados con el objetivo principal si no afectan significativamente los riesgos evaluados.",
+        "a) El de *ampliación justificada*, que permite ajustes menores ligados al objetivo si no alteran los riesgos evaluados.",
         "b) El principio de *documentación post-cambio*, que requiere registrar las modificaciones realizadas al finalizar el proceso.",
         "c) El principio de *ventana de mantenimiento*, que autoriza cualquier cambio durante el período asignado sin necesidad de aprobación.",
         "d) El principio de *redundancia de sistemas*, que garantiza que cualquier cambio pueda revertirse sin impacto."
@@ -425,7 +425,7 @@
       "opciones": [
         "Razón del cambio",
         "Impacto estimado",
-        "Lista de proveedores de software",
+        "Lista de proveedores",
         "Programación del cambio"
       ],
       "respuestaCorrecta": 2,
@@ -449,7 +449,7 @@
     {
       "enunciado": "Una organización está implementando un nuevo sistema de autenticación basado en tokens para sus empleados remotos. Durante la fase de pruebas en el entorno de sandbox, el equipo técnico descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, los cuales, a su vez, dependen de una actualización previa del sistema operativo de dichos servidores. El Comité de Control de Cambios (CCC) ha rechazado la solicitud de actualizar el sistema operativo argumentando que no forma parte del alcance original del cambio. Según el temario, ¿qué principio de gestión del cambio permite al equipo técnico realizar estas actualizaciones previas sin necesidad de aprobación adicional del CCC?",
       "opciones": [
-        "a) El principio de *alcance ampliado controlado*, que permite modificar elementos no planificados inicialmente si son necesarios para completar el objetivo principal y no generan riesgos adicionales.",
+        "a) El de *alcance ampliado controlado*, que permite cambios no planificados si son necesarios y no generan riesgos.",
         "b) El principio de *documentación retroactiva*, que exige registrar los cambios realizados después de su implementación para mantener la trazabilidad.",
         "c) El principio de *ventana de mantenimiento flexible*, que autoriza realizar actualizaciones no planificadas durante horarios de baja actividad.",
         "d) El principio de *sandbox obligatoria*, que exige probar todos los cambios en un entorno aislado antes de su implementación."
@@ -462,7 +462,7 @@
     {
       "enunciado": "Una organización está implementando un nuevo sistema de autenticación basado en tokens para sus empleados remotos. Durante la fase de pruebas en el entorno de sandbox, el equipo técnico descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, los cuales, a su vez, dependen de una actualización previa del sistema operativo de dichos servidores. El Comité de Control de Cambios (CCC) ha rechazado la solicitud de actualizar el sistema operativo, argumentando que no forma parte del alcance original del cambio. Sin embargo, el equipo técnico considera que estas actualizaciones previas son necesarias para completar el cambio principal de manera segura. Según el temario, ¿qué principio de gestión del cambio permite al equipo técnico realizar estas actualizaciones previas sin necesidad de aprobación adicional del CCC?",
       "opciones": [
-        "a) El principio de 'alcance ampliado' (scope creep), que permite modificar el alcance del cambio si es necesario para completarlo, siempre que no genere riesgos adicionales significativos y sea una acción directa relacionada con el objetivo principal.",
+        "a) El de 'alcance ampliado', que permite modificar el alcance si es necesario para completar el cambio y no genera riesgos significativos.",
         "b) El principio de 'ventana de mantenimiento', que autoriza realizar cambios menores no planificados durante una ventana de mantenimiento previamente aprobada, siempre que no afecten a sistemas críticos.",
         "c) El principio de 'documentación obligatoria', que exige registrar todas las modificaciones realizadas, incluso las no planificadas, para mantener la trazabilidad del proceso.",
         "d) El principio de 'redundancia', que permite realizar actualizaciones en sistemas secundarios mientras los primarios siguen operativos, sin necesidad de aprobación adicional."
@@ -527,7 +527,7 @@
     {
       "enunciado": "Un técnico recibe la tarea de actualizar una lista de control de aplicaciones (allow list) en producción. Durante el proceso, descubre que debe modificar también un archivo de configuración en todos los sistemas para completar la tarea. ¿Qué principio del temario justifica que el técnico pueda realizar esta ampliación sin aprobación adicional?",
       "opciones": [
-        "a) Principio de ampliación del alcance justificada (scope creep justificado)",
+        "a) Ampliación justificada del alcance",
         "b) Principio de reversión automática",
         "c) Principio de control de versiones",
         "d) Principio de documentación obligatoria"
@@ -592,7 +592,7 @@
     {
       "enunciado": "Una organización está implementando un nuevo sistema de autenticación basado en tokens para sus empleados remotos. Durante la fase de pruebas en el entorno de sandbox, el equipo técnico descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, los cuales, a su vez, dependen de una actualización previa del sistema operativo de dichos servidores. El Comité de Control de Cambios (CCC) ha rechazado la solicitud de actualizar el sistema operativo argumentando que no forma parte del alcance original del cambio. Sin embargo, el equipo técnico considera que estas actualizaciones previas son necesarias para completar el cambio principal de manera segura. Según el temario, ¿qué principio de gestión del cambio permite al equipo técnico realizar estas actualizaciones previas sin necesidad de aprobación adicional del CCC, siempre que estas modificaciones sean necesarias para completar el cambio principal de forma segura y no generen nuevos riesgos?",
       "opciones": [
-        "a) Principio de *cambio mínimo*: Se permite realizar modificaciones adicionales no planificadas inicialmente, siempre que sean necesarias para completar el cambio principal y no introduzcan nuevos riesgos.",
+        "a) *Cambio mínimo*: permite cambios no planificados si son necesarios para completar el principal y no introducen riesgos.",
         "b) Principio de *ventana de mantenimiento*: El cambio debe realizarse en un horario específico para minimizar el impacto en los usuarios.",
         "c) Principio de *documentación obligatoria*: Todas las modificaciones deben registrarse en un formulario formal, independientemente de su alcance.",
         "d) Principio de *redundancia de sistemas*: Se debe implementar un sistema secundario para probar cambios sin afectar la producción."
@@ -605,7 +605,7 @@
     {
       "enunciado": "Según el temario, ¿qué principio de la gestión del cambio permite a un técnico realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo de forma segura, sin necesidad de aprobación adicional del Comité de Control de Cambios (CCC)?",
       "opciones": [
-        "a) Principio de ampliación justificada (Justified Expansion)",
+        "a) Ampliación justificada",
         "b) Principio de reversión automática",
         "c) Principio de documentación retroactiva",
         "d) Principio de dependencia cruzada"
@@ -658,7 +658,7 @@
       "enunciado": "Según el temario, ¿qué elemento del formulario formal de solicitud de cambio es OBLIGATORIO para que el Comité de Control de Cambios (CCC) pueda evaluar adecuadamente el impacto en la seguridad?",
       "opciones": [
         "a) La razón del cambio, ya que explica por qué se requiere la modificación.",
-        "b) El impacto en la seguridad, donde se debe detallar cómo el cambio podría afectar la postura de seguridad de la organización.",
+        "b) El impacto en la seguridad, con el detalle de cómo afectaría a la organización.",
         "c) La programación, que define la fecha y hora en que se realizará el cambio.",
         "d) El alcance del cambio, que identifica si afectará a uno o varios sistemas."
       ],
@@ -685,7 +685,7 @@
       "opciones": [
         "a) La razón del cambio",
         "b) El alcance del cambio",
-        "c) La lista de equipos que no se verán afectados",
+        "c) Los equipos no afectados",
         "d) El impacto en los usuarios"
       ],
       "respuestaCorrecta": 2,
@@ -776,7 +776,7 @@
       "opciones": [
         "a) La razón del cambio (justificación)",
         "b) El impacto en los usuarios y servicios",
-        "c) El nombre del técnico responsable de implementar el cambio",
+        "c) El nombre del técnico responsable",
         "d) La programación (fecha y hora) del cambio"
       ],
       "respuestaCorrecta": 2,
@@ -802,7 +802,7 @@
       "opciones": [
         "a) La razón del cambio",
         "b) El alcance del cambio",
-        "c) El color del hardware a actualizar",
+        "c) El color del hardware",
         "d) El impacto en los usuarios"
       ],
       "respuestaCorrecta": 2,
@@ -827,7 +827,7 @@
       "enunciado": "Una organización está implementando un nuevo sistema de autenticación basado en tokens para sus empleados remotos. Durante las pruebas en el entorno de sandbox, se descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, que a su vez dependen de una actualización previa del sistema operativo de dichos servidores. Según el temario, ¿qué principio de gestión del cambio justifica que el equipo técnico pueda realizar estas actualizaciones previas sin necesidad de aprobación adicional?",
       "opciones": [
         "a) Alcance del cambio",
-        "b) Modificaciones necesarias para completar el cambio",
+        "b) Los cambios necesarios",
         "c) Control de versiones",
         "d) Gestión de la disponibilidad"
       ],
@@ -880,7 +880,7 @@
       "opciones": [
         "a) Principio de mínima intervención.",
         "b) Principio de cambio controlado.",
-        "c) Principio de ampliación justificada (scope creep control).",
+        "c) Ampliación justificada del alcance.",
         "d) Principio de reversión automática."
       ],
       "respuestaCorrecta": 2,
@@ -919,7 +919,7 @@
       "opciones": [
         "a) La razón del cambio",
         "b) El impacto en los usuarios",
-        "c) El nombre completo del técnico que realizará el cambio",
+        "c) El nombre del técnico",
         "d) La programación del cambio"
       ],
       "respuestaCorrecta": 2,
@@ -932,7 +932,7 @@
       "opciones": [
         "a) Principio de reversión automática.",
         "b) Principio de dependencia crítica.",
-        "c) Principio de ampliación justificada (scope creep control).",
+        "c) Ampliación justificada del alcance.",
         "d) Principio de mínima intervención."
       ],
       "respuestaCorrecta": 2,
@@ -957,7 +957,7 @@
       "enunciado": "¿Qué concepto del temario se aplica cuando una organización identifica que una de sus aplicaciones críticas ya no recibe soporte del desarrollador y depende de conocimientos especializados internos?",
       "opciones": [
         "a) Dependencias entre sistemas.",
-        "b) Aplicaciones legado (legacy applications).",
+        "b) Aplicaciones legado.",
         "c) Control de versiones.",
         "d) Gestión de la disponibilidad."
       ],
@@ -971,7 +971,7 @@
       "opciones": [
         "a) La regla de las 80/20, que prioriza cambios pequeños y frecuentes sobre grandes modificaciones.",
         "b) El principio de 'prueba de concepto' (PoC), que permite implementar cambios en entornos controlados antes de su aprobación formal.",
-        "c) El principio de 'alcance ampliado emergente' (emergent scope), que justifica modificaciones no planificadas pero necesarias para completar un cambio de forma segura.",
+        "c) El de 'alcance ampliado emergente', que justifica cambios no planificados pero necesarios para terminar de forma segura.",
         "d) La estrategia de 'reversión automática', que permite deshacer cambios fallidos sin intervención manual."
       ],
       "respuestaCorrecta": 2,
@@ -984,7 +984,7 @@
       "opciones": [
         "a) Principio de reversión (Backout): Permite deshacer el cambio si no funciona correctamente, justificando modificaciones no planificadas.",
         "b) Principio de cambio mínimo (Least Privilege): Limita las modificaciones al mínimo necesario para completar el cambio principal.",
-        "c) Principio de dependencia implícita: Las actualizaciones previas son necesarias para completar el cambio principal de forma segura y no generan nuevos riesgos, por lo que pueden realizarse sin aprobación adicional.",
+        "c) Dependencia implícita: las actualizaciones previas son necesarias para completar el cambio y no generan nuevos riesgos.",
         "d) Principio de ventana de mantenimiento: Las actualizaciones deben realizarse dentro de una ventana de mantenimiento programada para minimizar el impacto."
       ],
       "respuestaCorrecta": 2,
@@ -1009,7 +1009,7 @@
       "enunciado": "En el contexto de gestión del cambio, ¿qué principio permite a un técnico realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo de forma segura, sin necesidad de aprobación adicional del Comité de Control de Cambios (CCC)?",
       "opciones": [
         "a) Principio de reversión inmediata.",
-        "b) Principio de cambio mínimo necesario (minimal change).",
+        "b) Cambio mínimo necesario.",
         "c) Principio de ventana de mantenimiento.",
         "d) Principio de documentación obligatoria."
       ],
@@ -1061,7 +1061,7 @@
       "enunciado": "Según el temario, ¿qué principio de gestión del cambio permite a un técnico realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo de forma segura y dentro del plazo establecido, sin necesidad de aprobación adicional del Comité de Control de Cambios (CCC)?",
       "opciones": [
         "a) Principio de reversión inmediata",
-        "b) Principio de cambio mínimo necesario (Mínimo Cambio Seguro)",
+        "b) Cambio mínimo necesario",
         "c) Principio de ventana de mantenimiento",
         "d) Principio de documentación obligatoria"
       ],
@@ -1087,7 +1087,7 @@
       "enunciado": "Según el temario, ¿qué elemento del formulario formal de solicitud de cambio es OBLIGATORIO incluir para que el Comité de Control de Cambios (CCC) pueda evaluar adecuadamente el impacto en los usuarios?",
       "opciones": [
         "a) La lista de aplicaciones afectadas.",
-        "b) La evaluación de cómo afectará el cambio a los usuarios.",
+        "b) La evaluación de cómo afectará a los usuarios.",
         "c) El horario exacto en que se realizará el cambio.",
         "d) El color del equipo que realizará el cambio."
       ],
@@ -1102,7 +1102,7 @@
         "a) El principio de 'alcance mínimo' (Minimal Scope), que limita el cambio a solo lo esencial para reducir riesgos y evitar modificaciones innecesarias.",
         "b) El principio de 'cambio emergente' (Emergency Change), que permite realizar modificaciones no planificadas para evitar daños mayores, siempre que se comunique posteriormente al CCC.",
         "c) El principio de 'cambio secundario' (Secondary Change), que autoriza ajustes menores no incluidos originalmente en el alcance, siempre que sean necesarios para completar el cambio principal de forma segura.",
-        "d) El principio de 'cambio en cascada' (Cascading Change), que justifica realizar modificaciones en sistemas interdependientes sin aprobación adicional, siempre que sean necesarias para completar el cambio principal y no introduzcan nuevos riesgos."
+        "d) El de 'cambio en cascada', que justifica modificar sistemas interdependientes si es necesario para completar el cambio y no hay nuevos riesgos."
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El principio de 'cambio en cascada' (Cascading Change) justifica realizar actualizaciones en sistemas interdependientes sin aprobación adicional, siempre que sean necesarias para completar el cambio principal de forma segura y no generen nuevos riesgos, como actualizar el sistema operativo antes de implementar certificados SSL.",
@@ -1126,7 +1126,7 @@
       "enunciado": "Según el temario, ¿qué elemento del formulario formal de solicitud de cambio es OBLIGATORIO incluir para que el Comité de Control de Cambios (CCC) pueda evaluar adecuadamente el impacto en la compatibilidad con versiones previas de software?",
       "opciones": [
         "a) La lista detallada de usuarios afectados por el cambio",
-        "b) La descripción de las versiones actuales y anteriores del software involucrado",
+        "b) La descripción de las versiones actuales y anteriores del software",
         "c) El horario exacto en el que se realizará el cambio",
         "d) Los nombres de los técnicos responsables de implementar el cambio"
       ],
@@ -1152,7 +1152,7 @@
       "enunciado": "Según el temario, ¿qué principio de la gestión del cambio permite a un técnico realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo de manera segura y sin generar nuevos riesgos, sin necesidad de aprobación adicional del Comité de Control de Cambios (CCC)?",
       "opciones": [
         "a) Principio de mínima autoridad",
-        "b) Principio de cambio emergente (emergent change)",
+        "b) Cambio emergente",
         "c) Principio de reversión inmediata",
         "d) Principio de documentación obligatoria"
       ],
@@ -1165,7 +1165,7 @@
       "enunciado": "Una organización está migrando su infraestructura de servidores físicos a un entorno virtualizado en la nube. Durante la fase de pruebas en el entorno de sandbox, el equipo de TI descubre que la actualización del hipervisor requiere primero actualizar el firmware de las tarjetas de red en los servidores físicos. ¿Qué principio del temario permite al equipo técnico realizar estas actualizaciones previas sin aprobación adicional del Comité de Control de Cambios?",
       "opciones": [
         "a) Stakeholders",
-        "b) Extensión del alcance por necesidad técnica",
+        "b) Extensión por necesidad técnica",
         "c) Control de versiones",
         "d) Documentación de aplicaciones legacy"
       ],
@@ -1190,13 +1190,13 @@
     {
       "enunciado": "Comparación: Según el temario, ¿qué diferencia existe entre un 'entorno de pruebas (sandbox)' y un 'sistema de producción' en el contexto de gestión del cambio?",
       "opciones": [
-        "a) El sandbox permite realizar cambios sin afectar sistemas críticos, mientras que el sistema de producción es el entorno real en uso",
+        "a) El sandbox está aislado; producción es el entorno real",
         "b) El sandbox es más lento que el sistema de producción",
         "c) El sandbox no requiere documentación de cambios",
         "d) El sandbox solo se usa para aplicaciones legacy"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "El temario define el sandbox como un entorno seguro para pruebas sin impacto en producción.",
+      "explicacion": "El temario define el sandbox como un entorno seguro para pruebas sin impacto en producción. Respuesta completa: El sandbox permite realizar cambios sin afectar sistemas críticos, mientras que el sistema de producción es el entorno real en uso.",
       "id": "p3-70",
       "dificultad": "normal"
     },
@@ -1204,7 +1204,7 @@
       "enunciado": "Escenario aplicado: Un técnico debe actualizar los controladores de impresoras durante una ventana de mantenimiento de 2 horas. Durante la implementación, descubre que debe modificar un archivo de configuración en todos los sistemas para que los nuevos controladores funcionen correctamente. Según el temario, ¿qué principio permite al técnico realizar esta modificación sin aprobación adicional del Comité de Control de Cambios?",
       "opciones": [
         "a) Stakeholders",
-        "b) Extensión del alcance por necesidad técnica",
+        "b) Extensión por necesidad técnica",
         "c) Control de versiones",
         "d) Documentación de aplicaciones legacy"
       ],
@@ -1218,7 +1218,7 @@
       "opciones": [
         "a) La fecha y hora del cambio",
         "b) Los sistemas afectados",
-        "c) El color de la interfaz de usuario del sistema",
+        "c) El color de la interfaz",
         "d) El impacto en los usuarios"
       ],
       "respuestaCorrecta": 2,
@@ -1243,7 +1243,7 @@
       "enunciado": "Dificultad alta: Una organización está implementando un nuevo sistema de autenticación multifactor (MFA) para sus empleados. Durante las pruebas en el entorno de sandbox, el equipo técnico descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, los cuales dependen de una actualización previa del sistema operativo de dichos servidores. El Comité de Control de Cambios (CCC) rechaza la solicitud de actualizar el sistema operativo argumentando que no forma parte del alcance original. Sin embargo, el equipo técnico considera que estas actualizaciones previas son necesarias para completar el cambio principal de forma segura. Según el temario, ¿qué principio permite al equipo técnico realizar estas actualizaciones previas sin necesidad de aprobación adicional del CCC?",
       "opciones": [
         "a) Stakeholders",
-        "b) Extensión del alcance por necesidad técnica y seguridad",
+        "b) Extensión por necesidad técnica",
         "c) Control de versiones",
         "d) Documentación de aplicaciones legacy"
       ],
@@ -1256,7 +1256,7 @@
       "enunciado": "Según el temario, ¿qué principio de la gestión del cambio permite a un técnico realizar una modificación no planificada inicialmente en el alcance de un cambio, pero necesaria para completarlo de forma segura y sin generar nuevos riesgos, sin necesidad de aprobación adicional del Comité de Control de Cambios (CCC)?",
       "opciones": [
         "a) Principio de necesidad operativa",
-        "b) Principio de cambio mínimo (Minimal Change)",
+        "b) Cambio mínimo",
         "c) Principio de autorización implícita",
         "d) Principio de reversión automática"
       ],
@@ -1309,7 +1309,7 @@
       "opciones": [
         "a) La razón del cambio (motivación)",
         "b) El impacto en los usuarios",
-        "c) El color de la interfaz de usuario de la aplicación afectada",
+        "c) El color de la interfaz de la aplicación",
         "d) El alcance del cambio (sistemas afectados)"
       ],
       "respuestaCorrecta": 2,
@@ -1360,7 +1360,7 @@
       "enunciado": "Una organización está actualizando su sistema de gestión de tickets (ITSM) para incorporar un nuevo módulo de autenticación multifactor (MFA). Durante las pruebas en el entorno de sandbox, el equipo técnico descubre que el cambio requiere actualizar primero los certificados SSL de los servidores de autenticación, los cuales dependen de una actualización previa del sistema operativo de dichos servidores. El Comité de Control de Cambios (CCC) rechaza la solicitud de actualizar el sistema operativo argumentando que no forma parte del alcance original del cambio principal. Sin embargo, el equipo técnico considera que estas actualizaciones previas son necesarias para completar el cambio principal de manera segura y no generar nuevos riesgos. ¿Qué principio del temario permite al equipo técnico realizar estas actualizaciones previas sin necesidad de aprobación adicional del CCC, siempre que estas modificaciones sean necesarias para completar el cambio principal de forma segura y no generen nuevos riesgos, pero sí puedan afectar a otros sistemas interdependientes como bases de datos críticas?",
       "opciones": [
         "a) Principio de 'Cambios mínimos necesarios': Solo se permiten modificaciones directamente relacionadas con el objetivo principal del cambio.",
-        "b) Principio de 'Autoridad delegada': El técnico tiene autoridad para realizar cambios no planificados que sean técnicamente necesarios para completar el cambio principal, siempre que no introduzcan nuevos riesgos y estén alineados con el objetivo.",
+        "b) 'Autoridad delegada': el técnico puede hacer cambios no planificados si son necesarios para completar el principal y no añaden riesgos.",
         "c) Principio de 'Evaluación de riesgos en cascada': El CCC debe reevaluar todos los sistemas interdependientes antes de aprobar cualquier cambio.",
         "d) Principio de 'Documentación obligatoria': Cualquier cambio no planificado debe documentarse después de su implementación para futuras auditorías."
       ],
@@ -1373,7 +1373,7 @@
       "enunciado": "Una empresa está migrando su infraestructura de servidores físicos a un entorno virtualizado en la nube híbrida. Durante la fase de pruebas en el entorno de sandbox, el equipo de TI descubre que la actualización del hipervisor requiere primero actualizar el firmware de las tarjetas de red en los servidores físicos. Sin embargo, al revisar la documentación técnica, se observa que estas tarjetas de red dependen de una actualización previa del firmware del sistema de almacenamiento conectado (SAN). El Comité de Control de Cambios (CCC) rechaza la solicitud de actualizar el firmware del SAN argumentando que no forma parte del alcance original del cambio principal. Según el temario, ¿qué principio de gestión del cambio permite al equipo técnico realizar esta actualización previa del firmware del SAN sin necesidad de aprobación adicional del CCC, siempre que sea necesaria para completar el cambio principal de forma segura y no genere nuevos riesgos?",
       "opciones": [
         "a) Principio de reversión documentada: Las actualizaciones previas son obligatorias para garantizar que los procedimientos de reversión funcionen correctamente.",
-        "b) Principio de enfoque en el objetivo principal: Las modificaciones necesarias para completar el cambio principal de manera segura y eficiente están permitidas sin aprobación adicional, siempre que no introduzcan nuevos riesgos.",
+        "b) Enfoque en el objetivo principal: se permiten los cambios necesarios para completarlo de forma segura si no introducen riesgos.",
         "c) Principio de comunicación a stakeholders: Las actualizaciones previas deben notificarse a todos los stakeholders antes de realizarse, independientemente de su alcance.",
         "d) Principio de ventana de mantenimiento: Las actualizaciones previas deben realizarse únicamente durante las ventanas de mantenimiento programadas."
       ],

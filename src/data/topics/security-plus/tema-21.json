@@ -257,7 +257,7 @@
         "SAML",
         "LDAP",
         "OAuth",
-        "Federación de identidades"
+        "Federación"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La federación de identidades permite autenticarse con proveedores externos sin mantener una base de datos local, como se explica en el temario.",
@@ -268,7 +268,7 @@
       "enunciado": "Un usuario intenta acceder a un recurso crítico desde una ubicación geográfica inusual. El sistema deniega el acceso aunque las credenciales sean correctas. ¿Qué principio de seguridad está aplicando el sistema?",
       "opciones": [
         "Principio de menor privilegio",
-        "Principio de defensa en profundidad",
+        "Defensa en profundidad",
         "Principio de confidencialidad",
         "Principio de integridad"
       ],
@@ -450,7 +450,7 @@
       "enunciado": "¿Cuál de los siguientes NO es un factor de autenticación válido en el contexto de MFA según el temario?",
       "opciones": [
         "a) Huella dactilar",
-        "b) Dirección MAC del dispositivo",
+        "b) La dirección MAC",
         "c) Tarjeta inteligente",
         "d) Reconocimiento facial"
       ],
@@ -476,7 +476,7 @@
       "enunciado": "Según el temario de IAM, ¿qué elemento NO forma parte de los atributos típicos que se gestionan durante el ciclo de vida de una cuenta de usuario?",
       "opciones": [
         "a) Nombre completo del usuario",
-        "b) Dirección IP del dispositivo desde el que se accede",
+        "b) La IP del dispositivo desde el que se accede",
         "c) Departamento o área funcional del usuario",
         "d) Correo electrónico corporativo"
       ],
@@ -711,7 +711,7 @@
       "opciones": [
         "Proporcionar una contraseña conocida",
         "Validación mediante documentos oficiales",
-        "Uso de un certificado digital emitido por una PKI",
+        "Un certificado digital emitido por una PKI",
         "Reunión en persona con el usuario"
       ],
       "respuestaCorrecta": 2,
@@ -751,7 +751,7 @@
         "a) Algo que sabes (contraseña)",
         "b) Algo que tienes (token de hardware)",
         "c) Algo que eres (biometría)",
-        "d) Algo que posees (documento de identidad físico)"
+        "d) Un documento de identidad físico"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario clasifica los factores de MFA en 'algo que sabes', 'algo que tienes', 'algo que eres' y 'dónde estás', sin incluir 'documento de identidad físico' como factor.",
@@ -881,7 +881,7 @@
         "a) Algo que sabes (ej: contraseña)",
         "b) Algo que tienes (ej: token de hardware)",
         "c) Algo que eres (ej: huella dactilar)",
-        "d) Algo que recuerdas (ej: pregunta de seguridad)"
+        "d) Una pregunta de seguridad"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario clasifica los factores en 'algo que sabes', 'algo que tienes', 'algo que eres' y 'dónde estás', pero no menciona 'algo que recuerdas' como categoría independiente.",
@@ -1008,7 +1008,7 @@
     {
       "enunciado": "En el contexto de los modelos de control de acceso, ¿cuál de las siguientes afirmaciones describe mejor la diferencia entre RBAC y ABAC?",
       "opciones": [
-        "a) RBAC se basa en roles predefinidos, mientras que ABAC evalúa múltiples atributos dinámicos para determinar el acceso",
+        "a) RBAC se basa en roles predefinidos; ABAC evalúa varios atributos dinámicos",
         "b) RBAC requiere autenticación multifactor, mientras que ABAC no",
         "c) RBAC es más seguro que ABAC en todos los escenarios",
         "d) ABAC solo se aplica a sistemas locales, mientras que RBAC funciona en entornos distribuidos"
@@ -1024,7 +1024,7 @@
         "a) Contraseña",
         "b) Tarjeta inteligente",
         "c) Huella dactilar",
-        "d) Número de teléfono registrado"
+        "d) El número de teléfono"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El número de teléfono registrado no está incluido en las categorías de factores de autenticación MFA definidas por el temario, que solo menciona: algo que sabes, algo que tienes, algo que eres y dónde estás.",
@@ -1166,7 +1166,7 @@
       "opciones": [
         "a) Nombre del usuario",
         "b) Permisos de grupo",
-        "c) Dirección IP del dispositivo utilizado",
+        "c) La IP del dispositivo utilizado",
         "d) Registro de actividades de acceso"
       ],
       "respuestaCorrecta": 2,
@@ -1179,7 +1179,7 @@
       "opciones": [
         "a) Nombre del usuario",
         "b) Permisos de grupo",
-        "c) Dirección MAC del dispositivo del usuario",
+        "c) La MAC del dispositivo del usuario",
         "d) Registro de actividades de acceso"
       ],
       "respuestaCorrecta": 2,
@@ -1232,7 +1232,7 @@
         "a) Algo que sabes (ej: contraseña)",
         "b) Algo que tienes (ej: token de hardware)",
         "c) Algo que eres (ej: biometría)",
-        "d) Algo que posees (ej: certificado digital firmado por una CA)"
+        "d) Un certificado digital firmado por una CA"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario clasifica los factores de MFA en 'algo que sabes', 'algo que tienes', 'algo que eres' y 'dónde estás', pero no incluye 'algo que posees' como categoría específica.",
@@ -1323,7 +1323,7 @@
         "a) Algo que sabes (ej: contraseña)",
         "b) Algo que tienes (ej: token de hardware)",
         "c) Algo que eres (ej: reconocimiento facial)",
-        "d) Algo que posees (ej: documento de identificación físico)"
+        "d) Un documento de identificación físico"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario menciona como factores de autenticación en MFA: algo que sabes, algo que tienes, algo que eres y dónde estás. 'Algo que posees' como documento físico no se incluye explícitamente como factor de autenticación.",
@@ -1348,7 +1348,7 @@
       "opciones": [
         "a) Proporcionar una contraseña",
         "b) Validar un pasaporte",
-        "c) Realizar una llamada telefónica al solicitante",
+        "c) Llamar por teléfono al solicitante",
         "d) Recopilar datos históricos del usuario"
       ],
       "respuestaCorrecta": 2,

@@ -115,7 +115,7 @@
       "enunciado": "¿Qué servicio de AWS facilita compartir recursos existentes (como una subred o regla de Transit Gateway) entre cuentas de la organización *sin duplicarlos*?",
       "opciones": [
         "a) AWS Organizations SCPs",
-        "b) AWS Resource Access Manager (RAM)",
+        "b) Resource Access Manager",
         "c) AWS Control Tower",
         "d) AWS Config"
       ],
@@ -139,7 +139,7 @@
       "enunciado": "Si las etiquetas (tags) en los recursos de AWS no son consistentes, ¿qué tipo de controles de gobernanza podrían fallar al aplicarse a escala?",
       "opciones": [
         "a) AWS Config Rules",
-        "b) Service Control Policies (SCPs), Resource Control Policies (RCPs) y políticas de ABAC",
+        "b) SCP, RCP y políticas de ABAC",
         "c) AWS Trusted Advisor recomendaciones",
         "d) AWS CloudTrail logs"
       ],
@@ -151,7 +151,7 @@
       "enunciado": "¿Qué combinación de servicios de AWS garantiza que una configuración base de seguridad (ej: VPC) se aplique automáticamente en todas las cuentas nuevas de una organización, incluso si son creadas después del despliegue inicial?",
       "opciones": [
         "a) AWS Organizations + AWS Config",
-        "b) AWS Control Tower + CloudFormation StackSets",
+        "b) Control Tower y StackSets",
         "c) AWS Service Catalog + RAM",
         "d) AWS Firewall Manager + SCPs"
       ],
@@ -164,7 +164,7 @@
       "opciones": [
         "a) AWS Config con reglas personalizadas",
         "b) AWS Firewall Manager",
-        "c) AWS Control Tower con StackSets de CloudFormation",
+        "c) AWS Control Tower con StackSets",
         "d) AWS Trusted Advisor"
       ],
       "respuestaCorrecta": 2,
@@ -187,7 +187,7 @@
       "enunciado": "¿Qué servicio de AWS permite **validar automáticamente una plantilla de CloudFormation** antes de su despliegue, detectando tanto errores de sintaxis como **violaciones de políticas de seguridad definidas como código** (ej: 'prohibido crear buckets S3 sin cifrado')?",
       "opciones": [
         "a) cfn-lint",
-        "b) AWS CloudFormation Guard",
+        "b) CloudFormation Guard",
         "c) AWS Trusted Advisor",
         "d) AWS Config Rules"
       ],
@@ -270,7 +270,7 @@
       "id": "p15-18",
       "enunciado": "Si una organización AWS quiere **garantizar que todos los recursos EC2 desplegados en cuentas de producción** (identificadas mediante la etiqueta `Entorno=Producción`) cumplan con un **mínimo de 4 vCPUs y 8 GiB de memoria**, pero no afectar a cuentas de desarrollo, ¿qué mecanismo de gobernanza debe usarse para aplicar esta restricción de forma automática y consistente?",
       "opciones": [
-        "a) AWS Service Control Policies (SCPs) con condiciones basadas en etiquetas",
+        "a) SCP con condiciones basadas en etiquetas",
         "b) AWS IAM con políticas de permisos condicionales",
         "c) AWS Config con reglas de cumplimiento",
         "d) AWS Trusted Advisor con alertas personalizadas"

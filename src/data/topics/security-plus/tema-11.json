@@ -137,7 +137,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe correctamente la diferencia entre una allow list y una deny list en el contexto de aplicaciones?",
       "opciones": [
-        "Una allow list permite ejecutar aplicaciones aprobadas, mientras que una deny list bloquea aplicaciones específicas consideradas maliciosas",
+        "La allow list solo permite aplicaciones aprobadas; la deny list bloquea las consideradas maliciosas",
         "Una allow list bloquea aplicaciones no autorizadas, y una deny list permite solo las aplicaciones en una lista blanca",
         "Ambas listas funcionan igual, pero una allow list usa hashes criptográficos y una deny list usa firmas digitales",
         "Una allow list se aplica a usuarios, y una deny list se aplica a dispositivos de red"
@@ -202,7 +202,7 @@
     {
       "enunciado": "Un administrador configura un servidor web para que solo acepte conexiones desde rangos de IP específicos de las oficinas de la empresa. Además, habilita HTTPS con certificados válidos y elimina aplicaciones no utilizadas. ¿Qué principios de seguridad está aplicando principalmente?",
       "opciones": [
-        "Principio de menor privilegio, hardening y segmentación estratégica",
+        "Menor privilegio, hardening y segmentación estratégica",
         "Mitigación de incidentes, cifrado y postura de evaluación",
         "Segmentación lógica, ACLs y desincorporación segura",
         "EDR, HIPS y gestión de puertos abiertos"
@@ -215,7 +215,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia entre la segmentación física y la segmentación lógica en redes?",
       "opciones": [
-        "La segmentación física separa redes mediante hardware dedicado, mientras que la segmentación lógica lo hace mediante configuraciones de software como VLANs.",
+        "La física separa redes con hardware dedicado; la lógica, mediante configuraciones de software como VLANs.",
         "La segmentación física es más costosa y compleja de implementar que la segmentación lógica, que solo requiere cambios en switches.",
         "La segmentación física solo se aplica en entornos cloud, mientras que la segmentación lógica es exclusiva de redes locales.",
         "La segmentación física y lógica son lo mismo, pero se aplican en diferentes capas del modelo OSI."
@@ -228,7 +228,7 @@
     {
       "enunciado": "Un administrador configura un firewall basado en host para bloquear cualquier proceso que intente acceder a Internet sin autorización previa. ¿Qué técnica de hardening está aplicando principalmente?",
       "opciones": [
-        "Control de aplicaciones mediante allow lists",
+        "Allow list de aplicaciones",
         "Segmentación de red por rangos de IP",
         "Cifrado de disco completo (FDE)",
         "Monitorización con SIEM"
@@ -293,7 +293,7 @@
     {
       "enunciado": "Un equipo de TI implementa una política donde solo se permiten ejecutar aplicaciones firmadas digitalmente por el fabricante del sistema operativo. ¿Qué técnica de hardening se está aplicando?",
       "opciones": [
-        "Control de aplicaciones mediante firma digital",
+        "Control por firma digital",
         "Segmentación de red por rangos de IP",
         "Cifrado de datos en reposo",
         "Monitorización con HIPS"
@@ -332,7 +332,7 @@
     {
       "enunciado": "Un administrador configura un endpoint para que solo permita ejecutar aplicaciones almacenadas en una carpeta específica del sistema (ej. C:\\Aplicaciones_Autorizadas\\). ¿Qué técnica de hardening se está aplicando?",
       "opciones": [
-        "Control de aplicaciones por ubicación del archivo",
+        "Control por ubicación del archivo",
         "Segmentación de red por VLANs",
         "Cifrado de disco completo (FDE)",
         "Aplicación de parches de seguridad"
@@ -424,7 +424,7 @@
       "enunciado": "¿Qué técnica de hardening se aplica cuando se configura un firewall basado en host para bloquear todo el tráfico saliente no autorizado, incluso si proviene de procesos aparentemente legítimos pero que intentan comunicarse con servidores externos sospechosos?",
       "opciones": [
         "Aplicar una política de allow list basada en la firma digital de aplicaciones autorizadas",
-        "Configurar el firewall para bloquear tráfico saliente a IPs conocidas como maliciosas o en listas negras (deny list)",
+        "Bloquear el tráfico saliente a IPs conocidas como maliciosas (deny list)",
         "Deshabilitar todos los puertos excepto el 80 (HTTP) y 443 (HTTPS) en el firewall basado en host",
         "Implementar cifrado de disco completo (FDE) para proteger los datos en caso de compromiso"
       ],
@@ -489,7 +489,7 @@
       "enunciado": "Según el temario, ¿qué técnica de hardening se aplica al configurar un firewall basado en host para bloquear procesos que intentan acceder a Internet mediante protocolos como SMB (puerto 445) o RDP (puerto 3389) sin autorización expresa?",
       "opciones": [
         "a) Segmentación física de la red",
-        "b) Aplicación de listas de control de acceso (ACLs) en el firewall basado en host",
+        "b) Listas de control de acceso (ACLs) en el firewall de host",
         "c) Cifrado de disco completo (FDE) en el endpoint",
         "d) Uso de listas de denegación (deny lists) para aplicaciones"
       ],
@@ -528,7 +528,7 @@
       "enunciado": "¿Qué principio de seguridad se aplica cuando un administrador configura un sistema operativo para permitir solo la ejecución de aplicaciones firmadas digitalmente por fuentes confiables como Microsoft o Adobe?",
       "opciones": [
         "a) Menor privilegio",
-        "b) Allow list de aplicaciones",
+        "b) Allow list",
         "c) Segmentación lógica",
         "d) Evaluación de postura"
       ],
@@ -541,7 +541,7 @@
       "enunciado": "Según el temario, ¿qué técnica de hardening se aplica cuando se configura un firewall basado en host para bloquear procesos que intentan acceder a Internet mediante protocolos como SMB (puerto 445) o NFS (puerto 2049) sin autorización expresa?",
       "opciones": [
         "a) Filtrado de tráfico por dirección IP",
-        "b) Bloqueo de protocolos específicos por puerto",
+        "b) Bloqueo de protocolos por puerto",
         "c) Segmentación física de la red",
         "d) Aplicación de parches de seguridad"
       ],
@@ -553,7 +553,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia entre segmentación física y segmentación lógica en redes según el temario?",
       "opciones": [
-        "a) La segmentación física separa dispositivos físicamente, mientras que la lógica lo hace mediante tecnologías como VLANs",
+        "a) La física separa los dispositivos; la lógica usa tecnologías como VLANs",
         "b) La segmentación física usa firewalls, mientras que la lógica usa ACLs",
         "c) La segmentación física solo se aplica en entornos cloud, mientras que la lógica es para redes locales",
         "d) La segmentación física bloquea tráfico, mientras que la lógica lo permite"
@@ -567,7 +567,7 @@
       "enunciado": "Un equipo de TI implementa una política donde solo se permiten ejecutar aplicaciones firmadas digitalmente por el fabricante del sistema operativo. Sin embargo, un atacante logra comprometer un endpoint mediante un exploit en una aplicación legítima firmada por un tercero de confianza. ¿Qué técnica de hardening adicional, mencionada en el temario, habría mitigado este riesgo de manera más efectiva?",
       "opciones": [
         "a) Aplicar parches de emergencia",
-        "b) Usar una allow list basada en hash de aplicaciones",
+        "b) Una allow list basada en hash",
         "c) Implementar un firewall basado en host",
         "d) Cifrar el disco completo"
       ],
@@ -633,7 +633,7 @@
       "opciones": [
         "a) Configurar una allow list basada en firmas digitales de aplicaciones permitidas",
         "b) Cerrar todos los puertos excepto aquellos necesarios para el funcionamiento del sistema operativo",
-        "c) Bloquear tráfico ICMP (ping) en el firewall basado en host para evitar escaneos de red y técnicas de reconocimiento",
+        "c) Bloquear el tráfico ICMP en el firewall de host para evitar escaneos de red",
         "d) Implementar cifrado de disco completo (FDE) para proteger los datos en caso de compromiso"
       ],
       "respuestaCorrecta": 2,
@@ -659,7 +659,7 @@
       "opciones": [
         "a) Bloquear todo el tráfico saliente excepto el tráfico DNS (puerto 53) y HTTPS (puerto 443).",
         "b) Permitir solo el tráfico saliente hacia puertos específicos como 80 (HTTP) y 443 (HTTPS) mientras se bloquean otros protocolos no esenciales.",
-        "c) Configurar el firewall para bloquear procesos que intenten acceder a Internet mediante protocolos como Telnet (puerto 23) sin autorización, incluso si el tráfico está cifrado.",
+        "c) Bloquear en el firewall los procesos que intenten salir a Internet por Telnet (puerto 23) sin autorización.",
         "d) Aplicar una allow list que solo permita ejecutar aplicaciones firmadas digitalmente por fuentes confiables como Microsoft o Adobe."
       ],
       "respuestaCorrecta": 2,
@@ -683,7 +683,7 @@
     {
       "enunciado": "Según el temario, ¿qué técnica de hardening se aplica al configurar un firewall basado en host para bloquear procesos que intentan acceder a Internet mediante el protocolo ICMP (ping) sin autorización expresa?",
       "opciones": [
-        "a) Bloquear el tráfico ICMP en el firewall basado en host para prevenir escaneos de red y ataques de reconocimiento.",
+        "a) Bloquear el tráfico ICMP en el firewall de host para evitar escaneos de red.",
         "b) Permitir todo el tráfico ICMP para garantizar la conectividad básica de la red.",
         "c) Configurar el firewall para bloquear solo el tráfico ICMP de entrada, pero permitir el de salida.",
         "d) Deshabilitar completamente el protocolo ICMP en el sistema operativo del endpoint."
@@ -698,7 +698,7 @@
       "opciones": [
         "a) Segmentación lógica mediante VLANs",
         "b) Aplicación del principio de menor privilegio",
-        "c) Gestión de puertos abiertos y restricción de tráfico",
+        "c) Gestión de puertos y restricción de tráfico",
         "d) Evaluación de postura (posture assessment)"
       ],
       "respuestaCorrecta": 2,
@@ -737,7 +737,7 @@
       "opciones": [
         "Aplicación de la política de menor privilegio en cuentas de usuario",
         "Configuración de una allow list de aplicaciones firmadas digitalmente",
-        "Bloqueo de tráfico no autorizado en puertos específicos mediante firewall basado en host",
+        "Bloqueo de puertos específicos mediante el firewall de host",
         "Implementación de cifrado de disco completo (FDE)"
       ],
       "respuestaCorrecta": 2,
@@ -906,7 +906,7 @@
       "opciones": [
         "a) Aplicación de least privilege en cuentas de usuario",
         "b) Implementación de una política de allow list para aplicaciones",
-        "c) Configuración de un firewall basado en host con reglas de bloqueo predeterminado (deny by default)",
+        "c) Firewall de host con bloqueo predeterminado (deny by default)",
         "d) Habilitación de cifrado de disco completo (FDE) en el endpoint"
       ],
       "respuestaCorrecta": 2,
@@ -956,7 +956,7 @@
     {
       "enunciado": "¿Qué diferencia clave existe entre la segmentación física y la segmentación lógica según el temario?",
       "opciones": [
-        "a) La segmentación física requiere hardware dedicado, mientras que la lógica se implementa mediante software como VLANs",
+        "a) La física requiere hardware dedicado; la lógica usa software, como VLANs",
         "b) La segmentación física es más costosa pero menos segura que la lógica",
         "c) La segmentación lógica solo se aplica en entornos cloud",
         "d) La segmentación física no permite aislar tráfico entre departamentos"
@@ -983,7 +983,7 @@
       "enunciado": "Una empresa implementa firewalls basados en host en sus endpoints con una política que bloquea todo el tráfico saliente excepto hacia puertos específicos como 53 (DNS) y 443 (HTTPS). Sin embargo, un atacante logra comprometer un endpoint mediante un exploit en una aplicación legítima firmada por un proveedor externo de confianza, que intenta comunicarse con un servidor de comando y control (C2) en el puerto 443 (HTTPS). ¿Qué técnica de hardening adicional, mencionada en el temario, habría mitigado este riesgo de manera más efectiva y por qué?",
       "opciones": [
         "a) Segmentación física",
-        "b) Allow list de aplicaciones basada en firmas digitales y hash de archivos",
+        "b) Allow list basada en firmas digitales y hash",
         "c) Cifrado de disco completo",
         "d) Evaluación de postura (posture assessment)"
       ],
@@ -997,7 +997,7 @@
       "opciones": [
         "a) Segmentación física",
         "b) Segmentación lógica mediante VLANs",
-        "c) Gestión de puertos abiertos y control de tráfico",
+        "c) Gestión de puertos y tráfico",
         "d) Aplicación de parches de seguridad"
       ],
       "respuestaCorrecta": 2,
@@ -1010,7 +1010,7 @@
       "opciones": [
         "a) Segmentación física de la red",
         "b) Implementación de una allow list de aplicaciones",
-        "c) Cierre de puertos no esenciales y deshabilitación de servicios innecesarios",
+        "c) Cierre de puertos y servicios innecesarios",
         "d) Uso de un sistema de detección de intrusos (IDS)"
       ],
       "respuestaCorrecta": 2,
@@ -1023,7 +1023,7 @@
       "opciones": [
         "a) Segmentación lógica mediante VLANs",
         "b) Aplicación de parches de seguridad (patching)",
-        "c) Configuración de un firewall basado en host con reglas estrictas y deshabilitación de servicios innecesarios",
+        "c) Firewall de host con reglas estrictas y cierre de servicios innecesarios",
         "d) Implementación de un sistema de prevención de intrusiones basado en host (HIPS)"
       ],
       "respuestaCorrecta": 2,
@@ -1048,7 +1048,7 @@
       "enunciado": "Según el temario de CompTIA Security+, ¿qué técnica de hardening se aplica cuando se configura un firewall basado en host para bloquear todo el tráfico entrante y saliente excepto el tráfico hacia puertos específicos como 25 (SMTP) y 465 (SMTPS), y se deshabilitan servicios no utilizados como FTP o Telnet?",
       "opciones": [
         "a) Segmentación física de la red",
-        "b) Hardening mediante firewall basado en host con reglas estrictas de puertos y servicios",
+        "b) Firewall de host con reglas estrictas de puertos y servicios",
         "c) Aplicación de parches de seguridad en el sistema operativo",
         "d) Uso de cifrado de disco completo (FDE)"
       ],
@@ -1087,7 +1087,7 @@
       "enunciado": "Un administrador configura un sistema operativo para deshabilitar servicios en desuso como NetBIOS o Telnet en un servidor crítico. ¿Qué técnica de hardening está aplicando?",
       "opciones": [
         "a) Segmentación física",
-        "b) Configuración segura de dispositivos",
+        "b) Configuración segura",
         "c) Aplicación de parches",
         "d) Cifrado de disco"
       ],
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "Una empresa ha implementado firewalls basados en host con una política de allow list que solo permite ejecutar aplicaciones firmadas digitalmente por Microsoft y Adobe. Durante una auditoría de seguridad, se detecta que un atacante logró comprometer un endpoint mediante un exploit en una aplicación legítima firmada por un proveedor externo de confianza (ej. un software de gestión de proyectos), que intenta comunicarse con un servidor de comando y control (C2) en el puerto 443 (HTTPS). Según el temario de CompTIA Security+, ¿qué técnica de hardening adicional, NO mencionada en la política actual pero incluida en el temario, habría mitigado este riesgo de manera más efectiva?",
       "opciones": [
-        "Implementar un sistema de prevención de intrusiones basado en host (HIPS) que bloquee tráfico sospechoso hacia puertos como 443, incluso si proviene de aplicaciones legítimas pero no autorizadas en la allow list.",
+        "Un sistema de prevención de intrusiones de host (HIPS) que bloquee tráfico sospechoso, aunque proceda de aplicaciones legítimas.",
         "Configurar una segmentación física aislada para el endpoint comprometido, evitando la propagación del ataque a otros sistemas de la red.",
         "Aplicar el principio de menor privilegio (least privilege) a los usuarios del endpoint, limitando los permisos de ejecución de aplicaciones no críticas.",
         "Utilizar listas de denegación (deny lists) en lugar de allow lists para bloquear aplicaciones firmadas por proveedores externos no confiables."
@@ -1153,7 +1153,7 @@
       "opciones": [
         "a) Segmentación lógica mediante VLANs",
         "b) Configuración de una allow list para aplicaciones firmadas digitalmente",
-        "c) Reducción de la superficie de ataque mediante cierre de puertos y deshabilitación de servicios innecesarios",
+        "c) Reducción de la superficie de ataque cerrando puertos y servicios",
         "d) Implementación de cifrado de disco completo (FDE)"
       ],
       "respuestaCorrecta": 2,
@@ -1257,7 +1257,7 @@
       "opciones": [
         "a) Bloqueo de tráfico basado en puertos",
         "b) Bloqueo de tráfico basado en firmas de aplicaciones",
-        "c) Bloqueo de procesos específicos mediante listas de control de acceso basadas en procesos",
+        "c) Bloqueo de procesos mediante listas de control de acceso",
         "d) Deshabilitación de servicios innecesarios"
       ],
       "respuestaCorrecta": 2,
@@ -1295,7 +1295,7 @@
       "enunciado": "Según el temario, ¿qué técnica de hardening se aplica cuando se configura un sistema operativo para deshabilitar servicios en desuso como NetBIOS o Telnet en un servidor crítico?",
       "opciones": [
         "a) Gestión de puertos abiertos",
-        "b) Deshabilitar servicios no utilizados",
+        "b) Deshabilitar servicios sin uso",
         "c) Cifrado de disco completo",
         "d) Evaluación de postura"
       ],
@@ -1309,7 +1309,7 @@
       "opciones": [
         "a) Hardening mediante segmentación física de puertos",
         "b) Hardening mediante configuración de allow list de aplicaciones",
-        "c) Hardening mediante aplicación de reglas de firewall basado en host y deshabilitación de servicios innecesarios",
+        "c) Firewall de host y deshabilitación de servicios innecesarios",
         "d) Hardening mediante cifrado de disco completo (FDE)"
       ],
       "respuestaCorrecta": 2,
@@ -1347,7 +1347,7 @@
       "enunciado": "Según el temario, ¿qué técnica de hardening se aplica cuando se configura un firewall basado en host para bloquear procesos que intentan acceder a Internet mediante el protocolo FTP (puerto 21) sin autorización expresa?",
       "opciones": [
         "a) Configurar una allow list para bloquear aplicaciones no autorizadas",
-        "b) Bloquear todo el tráfico saliente excepto hacia puertos específicos como 53 (DNS) y 443 (HTTPS)",
+        "b) Bloquear el tráfico saliente, salvo hacia puertos como 53 (DNS) y 443 (HTTPS)",
         "c) Deshabilitar servicios en desuso como NetBIOS o Telnet en el sistema operativo",
         "d) Aplicar el principio de menor privilegio en las cuentas de usuario del servidor"
       ],
@@ -1359,7 +1359,7 @@
     {
       "enunciado": "En un servidor web, un administrador configura el firewall basado en host para bloquear todo el tráfico saliente excepto hacia puertos específicos como 22 (SSH) y 443 (HTTPS), y deshabilita servicios no utilizados como Telnet o FTP. ¿Qué técnicas de hardening está aplicando principalmente?",
       "opciones": [
-        "a) Gestión de puertos abiertos y deshabilitar servicios no utilizados",
+        "a) Gestión de puertos y cierre de servicios no utilizados",
         "b) Segmentación física y cifrado de disco",
         "c) Allow list de aplicaciones y evaluación de postura",
         "d) Principio de menor privilegio y defensa en profundidad"

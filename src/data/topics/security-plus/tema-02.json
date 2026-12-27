@@ -137,7 +137,7 @@
     {
       "enunciado": "Un atacante intenta acceder a un sistema desde una IP ubicada en un país diferente al habitual del usuario legítimo. El sistema requiere autenticación adicional para confirmar la identidad. ¿Qué modelo de seguridad se está aplicando?",
       "opciones": [
-        "a) Modelo de confianza cero",
+        "a) Confianza cero",
         "b) Triada CIA",
         "c) Análisis de brechas",
         "d) No repudio"
@@ -372,7 +372,7 @@
       "enunciado": "Un sistema de control de acceso basado en atributos (ABAC) evalúa permisos según el rol, ubicación geográfica y dispositivo del usuario. ¿Qué principio de diseño de seguridad se está aplicando?",
       "opciones": [
         "a) Defensa en profundidad",
-        "b) Principio de mínimo privilegio",
+        "b) Mínimo privilegio",
         "c) Separación de funciones",
         "d) Rotación de tareas"
       ],
@@ -449,7 +449,7 @@
     {
       "enunciado": "Una empresa compara su política de contraseñas actual con el estándar NIST SP 800-63B para identificar si cumple con recomendaciones sobre longitud mínima y complejidad. ¿Qué proceso está realizando?",
       "opciones": [
-        "a) Análisis de brechas (Gap Analysis)",
+        "a) Análisis de brechas",
         "b) Auditoría de seguridad",
         "c) Prueba de penetración",
         "d) Línea base de seguridad"
@@ -543,7 +543,7 @@
         "Defensa en profundidad",
         "Principio de mínimo privilegio",
         "Separación de funciones",
-        "Control de acceso basado en contexto"
+        "Acceso basado en contexto"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El ABAC evalúa múltiples atributos (rol, ubicación, dispositivo) para conceder permisos, lo que se alinea con el principio de control de acceso basado en contexto.",
@@ -567,7 +567,7 @@
       "enunciado": "Según el temario, ¿qué método se utiliza principalmente para garantizar la disponibilidad de los datos en la triada CIA?",
       "opciones": [
         "a) Cifrado asimétrico",
-        "b) Tolerancia a fallos (fault tolerance)",
+        "b) Tolerancia a fallos",
         "c) Firmas digitales",
         "d) Hashing"
       ],
@@ -619,7 +619,7 @@
       "enunciado": "Según el modelo de confianza cero (Zero Trust), ¿qué principio fundamental garantiza que cada solicitud de acceso sea evaluada de manera continua y contextual?",
       "opciones": [
         "a) Verificación estática basada en ubicación de red",
-        "b) Autenticación basada en el contexto (como ubicación geográfica o dispositivo)",
+        "b) Autenticación basada en el contexto (ubicación o dispositivo)",
         "c) Confianza implícita en usuarios internos",
         "d) Uso exclusivo de contraseñas como factor de autenticación"
       ],
@@ -646,7 +646,7 @@
       "opciones": [
         "a) Uso de hashes para verificar integridad",
         "b) Implementación de contraseñas complejas",
-        "c) Aplicación de firmas digitales combinadas con cifrado asimétrico",
+        "c) Firmas digitales con cifrado asimétrico",
         "d) Segmentación de red en zonas de seguridad"
       ],
       "respuestaCorrecta": 2,
@@ -853,7 +853,7 @@
       "enunciado": "Una empresa implementa un sistema de control de acceso físico donde los empleados deben pasar por un vestíbulo con dos puertas que operan en secuencia (una debe cerrarse antes de que la otra pueda abrirse), y además se requiere autenticación biométrica en ambas puertas. Si un empleado intenta acceder sin completar el proceso, el sistema activa una alarma y notifica al personal de seguridad. ¿Qué principio de diseño de seguridad física se está aplicando con este mecanismo?",
       "opciones": [
         "a) Defensa en profundidad, ya que combina múltiples capas de control de acceso.",
-        "b) Separación de funciones, al dividir el acceso en pasos secuenciales que requieren autenticación independiente.",
+        "b) Separación de funciones, al dividir el acceso en pasos con autenticación independiente.",
         "c) Principio de mínimo privilegio, al restringir el acceso solo a empleados autorizados.",
         "d) Retraso, porque las puertas secuenciales ralentizan el avance de un posible intruso."
       ],
@@ -1087,7 +1087,7 @@
       "enunciado": "Según el temario de la triada CIA, ¿qué técnica se utiliza principalmente para garantizar la integridad de los datos durante su almacenamiento?",
       "opciones": [
         "a) Cifrado simétrico",
-        "b) Hashing (creación de huellas digitales)",
+        "b) Hashing (huellas digitales)",
         "c) Autenticación multifactor",
         "d) Control de acceso basado en roles"
       ],
@@ -1100,7 +1100,7 @@
       "enunciado": "Una organización implementa un sistema de almacenamiento distribuido donde los datos se dividen en fragmentos y se distribuyen en múltiples ubicaciones geográficas. Cada fragmento está cifrado individualmente, y para reconstruir la información original se requiere una combinación de claves privadas de al menos tres de los cinco custodios autorizados. Además, el sistema registra y almacena de manera inmutable cada acceso o modificación a los fragmentos, incluyendo la identidad del custodio que realizó la acción, la hora exacta y el hash del fragmento antes y después de la operación. ¿Qué combinación de principios de la triada CIA y del no repudio se está protegiendo principalmente con este mecanismo?",
       "opciones": [
         "a) Confidencialidad (para evitar acceso no autorizado a los datos) e Integridad (para asegurar que los datos no sean alterados sin detección).",
-        "b) Confidencialidad (para evitar acceso no autorizado a los datos), Integridad (para asegurar que los datos no sean alterados sin detección) y No repudio (para garantizar que las acciones sean atribuibles a un custodio específico).",
+        "b) Confidencialidad (evita accesos no autorizados), integridad (detecta alteraciones) y no repudio (atribuye cada acción a un custodio).",
         "c) Disponibilidad (para asegurar que los datos estén siempre accesibles) y No repudio (para garantizar que las acciones sean atribuibles a un custodio específico).",
         "d) Integridad (para asegurar que los datos no sean alterados sin detección) y Disponibilidad (para asegurar que los datos estén siempre accesibles)."
       ],
@@ -1294,7 +1294,7 @@
     {
       "enunciado": "Según el temario de la triada CIA, ¿qué técnica se utiliza principalmente para garantizar la disponibilidad de los sistemas en un entorno empresarial?",
       "opciones": [
-        "a) Implementación de sistemas con tolerancia a fallos (fault tolerance) mediante componentes redundantes",
+        "a) Sistemas con tolerancia a fallos mediante componentes redundantes",
         "b) Uso de cifrado AES-256 para proteger los datos en tránsito",
         "c) Aplicación de firmas digitales para verificar la autenticidad de los mensajes",
         "d) Generación de hashes únicos para detectar alteraciones en los datos almacenados"
@@ -1334,7 +1334,7 @@
       "enunciado": "Según el temario de la triada CIA, ¿qué técnica se utiliza principalmente para garantizar la integridad de los datos durante su transmisión?",
       "opciones": [
         "a) Cifrado asimétrico (RSA)",
-        "b) Hashing (creación de resúmenes únicos como SHA-256)",
+        "b) Hashing (resúmenes como SHA-256)",
         "c) Autenticación multifactor (MFA)",
         "d) Segmentación de red (microsegmentación)"
       ],

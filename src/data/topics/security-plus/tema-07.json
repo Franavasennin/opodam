@@ -98,7 +98,7 @@
     {
       "enunciado": "Comparación: ¿Qué diferencia principal existe entre un desbordamiento de búfer basado en pila (stack-based) y uno basado en montículo (heap-based)?",
       "opciones": [
-        "El stack-based sobrescribe el flujo de ejecución del programa, mientras que el heap-based modifica el contenido de la memoria dinámica sin afectar el flujo.",
+        "El de pila sobrescribe el flujo de ejecución; el de montículo modifica la memoria dinámica sin afectar a ese flujo.",
         "El stack-based solo ocurre en sistemas Linux, mientras que el heap-based es exclusivo de Windows.",
         "El stack-based requiere acceso físico al sistema, mientras que el heap-based puede explotarse de forma remota.",
         "El stack-based siempre causa una denegación de servicio, mientras que el heap-based permite escalada de privilegios."
@@ -113,7 +113,7 @@
       "opciones": [
         "Desbordamiento de búfer",
         "Inyección de DLL",
-        "Condición de carrera (Race Condition)",
+        "Condición de carrera",
         "Inyección de SQL"
       ],
       "respuestaCorrecta": 2,
@@ -125,7 +125,7 @@
       "enunciado": "Escenario aplicado: Un atacante logra modificar una actualización legítima de un software de gestión de TI para incluir código malicioso antes de su distribución. ¿Qué tipo de ataque se está describiendo?",
       "opciones": [
         "Inyección en memoria",
-        "Actualización maliciosa (Malicious Update)",
+        "Actualización maliciosa",
         "Cross-Site Scripting (XSS)",
         "Desbordamiento de búfer"
       ],
@@ -151,7 +151,7 @@
       "enunciado": "Identifica el concepto: Un atacante explota una vulnerabilidad en un sistema operativo para ejecutar código con privilegios elevados sin autenticación. ¿Qué tipo de vulnerabilidad es más probable que esté explotando?",
       "opciones": [
         "Inyección de DLL",
-        "Vulnerabilidad en sistemas operativos (Operating System Vulnerabilities)",
+        "Vulnerabilidad del sistema operativo",
         "Cross-Site Scripting (XSS)",
         "Condición de carrera (Race Condition)"
       ],
@@ -178,7 +178,7 @@
       "opciones": [
         "XSS reflejado",
         "XSS basado en DOM",
-        "XSS almacenado (Stored XSS)",
+        "XSS almacenado",
         "Inyección de SQL"
       ],
       "respuestaCorrecta": 2,
@@ -228,7 +228,7 @@
     {
       "enunciado": "Comparando desbordamientos de búfer, ¿qué característica distingue principalmente a un desbordamiento basado en montículo (heap-based) de uno basado en pila (stack-based)?",
       "opciones": [
-        "El desbordamiento basado en montículo ocurre en memoria dinámica asignada durante la ejecución del programa, mientras que el basado en pila afecta a la memoria estática de la pila de llamadas.",
+        "El de montículo ocurre en la memoria dinámica asignada en ejecución; el de pila, en la pila de llamadas.",
         "El desbordamiento basado en pila solo puede explotarse en sistemas operativos Linux, mientras que el basado en montículo afecta exclusivamente a Windows.",
         "El desbordamiento basado en montículo siempre requiere credenciales de administrador para ser explotado, a diferencia del basado en pila.",
         "El desbordamiento basado en pila es más fácil de mitigar con ASLR, mientras que el basado en montículo requiere DEP para su prevención."
@@ -254,7 +254,7 @@
     {
       "enunciado": "Un atacante explota una vulnerabilidad en un sistema operativo que le permite ejecutar código con privilegios elevados sin autenticación previa. ¿Qué tipo de vulnerabilidad es más probable que esté explotando?",
       "opciones": [
-        "Elevación de privilegios (Privilege Escalation)",
+        "Elevación de privilegios",
         "Inyección de DLL",
         "Desbordamiento de búfer",
         "Condición de carrera (Race Condition)"
@@ -280,13 +280,13 @@
     {
       "enunciado": "Escenario aplicado: Un atacante intercepta una actualización legítima de un software de gestión de TI y la modifica para incluir código malicioso antes de distribuirla a los usuarios finales. ¿Qué tipo de ataque se está describiendo?",
       "opciones": [
-        "Actualización maliciosa (Malicious Update) o ataque a la cadena de suministro (Supply Chain Attack)",
+        "Actualización maliciosa",
         "Inyección de DLL",
         "Desbordamiento de búfer",
         "Condición de carrera (Race Condition)"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "Una actualización maliciosa implica comprometer el proceso de actualización legítima para distribuir código malicioso, siendo un ataque a la cadena de suministro. (Tema: Actualizaciones maliciosas)",
+      "explicacion": "Una actualización maliciosa implica comprometer el proceso de actualización legítima para distribuir código malicioso, siendo un ataque a la cadena de suministro. (Tema: Actualizaciones maliciosas). Respuesta completa: Actualización maliciosa (Malicious Update) o ataque a la cadena de suministro (Supply Chain Attack).",
       "id": "p7-14",
       "dificultad": "normal"
     },
@@ -306,7 +306,7 @@
     {
       "enunciado": "¿Qué medida de mitigación es MENOS efectiva para prevenir desbordamientos de búfer según el temario?",
       "opciones": [
-        "Desactivar completamente la memoria dinámica (heap) en el sistema operativo.",
+        "Desactivar por completo la memoria dinámica del sistema.",
         "Implementar comprobaciones de límites estrictas en el código.",
         "Utilizar lenguajes de programación seguros como Rust o Go.",
         "Aplicar protecciones como ASLR y DEP en el sistema operativo."
@@ -332,7 +332,7 @@
     {
       "enunciado": "Identifica el concepto: Un atacante explota una vulnerabilidad en un servicio web que permite ejecutar comandos del sistema operativo mediante una consulta SQL maliciosa. ¿Qué tipo de vulnerabilidad está explotando?",
       "opciones": [
-        "Inyección de SQL con ejecución remota de comandos (RCE)",
+        "Inyección SQL con ejecución de comandos (RCE)",
         "Desbordamiento de búfer basado en montículo",
         "Condición de carrera (Race Condition)",
         "XSS almacenado"
@@ -345,7 +345,7 @@
     {
       "enunciado": "¿Qué técnica de inyección en memoria NO requiere modificar la ruta de acceso de una DLL en el sistema de archivos para cargar una versión maliciosa?",
       "opciones": [
-        "a) Inyección de DLL modificando el contenido de la DLL en memoria sin alterar su ubicación en el sistema de archivos",
+        "a) Modificar el contenido de la DLL en memoria sin alterar su ubicación en disco",
         "b) Inyección de DLL mediante la manipulación de la ruta de acceso en el proceso objetivo",
         "c) Inyección de código malicioso en un hilo (thread) en ejecución para aprovechar sus permisos",
         "d) Inyección de código en un búfer de memoria para sobrescribir el puntero de retorno de una función"
@@ -358,7 +358,7 @@
     {
       "enunciado": "Comparando desbordamientos de búfer, ¿qué característica distingue principalmente a un desbordamiento basado en montículo (heap-based) de uno basado en pila (stack-based) en términos de gestión de memoria?",
       "opciones": [
-        "a) El desbordamiento basado en montículo ocurre en la memoria dinámica asignada durante la ejecución del programa, mientras que el basado en pila ocurre en la memoria estática de la pila de llamadas",
+        "a) El de montículo ocurre en la memoria dinámica asignada en ejecución; el de pila, en la pila de llamadas",
         "b) El desbordamiento basado en pila siempre permite la ejecución de código arbitrario, mientras que el basado en montículo solo causa denegación de servicio",
         "c) El desbordamiento basado en montículo solo afecta a variables locales, mientras que el basado en pila afecta a estructuras de datos globales",
         "d) El desbordamiento basado en pila es más fácil de explotar que el basado en montículo, ya que la pila tiene un tamaño fijo y predecible"
@@ -386,7 +386,7 @@
       "opciones": [
         "a) Desbordamiento de búfer",
         "b) Inyección en memoria",
-        "c) Elevación de privilegios (Privilege Escalation)",
+        "c) Elevación de privilegios",
         "d) Condición de carrera (Race Condition)"
       ],
       "respuestaCorrecta": 2,
@@ -488,7 +488,7 @@
     {
       "enunciado": "Comparación: ¿Qué diferencia principal existe entre un desbordamiento de búfer basado en pila (stack-based) y uno basado en montículo (heap-based) en términos de gestión de memoria?",
       "opciones": [
-        "El desbordamiento basado en pila sobrescribe direcciones de retorno, mientras que el basado en montículo sobrescribe metadatos de asignación de memoria.",
+        "El de pila sobrescribe direcciones de retorno; el de montículo, metadatos de asignación de memoria.",
         "El desbordamiento basado en pila afecta a variables globales, mientras que el basado en montículo afecta a variables locales.",
         "El desbordamiento basado en pila es más fácil de explotar, mientras que el basado en montículo requiere acceso a memoria dinámica.",
         "El desbordamiento basado en pila ocurre en el heap, mientras que el basado en montículo ocurre en la pila."
@@ -553,7 +553,7 @@
     {
       "enunciado": "Dificultad alta: Una empresa aplica parches de seguridad mensuales en sus sistemas. Sin embargo, un atacante logra explotar una vulnerabilidad crítica en un servicio web 3 días después de que el parche fue lanzado, antes de que la empresa lo implemente. ¿Qué principio de gestión de parches NO se está aplicando correctamente según el temario?",
       "opciones": [
-        "Principio de actualización inmediata (Patch Tuesday no es suficiente)",
+        "Principio de actualización inmediata",
         "Principio de segmentación de parches",
         "Principio de prueba en entornos controlados",
         "Principio de monitorización continua"
@@ -569,7 +569,7 @@
         "a) Implementar listas de control de aplicaciones (Application Allowlisting)",
         "b) Validar la integridad de los archivos de DLL antes de su carga",
         "c) Realizar análisis estático de código en aplicaciones que utilizan DLLs",
-        "d) Permitir que los usuarios modifiquen manualmente las rutas de acceso de DLLs en el sistema"
+        "d) Permitir que los usuarios modifiquen las rutas de acceso de las DLL"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "El temario recomienda medidas como allowlisting, validación de integridad y análisis estático, pero NO menciona como efectiva permitir que los usuarios modifiquen rutas de DLLs manualmente, ya que esto aumenta el riesgo de inyecciones.",
@@ -646,7 +646,7 @@
       "opciones": [
         "a) Inyección de DLL mediante modificación de la ruta de acceso en el registro del sistema",
         "b) Inyección de código malicioso en la pila (stack) del proceso objetivo",
-        "c) Modificación del contenido de la DLL directamente en memoria mediante técnicas de escritura arbitraria",
+        "c) Modificación de la DLL directamente en memoria mediante escritura arbitraria",
         "d) Sobrescritura de variables de entorno que afecten la carga de la DLL"
       ],
       "respuestaCorrecta": 2,
@@ -673,7 +673,7 @@
         "a) DLL Injection por modificación de ruta en el registro del sistema",
         "b) Inyección de código malicioso directamente en memoria sin alterar archivos",
         "c) Manipulación de hilos para ejecutar código en un proceso legítimo",
-        "d) Overwriting de la memoria de una DLL legítima sin modificar su ubicación en el sistema de archivos"
+        "d) Sobrescribir en memoria una DLL legítima sin cambiar su ubicación"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La técnica de modificar el contenido de una DLL en memoria sin alterar su ubicación en el sistema de archivos ni su ruta de acceso se conoce como inyección por *reflective DLL injection* o *memory overwriting*, según el temario.",
@@ -684,7 +684,7 @@
       "enunciado": "Según el temario, ¿qué técnica de inyección en memoria permite al atacante modificar el contenido de un búfer en memoria sin alterar su ubicación en el sistema de archivos ni modificar la ruta de acceso en el proceso objetivo?",
       "opciones": [
         "Inyección de DLL en pila (DLL Stack Injection)",
-        "Modificación de búfer en memoria (Buffer Overflow en memoria)",
+        "Modificación de búfer en memoria",
         "Inyección de código en hilos (Thread Injection)",
         "Inyección de DLL dinámica (Dynamic DLL Injection)"
       ],
@@ -763,7 +763,7 @@
       "opciones": [
         "a) Implementar comprobaciones de límites en el código fuente",
         "b) Utilizar lenguajes de programación seguros como Rust",
-        "c) Confiar únicamente en sistemas de detección de intrusos (IDS) para bloquear exploits",
+        "c) Confiar solo en un sistema de detección de intrusos (IDS)",
         "d) Aplicar parches de seguridad de manera oportuna"
       ],
       "respuestaCorrecta": 2,
@@ -774,7 +774,7 @@
     {
       "enunciado": "Dificultad alta: Un atacante explota una vulnerabilidad en un sistema de archivos de un dispositivo embebido durante el proceso de arranque, causando un bucle de reinicio que impide el funcionamiento normal. ¿Qué tipo de vulnerabilidad está explotando según el temario?",
       "opciones": [
-        "Condición de carrera (Race Condition)",
+        "Condición de carrera",
         "Inyección de DLL",
         "Desbordamiento de búfer",
         "Inyección de SQL"
@@ -790,7 +790,7 @@
         "Inyección de DLL mediante modificación de ruta",
         "Inyección en búfer en memoria",
         "Inyección de código en memoria sin DLL",
-        "Modificación en tiempo de ejecución de la DLL en memoria"
+        "Modificar en ejecución la DLL en memoria"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Según el temario, la técnica que permite modificar el comportamiento de una DLL legítima en memoria sin alterar su contenido en el sistema de archivos ni su ruta de acceso es la modificación en tiempo de ejecución de la DLL en memoria.",
@@ -815,7 +815,7 @@
       "opciones": [
         "a) Inyección de DLL mediante modificación de ruta de acceso en el proceso",
         "b) Inyección de código en búfer en memoria",
-        "c) Modificación del contenido de una DLL legítima en memoria sin alterar su ubicación en el sistema de archivos",
+        "c) Modificar en memoria una DLL legítima sin alterar su ubicación en disco",
         "d) Inyección de DLL mediante herencia de permisos del proceso huésped"
       ],
       "respuestaCorrecta": 2,
@@ -891,7 +891,7 @@
     {
       "enunciado": "Comparación: ¿Qué diferencia existe entre una condición de carrera basada en TOCTOU y una condición de carrera clásica en hilos?",
       "opciones": [
-        "TOCTOU implica verificar un recurso y modificarlo antes de su uso, mientras que la clásica manipula el orden de ejecución de hilos en recursos compartidos.",
+        "TOCTOU cambia el recurso entre su verificación y su uso; la clásica manipula el orden de los hilos.",
         "TOCTOU solo ocurre en sistemas financieros, mientras que las clásicas son exclusivas de sistemas embebidos.",
         "TOCTOU requiere acceso físico al sistema, mientras que las clásicas no.",
         "TOCTOU es un tipo de desbordamiento de búfer, mientras que las clásicas son inyecciones de DLL."
@@ -996,7 +996,7 @@
       "enunciado": "¿Qué técnica de inyección en memoria permite al atacante modificar el comportamiento de un proceso legítimo sin necesidad de colocar una DLL maliciosa en el sistema de archivos?",
       "opciones": [
         "Inyección de DLL (DLL Injection)",
-        "Inyección de código en memoria (Code Injection)",
+        "Inyección de código en memoria",
         "Inyección de hilos (Thread Injection)",
         "Inyección de montículo (Heap Injection)"
       ],
@@ -1048,7 +1048,7 @@
       "enunciado": "Identifica el concepto a partir del siguiente ejemplo: Un atacante modifica una actualización legítima de un software de gestión de TI para incluir código malicioso antes de su distribución a los usuarios finales.",
       "opciones": [
         "Inyección de DLL.",
-        "Actualización maliciosa (Malicious Update).",
+        "Actualización maliciosa.",
         "Desbordamiento de búfer en memoria.",
         "Condición de carrera en hilos."
       ],
@@ -1114,7 +1114,7 @@
       "opciones": [
         "a) Inyección de DLL maliciosa en memoria + falta de validación de integridad en el proceso de actualización.",
         "b) Condición de carrera (TOCTOU) en el sistema de archivos + desbordamiento de búfer en el firmware.",
-        "c) Actualización maliciosa (supply chain attack) + falta de verificación de firmas digitales en el proceso de actualización.",
+        "c) Actualización maliciosa (supply chain attack) y falta de verificación de las firmas digitales.",
         "d) Inyección de SQL en la base de datos del sistema CI/CD + escalada de privilegios mediante ASLR."
       ],
       "respuestaCorrecta": 2,
@@ -1295,7 +1295,7 @@
       "enunciado": "Dificultad alta: Un atacante explota una vulnerabilidad en un sistema embebido durante el proceso de arranque, causando un bucle de reinicio que impide el funcionamiento normal. ¿Qué tipo de vulnerabilidad está explotando según el temario?",
       "opciones": [
         "Desbordamiento de búfer en el firmware del dispositivo",
-        "Condición de carrera en el sistema de archivos durante el arranque",
+        "Condición de carrera en el sistema de archivos al arrancar",
         "Inyección de DLL en un proceso crítico del RTOS",
         "Inyección de SQL en la base de datos del dispositivo"
       ],

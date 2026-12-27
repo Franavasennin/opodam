@@ -93,7 +93,7 @@
         "a) Amazon Inspector",
         "b) Amazon CodeGuru Security",
         "c) Amazon Q Developer",
-        "d) AWS Systems Manager Patch Manager"
+        "d) SSM Patch Manager"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "**Amazon CodeGuru Security** y **Amazon Q Developer** analizan vulnerabilidades en el código fuente, pero **Amazon Q Developer** incluye análisis específico para amenazas en aplicaciones de IA generativa (ej. inyección de prompt, fuga de datos), alineado con el marco OWASP Top 10 for LLM Applications. El resto no cubre este ámbito."
@@ -162,7 +162,7 @@
       "id": "p7-09",
       "enunciado": "¿Qué servicio de AWS permite validar que una AMI creada con EC2 Image Builder cumple con los estándares de configuración de seguridad definidos antes de su despliegue en una flota de instancias?",
       "opciones": [
-        "a) AWS Systems Manager Configuration Compliance",
+        "a) SSM Configuration Compliance",
         "b) Amazon Inspector",
         "c) AWS Config",
         "d) AWS Trusted Advisor"
@@ -259,7 +259,7 @@
       "enunciado": "¿Qué servicio de AWS automatiza la aplicación de parches de seguridad en una flota de instancias EC2 según una ventana de mantenimiento y valida que los parches hayan cerrado las vulnerabilidades detectadas por otro servicio?",
       "opciones": [
         "a) AWS Inspector",
-        "b) AWS Systems Manager Patch Manager",
+        "b) SSM Patch Manager",
         "c) AWS CodeGuru Security",
         "d) AWS Config"
       ],
@@ -390,7 +390,7 @@
       "id": "p7-28",
       "enunciado": "Un equipo utiliza **EC2 Image Builder** para crear imágenes personalizadas con agentes de seguridad como **Amazon GuardDuty Agent** preinstalados. ¿Qué servicio de AWS garantiza que estas imágenes cumplan con los estándares de configuración de seguridad definidos (por ejemplo, desactivar servicios innecesarios) **antes de su despliegue** en una flota de instancias?",
       "opciones": [
-        "a) AWS Systems Manager Compliance",
+        "a) SSM Compliance",
         "b) Amazon Inspector",
         "c) AWS Config",
         "d) AWS Trusted Advisor"
@@ -415,7 +415,7 @@
       "enunciado": "Un modelo de **SageMaker** entrenado con datos confidenciales requiere protecciones contra la **fuga de datos de entrenamiento** durante la inferencia. Según el temario, ¿qué marco de seguridad específico debe implementarse para mitigar este riesgo, además de las medidas técnicas como cifrado?",
       "opciones": [
         "a) ISO 27001",
-        "b) OWASP Top 10 for LLM Applications",
+        "b) OWASP Top 10 for LLM",
         "c) NIST SP 800-53",
         "d) PCI DSS"
       ],
@@ -427,7 +427,7 @@
       "enunciado": "Al desplegar una flota de instancias EC2 con **AWS Systems Manager**, ¿qué componente asegura que las configuraciones de seguridad (como la desactivación de servicios innecesarios) se apliquen **no solo al inicio**, sino también tras reinicios o actualizaciones del sistema operativo?",
       "opciones": [
         "a) AWS Config Rules",
-        "b) AWS Systems Manager State Manager",
+        "b) SSM State Manager",
         "c) Amazon Inspector",
         "d) AWS Trusted Advisor"
       ],

@@ -204,7 +204,7 @@
       "opciones": [
         "Keylogger",
         "Rootkit",
-        "Remote Access Trojan (RAT)",
+        "RAT",
         "Logic Bomb"
       ],
       "respuestaCorrecta": 2,
@@ -229,7 +229,7 @@
       "enunciado": "Un atacante instala un malware en un sistema que no deja rastro en el disco duro, ya que opera exclusivamente en la memoria RAM. ¿Qué tipo de malware describe mejor este escenario?",
       "opciones": [
         "a) Rootkit",
-        "b) Virus sin archivos (fileless)",
+        "b) Fileless",
         "c) Logic bomb",
         "d) Keylogger"
       ],
@@ -243,7 +243,7 @@
       "opciones": [
         "a) Software P2P (peer-to-peer)",
         "b) Enlaces maliciosos en correos electrónicos",
-        "c) Explotación de vulnerabilidades en el kernel del sistema operativo",
+        "c) Explotación del kernel del sistema operativo",
         "d) Falsos programas de seguridad"
       ],
       "respuestaCorrecta": 2,
@@ -293,7 +293,7 @@
     {
       "enunciado": "¿Qué técnica de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo?",
       "opciones": [
-        "a) Virus de sector de arranque",
+        "a) Sector de arranque",
         "b) Gusano (worm)",
         "c) Ransomware",
         "d) Spyware"
@@ -320,7 +320,7 @@
       "enunciado": "Un técnico de mantenimiento de un centro de datos recibe una notificación falsa de un sistema de alerta temprana indicando una falla crítica en los servidores. Al acceder físicamente a la sala de servidores bajo esta premisa, el técnico descubre que el sistema de refrigeración ha sido manipulado para simular una temperatura crítica, obligando a la activación manual de los sistemas de climatización. Sin embargo, al activarse, estos sistemas inundan la sala con gas refrigerante, causando una interrupción inmediata del servicio. ¿Qué tipo de ataque físico describe mejor este escenario?",
       "opciones": [
         "a) Ataque de envenenamiento de DNS para redirigir el tráfico de red y simular una alerta falsa.",
-        "b) Ataque de manipulación ambiental (HVAC) combinado con activación de sistemas de supresión de incendios para causar una denegación de servicio.",
+        "b) Manipulación del HVAC que activa la supresión de incendios y causa una denegación de servicio.",
         "c) Clonación de tarjetas de acceso RFID para obtener acceso no autorizado a la sala de servidores.",
         "d) Uso de un keylogger para capturar credenciales de acceso al sistema de climatización y manipular su configuración."
       ],
@@ -358,7 +358,7 @@
     {
       "enunciado": "¿Qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo?",
       "opciones": [
-        "a) Virus de sector de arranque",
+        "a) Sector de arranque",
         "b) Gusano (worm)",
         "c) Spyware",
         "d) Rootkit"
@@ -371,7 +371,7 @@
     {
       "enunciado": "¿Qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo, dificultando su eliminación completa?",
       "opciones": [
-        "a) Virus de sector de arranque",
+        "a) Sector de arranque",
         "b) Gusano (worm)",
         "c) Spyware",
         "d) Rootkit"
@@ -386,7 +386,7 @@
       "opciones": [
         "a) Clonación de RFID",
         "b) Brute Force en puertas",
-        "c) Ataque al entorno (Environmental Attack)",
+        "c) Ataque al entorno",
         "d) Denegación de servicio (DoS)"
       ],
       "respuestaCorrecta": 2,
@@ -398,7 +398,7 @@
       "enunciado": "¿Qué técnica de ataque físico se basa en manipular sistemas de climatización (HVAC) para causar sobrecalentamiento en equipos y provocar su interrupción por protección térmica?",
       "opciones": [
         "a) Clonación de RFID",
-        "b) Ataque al entorno (manipulación de HVAC)",
+        "b) Ataque al entorno (HVAC)",
         "c) Denegación de servicio (DoS)",
         "d) Brute force"
       ],
@@ -437,7 +437,7 @@
       "enunciado": "¿Qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo, lo que dificulta su eliminación completa incluso después de reiniciar el equipo?",
       "opciones": [
         "a) Virus en scripts",
-        "b) Virus de sector de arranque",
+        "b) Sector de arranque",
         "c) Rootkit de usuario",
         "d) Gusano (worm)"
       ],
@@ -475,7 +475,7 @@
     {
       "enunciado": "¿Cuál de las siguientes opciones describe MEJOR la diferencia principal entre un virus informático y un gusano (worm)?",
       "opciones": [
-        "Un virus requiere intervención humana para activarse, mientras que un gusano se replica automáticamente sin necesidad de interacción.",
+        "El virus requiere intervención humana para activarse; el gusano se replica solo.",
         "Un virus se propaga por redes, mientras que un gusano solo infecta archivos locales.",
         "Un virus siempre cifra datos, mientras que un gusano solo roba información.",
         "Un virus puede operar en la memoria RAM, mientras que un gusano siempre se escribe en el disco duro."
@@ -621,7 +621,7 @@
         "a) Rootkit de kernel",
         "b) Virus de sector de arranque",
         "c) Malware sin archivos (fileless)",
-        "d) Firmware malware o 'firmware rootkit'"
+        "d) Rootkit de firmware"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "Este tipo de malware se instala en el firmware del dispositivo (como la BIOS/UEFI), lo que le permite ejecutarse antes que el sistema operativo y persistir incluso después de reinstalar el sistema, ya que forma parte del hardware.",
@@ -633,7 +633,7 @@
       "opciones": [
         "Rootkit",
         "Logic Bomb",
-        "RAT (Remote Access Trojan)",
+        "RAT",
         "Bloatware"
       ],
       "respuestaCorrecta": 2,
@@ -647,7 +647,7 @@
         "a) Clonación de tarjetas RFID",
         "b) Brute force en cerraduras",
         "c) Manipulación de sistemas HVAC",
-        "d) Ataque de denegación de servicio por corte de energía"
+        "d) Corte de energía provocado"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La técnica descrita corresponde a un ataque de denegación de servicio (DoS) mediante corte de energía, donde el atacante interrumpe el suministro eléctrico para inutilizar los sistemas sin necesidad de acceder físicamente a los equipos.",
@@ -671,7 +671,7 @@
       "enunciado": "¿Qué técnica de ataque físico consiste en manipular los sistemas de climatización (HVAC) para simular condiciones de sobrecalentamiento y activar automáticamente los mecanismos de emergencia, causando una interrupción del servicio sin dañar físicamente los equipos?",
       "opciones": [
         "a) Clonación de RFID",
-        "b) Ataque de denegación de servicio (DoS) por manipulación de HVAC",
+        "b) Denegación de servicio por manipulación del HVAC",
         "c) Brute force en sistemas de seguridad física",
         "d) Hijacking de URL en sistemas de control ambiental"
       ],
@@ -711,7 +711,7 @@
       "opciones": [
         "Brute Force",
         "Clonación de RFID",
-        "Ataque al entorno mediante manipulación de HVAC",
+        "Ataque al entorno (HVAC)",
         "Denegación de servicio (DoS)"
       ],
       "respuestaCorrecta": 2,
@@ -840,7 +840,7 @@
       "enunciado": "Un atacante accede físicamente a una sala de servidores y manipula el panel de control del sistema HVAC para que, en lugar de enfriar, active los ventiladores en modo de máxima potencia durante horas. El objetivo es sobrecalentar los equipos hasta el punto de activar los sensores térmicos de protección, forzando un apagado de emergencia. ¿Qué tipo de ataque físico, según el temario de CompTIA Security+, describe mejor este escenario?",
       "opciones": [
         "a) Clonación de RFID para duplicar tarjetas de acceso y acceder a la sala de servidores.",
-        "b) Ataque de manipulación del entorno mediante el sistema HVAC para causar sobrecalentamiento y denegación de servicio.",
+        "b) Manipulación del entorno mediante el HVAC para causar sobrecalentamiento.",
         "c) Brute force para forzar cerraduras y acceder a áreas restringidas.",
         "d) Envenenamiento de DNS para redirigir el tráfico de red hacia servidores maliciosos."
       ],
@@ -853,7 +853,7 @@
       "enunciado": "Un técnico de mantenimiento recibe una llamada de emergencia indicando un fallo crítico en un servidor. Al llegar, observa que los sensores de temperatura han sido manipulados para reportar lecturas falsas de sobrecalentamiento, activando los sistemas de climatización de emergencia que inundan la sala con gas refrigerante, causando una interrupción del servicio. ¿Qué técnica de ataque físico describe mejor este escenario?",
       "opciones": [
         "a) Clonación de RFID",
-        "b) Ataque al entorno mediante manipulación de sistemas HVAC",
+        "b) Ataque al entorno (HVAC)",
         "c) Brute force",
         "d) Denegación de servicio (DoS)"
       ],
@@ -893,7 +893,7 @@
       "opciones": [
         "a) Clonación de RFID",
         "b) Ataque de envenenamiento de DNS",
-        "c) Manipulación de HVAC para activación de emergencia",
+        "c) Manipulación del HVAC",
         "d) Fuerza bruta en cerraduras electrónicas"
       ],
       "respuestaCorrecta": 2,
@@ -919,7 +919,7 @@
       "opciones": [
         "Clonación de RFID",
         "Brute Force",
-        "Ataque al entorno (manipulación de HVAC)",
+        "Ataque al entorno (HVAC)",
         "Denegación de servicio (DoS)"
       ],
       "respuestaCorrecta": 2,
@@ -956,7 +956,7 @@
     {
       "enunciado": "Según el temario de CompTIA Security+, ¿qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo, lo que dificulta su eliminación completa incluso después de reinstalar el sistema operativo?",
       "opciones": [
-        "a) Virus de sector de arranque",
+        "a) Sector de arranque",
         "b) Gusano (worm)",
         "c) Rootkit",
         "d) Spyware"
@@ -969,7 +969,7 @@
     {
       "enunciado": "Un atacante logra acceder físicamente a un centro de datos y manipula los sensores de humedad de los sistemas HVAC para que reporten lecturas falsas de alta humedad ambiental. Sin embargo, en lugar de activar una alarma, el sistema de emergencia inunda la sala con un aerosol deshumidificante químico que, al reaccionar con el aire, genera un vapor tóxico corrosivo para los componentes electrónicos, causando una denegación de servicio prolongada. ¿Qué tipo de ataque físico, según el temario de CompTIA Security+, describe mejor este escenario?",
       "opciones": [
-        "a) Ataque de manipulación de sensores HVAC para simular condiciones ambientales críticas que activan sistemas de emergencia con consecuencias dañinas indirectas.",
+        "a) Manipulación de sensores HVAC para simular condiciones críticas que activan sistemas de emergencia.",
         "b) Clonación de tarjetas RFID para obtener acceso no autorizado y manipular sistemas críticos desde la consola de control.",
         "c) Denegación de servicio (DoS) mediante la sobrecarga de sistemas de climatización con tráfico de red simulado.",
         "d) Ataque de fuerza bruta para forzar el acceso a áreas restringidas y activar manualmente los sistemas de supresión de incendios."
@@ -983,7 +983,7 @@
       "enunciado": "Un técnico de mantenimiento de un centro de datos recibe una notificación automatizada de un sistema de gestión de edificios (BMS) indicando una falla crítica en el sistema de refrigeración. Al acceder físicamente a la sala de servidores, descubre que los sensores de temperatura están funcionando correctamente, pero el panel de control del BMS muestra lecturas falsas de sobrecalentamiento en equipos específicos. El atacante había accedido previamente a la red de gestión del edificio para manipular los datos de los sensores mediante un ataque de inyección de comandos en el firmware del sistema HVAC. ¿Qué tipo de técnica de ataque físico describe mejor este escenario?",
       "opciones": [
         "a) Clonación de tarjetas RFID para acceso no autorizado a la sala de servidores.",
-        "b) Manipulación de sensores y sistemas de control HVAC mediante inyección de comandos en el firmware, causando lecturas falsas de sobrecalentamiento.",
+        "b) Manipulación de sensores HVAC con comandos en el firmware que dan lecturas falsas de calor.",
         "c) Activación manual de sistemas de supresión de incendios para inundar la sala con agente extintor.",
         "d) Ataque de fuerza bruta sobre cerraduras electrónicas para acceder a áreas restringidas."
       ],
@@ -1008,7 +1008,7 @@
     {
       "enunciado": "Comparando los conceptos, ¿qué diferencia principal existe entre un virus informático y un gusano (worm) según el temario de CompTIA Security+?",
       "opciones": [
-        "Los virus requieren intervención humana para activarse, mientras que los gusanos se replican automáticamente sin necesidad de ella.",
+        "El virus requiere intervención humana para activarse; el gusano se replica solo.",
         "Los virus se ejecutan en la memoria RAM, mientras que los gusanos solo infectan el disco duro.",
         "Los gusanos cifran datos, mientras que los virus solo se replican.",
         "Los virus son más difíciles de detectar que los gusanos."
@@ -1112,7 +1112,7 @@
     {
       "enunciado": "Un atacante instala un malware en un sistema que no deja rastro en el disco duro porque opera exclusivamente en la memoria RAM y se activa al cumplirse una condición específica, como una fecha u hora. ¿Qué tipo de malware describe mejor este escenario?",
       "opciones": [
-        "Logic bomb sin archivos (fileless)",
+        "Logic bomb fileless",
         "Virus de sector de arranque",
         "Ransomware",
         "Rootkit"
@@ -1138,7 +1138,7 @@
     {
       "enunciado": "Comparando los conceptos, ¿qué diferencia principal existe entre un virus informático y un gusano (worm)?",
       "opciones": [
-        "a) Los virus requieren intervención humana para activarse, mientras que los gusanos se replican automáticamente sin necesidad de acción humana.",
+        "a) El virus requiere intervención humana para activarse; el gusano se replica solo.",
         "b) Los virus solo afectan a sistemas Windows, mientras que los gusanos pueden afectar cualquier sistema operativo.",
         "c) Los gusanos cifran datos, mientras que los virus solo muestran publicidad no deseada.",
         "d) Los virus operan en la memoria RAM, mientras que los gusanos se instalan en el disco duro."
@@ -1152,7 +1152,7 @@
       "enunciado": "Según el temario de CompTIA Security+, ¿qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo?",
       "opciones": [
         "a) Troyano",
-        "b) Virus de sector de arranque",
+        "b) Sector de arranque",
         "c) Gusano (worm)",
         "d) Rootkit"
       ],
@@ -1165,7 +1165,7 @@
       "enunciado": "Un atacante accede físicamente a un centro de datos y manipula los sensores de temperatura del sistema HVAC para que reporten lecturas falsas de sobrecalentamiento. Sin embargo, en lugar de activar una alarma, el sistema de emergencia inunda la sala con un gas refrigerante no inflamable, causando una interrupción del servicio. ¿Qué tipo de ataque físico describe mejor este escenario?",
       "opciones": [
         "a) Clonación de RFID",
-        "b) Manipulación de sistemas HVAC para simular condiciones críticas",
+        "b) Manipulación del HVAC para simular condiciones críticas",
         "c) Brute force en cerraduras electrónicas",
         "d) Denegación de servicio (DoS) mediante corte de energía"
       ],
@@ -1190,7 +1190,7 @@
     {
       "enunciado": "¿Qué característica define principalmente a un malware de tipo 'fileless' según el temario de CompTIA Security+?",
       "opciones": [
-        "Se ejecuta exclusivamente en la memoria RAM sin escribirse en el disco duro, dificultando su detección por antivirus tradicionales",
+        "Se ejecuta en la memoria RAM sin escribirse en disco, lo que dificulta detectarlo",
         "Requiere intervención humana para activarse, como hacer clic en un archivo o enlace",
         "Se propaga automáticamente a través de redes explotando vulnerabilidades sin necesidad de interacción",
         "Se instala en el sector de arranque del disco duro y se ejecuta al iniciar el sistema operativo"
@@ -1217,7 +1217,7 @@
       "enunciado": "¿Qué característica principal diferencia a un malware de tipo 'rootkit' de otros tipos de malware según el temario de CompTIA Security+ SY0-701?",
       "opciones": [
         "a) Se replica automáticamente sin intervención humana, aprovechando vulnerabilidades en redes.",
-        "b) Se oculta en el núcleo (kernel) del sistema operativo, haciéndolo casi indetectable para el software antimalware tradicional.",
+        "b) Se oculta en el núcleo del sistema operativo, casi indetectable para el antimalware.",
         "c) Opera exclusivamente en la memoria RAM, sin escribirse en el disco duro, lo que dificulta su detección.",
         "d) Infecta el sector de arranque del disco duro y se ejecuta al iniciar el sistema operativo."
       ],
@@ -1242,7 +1242,7 @@
     {
       "enunciado": "Un atacante logra acceso físico a un centro de procesamiento de datos y modifica el firmware de los controladores de los sensores de humedad del sistema HVAC para que reporten lecturas falsas de baja humedad ambiental. El sistema de gestión de edificios (BMS) interpreta estas lecturas como una condición de sequedad extrema y activa automáticamente los humidificadores de emergencia, que inundan la sala con vapor de agua sobrecalentado. Este vapor, al condensarse en los componentes electrónicos de los servidores, genera cortocircuitos intermitentes que corrompen datos críticos sin dejar evidencia física aparente en los discos duros. ¿Qué técnica de ataque físico, según el temario de CompTIA Security+, describe mejor este escenario?",
       "opciones": [
-        "a) Ataque de manipulación de sensores mediante inyección de firmware malicioso en dispositivos HVAC",
+        "a) Manipulación de sensores mediante firmware malicioso en el HVAC",
         "b) Ataque de denegación de servicio mediante sobrecarga de sistemas de climatización",
         "c) Ataque de clonación de RFID para acceso no autorizado a la sala de servidores",
         "d) Ataque de suplantación de sensores mediante envenenamiento de DNS en el sistema BMS"
@@ -1256,7 +1256,7 @@
       "enunciado": "¿Qué tipo de malware se caracteriza por replicarse automáticamente sin intervención humana y aprovechar vulnerabilidades en sistemas operativos o aplicaciones para propagarse rápidamente a través de redes?",
       "opciones": [
         "a) Virus",
-        "b) Gusano (worm)",
+        "b) Gusano",
         "c) Troyano",
         "d) Spyware"
       ],
@@ -1333,7 +1333,7 @@
     {
       "enunciado": "Según el temario de CompTIA Security+ SY0-701, ¿qué tipo de malware se caracteriza por instalarse en el sector de arranque del disco duro y ejecutarse automáticamente al iniciar el sistema operativo?",
       "opciones": [
-        "a) Virus de sector de arranque",
+        "a) Sector de arranque",
         "b) Gusano (worm)",
         "c) Spyware",
         "d) Rootkit"
@@ -1348,7 +1348,7 @@
       "opciones": [
         "a) Clonación de tarjetas RFID para acceder a áreas restringidas",
         "b) Brute force para forzar cerraduras físicas",
-        "c) Manipulación de sensores de temperatura para activar sistemas de emergencia que inunden la sala con gas refrigerante",
+        "c) Manipular sensores de temperatura para activar los sistemas de emergencia",
         "d) Envío de correos electrónicos con enlaces maliciosos para distribuir malware"
       ],
       "respuestaCorrecta": 2,
@@ -1361,7 +1361,7 @@
       "opciones": [
         "a) Brute force",
         "b) Clonación de RFID",
-        "c) Ataque al entorno (manipulación de HVAC)",
+        "c) Ataque al entorno (HVAC)",
         "d) Denegación de servicio (DoS)"
       ],
       "respuestaCorrecta": 2,

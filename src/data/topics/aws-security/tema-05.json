@@ -103,7 +103,7 @@
       "enunciado": "¿Qué mecanismo permite aislar una instancia comprometida de la red sin apagarla, preservando su estado para análisis forense?",
       "opciones": [
         "a) Modificar el Security Group para eliminar todas las reglas de inbound",
-        "b) Cambiar el Security Group a uno configurado con reglas de egress vacías (sin salida)",
+        "b) Asignarle un Security Group sin reglas de entrada ni de salida",
         "c) Asignar una nueva IP privada y desvincularla del subred actual",
         "d) Apagar la instancia y restaurarla desde un snapshot limpio"
       ],
@@ -151,7 +151,7 @@
       "enunciado": "¿Qué tipo de logs deben copiarse a una ubicación aislada durante la captura de evidencia forense, además del snapshot de EBS y los metadatos de red?",
       "opciones": [
         "a) Solo los logs de CloudTrail de la cuenta afectada",
-        "b) Los logs de sistema y aplicación de la instancia comprometida",
+        "b) Los logs de sistema y aplicación de la instancia",
         "c) Los logs de AWS Config de los recursos relacionados",
         "d) Los logs de AWS KMS para auditoría de cifrado"
       ],
@@ -176,7 +176,7 @@
       "opciones": [
         "a) Captura de evidencia forense.",
         "b) Validación de hallazgos.",
-        "c) Contención, erradicación y recuperación.",
+        "c) Contención y erradicación.",
         "d) Análisis de causa raíz."
       ],
       "respuestaCorrecta": 2,
@@ -306,7 +306,7 @@
       "id": "p5-21",
       "enunciado": "Según el temario, al detectar un hallazgo de seguridad en una instancia que podría ser un falso positivo, ¿qué acción debe realizarse **antes** de tomar medidas de contención o escalar el incidente?",
       "opciones": [
-        "a) Revisar los VPC Flow Logs y CloudTrail para confirmar la existencia de la instancia en producción y descartar patrones de tráfico legítimos.",
+        "a) Revisar VPC Flow Logs y CloudTrail para confirmar la instancia y descartar tráfico legítimo.",
         "b) Aplicar inmediatamente un Security Group sin reglas de egress para aislar la instancia.",
         "c) Eliminar la instancia comprometida sin preservar evidencia forense.",
         "d) Restaurar la instancia desde un snapshot de AWS Backup sin analizar el hallazgo."
@@ -320,7 +320,7 @@
       "opciones": [
         "a) Apagar la instancia para evitar cualquier actividad adicional y tomar un nuevo snapshot de EBS.",
         "b) Configurar una regla de *Security Group* que permita solo tráfico de salida a una IP de confianza para la recolección de logs en tiempo real.",
-        "c) Copiar los logs de sistema y aplicación a una ubicación aislada (como S3 en una cuenta separada) y deshabilitar temporalmente los servicios de red como *SSH* o *RDP* mediante *Network ACLs*.",
+        "c) Copiar los logs a una ubicación aislada y deshabilitar los accesos de red como *SSH* o *RDP* mediante *Network ACLs*.",
         "d) Restaurar la instancia desde un *snapshot* de seguridad conocido anterior al incidente para eliminar cualquier posible puerta trasera."
       ],
       "respuestaCorrecta": 2,

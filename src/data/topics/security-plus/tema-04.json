@@ -99,7 +99,7 @@
       "enunciado": "En el contexto de la PKI, ¿qué función cumple una Autoridad de Certificación (CA)?",
       "opciones": [
         "Generar pares de claves públicas y privadas para los usuarios.",
-        "Validar la identidad de los solicitantes y emitir certificados digitales firmados.",
+        "Validar la identidad del solicitante y emitir certificados firmados.",
         "Almacenar y gestionar claves privadas en un entorno de escrow.",
         "Realizar el cifrado y descifrado de datos en tránsito."
       ],
@@ -177,7 +177,7 @@
       "enunciado": "En un sistema que utiliza firmas digitales, ¿qué garantiza que un mensaje no ha sido alterado durante su transmisión?",
       "opciones": [
         "El uso de una clave pública compartida para cifrar el mensaje.",
-        "El resumen del mensaje (hash) cifrado con la clave privada del remitente.",
+        "El hash del mensaje cifrado con la clave privada del remitente.",
         "La tokenización del contenido del mensaje.",
         "El almacenamiento del mensaje en un HSM."
       ],
@@ -476,7 +476,7 @@
       "enunciado": "¿Qué técnica criptográfica se utiliza para proteger contraseñas almacenadas en bases de datos según el temario?",
       "opciones": [
         "Cifrado simétrico con AES",
-        "Hashing con sal (salt) y algoritmos como SHA-256",
+        "Hashing con sal",
         "Ofuscación mediante tokenización",
         "Esteganografía en archivos de texto"
       ],
@@ -580,7 +580,7 @@
       "enunciado": "Una organización implementa un sistema de cifrado híbrido donde los datos en tránsito se protegen con AES-256 para el contenido y RSA-2048 para el intercambio de claves de sesión. Durante una auditoría de seguridad, se detecta que un servidor interno está utilizando un algoritmo de hashing MD5 para verificar la integridad de los archivos de configuración transmitidos a otros nodos. ¿Qué vulnerabilidad crítica, según el temario, está siendo explotada en este escenario debido al uso indebido de MD5?",
       "opciones": [
         "a) El algoritmo MD5 permite la recuperación de contraseñas almacenadas en texto plano",
-        "b) MD5 es vulnerable a ataques de colisión, lo que podría permitir la manipulación de archivos de configuración sin detección",
+        "b) MD5 es vulnerable a colisiones, lo que permite manipular archivos sin que se detecte",
         "c) El uso de MD5 en lugar de RSA compromete la confidencialidad de los datos en tránsito",
         "d) MD5 genera resúmenes demasiado cortos, facilitando ataques por fuerza bruta"
       ],
@@ -605,7 +605,7 @@
     {
       "enunciado": "Según el temario de PKI, ¿qué función cumple un certificado digital X.509 en el proceso de establecimiento de confianza entre dos entidades?",
       "opciones": [
-        "a) Almacenar la clave pública del propietario y ser firmado por una Autoridad de Certificación (CA), validando así su identidad",
+        "a) Contener la clave pública del titular, firmada por una CA que valida su identidad",
         "b) Cifrar los datos transmitidos entre dos entidades para garantizar confidencialidad",
         "c) Generar pares de claves públicas y privadas mediante algoritmos como RSA o ECC",
         "d) Revocar certificados comprometidos mediante el protocolo OCSP o listas CRL"
@@ -683,7 +683,7 @@
     {
       "enunciado": "Según el temario, ¿qué característica clave diferencia a un HSM (Hardware Security Module) de un TPM (Trusted Platform Module) en la gestión de claves criptográficas?",
       "opciones": [
-        "a) Un HSM está diseñado para entornos a gran escala como centros de datos, mientras que un TPM es un chip integrado en dispositivos individuales como laptops o servidores",
+        "a) El HSM sirve a entornos a gran escala, como centros de datos; el TPM es un chip integrado en un dispositivo",
         "b) Un HSM solo puede almacenar claves privadas, mientras que un TPM puede generar y almacenar tanto claves públicas como privadas",
         "c) Un HSM requiere conexión a internet para funcionar, mientras que un TPM opera de manera completamente offline",
         "d) Un HSM es exclusivo de sistemas operativos Windows, mientras que un TPM funciona en cualquier sistema operativo"
@@ -736,7 +736,7 @@
       "enunciado": "¿Qué técnica criptográfica se utiliza para proteger datos almacenados en discos duros de servidores, según el temario?",
       "opciones": [
         "a) Tokenización",
-        "b) Cifrado de datos en reposo (ej. BitLocker en Windows)",
+        "b) Cifrado en reposo",
         "c) Esteganografía",
         "d) Hashing con sal"
       ],
@@ -982,7 +982,7 @@
     {
       "enunciado": "Una organización implementa un sistema de cifrado híbrido para proteger comunicaciones internas entre sus servidores, utilizando AES-256 para el cifrado de los datos en tránsito y RSA-2048 para el intercambio de claves de sesión. Durante una auditoría, se detecta que un atacante ha logrado interceptar un mensaje cifrado y ha reemplazado el certificado digital adjunto (usado para autenticar la clave pública del servidor) por otro certificado falso, firmado por una CA interna no comprometida pero sin incluir la clave pública original del servidor. Según el temario, ¿qué principio fundamental de la PKI se ha vulnerado en este escenario y por qué el atacante no pudo descifrar el contenido del mensaje aunque tuviera acceso al certificado falso?",
       "opciones": [
-        "a) Se vulneró el principio de autenticación, ya que el certificado falso no podía autenticar la clave pública del servidor original, impidiendo que el atacante descifrara el mensaje cifrado con RSA-2048.",
+        "a) El de autenticación: el certificado falso no podía autenticar la clave pública del servidor original ni permitía descifrar el mensaje.",
         "b) Se vulneró el principio de integridad, ya que el certificado falso no incluía el resumen hash original del mensaje, lo que invalidó el proceso de verificación.",
         "c) Se vulneró el principio de no repudio, ya que el servidor no pudo demostrar que no había enviado el mensaje falso.",
         "d) Se vulneró el principio de confidencialidad, ya que el atacante pudo acceder al certificado falso y descifrar el mensaje con la clave privada asociada."
@@ -1047,7 +1047,7 @@
     {
       "enunciado": "Según el temario, ¿qué tecnología criptográfica específica se utiliza para proteger datos almacenados en discos duros de servidores mediante cifrado en hardware, garantizando la privacidad de los datos incluso si el dispositivo es comprometido?",
       "opciones": [
-        "a) Módulo de Plataforma Confiable (TPM)",
+        "a) TPM",
         "b) Hardware Security Module (HSM)",
         "c) Secure Enclave",
         "d) Tokenización"
@@ -1218,7 +1218,7 @@
       "opciones": [
         "a) Cifrado en tránsito con SSL/TLS",
         "b) Cifrado de datos en reposo con BitLocker",
-        "c) Cifrado de bases de datos a nivel de columna o tabla",
+        "c) Cifrado a nivel de columna o tabla",
         "d) Tokenización de datos sensibles"
       ],
       "respuestaCorrecta": 2,
@@ -1229,7 +1229,7 @@
     {
       "enunciado": "Una organización implementa un sistema de cifrado híbrido para proteger comunicaciones entre sus servidores, utilizando AES-256 para el cifrado de datos en tránsito y RSA-2048 para el intercambio de claves de sesión. Durante una auditoría, se detecta que un atacante ha interceptado un mensaje cifrado y ha modificado el valor de la sal utilizado en el proceso de hashing de las credenciales de autenticación antes de reenviarlo. Según el temario, ¿qué principio criptográfico se vulnera en este ataque y por qué el atacante no puede autenticarse correctamente aunque conozca el hash de la contraseña original?",
       "opciones": [
-        "a) Se vulnera el principio de autenticación, ya que el atacante no puede generar un hash válido sin conocer la sal original, impidiendo el acceso al sistema.",
+        "a) El de autenticación, porque sin conocer la sal original no se puede generar un hash válido para entrar.",
         "b) Se vulnera el principio de confidencialidad, ya que el atacante puede descifrar el mensaje cifrado con RSA al modificar la sal.",
         "c) Se vulnera el principio de integridad, ya que el hash modificado no coincidirá con el almacenado en el servidor.",
         "d) Se vulnera el principio de no repudio, ya que el atacante no puede demostrar que el mensaje fue alterado."
@@ -1283,7 +1283,7 @@
       "opciones": [
         "a) BitLocker",
         "b) Tokenización",
-        "c) Cifrado de bases de datos a nivel de columna o tabla",
+        "c) Cifrar columnas",
         "d) Esteganografía"
       ],
       "respuestaCorrecta": 2,
@@ -1296,7 +1296,7 @@
       "opciones": [
         "a) Cifrado de datos en reposo (BitLocker)",
         "b) Tokenización",
-        "c) Cifrado de bases de datos a nivel de columna o tabla (Transparent Data Encryption - TDE)",
+        "c) Cifrado de columna o tabla",
         "d) Hashing con sal"
       ],
       "respuestaCorrecta": 2,

@@ -79,7 +79,7 @@
       "enunciado": "Si necesita cifrar el tráfico entre su centro de datos on-premises y una VPC de AWS, pero prioriza ancho de banda garantizado sobre cifrado por defecto, ¿qué servicio debe usar?",
       "opciones": [
         "a) AWS Site-to-Site VPN",
-        "b) AWS Direct Connect con MACsec",
+        "b) Direct Connect con MACsec",
         "c) AWS Verified Access",
         "d) Network ACLs"
       ],
@@ -176,7 +176,7 @@
       "opciones": [
         "a) Security Group con reglas de salida",
         "b) Network ACL con reglas de salida",
-        "c) AWS Network Firewall con reglas de inspección de tráfico",
+        "c) AWS Network Firewall con sus reglas",
         "d) AWS Direct Connect con cifrado MACsec"
       ],
       "respuestaCorrecta": 2,
@@ -284,7 +284,7 @@
       "opciones": [
         "a) Security Group con reglas de bloqueo por IP",
         "b) Network ACL con reglas DENY por dominio",
-        "c) AWS Network Firewall con reglas basadas en dominio",
+        "c) AWS Network Firewall con reglas de dominio",
         "d) AWS Direct Connect con cifrado MACsec"
       ],
       "respuestaCorrecta": 2,
@@ -295,7 +295,7 @@
       "enunciado": "¿Cuál es la principal diferencia entre un **Security Group** y una **Network ACL** al definir reglas para bloquear tráfico saliente desde una instancia?",
       "opciones": [
         "a) Los Security Groups permiten reglas DENY; las Network ACLs no",
-        "b) Las Network ACLs aplican reglas a nivel de subred; los Security Groups a nivel de instancia",
+        "b) Las Network ACLs actúan en la subred; los Security Groups, en la instancia",
         "c) Solo las Network ACLs pueden bloquear tráfico hacia internet",
         "d) Los Security Groups son sin estado; las Network ACLs tienen estado"
       ],

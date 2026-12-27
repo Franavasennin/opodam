@@ -352,7 +352,7 @@
       "enunciado": "¿Quién convoca las sesiones extraordinarias del Pleno?",
       "opciones": [
         "El Secretario municipal",
-        "El Alcalde, por propia iniciativa o a solicitud de la cuarta parte de los concejales",
+        "El Alcalde, o si lo pide la cuarta parte",
         "El Pleno por mayoría absoluta",
         "Cualquier concejal individualmente"
       ],
@@ -379,7 +379,7 @@
       "opciones": [
         "24 horas",
         "2 días hábiles",
-        "Sin plazo mínimo establecido",
+        "Sin plazo mínimo",
         "48 horas naturales"
       ],
       "respuestaCorrecta": 2,
@@ -395,8 +395,8 @@
         "Mayoría absoluta del número legal de miembros",
         "Dos tercios"
       ],
-      "respuestaCorrecta": 2,
-      "explicacion": "El art. 90.1 ROF y art. 46.2 c) LBRL exigen mayoría absoluta del número legal de miembros para la válida constitución en primera convocatoria."
+      "respuestaCorrecta": 0,
+      "explicacion": "Art. 46.2.c) LBRL: basta con un tercio del número legal de miembros, que nunca puede ser inferior a tres, y debe mantenerse durante la sesión."
     },
     {
       "id": "p15-19",
@@ -443,7 +443,7 @@
       "enunciado": "¿Qué mayoría requiere la aprobación del Reglamento Orgánico municipal?",
       "opciones": [
         "Mayoría simple",
-        "Mayoría absoluta del número legal de miembros",
+        "Absoluta del número legal",
         "Dos tercios",
         "Mayoría cualificada de tres quintos"
       ],
@@ -483,7 +483,7 @@
       "opciones": [
         "Votación secreta",
         "Votación nominal",
-        "Votación ordinaria (alzada de mano o asentimiento)",
+        "Votación ordinaria",
         "Votación ponderada"
       ],
       "respuestaCorrecta": 2,
@@ -495,12 +495,12 @@
       "enunciado": "¿Cuándo procede la votación nominal en el Pleno?",
       "opciones": [
         "Siempre que lo pida un concejal",
-        "Cuando lo solicite la quinta parte del número legal de miembros",
+        "Cuando lo pide un grupo y lo aprueba el Pleno",
         "Solo para asuntos económicos",
         "Para aprobar ordenanzas"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "La votación nominal se realiza cuando lo solicite la quinta parte de los miembros presentes (art. 102 ROF), llamando uno a uno."
+      "explicacion": "Art. 102.2 ROF: la votación nominal requiere la solicitud de un grupo municipal aprobada por el Pleno por mayoría simple."
     },
     {
       "id": "p15-27",
@@ -508,12 +508,12 @@
       "enunciado": "¿En qué supuesto procede la votación secreta en el Pleno?",
       "opciones": [
         "Para cualquier asunto si lo pide un concejal",
-        "Para los asuntos que afecten a personas cuando así lo solicite la quinta parte de los miembros presentes",
-        "Para la elección de Alcalde",
+        "Para elegir o destituir personas",
+        "Para aprobar las ordenanzas",
         "Solo para asuntos presupuestarios"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "La votación secreta procede cuando se trate de asuntos que afecten a personas y lo solicite la quinta parte de los miembros presentes (art. 102 ROF)."
+      "explicacion": "Art. 102.3 ROF: la votación secreta solo puede utilizarse para la elección o destitución de personas."
     },
     {
       "id": "p15-28",
@@ -522,7 +522,7 @@
       "opciones": [
         "Se repite la votación",
         "Decide el Secretario",
-        "El Alcalde tiene voto de calidad para desempatar",
+        "Decide el voto de calidad",
         "El asunto queda rechazado"
       ],
       "respuestaCorrecta": 2,
@@ -574,11 +574,11 @@
       "opciones": [
         "En todos los municipios",
         "En municipios de más de 5.000 habitantes",
-        "En municipios con más de 20.000 habitantes o capital de provincia",
+        "Solo en los de más de 20.000 habitantes",
         "Solo en municipios de gran población"
       ],
-      "respuestaCorrecta": 2,
-      "explicacion": "La Junta de Gobierno Local existe en municipios con más de 5.000 habitantes; es obligatoria y preceptiva en los de más de 20.000 y en capitales de provincia (art. 20.1 b) LBRL)."
+      "respuestaCorrecta": 1,
+      "explicacion": "Art. 20.1.b) LBRL: la Junta de Gobierno Local existe en los municipios de más de 5.000 habitantes y, en los de menos, cuando lo disponga su reglamento orgánico o lo acuerde el Pleno."
     },
     {
       "id": "p15-33",
@@ -612,7 +612,7 @@
       "enunciado": "¿Cuál es la función principal de las Comisiones Informativas?",
       "opciones": [
         "Adoptar acuerdos vinculantes para el Pleno",
-        "Dictaminar los asuntos que deba conocer el Pleno y controlar la gestión del Alcalde",
+        "Dictaminar los asuntos que van al Pleno",
         "Sustituir al Pleno en caso de urgencia",
         "Gestionar servicios municipales"
       ],
@@ -626,11 +626,11 @@
       "opciones": [
         "En todos",
         "Solo en capitales de provincia",
-        "En municipios con Junta de Gobierno Local y en los que el Pleno así lo acuerde",
+        "En los de más de 5.000 habitantes, entre otros",
         "Solo en municipios de gran población"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "Son preceptivas en municipios con Junta de Gobierno Local (más de 5.000 habitantes) y pueden crearse en los demás (art. 20.1 c) LBRL y art. 82 ROF)."
+      "explicacion": "Art. 20.1.c) LBRL: existen en los municipios de más de 5.000 habitantes y, en los de menos, si lo dispone el reglamento orgánico o lo acuerda el Pleno."
     },
     {
       "id": "p15-37",
@@ -639,7 +639,7 @@
       "opciones": [
         "Solo por concejales del grupo gobernante",
         "Por el Alcalde y los Tenientes de Alcalde",
-        "Por representantes de todos los grupos políticos en proporción al número de concejales",
+        "Con todos los grupos en proporción",
         "Por técnicos municipales y concejales"
       ],
       "respuestaCorrecta": 2,
@@ -651,7 +651,7 @@
       "enunciado": "¿Qué reconoce el art. 77 LBRL respecto a los concejales?",
       "opciones": [
         "El derecho al sueldo mensual",
-        "El derecho de los miembros de la Corporación a obtener información sobre los asuntos del Ayuntamiento",
+        "El derecho a obtener información municipal",
         "La obligación de asistir a todas las sesiones",
         "El derecho a nombrar asesores propios"
       ],
@@ -664,12 +664,12 @@
       "enunciado": "¿En qué plazo debe facilitarse a los concejales la información solicitada con carácter ordinario?",
       "opciones": [
         "Inmediatamente",
-        "En el acto si el acceso es directo, o en 5 días hábiles si requiere elaboración",
+        "En 5 días naturales como máximo",
         "En 15 días",
         "En el siguiente Pleno"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "Si el acceso es directo y sin elaboración debe ser inmediato; si requiere elaboración, en 5 días hábiles (art. 14 ROF)."
+      "explicacion": "Art. 77 LBRL y art. 14 ROF: la petición debe resolverse de forma motivada en los cinco días naturales siguientes a su presentación."
     },
     {
       "id": "p15-40",
@@ -678,7 +678,7 @@
       "opciones": [
         "No, jamás",
         "Sí, siempre que el Alcalde lo decida",
-        "Solo cuando la información afecte a la defensa nacional, seguridad del Estado, averiguación de delitos o intimidad de personas",
+        "Si daña la intimidad o la seguridad estatal",
         "Sí, por razones de oportunidad política"
       ],
       "respuestaCorrecta": 2,
@@ -704,11 +704,11 @@
       "opciones": [
         "El Pleno municipal por mayoría simple",
         "El Alcalde",
-        "El Gobierno del Estado, previo dictamen del Consejo de Estado",
+        "El Gobierno de la Nación",
         "La Junta Electoral Central"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "Las consultas populares locales requieren autorización del Gobierno del Estado previo dictamen del Consejo de Estado (art. 71 LBRL)."
+      "explicacion": "Art. 71 LBRL: el Alcalde puede someter a consulta popular asuntos de competencia municipal, con acuerdo del Pleno por mayoría absoluta y autorización del Gobierno de la Nación."
     },
     {
       "id": "p15-43",
@@ -716,7 +716,7 @@
       "enunciado": "¿Qué son los Consejos Sectoriales en el ámbito de la participación ciudadana municipal?",
       "opciones": [
         "Órganos con poder de decisión vinculante",
-        "Órganos consultivos de participación para coordinar la actuación municipal con los ciudadanos en distintos sectores",
+        "Órganos consultivos de participación",
         "Organismos autónomos municipales",
         "Entidades supramunicipales"
       ],
@@ -729,7 +729,7 @@
       "enunciado": "¿Qué instrumento de participación ciudadana recoge el art. 70 bis LBRL (añadido por Ley 57/2003)?",
       "opciones": [
         "Las consultas populares",
-        "La iniciativa ciudadana para proponer al Pleno actuaciones municipales",
+        "La iniciativa popular ante el Pleno",
         "Los referéndums locales",
         "Las elecciones primarias locales"
       ],
@@ -739,15 +739,15 @@
     {
       "id": "p15-45",
       "dificultad": "normal",
-      "enunciado": "¿Qué porcentaje mínimo del censo debe avalar una iniciativa popular para presentarla al Pleno según la Ley 57/2003?",
+      "enunciado": "¿Qué porcentaje de vecinos debe avalar una iniciativa popular para presentarla al Pleno según el art. 70 bis LBRL?",
       "opciones": [
         "El 1% del censo",
         "El 5% del censo",
-        "El porcentaje que fije el Reglamento Orgánico, sin poder ser inferior al 20% del censo",
+        "Entre el 10 % y el 20 %, según la población",
         "El que determine el Pleno en cada caso"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "La Ley 57/2003 establece que el Reglamento Orgánico fijará el porcentaje mínimo del censo necesario para las iniciativas ciudadanas, sin poder ser inferior al 20%."
+      "explicacion": "Art. 70 bis LBRL: 20 % hasta 5.000 habitantes, 15 % de 5.001 a 20.000 y 10 % a partir de 20.001."
     },
     {
       "id": "p15-46",
@@ -755,7 +755,7 @@
       "enunciado": "¿Qué establece el art. 69.1 LBRL sobre la información ciudadana?",
       "opciones": [
         "Solo los vecinos pueden acceder a la información municipal",
-        "Las Corporaciones Locales facilitarán la más amplia información sobre su actividad y la participación de todos los ciudadanos",
+        "Que darán la más amplia información sobre su actividad",
         "La información es un privilegio restringido",
         "Los ciudadanos solo pueden acceder a sus datos personales"
       ],
@@ -768,7 +768,7 @@
       "enunciado": "¿Qué deben publicar los Ayuntamientos en el Boletín Oficial de la Provincia según el art. 70 LBRL?",
       "opciones": [
         "Solo los acuerdos presupuestarios",
-        "Los extractos de los acuerdos del Pleno y la Junta de Gobierno",
+        "Los acuerdos que deban publicarse por ley",
         "Únicamente los acuerdos que afecten a los ciudadanos",
         "Todas las actas íntegras"
       ],
@@ -781,7 +781,7 @@
       "enunciado": "¿Qué derecho reconoce el art. 70.3 LBRL a los ciudadanos en relación con el acceso a la información?",
       "opciones": [
         "Derecho a obtener copias gratuitas de todos los documentos",
-        "Derecho a consultar los archivos y registros en los términos que disponga la legislación de régimen local",
+        "El de consultar los archivos y registros según la ley",
         "Derecho a ser notificados de todos los acuerdos",
         "Derecho a asistir a las deliberaciones de la Junta de Gobierno"
       ],
@@ -794,7 +794,7 @@
       "enunciado": "¿Cuándo es obligatorio publicar los edictos municipales en el tablón de anuncios?",
       "opciones": [
         "Solo para actos tributarios",
-        "Cuando así lo exija la legislación o no sea posible la notificación personal",
+        "Cuando la ley lo exija o no quepa notificar",
         "Para todas las decisiones del Alcalde",
         "Solo en municipios de más de 5.000 habitantes"
       ],
@@ -807,7 +807,7 @@
       "enunciado": "¿Qué regula la Ley 19/2013 de transparencia aplicable a las entidades locales?",
       "opciones": [
         "Solo las obligaciones de los cargos electos",
-        "La obligación de publicidad activa y el derecho de acceso a la información pública",
+        "La publicidad activa y el acceso a la información pública",
         "Únicamente los contratos administrativos",
         "La transparencia en los procesos de selección de personal"
       ],
@@ -820,7 +820,7 @@
       "enunciado": "¿Qué organismo vela por el cumplimiento de la Ley de Transparencia en el ámbito estatal?",
       "opciones": [
         "La Fiscalía",
-        "El Consejo de Transparencia y Buen Gobierno",
+        "El Consejo de Transparencia",
         "El Tribunal de Cuentas",
         "El Defensor del Pueblo"
       ],
@@ -832,7 +832,7 @@
       "dificultad": "normal",
       "enunciado": "¿Cuál es la peculiaridad del régimen local en las Islas Canarias respecto a la organización territorial?",
       "opciones": [
-        "No existe división en provincias, sino en islas con Cabildos Insulares",
+        "Cada isla tiene su Cabildo Insular en lugar de Diputación",
         "Los municipios canarios dependen directamente del Estado",
         "Canarias tiene un único Ayuntamiento supramunicipal",
         "No existe diferencia con el régimen general"
@@ -859,7 +859,7 @@
       "enunciado": "¿Cuántos Cabildos Insulares existen en Canarias?",
       "opciones": [
         "Dos (uno por provincia)",
-        "Siete (uno por isla habitada)",
+        "Siete",
         "Ocho (uno por isla)",
         "Cinco"
       ],
@@ -872,7 +872,7 @@
       "enunciado": "¿Tiene Canarias un régimen especial establecido por ley respecto al de los municipios de régimen común?",
       "opciones": [
         "No, se rige íntegramente por la LBRL sin especialidades",
-        "Sí, la legislación autonómica canaria puede establecer especialidades en el marco de la LBRL",
+        "Sí, la ley autonómica fija especialidades en el marco básico",
         "Sí, pero solo para las islas turísticas",
         "No, las especialidades son solo fiscales"
       ],
@@ -885,7 +885,7 @@
       "enunciado": "¿Cuál es el régimen fiscal especial que distingue a Canarias del resto del territorio nacional?",
       "opciones": [
         "Tipo de IVA reducido",
-        "El Régimen Económico Fiscal (REF) y el IGIC (Impuesto General Indirecto Canario)",
+        "El REF y el IGIC",
         "Exención total de tributos locales",
         "Régimen de zonas francas"
       ],
@@ -898,12 +898,12 @@
       "enunciado": "¿En qué situación está obligado un concejal a abstenerse de participar en la deliberación y votación?",
       "opciones": [
         "Siempre que el asunto le sea favorable",
-        "Cuando tenga interés personal en el asunto, esté incurso en causa de incompatibilidad o cuando afecte a familiares hasta el cuarto grado",
+        "Cuando tenga interés personal en el asunto",
         "Solo cuando tenga interés económico directo",
         "Cuando lo solicite la mayoría del Pleno"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "El art. 76 LBRL obliga a abstenerse a los miembros de la Corporación que tengan interés personal en el asunto, estén incursos en causa de incompatibilidad o el asunto afecte a su cónyuge o parientes hasta el cuarto grado."
+      "explicacion": "El art. 76 LBRL obliga a abstenerse cuando concurra alguna de las causas de la legislación de procedimiento y contratos, como tener interés personal en el asunto o parentesco hasta el cuarto grado de consanguinidad o segundo de afinidad."
     },
     {
       "id": "p15-58",
@@ -911,7 +911,7 @@
       "enunciado": "¿Qué consecuencia tiene el voto de un concejal que debía haberse abstenido?",
       "opciones": [
         "Ninguna, el acuerdo es válido",
-        "Puede dar lugar a la nulidad del acuerdo si ese voto fue determinante",
+        "Puede anular el acuerdo si fue determinante",
         "El concejal es automáticamente suspendido",
         "El asunto debe repetirse en el siguiente Pleno"
       ],
@@ -924,7 +924,7 @@
       "enunciado": "¿Son públicas las sesiones del Pleno municipal?",
       "opciones": [
         "No, son siempre secretas",
-        "Sí, las sesiones son públicas, salvo las deliberaciones en las que se traten asuntos que afecten al derecho a la intimidad",
+        "Sí, salvo si afectan a la intimidad",
         "Solo son públicas si lo aprueba el Alcalde",
         "Depende del municipio"
       ],
@@ -938,7 +938,7 @@
       "opciones": [
         "No, nunca",
         "Sí, siempre que lo pida un concejal",
-        "Sí, cuando la mayoría absoluta declare la urgencia del asunto",
+        "Sí, si se declara la urgencia",
         "Sí, cuando lo proponga el Alcalde"
       ],
       "respuestaCorrecta": 2,
@@ -950,7 +950,7 @@
       "enunciado": "¿Qué es el turno de ruegos y preguntas en el Pleno?",
       "opciones": [
         "El inicio de cada sesión",
-        "El trámite al final de la sesión en que los concejales pueden formular preguntas orales e interpelaciones",
+        "Un turno final de preguntas",
         "Un debate sobre los presupuestos",
         "La lectura del acta anterior"
       ],
@@ -976,7 +976,7 @@
       "enunciado": "¿Qué régimen especial introdujo la Ley 57/2003 de medidas para la modernización del gobierno local?",
       "opciones": [
         "El régimen de municipios rurales",
-        "El régimen de municipios de gran población",
+        "El de los de gran población",
         "El régimen de entidades menores",
         "El régimen de mancomunidades"
       ],
@@ -1015,7 +1015,7 @@
       "enunciado": "¿Qué es la Comisión Especial de Cuentas?",
       "opciones": [
         "Una comisión permanente para asuntos de personal",
-        "La comisión que dictamina la Cuenta General del municipio antes de su aprobación por el Pleno",
+        "La que informa la Cuenta General antes del Pleno",
         "Un órgano de control de la Junta de Gobierno",
         "Una comisión de participación ciudadana"
       ],
@@ -1054,7 +1054,7 @@
       "enunciado": "¿Cuál es la mayoría requerida para la aprobación del presupuesto municipal?",
       "opciones": [
         "Mayoría absoluta en todos los casos",
-        "La prórroga es automática por ley; la aprobación del nuevo presupuesto requiere mayoría simple salvo modificaciones que exijan mayoría absoluta",
+        "Mayoría simple, con carácter general",
         "Dos tercios para aprobar el presupuesto inicial",
         "Unanimidad del Pleno"
       ],
@@ -1079,7 +1079,7 @@
       "dificultad": "dificil",
       "enunciado": "¿Qué diferencia existe entre sesión extraordinaria y sesión extraordinaria urgente del Pleno?",
       "opciones": [
-        "Solo el plazo de convocatoria: la extraordinaria requiere 2 días hábiles; la urgente puede convocarse sin plazo, pero debe ratificarse la urgencia",
+        "El plazo: 2 días hábiles en la primera; en la urgente, sin plazo y con ratificación",
         "No existe diferencia legal entre ambas",
         "La urgente no puede incluir delegación de competencias",
         "La extraordinaria puede incluir cualquier asunto; la urgente solo los del Alcalde"
@@ -1107,11 +1107,11 @@
       "opciones": [
         "El asunto queda archivado",
         "Los concejales pueden acudir al contencioso-administrativo",
-        "Los propios concejales que lo pidieron pueden convocar la sesión, señalando día, hora y lugar",
+        "Se convoca automáticamente el décimo día hábil siguiente",
         "La Junta Electoral convoca la sesión"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "El art. 46.2 b) LBRL prevé que si el Alcalde no convoca la sesión en 15 días, los propios concejales solicitantes pueden fijar lugar, fecha y hora de celebración y convocarla ellos mismos."
+      "explicacion": "Art. 46.2.a) LBRL: si el Presidente no lo convoca en plazo, el Pleno queda convocado automáticamente para el décimo día hábil siguiente al de la finalización de ese plazo, a las doce horas."
     },
     {
       "id": "p15-D07",
@@ -1119,7 +1119,7 @@
       "enunciado": "¿Cuál es el régimen de publicidad de los acuerdos de la Junta de Gobierno Local respecto a los ciudadanos?",
       "opciones": [
         "Se publican íntegramente en el BOP",
-        "Solo se notifican a los interesados directos; los acuerdos que tengan carácter normativo o afecten a derechos se publican",
+        "Se publican los que tengan alcance general",
         "Tienen la misma publicidad que el Pleno",
         "Son secretos y no se publican"
       ],
@@ -1132,7 +1132,7 @@
       "enunciado": "¿Qué regulación específica establece la Ley 19/2013 sobre publicidad activa para las entidades locales?",
       "opciones": [
         "Exime a los municipios de menos de 5.000 habitantes",
-        "Obliga a publicar información sobre contratos, convenios, presupuestos, retribuciones de altos cargos y estadísticas de actividad",
+        "Publicar contratos, convenios, presupuestos y retribuciones",
         "Solo obliga a publicar el presupuesto anual",
         "Crea un portal de transparencia de acceso restringido"
       ],
@@ -1145,7 +1145,7 @@
       "enunciado": "¿En qué plazo máximo debe resolverse una solicitud de acceso a información pública presentada al amparo de la Ley 19/2013?",
       "opciones": [
         "10 días hábiles",
-        "1 mes, prorrogable por otro mes si el volumen o complejidad lo requiere",
+        "1 mes, prorrogable",
         "15 días naturales",
         "3 meses"
       ],
@@ -1158,12 +1158,12 @@
       "enunciado": "¿Qué grado de parentesco configura la obligación de abstención de un concejal según el art. 76 LBRL?",
       "opciones": [
         "Hasta el segundo grado de consanguinidad",
-        "Hasta el cuarto grado de consanguinidad o afinidad",
+        "Cuarto de consanguinidad y segundo de afinidad",
         "Cónyuge y primer grado de consanguinidad",
         "Hasta el tercer grado, incluyendo afines"
       ],
       "respuestaCorrecta": 1,
-      "explicacion": "El art. 76 LBRL establece la obligación de abstención cuando el asunto afecte al cónyuge o a parientes hasta el cuarto grado de consanguinidad o de afinidad inclusive."
+      "explicacion": "El art. 76 LBRL remite a las causas de abstención de la Ley 40/2015 (art. 23): parentesco hasta el cuarto grado de consanguinidad o el segundo de afinidad."
     },
     {
       "id": "p15-D11",
@@ -1171,7 +1171,7 @@
       "enunciado": "¿Qué efectos jurídicos tiene el acta antes de su aprobación formal por el Pleno?",
       "opciones": [
         "Ninguno, es un borrador sin valor",
-        "El Secretario puede expedir certificaciones de los acuerdos con plena validez antes de su aprobación formal",
+        "El Secretario puede certificar sus acuerdos, con la salvedad oportuna",
         "Solo el Alcalde puede certificar acuerdos antes de la aprobación del acta",
         "No puede certificarse ningún acuerdo hasta que el acta se apruebe"
       ],
@@ -1181,15 +1181,15 @@
     {
       "id": "p15-D12",
       "dificultad": "dificil",
-      "enunciado": "¿Cuál de las siguientes materias puede requerir mayoría de dos tercios en el Pleno municipal?",
+      "enunciado": "¿Cuál de las siguientes materias requiere mayoría absoluta en el Pleno municipal?",
       "opciones": [
-        "Aprobación del Reglamento Orgánico",
+        "Aprobación de la Cuenta General",
         "Aprobación de Ordenanzas",
         "Municipalización de actividades en régimen de monopolio",
         "Aprobación del Presupuesto"
       ],
       "respuestaCorrecta": 2,
-      "explicacion": "La municipalización de actividades en régimen de monopolio exige el voto favorable de la mayoría absoluta y en algunos supuestos dos tercios del número legal de miembros (art. 47.2 g) LBRL)."
+      "explicacion": "El art. 47.2 LBRL exige mayoría absoluta del número legal de miembros para la municipalización de actividades en régimen de monopolio."
     },
     {
       "id": "p15-D13",
@@ -1198,7 +1198,7 @@
       "opciones": [
         "Acceso libre a cualquier expediente en cualquier momento",
         "Acceso solo cuando el expediente ya ha sido resuelto",
-        "Los ciudadanos pueden consultar expedientes en los que sean interesados; para los demás rige el art. 70.3 LBRL y la Ley 19/2013",
+        "Pueden consultarlos los interesados; para el resto rige la ley",
         "No existe derecho de acceso a expedientes en tramitación"
       ],
       "respuestaCorrecta": 2,
@@ -1210,7 +1210,7 @@
       "enunciado": "¿Cuándo puede el Pleno celebrar sesión a puerta cerrada, excluyendo al público?",
       "opciones": [
         "Cuando lo decida el Alcalde",
-        "Cuando lo acuerde el Pleno por mayoría absoluta al tratar asuntos que puedan afectar al derecho a la intimidad",
+        "Cuando lo acuerde por mayoría absoluta por razones de intimidad",
         "Siempre que lo solicite un concejal",
         "Cuando la seguridad lo requiera, a juicio del Secretario"
       ],
@@ -1236,7 +1236,7 @@
       "enunciado": "¿Quién es el Secretario de las Comisiones Informativas?",
       "opciones": [
         "Un concejal elegido por la Comisión",
-        "El Secretario de la Corporación o funcionario en quien delegue",
+        "El de la Corporación o quien este delegue",
         "El Presidente de la Comisión",
         "Un técnico municipal designado por el Alcalde"
       ],
@@ -1262,7 +1262,7 @@
       "enunciado": "¿Cuál es la diferencia entre mayoría simple y mayoría absoluta?",
       "opciones": [
         "La mayoría simple requiere más de la mitad de los miembros de derecho; la absoluta solo de los presentes",
-        "La mayoría absoluta es más de la mitad del número legal de miembros; la simple es más votos favorables que contrarios entre los presentes",
+        "La absoluta supera la mitad del número legal; la simple, más votos a favor que en contra",
         "Son conceptos idénticos",
         "La mayoría absoluta exige unanimidad"
       ],
@@ -1275,7 +1275,7 @@
       "enunciado": "¿Qué se entiende por \"número legal de miembros\" a efectos del quórum?",
       "opciones": [
         "El número de concejales asistentes a la sesión",
-        "El número total de concejales que corresponde al municipio según la ley electoral, con independencia de bajas o vacantes",
+        "Los concejales que corresponden por ley, aunque haya vacantes",
         "El número de concejales electos que han tomado posesión",
         "Los concejales adscritos al gobierno municipal"
       ],
@@ -1288,7 +1288,7 @@
       "enunciado": "¿Cuál es el contenido mínimo del acta de la sesión del Pleno?",
       "opciones": [
         "Solo los acuerdos adoptados",
-        "El lugar, fecha y hora, nombre de los asistentes, asuntos tratados, desarrollo de los debates y resultado de las votaciones",
+        "Lugar, fecha, asistentes, asuntos y resultado de las votaciones",
         "Solo el orden del día y los votos",
         "El nombre del Alcalde y el Secretario y los acuerdos adoptados"
       ],
@@ -1301,7 +1301,7 @@
       "enunciado": "¿Dónde deben hacerse públicos los acuerdos municipales que tengan carácter normativo?",
       "opciones": [
         "Solo en el tablón de anuncios del Ayuntamiento",
-        "En el Boletín Oficial correspondiente (BOP o equivalente autonómico) y en la sede electrónica municipal",
+        "En el Boletín Oficial de la Provincia",
         "En los periódicos de mayor tirada de la localidad",
         "En el registro municipal previo aviso a los vecinos"
       ],
@@ -1314,7 +1314,7 @@
       "enunciado": "¿Puede un ciudadano asistir a las sesiones del Pleno como oyente?",
       "opciones": [
         "No, el Pleno es un órgano interno",
-        "Sí, las sesiones plenarias son públicas y los ciudadanos pueden asistir como oyentes",
+        "Sí, las sesiones son públicas",
         "Solo si están empadronados en el municipio",
         "Solo si presentan solicitud previa"
       ],
@@ -1327,7 +1327,7 @@
       "enunciado": "¿Qué instrumento prevé el art. 71 LBRL para que los ciudadanos participen directamente en asuntos locales?",
       "opciones": [
         "Las elecciones municipales",
-        "La consulta popular local, convocada por el Alcalde con autorización del Gobierno del Estado",
+        "La consulta popular, con autorización estatal",
         "El referéndum local de iniciativa ciudadana",
         "La asamblea vecinal vinculante"
       ],
@@ -1340,7 +1340,7 @@
       "enunciado": "¿Cuál es la competencia del Pleno en materia de fomento de la participación ciudadana?",
       "opciones": [
         "No tiene competencias específicas en participación",
-        "Aprobar los reglamentos de participación ciudadana y los programas de fomento",
+        "Aprobar los reglamentos de participación ciudadana",
         "Solo puede informar propuestas ciudadanas",
         "Delegar en el Alcalde todas las decisiones sobre participación"
       ],
@@ -1353,7 +1353,7 @@
       "enunciado": "¿Qué régimen se aplica a los municipios canarios en materia de sesiones plenarias cuando no hay legislación autonómica canaria específica?",
       "opciones": [
         "Solo la LBRL",
-        "El ROF (RD 2568/1986) con carácter supletorio de la legislación autonómica",
+        "El ROF, con carácter supletorio",
         "La Ley de Procedimiento Administrativo",
         "La normativa insular del Cabildo correspondiente"
       ],
@@ -1366,7 +1366,7 @@
       "enunciado": "¿Qué es el Defensor del Ciudadano en los municipios de gran población?",
       "opciones": [
         "Un cargo electo por sufragio universal directo",
-        "Un órgano creado por la Ley 57/2003 con funciones de supervisión de la Administración local y defensa de los derechos ciudadanos",
+        "Un órgano de defensa de los derechos vecinales",
         "Un delegado del Defensor del Pueblo estatal",
         "Un funcionario municipal de carrera"
       ],
@@ -1379,7 +1379,7 @@
       "enunciado": "¿Qué límites tiene el derecho de los concejales a acceder directamente a fuentes de información de la Administración municipal?",
       "opciones": [
         "Ninguno: el acceso es siempre libre e inmediato",
-        "El acceso no puede afectar a información reservada o datos personales de terceros",
+        "No alcanza a la información reservada por ley",
         "Solo puede solicitarse en sesión plenaria",
         "Requiere autorización expresa del Alcalde en cada caso"
       ],
@@ -1392,7 +1392,7 @@
       "enunciado": "¿Cuál es la principal novedad en materia de participación que introdujo la Ley 57/2003 para los municipios de gran población?",
       "opciones": [
         "La obligación de publicar el salario del Alcalde",
-        "La creación del Consejo Social de la Ciudad y la Junta de Portavoces como mecanismos de participación y control",
+        "La creación del Consejo Social de la Ciudad",
         "La eliminación del secreto de las sesiones de la Junta de Gobierno",
         "La obligación de celebrar un Pleno abierto mensual"
       ],
@@ -1445,7 +1445,7 @@
       "opciones": [
         "Unanimidad",
         "Mayoría absoluta",
-        "Mayoría simple de los asistentes",
+        "Mayoría simple",
         "Dos tercios de los miembros"
       ],
       "respuestaCorrecta": 2,

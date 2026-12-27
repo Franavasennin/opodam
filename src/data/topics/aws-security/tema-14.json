@@ -79,7 +79,7 @@
       "enunciado": "En AWS Organizations, ¿qué función cumple un *guardrail preventivo* implementado mediante AWS Control Tower?",
       "opciones": [
         "a) Permite a las cuentas miembro crear recursos sin restricciones adicionales",
-        "b) Bloquea automáticamente acciones específicas (como habilitar servicios no autorizados) mediante Service Control Policies (SCP)",
+        "b) Bloquea automáticamente acciones no permitidas mediante Service Control Policies (SCP)",
         "c) Genera alertas cuando se detectan desviaciones en la configuración de recursos, pero no impide la acción",
         "d) Reduce el costo de los servicios usados en las cuentas miembro"
       ],
@@ -103,7 +103,7 @@
       "enunciado": "¿Qué patrón de diseño recomienda AWS para que la cuenta de gestión tenga el mínimo privilegio operativo posible, delegando la administración de servicios de seguridad (como GuardDuty) a una cuenta miembro?",
       "opciones": [
         "a) Patrón de *administrador centralizado*",
-        "b) Patrón de *administrador delegado* (*delegated administrator*)",
+        "b) *Administrador delegado*",
         "c) Patrón de *políticas de exclusión*",
         "d) Patrón de *unidad organizativa raíz*"
       ],
@@ -116,7 +116,7 @@
       "opciones": [
         "a) AWS IAM Roles con permisos administrativos",
         "b) AWS Organizations *SCP* para restringir el acceso root",
-        "c) **AWS Organizations *Service Control Policies (SCP)* combinadas con procedimientos de *break-glass***",
+        "c) **SCP combinadas con procedimientos de *break-glass***",
         "d) AWS Secrets Manager para gestionar credenciales root"
       ],
       "respuestaCorrecta": 2,
@@ -128,7 +128,7 @@
       "opciones": [
         "a) Las SCP actúan sobre recursos específicos, mientras que las RCP actúan sobre identidades",
         "b) Las SCP permiten conceder permisos, mientras que las RCP solo los restringen",
-        "c) Las SCP restringen permisos de identidades **dentro de la organización**, mientras que las RCP restringen acceso a recursos **desde cuentas externas**",
+        "c) Las SCP limitan a las identidades de la organización; las RCP, el acceso a sus recursos",
         "d) Las RCP son heredables entre cuentas, mientras que las SCP no lo son"
       ],
       "respuestaCorrecta": 2,
@@ -187,7 +187,7 @@
       "enunciado": "En el contexto de AWS Organizations, ¿qué permite hacer una **Resource Control Policy (RCP)** que no puede lograr una SCP, en relación con el acceso a recursos compartidos entre cuentas?",
       "opciones": [
         "a) Restringir permisos de IAM a nivel de identidad",
-        "b) Prohibir que cuentas externas accedan a un bucket S3 específico, incluso si tienen permisos explícitos sobre él",
+        "b) Impedir que cuentas externas accedan a un bucket S3 concreto",
         "c) Bloquear la creación de recursos en regiones no autorizadas",
         "d) Auditar cambios en políticas de seguridad mediante AWS Config"
       ],
@@ -199,7 +199,7 @@
       "enunciado": "¿Qué tipo de política se debe configurar en AWS Organizations para asegurar que, en todas las cuentas miembro, las políticas de IAM no puedan asignar permisos de administrador completo (*AdministratorAccess*) a usuarios o roles, incluso si la cuenta tiene permisos de administrador?",
       "opciones": [
         "a) Declarative Policy para configuración de IAM",
-        "b) SCP que restrinja la creación de políticas de tipo *AdministratorAccess*",
+        "b) SCP que restrinja conceder *AdministratorAccess*",
         "c) AWS Config Rule para auditar políticas de IAM",
         "d) Resource Control Policy (RCP) para buckets de IAM"
       ],
@@ -235,7 +235,7 @@
       "enunciado": "En AWS Organizations, ¿qué mecanismo permite a la cuenta de gestión revocar automáticamente el acceso root de una cuenta miembro si esta es suspendida o eliminada del *Organizational Unit (OU)* al que pertenecía?",
       "opciones": [
         "a) SCP que bloquee el acceso root en cuentas suspendidas",
-        "b) Configuración de **Centralized Root Access Management** en AWS Organizations",
+        "b) **Centralized Root Access Management** en AWS Organizations",
         "c) AWS Config Rule para auditar cuentas suspendidas",
         "d) Permisos IAM en la cuenta de gestión para revocar credenciales"
       ],
@@ -247,7 +247,7 @@
       "enunciado": "¿Qué característica de las **Declarative Policies** en AWS Organizations permite asegurar que, en todas las cuentas miembro, las políticas de seguridad de AWS Systems Manager (como *Parameter Store*) no puedan ser modificadas para exponer datos sensibles?",
       "opciones": [
         "a) Restricción mediante SCP de acciones en Systems Manager",
-        "b) Configuración de **Declarative Policies** para imponer configuraciones deseadas en Systems Manager",
+        "b) **Declarative Policies** que imponen la configuración deseada",
         "c) Uso de Resource Control Policy (RCP) para proteger parámetros sensibles",
         "d) AWS Config Rule para auditar cambios en Parameter Store"
       ],
@@ -283,7 +283,7 @@
       "enunciado": "En el contexto de AWS Organizations, ¿qué diferencia clave existe entre una **Declarative Policy** y una **Service Control Policy (SCP)** cuando se aplica a la configuración de AWS Systems Manager Parameter Store?",
       "opciones": [
         "a) Las SCP permiten modificar parámetros sensibles, mientras que las Declarative Policies los bloquean por completo",
-        "b) Las Declarative Policies imponen una configuración deseada (ej.: cifrado obligatorio) a nivel de organización, mientras que las SCP solo restringen permisos de acceso",
+        "b) Las Declarative Policies imponen una configuración deseada; las SCP solo restringen permisos",
         "c) Las SCP son aplicables a recursos externos, mientras que las Declarative Policies solo a cuentas internas",
         "d) Las Declarative Policies requieren permisos de administrador para modificarse, mientras que las SCP no"
       ],
@@ -295,7 +295,7 @@
       "enunciado": "¿Qué ventaja ofrece el patrón de **administrador delegado** (*delegated administrator*) en AWS Organizations para servicios como AWS GuardDuty, en comparación con asignar permisos directamente a la cuenta de gestión?",
       "opciones": [
         "a) Permite a la cuenta de gestión revocar permisos de GuardDuty en cualquier momento sin notificación",
-        "b) Reduce el riesgo de que la cuenta de gestión tenga permisos excesivos, al delegar la administración del servicio a una cuenta miembro designada",
+        "b) Reduce los permisos de la cuenta de gestión al delegar el servicio en una cuenta miembro",
         "c) Obliga a todas las cuentas miembro a usar la misma clave de cifrado KMS para GuardDuty",
         "d) Elimina la necesidad de configurar políticas de acceso en las cuentas miembro"
       ],
@@ -307,7 +307,7 @@
       "enunciado": "¿Qué característica de las **Resource Control Policies (RCP)** en AWS Organizations permite controlar el acceso a un bucket S3 compartido entre cuentas externas (no miembros de la organización), incluso si dichas cuentas tienen permisos explícitos en el bucket?",
       "opciones": [
         "a) Las RCP pueden revocar permisos IAM asignados directamente en el bucket",
-        "b) Las RCP actúan sobre el recurso S3 para denegar acceso a cuentas externas, independientemente de los permisos configurados en el bucket",
+        "b) Actúan sobre el recurso S3 y deniegan el acceso a cuentas externas",
         "c) Las RCP requieren que la cuenta de gestión tenga permisos de administrador en el bucket para funcionar",
         "d) Las RCP solo son efectivas si el bucket está en la misma región que la cuenta de gestión"
       ],

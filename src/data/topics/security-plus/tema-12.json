@@ -124,7 +124,7 @@
     {
       "enunciado": "¿Qué diferencia clave existe entre virtualización y containerización en términos de seguridad?",
       "opciones": [
-        "La virtualización aísla completamente cada sistema operativo invitado, mientras que la containerización comparte el mismo kernel del host",
+        "La virtualización aísla cada sistema operativo; los contenedores comparten el kernel del host",
         "La containerización requiere hardware físico dedicado por contenedor, mientras que la virtualización no",
         "La virtualización es más eficiente en recursos que la containerización",
         "La containerización no permite la ejecución de aplicaciones en diferentes sistemas operativos"
@@ -176,13 +176,13 @@
     {
       "enunciado": "¿Qué afirmación describe MEJOR la relación entre alta disponibilidad (HA) y redundancia?",
       "opciones": [
-        "La HA garantiza que los sistemas críticos estén operativos incluso ante fallos, mientras que la redundancia solo proporciona copias de seguridad pasivas",
+        "La HA mantiene operativos los sistemas ante fallos; la redundancia solo aporta copias",
         "La redundancia es un requisito técnico de la HA, pero no garantiza la disponibilidad",
         "La HA y la redundancia son sinónimos en entornos de seguridad",
         "La redundancia elimina la necesidad de HA en sistemas críticos"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La HA implica sistemas activos listos para asumir carga en caso de fallo, mientras que la redundancia solo ofrece copias de seguridad (según el temario).",
+      "explicacion": "La HA implica sistemas activos listos para asumir carga en caso de fallo, mientras que la redundancia solo ofrece copias de seguridad (según el temario). Respuesta completa: La HA garantiza que los sistemas críticos estén operativos incluso ante fallos, mientras que la redundancia solo proporciona copias de seguridad pasivas.",
       "id": "p12-08",
       "dificultad": "normal"
     },
@@ -190,7 +190,7 @@
       "enunciado": "Una empresa despliega una aplicación serverless en AWS Lambda. ¿Qué aspecto de seguridad debe priorizarse en este modelo?",
       "opciones": [
         "Proteger el sistema operativo subyacente del hipervisor",
-        "Configurar permisos granulares para cada función Lambda y sus recursos asociados",
+        "Configurar permisos granulares para cada función y sus recursos",
         "Implementar firewalls en el plano de datos de la red",
         "Aislar físicamente los servidores donde se ejecutan las funciones"
       ],
@@ -309,7 +309,7 @@
         "a) Configuración de firewalls de red",
         "b) Gestión del hipervisor y la virtualización",
         "c) Actualización y parcheo del sistema operativo",
-        "d) Aseguramiento de las aplicaciones desplegadas y sus credenciales de acceso"
+        "d) Asegurar las aplicaciones y sus credenciales"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "En el modelo PaaS, el proveedor gestiona el sistema operativo y el hipervisor, mientras que el cliente es responsable de la seguridad de las aplicaciones que despliega y de sus configuraciones de acceso, incluyendo credenciales y políticas de autenticación.",
@@ -320,7 +320,7 @@
       "enunciado": "Una organización implementa un par de firewalls en modo alta disponibilidad (HA). ¿Qué escenario describe CORRECTAMENTE cómo opera este sistema?",
       "opciones": [
         "Ambos firewalls procesan el tráfico simultáneamente, duplicando el rendimiento",
-        "Uno de los firewalls está activo y el otro en standby, asumiendo el tráfico si el primero falla",
+        "Uno está activo y el otro en standby, y asume el tráfico si el primero falla",
         "Los firewalls se alternan en intervalos fijos para distribuir la carga",
         "El tráfico se divide entre ambos firewalls usando un balanceador de carga externo"
       ],
@@ -359,7 +359,7 @@
       "enunciado": "En un entorno de infraestructura como código (IaC), ¿qué práctica es esencial para garantizar que las configuraciones de seguridad se apliquen de manera consistente en todos los despliegues?",
       "opciones": [
         "a) Ejecutar scripts manuales en cada entorno para aplicar políticas de seguridad",
-        "b) Utilizar plantillas verificadas y versionadas en sistemas de control de código fuente como Git",
+        "b) Utilizar plantillas verificadas y versionadas en un repositorio como Git",
         "c) Configurar firewalls físicos en cada servidor desplegado",
         "d) Delegar la aplicación de políticas de seguridad al proveedor de nube"
       ],
@@ -371,7 +371,7 @@
     {
       "enunciado": "¿Qué afirmación describe MEJOR la diferencia entre virtualización y containerización en términos de seguridad?",
       "opciones": [
-        "a) La virtualización proporciona un aislamiento más fuerte que la containerización",
+        "a) La virtualización proporciona un aislamiento más fuerte",
         "b) La containerización requiere un hipervisor para ejecutarse",
         "c) La virtualización consume menos recursos que la containerización",
         "d) La containerización no permite aislar aplicaciones entre sí"
@@ -398,7 +398,7 @@
       "enunciado": "Una organización despliega una aplicación serverless en AWS Lambda que procesa datos sensibles. ¿Qué aspecto de seguridad debe priorizarse MÁS en este modelo?",
       "opciones": [
         "a) Configuración de firewalls en la red virtual",
-        "b) Gestión de permisos y roles (IAM) para las funciones",
+        "b) Permisos y roles (IAM) de las funciones",
         "c) Actualización del hipervisor del proveedor",
         "d) Segmentación física de los servidores"
       ],
@@ -451,7 +451,7 @@
       "opciones": [
         "a) Ambos firewalls procesan el tráfico simultáneamente, duplicando el ancho de banda",
         "b) Un firewall está activo y el otro en standby, asumiendo el tráfico si el primero falla",
-        "c) Los firewalls se sincronizan para aplicar las mismas reglas de seguridad, pero solo uno procesa tráfico",
+        "c) Se sincronizan con las mismas reglas, pero solo uno procesa el tráfico",
         "d) Los firewalls alternan roles cada 24 horas para equilibrar la carga"
       ],
       "respuestaCorrecta": 2,
@@ -488,7 +488,7 @@
     {
       "enunciado": "En un entorno multinube con servicios en AWS, Azure y Google Cloud, ¿qué práctica es CRÍTICA para garantizar la consistencia en la aplicación de políticas de seguridad según el temario?",
       "opciones": [
-        "Implementar un sistema de gestión de identidades centralizado (IAM) con sincronización entre proveedores",
+        "Una gestión de identidades centralizada (IAM), sincronizada entre proveedores",
         "Desplegar firewalls físicos en cada data center de los proveedores",
         "Usar solo servicios serverless para evitar complejidad en la gestión de seguridad",
         "Configurar VLANs estáticas en cada proveedor sin integración"
@@ -501,7 +501,7 @@
     {
       "enunciado": "¿Qué diferencia clave existe entre la virtualización y la containerización en términos de seguridad según el temario?",
       "opciones": [
-        "La virtualización aísla completamente cada máquina virtual con su propio sistema operativo, mientras que la containerización comparte el kernel del sistema operativo host pero aísla aplicaciones.",
+        "Cada máquina virtual tiene su propio sistema operativo; los contenedores comparten el kernel del host.",
         "La containerización requiere más recursos que la virtualización para ejecutar aplicaciones.",
         "La virtualización no permite la portabilidad de aplicaciones entre entornos, a diferencia de la containerización.",
         "La containerización es más segura que la virtualización porque no depende de hipervisores."
@@ -566,20 +566,20 @@
     {
       "enunciado": "¿Qué afirmación describe MEJOR la relación entre alta disponibilidad (HA) y redundancia según el temario?",
       "opciones": [
-        "La alta disponibilidad implica configuraciones donde los sistemas activos asumen la carga en caso de fallo, mientras que la redundancia solo proporciona copias de seguridad estáticas.",
+        "En la HA los sistemas activos asumen la carga si hay un fallo; la redundancia solo aporta copias.",
         "La redundancia es un requisito para la alta disponibilidad, pero esta última no requiere redundancia.",
         "La alta disponibilidad y la redundancia son conceptos idénticos en entornos de seguridad.",
         "La redundancia garantiza alta disponibilidad sin necesidad de configuraciones adicionales."
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La alta disponibilidad va más allá de la redundancia al mantener sistemas activos y listos para asumir carga, minimizando el tiempo de inactividad.",
+      "explicacion": "La alta disponibilidad va más allá de la redundancia al mantener sistemas activos y listos para asumir carga, minimizando el tiempo de inactividad. Respuesta completa: La alta disponibilidad implica configuraciones donde los sistemas activos asumen la carga en caso de fallo, mientras que la redundancia solo proporciona copias de seguridad estáticas.",
       "id": "p12-32",
       "dificultad": "normal"
     },
     {
       "enunciado": "Dificultad alta: Escenario aplicado. Una organización implementa un par de firewalls en modo alta disponibilidad (HA) para proteger su red. Tras un fallo en uno de los firewalls, el tráfico se redirige automáticamente al firewall secundario sin interrupción. ¿Qué componente de seguridad es CRÍTICO para que este mecanismo funcione correctamente según el temario?",
       "opciones": [
-        "Sincronización en tiempo real de las reglas de firewall y estado de las conexiones entre ambos dispositivos",
+        "Sincronizar en tiempo real las reglas y el estado de las conexiones de los dos equipos",
         "Uso de VLANs separadas para el tráfico de gestión de los firewalls",
         "Implementación de un sistema de detección de intrusiones (IDS) en ambos firewalls",
         "Configuración de firewalls físicos en lugar de virtuales para evitar dependencias de software"
@@ -607,7 +607,7 @@
       "opciones": [
         "a) SaaS (Software as a Service)",
         "b) PaaS (Platform as a Service)",
-        "c) IaaS (Infrastructure as a Service)",
+        "c) IaaS",
         "d) On-premises"
       ],
       "respuestaCorrecta": 2,
@@ -620,7 +620,7 @@
       "opciones": [
         "a) Aplicar reglas de firewall basadas en direcciones IP estáticas en lugar de etiquetas de seguridad dinámicas.",
         "b) Configurar reglas de firewall que permitan todo el tráfico entre máquinas virtuales en el mismo hipervisor por defecto.",
-        "c) Implementar políticas de firewall que restrinjan el tráfico entre zonas de confianza y no confianza, incluso dentro del mismo hipervisor.",
+        "c) Restringir el tráfico entre zonas de confianza y no confianza, incluso dentro del mismo hipervisor.",
         "d) Priorizar la optimización del rendimiento del firewall sobre la precisión de las reglas de seguridad."
       ],
       "respuestaCorrecta": 2,
@@ -644,7 +644,7 @@
     {
       "enunciado": "Según el temario, en la configuración de alta disponibilidad (HA) para firewalls, ¿qué componente es CRÍTICO para garantizar que el tráfico se redirija automáticamente al firewall secundario en caso de fallo del primario?",
       "opciones": [
-        "a) El protocolo de sincronización de estado (stateful synchronization protocol)",
+        "a) El protocolo de sincronización de estado",
         "b) La implementación de un balanceador de carga (load balancer)",
         "c) El uso exclusivo de conexiones inalámbricas para redundancia",
         "d) La configuración de VLANs para aislar el tráfico entre firewalls"
@@ -657,13 +657,13 @@
     {
       "enunciado": "Escenario: Una organización implementa un par de firewalls en modo alta disponibilidad (HA) para proteger su red. Tras un fallo en uno de los firewalls, el tráfico se redirige automáticamente al firewall secundario sin interrupción. ¿Qué componente de seguridad es CRÍTICO para que este mecanismo funcione correctamente según el temario?",
       "opciones": [
-        "a) Un protocolo de sincronización de estado (stateful synchronization) entre ambos firewalls",
+        "a) La sincronización de estado entre los dos firewalls",
         "b) Un sistema de detección de intrusiones (IDS) en línea",
         "c) Un balanceador de carga dedicado",
         "d) Un firewall de terceros como solución de respaldo"
       ],
       "respuestaCorrecta": 0,
-      "explicacion": "La alta disponibilidad (HA) en firewalls requiere sincronización de estado para garantizar que el firewall secundario tome el control sin perder conexiones activas.",
+      "explicacion": "La alta disponibilidad (HA) en firewalls requiere sincronización de estado para garantizar que el firewall secundario tome el control sin perder conexiones activas. Respuesta completa: Un protocolo de sincronización de estado (stateful synchronization) entre ambos firewalls.",
       "id": "p12-37",
       "dificultad": "normal"
     },
@@ -709,7 +709,7 @@
     {
       "enunciado": "Una empresa implementa un sistema de control industrial (ICS) basado en SCADA para gestionar una planta química. Para cumplir con los requisitos de seguridad más estrictos, el equipo de TI decide aplicar un modelo de aislamiento de red que combine técnicas de *air gap* físico con segmentación lógica avanzada. Sin embargo, tras una auditoría de seguridad, se detecta que uno de los servidores SCADA en la red interna puede comunicarse con un sistema de gestión de inventarios en una VLAN diferente. ¿Qué componente de seguridad, según el temario, es CRÍTICO para evitar este tipo de comunicaciones no autorizadas entre segmentos de red en un entorno ICS/SCADA?",
       "opciones": [
-        "a) Implementar un firewall de nueva generación (NGFW) con inspección profunda de paquetes (DPI) entre las VLANs para bloquear tráfico no autorizado basado en políticas de aplicaciones y puertos específicos.",
+        "a) Un firewall de nueva generación con inspección profunda de paquetes entre las VLANs, que bloquee el tráfico no autorizado.",
         "b) Aplicar un sistema de prevención de intrusiones (IPS) en línea para detectar y bloquear intentos de comunicación entre segmentos no autorizados.",
         "c) Configurar políticas estrictas de *role-based access control* (RBAC) en los servidores SCADA para restringir accesos a sistemas externos.",
         "d) Utilizar un *zero trust network access* (ZTNA) para autenticar y autorizar cada intento de comunicación entre segmentos de red, incluso dentro de la misma VLAN."
@@ -737,7 +737,7 @@
       "opciones": [
         "a) SaaS (Software as a Service)",
         "b) PaaS (Platform as a Service)",
-        "c) IaaS (Infrastructure as a Service)",
+        "c) IaaS",
         "d) On-premises"
       ],
       "respuestaCorrecta": 2,
@@ -750,7 +750,7 @@
       "opciones": [
         "a) Hipervisor",
         "b) Sistema operativo",
-        "c) Aplicaciones desplegadas",
+        "c) Las aplicaciones",
         "d) Red física"
       ],
       "respuestaCorrecta": 2,
@@ -814,7 +814,7 @@
       "enunciado": "Según el temario, ¿qué componente de seguridad es responsabilidad EXCLUSIVA del cliente en un entorno de virtualización cuando se despliega una máquina virtual en un hipervisor gestionado por el proveedor?",
       "opciones": [
         "a) Gestión del hipervisor y recursos físicos",
-        "b) Configuración del sistema operativo invitado y aplicaciones dentro de la máquina virtual",
+        "b) El sistema operativo invitado y las aplicaciones de la VM",
         "c) Mantenimiento del hardware físico del servidor host",
         "d) Actualización del firmware del hipervisor"
       ],
@@ -867,7 +867,7 @@
       "opciones": [
         "a) SaaS (Software as a Service)",
         "b) PaaS (Platform as a Service)",
-        "c) IaaS (Infrastructure as a Service)",
+        "c) IaaS",
         "d) On-premises"
       ],
       "respuestaCorrecta": 2,
@@ -904,7 +904,7 @@
     {
       "enunciado": "¿Qué afirmación describe MEJOR la diferencia entre virtualización y containerización en términos de seguridad según el temario?",
       "opciones": [
-        "a) La virtualización aísla completamente cada máquina virtual con su propio sistema operativo, mientras la containerización comparte el sistema operativo host pero aísla aplicaciones mediante contenedores.",
+        "a) Cada máquina virtual tiene su propio sistema operativo; los contenedores comparten el del host.",
         "b) La containerización requiere más recursos que la virtualización porque ejecuta múltiples sistemas operativos.",
         "c) La virtualización es más portátil que la containerización.",
         "d) La containerización no permite la ejecución de aplicaciones en entornos aislados."
@@ -917,7 +917,7 @@
     {
       "enunciado": "Escenario: Una organización implementa un sistema SCADA para gestionar una planta química y decide aplicar un modelo de aislamiento de red que combine *air gap* físico con segmentación lógica avanzada. Sin embargo, tras una auditoría, se detecta que un servidor SCADA en la red interna puede establecer comunicaciones no autorizadas con un sistema de gestión de inventarios ubicado en una VLAN diferente. ¿Qué componente de seguridad es CRÍTICO para evitar este tipo de comunicaciones no autorizadas entre segmentos de red en este entorno ICS/SCADA?",
       "opciones": [
-        "a) Implementar un firewall entre las VLANs para filtrar el tráfico no autorizado",
+        "a) Un firewall entre las VLANs que filtre el tráfico no autorizado",
         "b) Aplicar parches de seguridad en los servidores SCADA",
         "c) Usar autenticación multifactor (MFA) para acceder a los servidores",
         "d) Segmentar físicamente los servidores SCADA y de inventarios"
@@ -956,7 +956,7 @@
     {
       "enunciado": "Dificultad alta: Escenario aplicado. Una organización implementa un par de firewalls en modo alta disponibilidad (HA) para proteger su red. Tras un fallo en uno de los firewalls, el tráfico se redirige automáticamente al firewall secundario sin interrupción. ¿Qué componente de sincronización es CRÍTICO para que este mecanismo funcione correctamente según el temario?",
       "opciones": [
-        "a) El protocolo de sincronización de estado (stateful synchronization) entre ambos firewalls",
+        "a) La sincronización de estado entre los dos firewalls",
         "b) La configuración de reglas de firewall idénticas en ambos dispositivos",
         "c) El uso de un balanceador de carga para distribuir el tráfico",
         "d) La aplicación de parches de seguridad en ambos firewalls"
@@ -970,7 +970,7 @@
       "enunciado": "Una organización despliega un sistema de contenedores en Kubernetes dentro de un entorno IaaS en AWS, utilizando un clúster gestionado por el proveedor (EKS). Para cumplir con los requisitos de seguridad de la industria, el equipo de TI implementa políticas de red mediante NetworkPolicies en Kubernetes y regula el acceso a los pods mediante ServiceAccounts con roles y permisos específicos. Sin embargo, durante una auditoría de seguridad, se detecta que un pod con privilegios elevados en el namespace 'production' puede comunicarse con un pod en el namespace 'development', violando el principio de mínimo privilegio. ¿Qué componente de seguridad, según el temario, es CRÍTICO para evitar este tipo de comunicaciones no autorizadas entre namespaces o pods en un entorno de containerización?",
       "opciones": [
         "a) Configurar firewalls en el hipervisor del proveedor (AWS Nitro) para bloquear el tráfico entre namespaces.",
-        "b) Implementar un controlador de políticas de red (NetworkPolicy) que defina explícitamente las reglas de comunicación permitidas entre pods y namespaces.",
+        "b) Una NetworkPolicy que defina qué comunicaciones se permiten entre pods y namespaces.",
         "c) Aislar los namespaces físicamente mediante VLANs dedicadas y *air gap* entre ellos.",
         "d) Utilizar un hipervisor seguro (SEV-SNP de AMD) para aislar los recursos asignados a cada pod."
       ],
@@ -995,7 +995,7 @@
     {
       "enunciado": "Según el temario, ¿qué componente de seguridad es responsabilidad EXCLUSIVA del cliente en el modelo SaaS (Software as a Service)?",
       "opciones": [
-        "Configuración de acceso y gestión de identidades de usuarios",
+        "Acceso y gestión de identidades de los usuarios",
         "Seguridad del hipervisor y la infraestructura física",
         "Gestión de parches del sistema operativo subyacente",
         "Protección de la red física del proveedor"
@@ -1010,7 +1010,7 @@
       "opciones": [
         "a) Configuración y mantenimiento del hipervisor",
         "b) Gestión de la red física subyacente",
-        "c) Implementación de políticas de firewall en la máquina virtual",
+        "c) Las políticas de firewall de la máquina virtual",
         "d) Actualización del firmware del servidor físico"
       ],
       "respuestaCorrecta": 2,
@@ -1100,7 +1100,7 @@
       "enunciado": "Escenario aplicado: Una organización implementa un par de firewalls en modo alta disponibilidad (HA). Tras un fallo en uno de los firewalls, el tráfico se redirige automáticamente al firewall secundario sin interrupción. ¿Qué componente de sincronización es CRÍTICO para que este mecanismo funcione correctamente según el temario?",
       "opciones": [
         "Sincronización de tablas de enrutamiento entre firewalls",
-        "Sincronización de estados de conexiones activas (stateful synchronization)",
+        "Sincronización del estado de las conexiones activas",
         "Sincronización de firmwares de los firewalls",
         "Sincronización de políticas de firewall mediante IaC"
       ],
@@ -1138,7 +1138,7 @@
     {
       "enunciado": "Según el temario, en un entorno de virtualización gestionado por un hipervisor, ¿qué componente es responsable de aislar los recursos entre máquinas virtuales y garantizar que el tráfico entre ellas no comprometa la seguridad de otras VMs?",
       "opciones": [
-        "a) El hipervisor, mediante el aislamiento de recursos y control de acceso entre VMs",
+        "a) El hipervisor, que aísla los recursos y controla el acceso entre VMs",
         "b) El sistema operativo invitado de cada máquina virtual",
         "c) El firewall de red física que protege el host",
         "d) El proveedor de servicios en la nube que gestiona el hipervisor"
@@ -1152,7 +1152,7 @@
       "enunciado": "Según el temario, ¿qué componente de seguridad es responsabilidad EXCLUSIVA del cliente en el modelo de servicio en la nube Infrastructure as a Service (IaaS) cuando se despliega una máquina virtual en un hipervisor gestionado por el proveedor?",
       "opciones": [
         "a) Gestión del hipervisor y la virtualización",
-        "b) Configuración de firewalls y políticas de red en la máquina virtual",
+        "b) El firewall y la red de la máquina virtual",
         "c) Mantenimiento del hardware físico del servidor",
         "d) Actualización del firmware del hipervisor"
       ],
@@ -1165,7 +1165,7 @@
       "enunciado": "Según el temario, ¿qué componente de seguridad es responsabilidad EXCLUSIVA del cliente en un entorno de containerización con Kubernetes cuando se configuran políticas de red mediante NetworkPolicies?",
       "opciones": [
         "a) Configuración del hipervisor subyacente",
-        "b) Definición de políticas de red entre pods y namespaces",
+        "b) Las políticas de red entre pods y namespaces",
         "c) Gestión del sistema operativo host",
         "d) Actualización del firmware del nodo físico"
       ],
@@ -1271,7 +1271,7 @@
         "a) Gestión de la infraestructura física",
         "b) Configuración de firewalls de red básica",
         "c) Mantenimiento del hipervisor",
-        "d) Parches de seguridad del sistema operativo invitado"
+        "d) Los parches del sistema operativo invitado"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "En IaaS, el cliente es responsable de parches de seguridad del sistema operativo invitado, mientras que el proveedor gestiona la infraestructura física, el hipervisor y la configuración básica de red.",
@@ -1310,7 +1310,7 @@
         "a) Firewall de red",
         "b) Lista de control de acceso (ACL) en el switch",
         "c) Sistema de prevención de intrusiones (IPS)",
-        "d) Segmentación de red mediante VLANs con ACLs estrictas"
+        "d) Segmentación con VLANs y ACLs estrictas"
       ],
       "respuestaCorrecta": 3,
       "explicacion": "La segmentación de red mediante VLANs con ACLs estrictas es crítica para evitar comunicaciones no autorizadas entre segmentos de red en entornos SCADA.",
@@ -1348,7 +1348,7 @@
       "opciones": [
         "a) Configuración del hipervisor y la infraestructura física",
         "b) Gestión de parches y actualizaciones del sistema operativo",
-        "c) Configuración de seguridad de la aplicación desplegada y credenciales de acceso",
+        "c) La seguridad de la aplicación y sus credenciales de acceso",
         "d) Seguridad de la red física y virtualización subyacente"
       ],
       "respuestaCorrecta": 2,

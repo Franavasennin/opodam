@@ -116,7 +116,7 @@
       "opciones": [
         "a) Configuración de políticas de seguridad en el origen (S3/EC2)",
         "b) Añadir reglas personalizadas en AWS WAF asociado a CloudFront",
-        "c) Configurar políticas de respuesta en CloudFront a nivel de distribución",
+        "c) Configurar políticas de cabeceras de respuesta en CloudFront",
         "d) Usar AWS IAM para restringir accesos a los buckets de origen"
       ],
       "respuestaCorrecta": 2,
@@ -127,7 +127,7 @@
       "enunciado": "Un dispositivo IoT conectado a AWS IoT Core necesita enviar datos a un servicio externo mediante MQTT. ¿Qué tipo de política debe configurarse para autorizar esta acción, y qué servicio de AWS permite integrar reglas de seguridad de terceros junto con las propias de AWS para filtrar el tráfico?",
       "opciones": [
         "a) Política IAM tradicional + AWS WAF con reglas gestionadas por AWS",
-        "b) Política IoT (IoT Policy) + AWS WAF con reglas gestionadas por terceros en el mismo WebACL",
+        "b) Política IoT + AWS WAF con reglas gestionadas por terceros",
         "c) Política de bucket S3 + AWS Shield Advanced",
         "d) Política de seguridad de CloudFront + AWS KMS para cifrado"
       ],
@@ -187,7 +187,7 @@
       "enunciado": "¿Qué característica de AWS Shield Advanced distingue su protección contra ataques DDoS de la versión estándar, según el temario?",
       "opciones": [
         "a) Protege automáticamente todos los recursos de AWS sin configuración previa",
-        "b) Incluye acceso al equipo de respuesta a incidentes (DRT) y cobertura de costes durante ataques",
+        "b) Incluye acceso al equipo de respuesta (DRT) y cobertura de costes",
         "c) Bloquea tráfico por geolocalización sin necesidad de WAF",
         "d) Permite configurar rate limiting por IP en API Gateway"
       ],
@@ -211,7 +211,7 @@
       "enunciado": "¿Qué estándar de formato permite a AWS IoT Core integrar datos de seguridad generados en el borde con herramientas externas, como Security Lake, según el temario?",
       "opciones": [
         "a) JSON Web Tokens (JWT)",
-        "b) Open Cybersecurity Schema Framework (OCSF)",
+        "b) Open Cybersecurity Schema Framework",
         "c) Simple Object Access Protocol (SOAP)",
         "d) Extensible Markup Language (XML)"
       ],
@@ -224,7 +224,7 @@
       "opciones": [
         "a) AWS WAF con reglas de rate limiting + AWS Shield Standard",
         "b) AWS CloudFront con políticas de cache + AWS IAM",
-        "c) AWS WAF con reglas edge avanzadas (client fingerprinting) + AWS Shield Advanced",
+        "c) AWS WAF con reglas avanzadas en el borde + AWS Shield Advanced",
         "d) AWS Lambda para validación personalizada + AWS KMS para cifrado"
       ],
       "respuestaCorrecta": 2,
@@ -248,7 +248,7 @@
       "opciones": [
         "a) AWS Shield Advanced.",
         "b) AWS WAF con reglas personalizadas.",
-        "c) Configuración de *response headers* en la distribución de CloudFront.",
+        "c) Configuración de *response headers* en CloudFront.",
         "d) AWS IoT Core mediante políticas de seguridad integradas."
       ],
       "respuestaCorrecta": 2,
@@ -259,7 +259,7 @@
       "enunciado": "Un cliente requiere integrar reglas de seguridad de un proveedor externo (ej: un servicio de inteligencia de amenazas) junto con las reglas gestionadas por AWS para filtrar tráfico en el borde. Según el temario, ¿qué servicio permite esta integración?",
       "opciones": [
         "a) AWS IoT Core con políticas IoT.",
-        "b) AWS WAF con *WebACL* que soporta reglas de terceros en formato OCSF.",
+        "b) AWS WAF con *WebACL* y reglas de terceros.",
         "c) AWS Shield Advanced con acceso al equipo DRT.",
         "d) CloudFront con *Lambda@Edge* para lógica personalizada."
       ],
