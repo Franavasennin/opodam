@@ -18,8 +18,9 @@ export function repartirOpciones(p: Pregunta): Pregunta {
   const textos = [p.explicacion ?? '', ...(p.explicaciones ?? [])]
   if (opciones.some(o => REMITE.test(o)) || textos.some(t => CITA_LETRA.test(t))) return { ...p, opciones }
 
+  // La «x» cambia la semilla: sin ella coincidía con el orden en que se generaron algunos bancos.
   let h = 2166136261
-  for (const c of p.id + p.enunciado) h = Math.imul(h ^ c.charCodeAt(0), 16777619)
+  for (const c of 'x' + p.id + p.enunciado) h = Math.imul(h ^ c.charCodeAt(0), 16777619)
   const orden = opciones.map((_, i) => i)
   for (let i = orden.length - 1; i > 0; i--) {
     h = Math.imul(h ^ (h >>> 15), 2246822507) + 0x9e3779b9
